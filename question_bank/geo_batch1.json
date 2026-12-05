@@ -1,0 +1,931 @@
+{
+  "questions": [
+    {
+      "id": "GEO-0001",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Index properties and soil classification",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A sand has D10 = 0.15 mm, D30 = 0.50 mm and D60 = 2.4 mm. Its coefficient of curvature (gradation) Cc is most nearly:",
+      "explanation": "\\[C_u = \\frac{D_{60}}{D_{10}} = \\frac{2.4}{0.15} = 16, \\qquad C_c = \\frac{D_{30}^2}{D_{10}D_{60}} = \\frac{0.50^2}{0.15(2.4)} = 0.69\\]\n\nA sand is well graded (SW) only if Cu ≥ 6 **and** 1 ≤ Cc ≤ 3. Here Cc < 1, so the sand is poorly graded (SP) despite its large Cu.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.694",
+          "correct": true,
+          "rationale": "Cc = D30²/(D10 × D60) = 0.25/(0.15 × 2.4) = 0.69."
+        },
+        {
+          "label": "B",
+          "text": "1.39",
+          "correct": false,
+          "rationale": "This leaves D30 unsquared."
+        },
+        {
+          "label": "C",
+          "text": "1.44",
+          "correct": false,
+          "rationale": "This inverts the ratio."
+        },
+        {
+          "label": "D",
+          "text": "16",
+          "correct": false,
+          "rationale": "This is the coefficient of uniformity, Cu = D60/D10."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0002",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Index properties and soil classification",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A fine-grained inorganic soil (more than 50% passing the No. 200 sieve) has a liquid limit of 45 and a plastic limit of 20. Its USCS group symbol is:",
+      "explanation": "\\[PI = LL - PL = 45 - 20 = 25, \\qquad PI_{A\\text{-line}} = 0.73(LL - 20) = 0.73(25) = 18.2\\]\n\nPI is above the A-line, so the soil is a clay (C); LL < 50 makes it low plasticity (L): **CL**.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "ML",
+          "correct": false,
+          "rationale": "ML plots below the A-line; PI = 25 is above it."
+        },
+        {
+          "label": "B",
+          "text": "CH",
+          "correct": false,
+          "rationale": "CH needs LL ≥ 50; here LL = 45."
+        },
+        {
+          "label": "C",
+          "text": "CL-ML",
+          "correct": false,
+          "rationale": "The dual symbol is for PI between 4 and 7 above the A-line."
+        },
+        {
+          "label": "D",
+          "text": "CL",
+          "correct": true,
+          "rationale": "LL < 50 and PI = 25 lies above the A-line (18.3 at LL = 45)."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0003",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Phase relations",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A soil sample has a moist unit weight of 118 lb/ft³ at a water content of 14%. Its dry unit weight is most nearly:",
+      "explanation": "\\[\\gamma_d = \\frac{\\gamma}{1 + w} = \\frac{118}{1.14} = 103.5\\ \\text{lb/ft}^3\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "7.9 lb/ft³",
+          "correct": false,
+          "rationale": "This uses w = 14 in place of 0.14; the water content must be a decimal."
+        },
+        {
+          "label": "B",
+          "text": "101.5 lb/ft³",
+          "correct": false,
+          "rationale": "This multiplies by (1 − w); water content is the water weight over the dry weight, so divide by (1 + w)."
+        },
+        {
+          "label": "C",
+          "text": "103.5 lb/ft³",
+          "correct": true,
+          "rationale": "γd = γ/(1 + w) = 118/1.14 = 103.5 lb/ft³."
+        },
+        {
+          "label": "D",
+          "text": "109.3 lb/ft³",
+          "correct": false,
+          "rationale": "This subtracts w × γw; the water weight is w times the dry weight, not times γw."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0004",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Phase relations",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A saturated clay has a water content of 20% and a specific gravity of solids of 2.70. Its saturated unit weight is most nearly:",
+      "explanation": "For a saturated soil S = 1, so \\(e = wG_s = 0.20(2.70) = 0.54\\).\n\n\\[\\gamma_{sat} = \\frac{(G_s + e)\\gamma_w}{1 + e} = \\frac{(2.70 + 0.54)(9.81)}{1 + 0.54} = 20.64\\ \\text{kN/m}^3\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "10.8 kN/m³",
+          "correct": false,
+          "rationale": "This is the buoyant unit weight, γsat − γw."
+        },
+        {
+          "label": "B",
+          "text": "17.2 kN/m³",
+          "correct": false,
+          "rationale": "This is the dry unit weight, Gsγw/(1 + e); a saturated soil adds the weight of water in the voids."
+        },
+        {
+          "label": "C",
+          "text": "20.6 kN/m³",
+          "correct": true,
+          "rationale": "e = wGs/S = 0.20(2.70) = 0.54; γsat = (Gs + e)γw/(1 + e) = 20.64 kN/m³."
+        },
+        {
+          "label": "D",
+          "text": "31.8 kN/m³",
+          "correct": false,
+          "rationale": "This leaves out the (1 + e) in the denominator."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0005",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Phase relations",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A soil has a water content of 18%, a specific gravity of solids of 2.68 and a void ratio of 0.65. Its degree of saturation is most nearly:",
+      "explanation": "\\[S e = w G_s \\quad\\Rightarrow\\quad S = \\frac{wG_s}{e} = \\frac{0.18(2.68)}{0.65} = 0.742 = 74.2\\%\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "27.7%",
+          "correct": false,
+          "rationale": "This leaves out Gs."
+        },
+        {
+          "label": "B",
+          "text": "48.2%",
+          "correct": false,
+          "rationale": "This is wGs, which equals Se, not S."
+        },
+        {
+          "label": "C",
+          "text": "74.2%",
+          "correct": true,
+          "rationale": "S = wGs/e = 0.18(2.68)/0.65 = 0.742 = 74.2%."
+        },
+        {
+          "label": "D",
+          "text": "135%",
+          "correct": false,
+          "rationale": "This inverts Se = wGs; a degree of saturation above 100% is impossible."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0006",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Laboratory and field tests",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "In a falling-head permeability test, the standpipe area is 0.5 cm², the specimen area is 30 cm² and the specimen length is 15 cm. The head falls from 100 cm to 50 cm in 600 s. The hydraulic conductivity is most nearly:",
+      "explanation": "\\[k = \\frac{aL}{At}\\ln\\frac{h_1}{h_2} = \\frac{0.5(15)}{30(600)}\\ln\\frac{100}{50} = 2.89 \\times 10^{-4}\\ \\text{cm/s}\\]\n\nThe falling-head test suits fine-grained soils; the constant-head test, \\(k = QL/(Aht)\\), suits sands and gravels.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.25 × 10⁻⁴ cm/s",
+          "correct": false,
+          "rationale": "This uses log₁₀; the falling-head equation uses the natural log."
+        },
+        {
+          "label": "B",
+          "text": "2.89 × 10⁻⁴ cm/s",
+          "correct": true,
+          "rationale": "k = (aL/At) ln(h₁/h₂) = [0.5(15)/(30 × 600)] ln 2 = 2.89 × 10⁻⁴ cm/s."
+        },
+        {
+          "label": "C",
+          "text": "4.17 × 10⁻⁴ cm/s",
+          "correct": false,
+          "rationale": "This leaves out the ln(h₁/h₂) term."
+        },
+        {
+          "label": "D",
+          "text": "1.04 cm/s",
+          "correct": false,
+          "rationale": "This swaps the standpipe and specimen areas."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0007",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Laboratory and field tests",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A sand-cone test on a compacted fill gives a moist unit weight of 125 lb/ft³ at a water content of 12%. The standard Proctor maximum dry unit weight of the soil is 118 lb/ft³. The relative compaction is most nearly:",
+      "explanation": "\\[\\gamma_d = \\frac{\\gamma}{1 + w} = \\frac{125}{1.12} = 111.6\\ \\text{lb/ft}^3, \\qquad RC = \\frac{\\gamma_{d,field}}{\\gamma_{d,max}} = \\frac{111.6}{118} = 94.6\\%\\]\n\nSpecifications typically require 95% of the standard Proctor maximum, so this fill would be rejected.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "93.2%",
+          "correct": false,
+          "rationale": "This finds the dry unit weight as γ(1 − w); it is γ/(1 + w)."
+        },
+        {
+          "label": "B",
+          "text": "94.6%",
+          "correct": true,
+          "rationale": "γd = 125/1.12 = 111.6 lb/ft³; RC = 111.6/118 = 94.6%."
+        },
+        {
+          "label": "C",
+          "text": "106%",
+          "correct": false,
+          "rationale": "This uses the moist unit weight; relative compaction compares dry unit weights."
+        },
+        {
+          "label": "D",
+          "text": "119%",
+          "correct": false,
+          "rationale": "This multiplies by (1 + w); the dry unit weight is less than the moist one."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0008",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Effective stress",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "In the soil profile shown, the water table is 2 m below the ground surface. The sand above it has γ = 17.5 kN/m³ and the sand below it has γsat = 20.0 kN/m³. The vertical effective stress at point A, 7 m below the surface, is most nearly:",
+      "explanation": "\\[\\sigma = 2(17.5) + 5(20.0) = 135\\ \\text{kPa}, \\qquad u = 5(9.81) = 49.05\\ \\text{kPa}\\]\n\n\\[\\sigma' = \\sigma - u = 135 - 49.05 = 85.9\\ \\text{kPa}\\]\n\nShortcut: \\(\\sigma' = 2(17.5) + 5(20.0 - 9.81) = 85.9\\) kPa.",
+      "figure": "geo/geo-profile.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "66.3 kPa",
+          "correct": false,
+          "rationale": "This measures the water pressure from the ground surface; u depends on the depth below the water table."
+        },
+        {
+          "label": "B",
+          "text": "71.3 kPa",
+          "correct": false,
+          "rationale": "This uses the buoyant unit weight for the full depth; the top 2 m is above the water table and not buoyed."
+        },
+        {
+          "label": "C",
+          "text": "73.4 kPa",
+          "correct": false,
+          "rationale": "This uses the moist unit weight, 17.5, for the saturated sand below the water table too."
+        },
+        {
+          "label": "D",
+          "text": "85.9 kPa",
+          "correct": true,
+          "rationale": "σ = 2(17.5) + 5(20.0) = 135 kPa; u = 5(9.81) = 49.05 kPa; σ′ = 85.9 kPa."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0009",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Effective stress",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Water flows upward through a sand with a saturated unit weight of 19.8 kN/m³. The critical hydraulic gradient that would cause a quick (boiling) condition is most nearly:",
+      "explanation": "Upward seepage reduces the effective stress by \\(i\\gamma_w z\\). It reaches zero when\n\n\\[i_c = \\frac{\\gamma'}{\\gamma_w} = \\frac{19.8 - 9.81}{9.81} = 1.02\\]\n\nMost soils have \\(i_c \\approx 1\\). The factor of safety against heave is \\(i_c/i\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.505",
+          "correct": false,
+          "rationale": "This divides by γsat; the critical gradient is γ′ divided by γw."
+        },
+        {
+          "label": "B",
+          "text": "0.982",
+          "correct": false,
+          "rationale": "This inverts the ratio."
+        },
+        {
+          "label": "C",
+          "text": "1.02",
+          "correct": true,
+          "rationale": "i_c = γ′/γw = (19.8 − 9.81)/9.81 = 1.02."
+        },
+        {
+          "label": "D",
+          "text": "2.02",
+          "correct": false,
+          "rationale": "This uses γsat; the critical gradient uses the buoyant unit weight γ′ = γsat − γw."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0010",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Retaining structures",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The smooth vertical wall shown retains 6 m of dry sand (γ = 18 kN/m³, φ = 30°, c = 0) with a level surface. Using Rankine theory, the total active force on the wall per meter of length is most nearly:",
+      "explanation": "\\[K_a = \\tan^2\\left(45^\\circ - \\frac{\\phi}{2}\\right) = \\tan^2 30^\\circ = 0.333\\]\n\n\\[P_a = \\tfrac12 K_a \\gamma H^2 = \\tfrac12(0.333)(18)(6)^2 = 108\\ \\text{kN/m}\\]\n\nIt acts at H/3 = 2 m above the base.",
+      "figure": "geo/geo-wall.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "108 kN/m",
+          "correct": true,
+          "rationale": "Ka = tan²(45° − 15°) = 1/3; Pa = ½KaγH² = ½(1/3)(18)(6)² = 108 kN/m."
+        },
+        {
+          "label": "B",
+          "text": "162 kN/m",
+          "correct": false,
+          "rationale": "This uses the at-rest coefficient K0 = 1 − sin φ = 0.5; a wall that can move away from the soil develops the active state."
+        },
+        {
+          "label": "C",
+          "text": "216 kN/m",
+          "correct": false,
+          "rationale": "This leaves out the ½; the force is the area of the triangular pressure diagram."
+        },
+        {
+          "label": "D",
+          "text": "972 kN/m",
+          "correct": false,
+          "rationale": "This uses the passive coefficient Kp = 3."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0011",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Retaining structures",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "For a cohesionless soil with φ = 32°, the Rankine passive earth pressure coefficient is most nearly:",
+      "explanation": "\\[K_p = \\tan^2\\left(45^\\circ + \\frac{\\phi}{2}\\right) = \\tan^2 61^\\circ = 3.25, \\qquad K_a = \\frac{1}{K_p} = 0.307\\]\n\nKa < K0 < Kp: the passive state needs much more movement to develop, so designs often reduce or ignore it.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.307",
+          "correct": false,
+          "rationale": "This is the active coefficient, Ka = tan²(45° − φ/2)."
+        },
+        {
+          "label": "B",
+          "text": "0.47",
+          "correct": false,
+          "rationale": "This is the at-rest coefficient, K0 = 1 − sin φ."
+        },
+        {
+          "label": "C",
+          "text": "1.8",
+          "correct": false,
+          "rationale": "This leaves out the square."
+        },
+        {
+          "label": "D",
+          "text": "3.25",
+          "correct": true,
+          "rationale": "Kp = tan²(45° + 16°) = 3.25."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0012",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Shear strength",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A direct shear test on a dry, cohesionless sand fails at a shear stress of 70 kPa under a normal stress of 100 kPa. The friction angle is most nearly:",
+      "explanation": "\\[\\tau = c + \\sigma\\tan\\phi \\quad\\Rightarrow\\quad \\phi = \\tan^{-1}\\frac{70}{100} = 35.0^\\circ\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "35.0°",
+          "correct": true,
+          "rationale": "tan φ = 70/100, φ = 35.0°."
+        },
+        {
+          "label": "B",
+          "text": "44.4°",
+          "correct": false,
+          "rationale": "This uses sin⁻¹; on the failure plane τ = σ tan φ."
+        },
+        {
+          "label": "C",
+          "text": "55.0°",
+          "correct": false,
+          "rationale": "This inverts the ratio, tan⁻¹(σ/τ)."
+        },
+        {
+          "label": "D",
+          "text": "62.5°",
+          "correct": false,
+          "rationale": "This is 45° + φ/2, the angle of the failure plane in a triaxial test."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0013",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Shear strength",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A consolidated-drained triaxial test on a sand (c′ = 0, φ′ = 32°) is run at a confining pressure of 150 kPa. The deviator stress at failure is most nearly:",
+      "explanation": "For c′ = 0 the Mohr–Coulomb failure condition is\n\n\\[\\sigma_1 = \\sigma_3\\tan^2\\left(45^\\circ + \\frac{\\phi'}{2}\\right) = 150\\tan^2 61^\\circ = 488\\ \\text{kPa}\\]\n\n\\[\\sigma_1 - \\sigma_3 = 488 - 150 = 338\\ \\text{kPa}\\]\n\nThe failure plane is inclined at 45° + φ/2 = 61° to the horizontal.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "93.7 kPa",
+          "correct": false,
+          "rationale": "This is σ tan φ, the shear strength on a plane with 150 kPa normal stress."
+        },
+        {
+          "label": "B",
+          "text": "121 kPa",
+          "correct": false,
+          "rationale": "This leaves out the square on tan(45° + φ/2)."
+        },
+        {
+          "label": "C",
+          "text": "338 kPa",
+          "correct": true,
+          "rationale": "σ₁ = σ₃ tan²(45° + 16°) = 150(3.255) = 488 kPa; deviator = σ₁ − σ₃ = 338 kPa."
+        },
+        {
+          "label": "D",
+          "text": "488 kPa",
+          "correct": false,
+          "rationale": "This is σ₁, the major principal stress; the deviator stress is σ₁ − σ₃."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0014",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Bearing capacity",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A long strip footing is founded 1.0 m deep in a saturated clay with an unconfined compressive strength of 100 kPa (φ = 0). The soil unit weight is 18 kN/m³. Using Nc = 5.14 and Nq = 1.0, the ultimate bearing capacity is most nearly:",
+      "explanation": "For φ = 0, \\(N_\\gamma = 0\\) and the cohesion is the undrained strength, \\(c = s_u = q_u/2 = 50\\) kPa:\n\n\\[q_{ult} = cN_c + \\gamma D_f N_q = 50(5.14) + 18(1.0)(1.0) = 275\\ \\text{kPa}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "257 kPa",
+          "correct": false,
+          "rationale": "This leaves out the overburden term qNq = γDf."
+        },
+        {
+          "label": "B",
+          "text": "275 kPa",
+          "correct": true,
+          "rationale": "c = su = qu/2 = 50 kPa; qult = 5.14(50) + 18(1.0)(1.0) = 275 kPa."
+        },
+        {
+          "label": "C",
+          "text": "352 kPa",
+          "correct": false,
+          "rationale": "This applies the 1.3 shape factor of a square footing; this is a strip."
+        },
+        {
+          "label": "D",
+          "text": "532 kPa",
+          "correct": false,
+          "rationale": "This uses qu as the cohesion; for φ = 0, c = su = qu/2."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0015",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Bearing capacity",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 2.0 m wide strip footing is founded 1.5 m deep in a dry sand (c = 0, γ = 18 kN/m³). The bearing capacity factors are Nq = 18.4 and Nγ = 22.4. The ultimate bearing capacity is most nearly:",
+      "explanation": "With c = 0, the cohesion term drops out:\n\n\\[q_{ult} = \\gamma D_f N_q + \\tfrac12\\gamma B N_\\gamma = 18(1.5)(18.4) + \\tfrac12(18)(2.0)(22.4) = 496.8 + 403.2 = 900\\ \\text{kPa}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "403 kPa",
+          "correct": false,
+          "rationale": "This leaves out the overburden term γDfNq."
+        },
+        {
+          "label": "B",
+          "text": "497 kPa",
+          "correct": false,
+          "rationale": "This leaves out the ½γBNγ term."
+        },
+        {
+          "label": "C",
+          "text": "900 kPa",
+          "correct": true,
+          "rationale": "qult = 18(1.5)(18.4) + ½(18)(2.0)(22.4) = 496.8 + 403.2 = 900 kPa."
+        },
+        {
+          "label": "D",
+          "text": "1,300 kPa",
+          "correct": false,
+          "rationale": "This leaves out the ½ in ½γBNγ."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0016",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Bearing capacity",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The footing of the previous problem (B = 2.0 m strip, Df = 1.5 m, Nq = 18.4, Nγ = 22.4) is instead in a sand whose water table is at the ground surface, with γsat = 20.0 kN/m³. Using a factor of safety of 3, the allowable bearing capacity is most nearly:",
+      "explanation": "With the water table at the ground surface, every soil weight is buoyant: \\(\\gamma' = 20.0 - 9.81 = 10.19\\) kN/m³.\n\n\\[q_{ult} = 10.19(1.5)(18.4) + \\tfrac12(10.19)(2.0)(22.4) = 509\\ \\text{kPa}, \\qquad q_{all} = \\frac{509}{3} = 170\\ \\text{kPa}\\]\n\nA rising water table roughly halves the bearing capacity of a sand.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "170 kPa",
+          "correct": true,
+          "rationale": "γ′ = 20.0 − 9.81 = 10.19 kN/m³; qult = 10.19(1.5)(18.4) + ½(10.19)(2.0)(22.4) = 509 kPa; qall = 170 kPa."
+        },
+        {
+          "label": "B",
+          "text": "300 kPa",
+          "correct": false,
+          "rationale": "This uses the dry unit weight; with the water table at the surface, both terms use γ′."
+        },
+        {
+          "label": "C",
+          "text": "333 kPa",
+          "correct": false,
+          "rationale": "This uses γsat; below the water table use the buoyant unit weight γ′."
+        },
+        {
+          "label": "D",
+          "text": "509 kPa",
+          "correct": false,
+          "rationale": "This is the ultimate capacity, without the factor of safety."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0017",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Foundation types",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A 0.4 m diameter pile is driven 15 m into a uniform clay with an undrained shear strength of 60 kPa. Using an adhesion factor α = 0.7, the ultimate skin friction capacity is most nearly:",
+      "explanation": "\\[Q_s = \\alpha s_u (\\pi D) L = 0.7(60)(\\pi \\times 0.4)(15) = 792\\ \\text{kN}\\]\n\nThe end bearing adds \\(9s_uA_p = 9(60)(0.126) = 68\\) kN, so a friction pile in clay gets most of its capacity from the shaft.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "67.9 kN",
+          "correct": false,
+          "rationale": "This is the end bearing, 9su × Ap, not the skin friction."
+        },
+        {
+          "label": "B",
+          "text": "792 kN",
+          "correct": true,
+          "rationale": "Qs = α su (πD)L = 0.7(60)(π × 0.4)(15) = 792 kN."
+        },
+        {
+          "label": "C",
+          "text": "1,010 kN",
+          "correct": false,
+          "rationale": "This uses a square pile's perimeter, 4D; a round pile's is πD."
+        },
+        {
+          "label": "D",
+          "text": "1,130 kN",
+          "correct": false,
+          "rationale": "This leaves out the adhesion factor α."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0018",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Foundation types",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A building with heavy column loads is to be built on 20 m of soft, compressible clay underlain by sound rock. The most appropriate foundation is usually:",
+      "explanation": "Choose the foundation by where competent material is:\n\n- **Spread or wall footings:** strong soil near the surface.\n- **Mat:** moderate soil, or when footings would cover more than about half the building area.\n- **Piles or drilled shafts:** weak or compressible soil over a firm layer, as here. End-bearing piles on rock also avoid long-term consolidation settlement.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Shallow spread footings in the clay",
+          "correct": false,
+          "rationale": "Soft clay gives low bearing capacity and large consolidation settlement under heavy loads."
+        },
+        {
+          "label": "B",
+          "text": "A mat foundation on the clay surface",
+          "correct": false,
+          "rationale": "A mat spreads the load, but heavy loads on 20 m of soft clay would still settle too much."
+        },
+        {
+          "label": "C",
+          "text": "Wall footings under each line of columns",
+          "correct": false,
+          "rationale": "These are shallow footings too, with the same bearing and settlement problems."
+        },
+        {
+          "label": "D",
+          "text": "Deep foundations (piles or drilled shafts) bearing on the rock",
+          "correct": true,
+          "rationale": "Deep foundations carry the load through the soft clay to the rock, avoiding consolidation settlement."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0019",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Consolidation and settlement",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 5 m normally consolidated clay layer has Cc = 0.36 and an initial void ratio of 1.05. A building raises the effective stress at mid-layer from 90 kPa to 140 kPa. The primary consolidation settlement is most nearly:",
+      "explanation": "\\[S = \\frac{C_c H}{1 + e_0}\\log\\frac{\\sigma'_0 + \\Delta\\sigma}{\\sigma'_0} = \\frac{0.36(5)}{2.05}\\log\\frac{140}{90} = 0.1685\\ \\text{m} = 168\\ \\text{mm}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "168 mm",
+          "correct": true,
+          "rationale": "S = [CcH/(1 + e₀)] log(σ′f/σ′₀) = [0.36(5)/2.05] log(140/90) = 0.1685 m = 168 mm."
+        },
+        {
+          "label": "B",
+          "text": "329 mm",
+          "correct": false,
+          "rationale": "This divides by e₀; the equation uses 1 + e₀."
+        },
+        {
+          "label": "C",
+          "text": "345 mm",
+          "correct": false,
+          "rationale": "This leaves out the (1 + e₀) in the denominator."
+        },
+        {
+          "label": "D",
+          "text": "388 mm",
+          "correct": false,
+          "rationale": "This uses the natural log; Cc is defined per log₁₀ cycle."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0020",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Consolidation and settlement",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The clay of the previous problem (H = 5 m, e₀ = 1.05, σ′₀ = 90 kPa, final stress 140 kPa) is instead overconsolidated, with a preconsolidation pressure of 170 kPa and a recompression index Cr = 0.06. The consolidation settlement is most nearly:",
+      "explanation": "Since \\(\\sigma'_f = 140 < \\sigma'_p = 170\\) kPa, the clay stays on the recompression line:\n\n\\[S = \\frac{C_r H}{1 + e_0}\\log\\frac{\\sigma'_f}{\\sigma'_0} = \\frac{0.06(5)}{2.05}\\log\\frac{140}{90} = 28.1\\ \\text{mm}\\]\n\nIf the final stress passed σ′p, add \\(\\frac{C_cH}{1 + e_0}\\log(\\sigma'_f/\\sigma'_p)\\) for the part above σ′p.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "28.1 mm",
+          "correct": true,
+          "rationale": "The final stress (140 kPa) stays below σ′p, so only recompression: S = [0.06(5)/2.05] log(140/90) = 28.1 mm."
+        },
+        {
+          "label": "B",
+          "text": "40.4 mm",
+          "correct": false,
+          "rationale": "This takes the stress up to σ′p = 170 kPa; the final stress is only 140 kPa."
+        },
+        {
+          "label": "C",
+          "text": "57.6 mm",
+          "correct": false,
+          "rationale": "This leaves out the (1 + e₀)."
+        },
+        {
+          "label": "D",
+          "text": "168 mm",
+          "correct": false,
+          "rationale": "This uses Cc; below the preconsolidation pressure the clay follows the flatter recompression line, Cr."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0021",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Consolidation and settlement",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "An 8 m clay layer lies between two sand layers and has a coefficient of consolidation of 3 m²/yr. The time for 50% primary consolidation (Tv = 0.197) is most nearly:",
+      "explanation": "\\[t = \\frac{T_v H_{dr}^2}{c_v} = \\frac{0.197(4)^2}{3} = 1.05\\ \\text{yr}\\]\n\nTime grows with the **square** of the drainage path: a single-drained layer (Hdr = 8 m) would take four times as long.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.263 yr",
+          "correct": false,
+          "rationale": "This leaves Hdr unsquared."
+        },
+        {
+          "label": "B",
+          "text": "1.05 yr",
+          "correct": true,
+          "rationale": "Double drainage: Hdr = 8/2 = 4 m; t = TvHdr²/cv = 0.197(4)²/3 = 1.05 yr."
+        },
+        {
+          "label": "C",
+          "text": "4.2 yr",
+          "correct": false,
+          "rationale": "This uses the full thickness as the drainage path; with sand above and below, Hdr = H/2."
+        },
+        {
+          "label": "D",
+          "text": "4.52 yr",
+          "correct": false,
+          "rationale": "This uses Tv = 0.848, the value for 90% consolidation."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0022",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Slope stability",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A long, dry slope of cohesionless sand (φ = 36°) is inclined at 28° to the horizontal. Its factor of safety against sliding along a plane parallel to the surface is most nearly:",
+      "explanation": "\\[FS = \\frac{\\tan\\phi}{\\tan\\beta} = \\frac{\\tan 36^\\circ}{\\tan 28^\\circ} = 1.37\\]\n\nA dry cohesionless slope is stable as long as β < φ, whatever its height.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.732",
+          "correct": false,
+          "rationale": "This inverts the ratio; FS is resisting over driving."
+        },
+        {
+          "label": "B",
+          "text": "0.916",
+          "correct": false,
+          "rationale": "This uses cosines; for a dry cohesionless infinite slope FS = tan φ/tan β."
+        },
+        {
+          "label": "C",
+          "text": "1.25",
+          "correct": false,
+          "rationale": "This uses sines in place of tangents."
+        },
+        {
+          "label": "D",
+          "text": "1.37",
+          "correct": true,
+          "rationale": "FS = tan φ/tan β = tan 36°/tan 28° = 1.37."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0023",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Slope stability",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The slope of the previous problem (φ = 36°, β = 28°) becomes saturated, with seepage parallel to the slope and the water table at the surface. The sand's saturated unit weight is 21.0 kN/m³. The factor of safety is now most nearly:",
+      "explanation": "\\[FS = \\frac{\\gamma'}{\\gamma_{sat}}\\cdot\\frac{\\tan\\phi}{\\tan\\beta} = \\frac{11.19}{21.0}(1.366) = 0.73\\]\n\nFS < 1: the saturated slope fails. Drainage is one of the most effective ways to stabilize slopes.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.638",
+          "correct": false,
+          "rationale": "This uses γw/γsat; the reduction factor is γ′/γsat."
+        },
+        {
+          "label": "B",
+          "text": "0.728",
+          "correct": true,
+          "rationale": "FS = (γ′/γsat)(tan φ/tan β) = (11.19/21.0)(1.366) = 0.73."
+        },
+        {
+          "label": "C",
+          "text": "1.37",
+          "correct": false,
+          "rationale": "This is the dry value; seepage pressure roughly halves the factor of safety."
+        },
+        {
+          "label": "D",
+          "text": "1.56",
+          "correct": false,
+          "rationale": "This uses γ′/γw in place of γ′/γsat."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0024",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Soil stabilization",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Lime stabilization is most effective for improving which soil?",
+      "explanation": "Match the additive to the soil:\n\n- **Lime:** plastic clays. It reduces PI and swell, improves workability, and gains strength over time through pozzolanic reactions.\n- **Portland cement:** granular and low-plasticity soils (soil-cement).\n- **Fly ash:** often with lime or cement, for a range of soils.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Clean, uniformly graded sand",
+          "correct": false,
+          "rationale": "Sands have no clay minerals for lime to react with; cement suits them better."
+        },
+        {
+          "label": "B",
+          "text": "Well-graded gravel",
+          "correct": false,
+          "rationale": "Gravels already have high strength and drain freely."
+        },
+        {
+          "label": "C",
+          "text": "Organic peat",
+          "correct": false,
+          "rationale": "Organic matter interferes with the chemical reactions of lime and cement."
+        },
+        {
+          "label": "D",
+          "text": "Highly plastic clay",
+          "correct": true,
+          "rationale": "Lime reacts with clay minerals, lowering the plasticity and swell and raising the strength."
+        }
+      ]
+    },
+    {
+      "id": "GEO-0025",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Soil stabilization",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A geotextile is placed between a soft clay subgrade and the crushed-stone base of an unpaved road. Its main function is:",
+      "explanation": "Geosynthetic functions:\n\n| Function | Typical product |\n|---|---|\n| Separation | geotextile |\n| Filtration | geotextile |\n| Reinforcement | geogrid (MSE walls, steep slopes, bases) |\n| Drainage | geonet or geocomposite |\n| Containment | geomembrane (landfill liners) |",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Containment of liquids",
+          "correct": false,
+          "rationale": "That is the job of an impermeable geomembrane."
+        },
+        {
+          "label": "B",
+          "text": "Reinforcement of the base",
+          "correct": false,
+          "rationale": "Reinforcement is mainly the job of a geogrid, though a geotextile can add some."
+        },
+        {
+          "label": "C",
+          "text": "Separation",
+          "correct": true,
+          "rationale": "It keeps the fine subgrade from pumping up into the stone and the stone from punching into the clay."
+        },
+        {
+          "label": "D",
+          "text": "Drainage along its plane",
+          "correct": false,
+          "rationale": "Lateral drainage uses a geonet or geocomposite; a woven geotextile carries little flow in its plane."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 320" width="380" height="320">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="380" height="320" fill="#fff"/>
+<rect x="40" y="70" width="300" height="220" style="fill:#efe6d2;stroke:none"/>
+<line x1="40" y1="70" x2="340" y2="70" class="o"/>
+<rect x="160" y="50" width="30" height="220" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<line x1="175.0" y1="10" x2="175.0" y2="48" stroke="#111" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="185.0" y="26" text-anchor="start" class="i">Q</text>
+<line x1="152" y1="108" x2="152" y2="90" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="152" y1="138" x2="152" y2="120" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="152" y1="168" x2="152" y2="150" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="152" y1="198" x2="152" y2="180" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="152" y1="228" x2="152" y2="210" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="152" y1="258" x2="152" y2="240" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="198" y1="108" x2="198" y2="90" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="198" y1="138" x2="198" y2="120" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="198" y1="168" x2="198" y2="150" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="198" y1="198" x2="198" y2="180" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="198" y1="228" x2="198" y2="210" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="198" y1="258" x2="198" y2="240" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="166" y1="292" x2="166" y2="273" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="175" y1="292" x2="175" y2="273" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="184" y1="292" x2="184" y2="273" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<text x="212" y="150" text-anchor="start" class="s">skin friction</text>
+<text x="212" y="166" text-anchor="start" class="s">Q<tspan baseline-shift='sub' font-size='10'>s</tspan> = Σ f<tspan baseline-shift='sub' font-size='10'>s</tspan> p ΔL</text>
+<text x="212" y="288" text-anchor="start" class="s">end bearing  Q<tspan baseline-shift='sub' font-size='10'>p</tspan> = q<tspan baseline-shift='sub' font-size='10'>p</tspan>A<tspan baseline-shift='sub' font-size='10'>p</tspan></text>
+<text x="138" y="150" text-anchor="end" class="s">f<tspan baseline-shift='sub' font-size='10'>s</tspan> = αc<tspan baseline-shift='sub' font-size='10'>u</tspan></text>
+<text x="138" y="166" text-anchor="end" class="s">or K σ′<tspan baseline-shift='sub' font-size='10'>v</tspan> tan δ</text>
+</svg>

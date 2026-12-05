@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 300" width="470" height="300">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="470" height="300" fill="#fff"/>
+<line x1="40" y1="250" x2="440" y2="63.476936738000575" class="o"/>
+<line x1="40" y1="320" x2="440" y2="133.47693673800057" class="dash"/>
+<polygon points="200,175.3907746952002 270,142.7492386243503 270,212.7492386243503 200,245.3907746952002" class="o" style="fill:#e4e4e4"/>
+<line x1="235.0" y1="184.0700066597753" x2="235.0" y2="220.0700066597753" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="241.0" y="216.0700066597753" text-anchor="start">W</text>
+<text x="300" y="236" text-anchor="start" class="s">slip plane (parallel to surface)</text>
+<line x1="184" y1="175.3907746952002" x2="184" y2="245.3907746952002" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="176" y="215.3907746952002" text-anchor="end">H</text>
+<text x="110" y="242" text-anchor="start">β</text>
+<path d="M 96 250 A 56 56 0 0 0 90.7532360740524 226.33337734252083" class="thin"/>
+<line x1="40" y1="250" x2="130" y2="250" class="thin"/>
+<line x1="300" y1="162.76000887970037" x2="330" y2="148.77077913505042" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="336" y1="145.97293318612043" x2="366" y2="131.98370344147045" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="372" y1="129.18585749254046" x2="402" y2="115.19662774789052" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<text x="330" y="92.77077913505042" text-anchor="middle" class="s">seepage parallel to slope</text>
+</svg>

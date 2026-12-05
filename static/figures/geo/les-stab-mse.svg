@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 290" width="500" height="290">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="500" height="290" fill="#fff"/>
+<rect x="90" y="40" width="230" height="210" style="fill:#efe6d2;stroke:none"/>
+<rect x="320" y="40" width="20" height="210" style="fill:#d9d4c7;stroke:none"/>
+<rect x="340" y="40" width="120" height="210" style="fill:#e6dcc4;stroke:none"/>
+<rect x="70" y="40" width="20" height="30" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<rect x="70" y="70" width="20" height="30" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<rect x="70" y="100" width="20" height="30" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<rect x="70" y="130" width="20" height="30" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<rect x="70" y="160" width="20" height="30" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<rect x="70" y="190" width="20" height="30" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<rect x="70" y="220" width="20" height="30" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<line x1="90" y1="60" x2="300" y2="60" class="o"/>
+<line x1="90" y1="90" x2="300" y2="90" class="o"/>
+<line x1="90" y1="120" x2="300" y2="120" class="o"/>
+<line x1="90" y1="150" x2="300" y2="150" class="o"/>
+<line x1="90" y1="180" x2="300" y2="180" class="o"/>
+<line x1="90" y1="210" x2="300" y2="210" class="o"/>
+<line x1="90" y1="240" x2="300" y2="240" class="o"/>
+<line x1="300" y1="40" x2="300" y2="250" class="dash"/>
+<line x1="320" y1="40" x2="320" y2="250" class="thin"/>
+<line x1="340" y1="40" x2="340" y2="250" class="thin"/>
+<circle cx="330" cy="240" r="6" class="o" style="fill:#fff"/>
+<rect x="40" y="250" width="440" height="8" style="fill:url(#hatch);stroke:none"/>
+<line x1="40" y1="250" x2="480" y2="250" class="o"/>
+<line x1="90" y1="40" x2="460" y2="40" class="thin"/>
+<text x="80" y="30" text-anchor="middle" class="s">facing panels</text>
+<text x="195" y="30" text-anchor="middle" class="s">reinforced fill</text>
+<text x="195" y="114" text-anchor="middle" class="s">geogrid layers</text>
+<text x="330" y="30" text-anchor="middle" class="s">drain</text>
+<text x="405" y="30" text-anchor="middle" class="s">retained soil</text>
+<text x="350" y="244" text-anchor="start" class="s">pipe</text>
+<text x="300" y="276" text-anchor="middle" class="s">reinforcement length ≈ 0.7H or more</text>
+</svg>

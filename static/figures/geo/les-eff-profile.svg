@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" width="700" height="330">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="700" height="330" fill="#fff"/>
+<rect x="20" y="40" width="140" height="66" style="fill:#e8d9b5;stroke:none"/>
+<rect x="20" y="106" width="140" height="88" style="fill:#e8d9b5;stroke:none"/>
+<rect x="20" y="194" width="140" height="110" style="fill:#d9c7a6;stroke:none"/>
+<rect x="20" y="40" width="140" height="264" fill="none" class="o" style="fill:none"/>
+<line x1="20" y1="106" x2="160" y2="106" class="dash"/>
+<line x1="20" y1="194" x2="160" y2="194" class="o"/>
+<polygon points="111,93.4 129,93.4 120,106" class="thin" style="fill:#fff"/>
+<line x1="112.8" y1="110" x2="127.2" y2="110" class="thin"/>
+<line x1="115.95" y1="114" x2="124.05" y2="114" class="thin"/>
+<text x="90" y="78.0" text-anchor="middle" class="s">sand, γ = 17.0</text>
+<text x="90" y="155" text-anchor="middle" class="s">sand, γsat = 19.5</text>
+<text x="90" y="254.0" text-anchor="middle" class="s">clay, γsat = 18.0</text>
+<text x="170" y="45" text-anchor="start" class="s">0 m</text>
+<text x="170" y="111" text-anchor="start" class="s">3 m</text>
+<text x="170" y="199" text-anchor="start" class="s">7 m</text>
+<text x="170" y="309" text-anchor="start" class="s">12 m</text>
+<polygon points="240,40 240.0,40 265.5,106 304.5,194 349.5,304 240,304" class="thin" style="fill:#e9eef6"/>
+<line x1="240" y1="40" x2="240" y2="310" class="o"/>
+<text x="280" y="26" text-anchor="middle">σ</text>
+<text x="269.5" y="110" text-anchor="start" class="s">51</text>
+<text x="308.5" y="198" text-anchor="start" class="s">129</text>
+<text x="353.5" y="308" text-anchor="start" class="s">219</text>
+<polygon points="390,40 390.0,40 390.0,106 409.62,194 434.145,304 390,304" class="thin" style="fill:#d6e6f5"/>
+<line x1="390" y1="40" x2="390" y2="310" class="o"/>
+<text x="430" y="26" text-anchor="middle">u</text>
+<text x="394.0" y="110" text-anchor="start" class="s">0</text>
+<text x="413.62" y="198" text-anchor="start" class="s">39</text>
+<text x="438.145" y="308" text-anchor="start" class="s">88</text>
+<polygon points="540,40 540.0,40 565.5,106 584.88,194 605.355,304 540,304" class="thin" style="fill:#e9eef6"/>
+<line x1="540" y1="40" x2="540" y2="310" class="o"/>
+<text x="580" y="26" text-anchor="middle">σ′</text>
+<text x="569.5" y="110" text-anchor="start" class="s">51</text>
+<text x="588.88" y="198" text-anchor="start" class="s">90</text>
+<text x="609.355" y="308" text-anchor="start" class="s">131</text>
+<text x="420" y="330" text-anchor="middle" class="s">stresses in kPa</text>
+</svg>

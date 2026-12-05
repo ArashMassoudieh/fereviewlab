@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" width="520" height="280">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="520" height="280" fill="#fff"/>
+<rect x="190" y="30" width="130" height="50" fill="#ffffff" class="o" style="fill:#ffffff"/>
+<rect x="190" y="80" width="130" height="60" fill="#d6e6f5" class="o" style="fill:#d6e6f5"/>
+<rect x="190" y="140" width="130" height="110" fill="#e8d9b5" class="o" style="fill:#e8d9b5"/>
+<text x="255.0" y="60.0" text-anchor="middle">Air</text>
+<text x="255.0" y="115.0" text-anchor="middle">Water</text>
+<text x="255.0" y="200.0" text-anchor="middle">Solids</text>
+<line x1="176" y1="30" x2="176" y2="80" class="thin"/>
+<line x1="176" y1="30" x2="182" y2="30" class="thin"/>
+<line x1="176" y1="80" x2="182" y2="80" class="thin"/>
+<text x="168" y="60.0" text-anchor="end">Va</text>
+<line x1="176" y1="80" x2="176" y2="140" class="thin"/>
+<line x1="176" y1="80" x2="182" y2="80" class="thin"/>
+<line x1="176" y1="140" x2="182" y2="140" class="thin"/>
+<text x="168" y="115.0" text-anchor="end">Vw</text>
+<line x1="176" y1="140" x2="176" y2="250" class="thin"/>
+<line x1="176" y1="140" x2="182" y2="140" class="thin"/>
+<line x1="176" y1="250" x2="182" y2="250" class="thin"/>
+<text x="168" y="200.0" text-anchor="end">Vs</text>
+<line x1="120" y1="30" x2="120" y2="140" class="thin"/>
+<line x1="120" y1="30" x2="126" y2="30" class="thin"/>
+<line x1="120" y1="140" x2="126" y2="140" class="thin"/>
+<text x="112" y="90.0" text-anchor="end">Vv</text>
+<line x1="70" y1="30" x2="70" y2="250" class="thin"/>
+<line x1="70" y1="30" x2="76" y2="30" class="thin"/>
+<line x1="70" y1="250" x2="76" y2="250" class="thin"/>
+<text x="62" y="145.0" text-anchor="end">V</text>
+<line x1="334" y1="30" x2="334" y2="80" class="thin"/>
+<line x1="334" y1="30" x2="328" y2="30" class="thin"/>
+<line x1="334" y1="80" x2="328" y2="80" class="thin"/>
+<text x="342" y="60.0" text-anchor="start">Wa ≈ 0</text>
+<line x1="334" y1="80" x2="334" y2="140" class="thin"/>
+<line x1="334" y1="80" x2="328" y2="80" class="thin"/>
+<line x1="334" y1="140" x2="328" y2="140" class="thin"/>
+<text x="342" y="115.0" text-anchor="start">Ww</text>
+<line x1="334" y1="140" x2="334" y2="250" class="thin"/>
+<line x1="334" y1="140" x2="328" y2="140" class="thin"/>
+<line x1="334" y1="250" x2="328" y2="250" class="thin"/>
+<text x="342" y="200.0" text-anchor="start">Ws</text>
+<line x1="420" y1="30" x2="420" y2="250" class="thin"/>
+<line x1="420" y1="30" x2="414" y2="30" class="thin"/>
+<line x1="420" y1="250" x2="414" y2="250" class="thin"/>
+<text x="428" y="145.0" text-anchor="start">W</text>
+<text x="130" y="20" text-anchor="middle" class="s">Volumes</text>
+<text x="390" y="20" text-anchor="middle" class="s">Weights</text>
+<text x="255.0" y="272" text-anchor="middle" class="s">Assume Vs = 1: then Vv = e, Ws = Gsγw, Ww = wGsγw</text>
+</svg>

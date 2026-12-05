@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 330" width="460" height="330">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="460" height="330" fill="#fff"/>
+<rect x="193" y="20" width="14" height="170" fill="#fff" class="o" style="fill:#fff"/>
+<rect x="194" y="50" width="12" height="140" style="fill:#d6e6f5;stroke:none"/>
+<line x1="170" y1="50" x2="190" y2="50" class="thin"/>
+<line x1="170" y1="110" x2="190" y2="110" class="thin"/>
+<text x="214" y="54" text-anchor="start" class="s">level at t₁</text>
+<text x="214" y="114" text-anchor="start" class="s">level at t₂</text>
+<text x="214" y="34" text-anchor="start" class="s">standpipe, area a</text>
+<rect x="140" y="190" width="120" height="20" fill="#d6e6f5" class="o" style="fill:#d6e6f5"/>
+<rect x="140" y="210" width="120" height="60" fill="#e8d9b5" class="o" style="fill:#e8d9b5"/>
+<rect x="140" y="270" width="120" height="14" fill="#d6e6f5" class="o" style="fill:#d6e6f5"/>
+<line x1="140" y1="190" x2="140" y2="284" class="o"/>
+<line x1="260" y1="190" x2="260" y2="284" class="o"/>
+<line x1="140" y1="190" x2="260" y2="190" class="o"/>
+<text x="200" y="245" text-anchor="middle" class="s">soil, area A</text>
+<line x1="276" y1="210" x2="276" y2="270" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="284" y="245.0" text-anchor="start">L</text>
+<line x1="260" y1="278" x2="320" y2="278" class="o"/>
+<line x1="260" y1="284" x2="326" y2="284" class="o"/>
+<rect x="310" y="288" width="90" height="26" style="fill:#d6e6f5;stroke:none"/>
+<line x1="310" y1="288" x2="400" y2="288" class="thin"/>
+<line x1="310" y1="288" x2="310" y2="316" class="o"/>
+<line x1="310" y1="316" x2="400" y2="316" class="o"/>
+<line x1="400" y1="288" x2="400" y2="316" class="o"/>
+<polygon points="351,275.4 369,275.4 360,288" class="thin" style="fill:#fff"/>
+<line x1="352.8" y1="292" x2="367.2" y2="292" class="thin"/>
+<line x1="355.95" y1="296" x2="364.05" y2="296" class="thin"/>
+<line x1="170" y1="288" x2="310" y2="288" class="dash"/>
+<line x1="160" y1="50" x2="160" y2="288" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="152" y="174.0" text-anchor="end">h₁</text>
+<line x1="110" y1="110" x2="110" y2="288" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="102" y="204.0" text-anchor="end">h₂</text>
+</svg>

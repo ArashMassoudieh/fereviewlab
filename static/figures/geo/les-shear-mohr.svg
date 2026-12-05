@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 280" width="500" height="280">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="500" height="280" fill="#fff"/>
+<line x1="50" y1="250" x2="470" y2="250" stroke="#111" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="50" y1="250" x2="50" y2="20" stroke="#111" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="470" y="272" text-anchor="end">σ′</text>
+<text x="42" y="30" text-anchor="end">τ</text>
+<path d="M 73.21539030917349 250 A 64.78460969082651 64.78460969082651 0 0 1 202.78460969082653 250" class="o"/>
+<circle cx="105.60769515458675" cy="193.8948822334847" r="3" class="o" style="fill:#111"/>
+<path d="M 121.2153903091735 250 A 112.78460969082651 112.78460969082651 0 0 1 346.7846096908265 250" class="o"/>
+<circle cx="177.60769515458676" cy="152.32566285183165" r="3" class="o" style="fill:#111"/>
+<line x1="50.0" y1="226.0" x2="426.0" y2="8.9162987847007" class="o"/>
+<text x="56" y="220.0" text-anchor="start">c′</text>
+<line x1="290.0" y1="87.4359353944898" x2="338.0" y2="87.4359353944898" class="thin"/>
+<path d="M 322.0 87.4359353944898 A 36 36 0 0 0 319.4448637286709 70.4359353944898" class="thin"/>
+<text x="331.6" y="79.4359353944898" text-anchor="start">φ′</text>
+<text x="355.6" y="82.18055988916737" text-anchor="start" class="s">τ = c′ + σ′ tan φ′</text>
+<text x="100" y="230" text-anchor="middle" class="s">test 1</text>
+<text x="266.0" y="230" text-anchor="middle" class="s">test 2</text>
+</svg>

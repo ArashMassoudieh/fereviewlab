@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" width="460" height="300">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="460" height="300" fill="#fff"/>
+<line x1="30" y1="70" x2="430" y2="70" class="thin"/>
+<rect x="30" y="70" width="400" height="6" style="fill:url(#hatch);stroke:none"/>
+<rect x="180" y="54" width="80" height="16" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<line x1="220.0" y1="14" x2="220.0" y2="52" stroke="#111" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="228.0" y="26" text-anchor="start">Q</text>
+<line x1="180" y1="70" x2="105.0" y2="220" class="dash"/>
+<line x1="260" y1="70" x2="335.0" y2="220" class="dash"/>
+<line x1="105.0" y1="220" x2="335.0" y2="220" class="o"/>
+<line x1="150" y1="130" x2="150" y2="150" class="thin"/>
+<line x1="150" y1="150" x2="140" y2="150" class="thin"/>
+<text x="156" y="145" text-anchor="start" class="s">2</text>
+<text x="145" y="165" text-anchor="middle" class="s">1</text>
+<line x1="180" y1="86" x2="260" y2="86" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="220.0" y="104" text-anchor="middle">B</text>
+<line x1="105.0" y1="246" x2="335.0" y2="246" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="220.0" y="264" text-anchor="middle">B + z</text>
+<line x1="365.0" y1="70" x2="365.0" y2="220" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="373.0" y="150.0" text-anchor="start">z</text>
+<text x="220.0" y="210" text-anchor="middle" class="s">Δσ = Q / [(B + z)(L + z)]</text>
+</svg>

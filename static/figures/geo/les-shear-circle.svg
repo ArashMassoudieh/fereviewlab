@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 330" width="480" height="330">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="480" height="330" fill="#fff"/>
+<path d="M 120 250 L 160 250 L 300 110 L 400 110 A 237.7 237.7 0 0 1 120 250 Z" style="fill:#e4e4e4;stroke:none"/>
+<path d="M 20 250 L 160 250 L 300 110 L 470 110" class="o" style="fill:none"/>
+<path d="M 120 250 A 237.7 237.7 0 0 0 400 110" class="dash" style="fill:none"/>
+<circle cx="180" cy="20" r="3.5" class="o" style="fill:#111"/>
+<text x="172" y="24" text-anchor="end">O</text>
+<line x1="180" y1="20" x2="400" y2="110" class="thin"/>
+<text x="296.0" y="59.0" text-anchor="start">R</text>
+<line x1="262" y1="150" x2="262" y2="200" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="268" y="196" text-anchor="start">W</text>
+<line x1="180" y1="20" x2="180" y2="170" class="thin"/>
+<line x1="262" y1="120" x2="262" y2="150" class="thin"/>
+<line x1="180" y1="130" x2="262" y2="130" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="221.0" y="123" text-anchor="middle">d</text>
+<text x="240" y="300" text-anchor="middle" class="s">slip circle: arc length L, strength cu along it</text>
+</svg>

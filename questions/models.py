@@ -92,6 +92,19 @@ SKILLS["STR"] = [
     "Steel design",
     "Reinforced concrete design",
 ]
+SKILLS["GEO"] = [
+    "Index properties and soil classification",
+    "Phase relations",
+    "Laboratory and field tests",
+    "Effective stress",
+    "Retaining structures",
+    "Shear strength",
+    "Bearing capacity",
+    "Foundation types",
+    "Consolidation and settlement",
+    "Slope stability",
+    "Soil stabilization",
+]
 SKILLS["WRE"] = [
     "Basic hydrology",
     "Basic hydraulics",

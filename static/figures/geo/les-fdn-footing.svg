@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="480" height="280" fill="#fff"/>
+<rect x="20" y="70" width="440" height="200" style="fill:#efe6d2;stroke:none"/>
+<line x1="20" y1="70" x2="460" y2="70" class="o"/>
+<rect x="200" y="120" width="80" height="20" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<rect x="228.0" y="30" width="24" height="90" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<line x1="240.0" y1="0" x2="240.0" y2="28" stroke="#111" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="248.0" y="16" text-anchor="start" class="i">Q</text>
+<polygon points="200,140 280,140 240.0,210" class="o" style="fill:#f2e2b0"/>
+<path d="M 240.0 210 Q 310 240 360 150 L 430 70" class="dash" style="fill:none"/>
+<path d="M 240.0 210 Q 170 240 120 150 L 50 70" class="dash" style="fill:none"/>
+<line x1="280" y1="140" x2="360" y2="150" class="thin"/>
+<line x1="200" y1="140" x2="120" y2="150" class="thin"/>
+<line x1="280" y1="140" x2="280" y2="70" class="thin"/>
+<line x1="200" y1="140" x2="200" y2="70" class="thin"/>
+<text x="240.0" y="170" text-anchor="middle">I</text>
+<text x="314" y="174" text-anchor="middle">II</text>
+<text x="166" y="174" text-anchor="middle">II</text>
+<text x="380" y="120" text-anchor="middle">III</text>
+<text x="100" y="120" text-anchor="middle">III</text>
+<line x1="182" y1="70" x2="182" y2="140" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="174" y="110.0" text-anchor="end">D<tspan baseline-shift='sub' font-size='10'>f</tspan></text>
+<line x1="200" y1="260" x2="280" y2="260" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="240.0" y="278" text-anchor="middle">B</text>
+<text x="400" y="98" text-anchor="middle" class="s">q = γD<tspan baseline-shift='sub' font-size='10'>f</tspan></text>
+<line x1="140" y1="76" x2="140" y2="138" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="340" y1="76" x2="340" y2="138" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+</svg>
