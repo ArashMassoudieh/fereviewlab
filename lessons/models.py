@@ -27,12 +27,13 @@ class Lesson(models.Model):
         "exams.TestTemplate", null=True, blank=True, on_delete=models.SET_NULL, related_name="lessons",
         help_text="The test students take after the lesson.",
     )
+    part = models.PositiveSmallIntegerField(default=1, help_text="Order of this lesson within its subject.")
     sort_order = models.PositiveSmallIntegerField(default=0)
     is_published = models.BooleanField(default=False)
     updated_at = models.DateTimeField(auto_now=True)
 
     class Meta:
-        ordering = ["sort_order", "title"]
+        ordering = ["sort_order", "part", "title"]
 
     def __str__(self):
         return self.title

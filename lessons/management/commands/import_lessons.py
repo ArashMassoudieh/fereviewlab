@@ -39,10 +39,12 @@ class Command(BaseCommand):
     def add_arguments(self, parser):
         parser.add_argument("files", nargs="*")
         parser.add_argument("--publish", action="store_true", help="Mark imported lessons as published.")
+        parser.add_argument("--prune", action="store_true", help="Delete lessons whose slug is in none of the files.")
 
     @transaction.atomic
-    def handle(self, *files, publish=False, **options):
+    def handle(self, *files, publish=False, prune=False, **options):
         paths = files or sorted(Path("content/lessons").glob("*.md"))
+        slugs = []
         for path in paths:
             header, body = parse(path)
             domain = header["domain"]
@@ -73,6 +75,7 @@ class Command(BaseCommand):
                     "body": body,
                     "videos": header.get("videos", []),
                     "reading_minutes": header.get("reading_minutes", 0),
+                    "part": header.get("part", 1),
                     "sort_order": header.get("sort_order", 0),
                     "quiz": quiz,
                 },
@@ -80,4 +83,9 @@ class Command(BaseCommand):
             if publish and not lesson.is_published:
                 lesson.is_published = True
                 lesson.save(update_fields=["is_published"])
+            slugs.append(lesson.slug)
             self.stdout.write(f"{'Created' if created else 'Updated'} {lesson.slug}")
+        if prune:
+            for lesson in Lesson.objects.exclude(slug__in=slugs):
+                self.stdout.write(f"Deleted {lesson.slug}")
+                lesson.delete()

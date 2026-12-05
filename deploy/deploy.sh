@@ -8,7 +8,7 @@ as_app git pull --ff-only
 as_app /srv/fereview/venv/bin/pip install -q -r requirements.txt
 as_app /srv/fereview/venv/bin/python manage.py migrate --noinput
 as_app /srv/fereview/venv/bin/python manage.py import_questions --approve question_bank/*.json
-as_app /srv/fereview/venv/bin/python manage.py import_lessons --publish
+as_app /srv/fereview/venv/bin/python manage.py import_lessons --publish --prune
 as_app /srv/fereview/venv/bin/python manage.py collectstatic --noinput -v 0
 systemctl restart fereview
 sleep 2

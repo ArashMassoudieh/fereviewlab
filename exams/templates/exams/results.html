@@ -4,7 +4,7 @@
 {% block extra_head %}{% include "katex.html" %}{% endblock %}
 
 {% block content %}
-  <p class="muted">{% if lesson %}<a href="{{ lesson.get_absolute_url }}">← Back to the {{ lesson.title }} lesson</a>{% else %}<a href="{% url 'exams:dashboard' %}">← Practice tests</a>{% endif %}</p>
+  <p class="muted">{% if lesson %}<a href="{{ lesson.get_absolute_url }}">← Back to {{ lesson.domain_name }}</a>{% else %}<a href="{% url 'exams:dashboard' %}">← Practice tests</a>{% endif %}</p>
   <h1>{{ attempt.title }}</h1>
 
   {% if reward %}

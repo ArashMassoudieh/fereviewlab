@@ -8,8 +8,7 @@ from django.urls import reverse
 from django.db import IntegrityError, transaction
 from django.views.decorators.http import require_POST
 
-from lessons.models import Lesson
-from lessons.views import _best_scores
+from lessons.views import subjects as lesson_subjects
 from questions.models import QuestionReport
 
 from . import catalog
@@ -42,7 +41,6 @@ def home(request):
         return render(request, "landing.html")
     attempt_in_progress = open_attempt(request.user)  # may grade an expired attempt first
     templates = [t for t in _exam_templates(exam).filter(domain="") if t.has_enough_questions()]
-    lessons = list(Lesson.objects.filter(is_published=True).select_related("quiz"))
     sections, needs_work = skill_stats(request.user, sections=exam.sections)
     progress = progress_for(request.user, exam)
     for section in sections:
@@ -57,8 +55,7 @@ def home(request):
     return render(request, "exams/home.html", {
         "open_attempt": attempt_in_progress,
         "templates": templates,
-        "lessons": lessons,
-        "best_scores": _best_scores(request.user, lessons),
+        "subjects": [s for s in lesson_subjects(request.user) if s["parts"]],
         "recent": recent,
         "sections": sections,
         "needs_work": needs_work,
@@ -196,7 +193,7 @@ def results(request, attempt_id):
     )
     return render(request, "exams/results.html", {
         "attempt": attempt,
-        "lesson": attempt.template.lessons.filter(is_published=True).first(),
+        "lesson": attempt.template.lessons.filter(is_published=True).order_by("part").first(),
         "items": items,
         "breakdown": breakdown(items),
         "answered_count": sum(bool(i.response) for i in items),

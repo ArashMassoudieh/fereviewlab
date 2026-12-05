@@ -94,11 +94,11 @@
 
   <h2>Study by subject</h2>
   <div class="grid">
-    {% for lesson in lessons %}
-      <a class="card test-card lesson-card" href="{{ lesson.get_absolute_url }}">
-        <h3>{{ lesson.title }}</h3>
-        <span class="muted">{% if lesson.reading_minutes %}{{ lesson.reading_minutes }}-min lesson{% else %}Lesson{% endif %}{% if lesson.quiz %} · {{ lesson.quiz.num_questions }}-question quiz{% endif %}</span>
-        {% if lesson.pk in best_scores %}<span class="pill {% if best_scores|get_item:lesson.pk >= 70 %}good{% else %}skip{% endif %}">Best {{ best_scores|get_item:lesson.pk }}%</span>{% endif %}
+    {% for s in subjects %}
+      <a class="card test-card lesson-card" href="{{ s.first.get_absolute_url }}">
+        <h3>{{ s.name }}</h3>
+        <span class="muted">{% if s.parts|length > 1 %}{{ s.parts|length }} lessons{% else %}Lesson{% endif %}{% if s.minutes %} · about {% if s.minutes >= 90 %}{% widthratio s.minutes 60 1 %} hours{% else %}{{ s.minutes }} min{% endif %}{% endif %}{% if s.quiz %} · {{ s.quiz.num_questions }}-question quiz{% endif %}</span>
+        {% if s.best is not None %}<span class="pill {% if s.best >= 70 %}good{% else %}skip{% endif %}">Best {{ s.best }}%</span>{% endif %}
       </a>
     {% empty %}
       <p class="muted">Lessons are on the way.</p>

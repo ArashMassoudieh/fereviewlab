@@ -303,3 +303,19 @@ a.subject-title { text-decoration: none; }
 .q-figure { margin: 4px 0 16px; text-align: center; }
 .q-figure img { max-width: 100%; max-height: 360px; background: #fff; }
 @media (max-width: 860px) { .lesson-layout { grid-template-columns: 1fr; } .lesson-side { position: static; } }
+.part-list { margin: 8px 0 0; padding-left: 20px; font-size: .95em; }
+.part-list li { margin: 2px 0; }
+.toc ol { padding-left: 20px; margin: 8px 0 0; }
+.toc li { margin: 6px 0; }
+.toc li.current { list-style-type: disc; }
+.toc .toc-quiz { list-style: none; margin-left: -20px; margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--border); }
+.lesson-side .card + .card { margin-top: 16px; }
+.part-nav { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border); }
+.part-nav form { margin: 0; }
+.lesson-body .example { background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: 12px 16px; margin: 14px 0; }
+.lesson-body details.check { border: 1px solid #cfe0f7; border-radius: 6px; margin: 4px 0 18px; background: #f8fbff; }
+.lesson-body details.check summary { cursor: pointer; padding: 8px 14px; font-weight: 600; color: var(--accent); }
+.lesson-body details.check > *:not(summary) { margin-left: 14px; margin-right: 14px; }
+.lesson-body details.check[open] { padding-bottom: 6px; }
+.lesson-body .checkq { margin-bottom: 4px; }
+.lesson-body .watch { background: var(--warn-soft); border-left: 4px solid var(--warn); border-radius: 4px; padding: 8px 14px; margin: 14px 0; }

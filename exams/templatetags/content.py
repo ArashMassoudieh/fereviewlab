@@ -26,7 +26,7 @@ def render(text, inline=False):
         spans[key] = escape(match.group(0))
         return key
 
-    html = markdown.markdown(MATH.sub(stash, text), extensions=["tables", "sane_lists"])
+    html = markdown.markdown(MATH.sub(stash, text), extensions=["tables", "sane_lists", "md_in_html"])
     for key, math in spans.items():
         html = html.replace(key, math)
     if inline and html.startswith("<p>") and html.endswith("</p>") and html.count("<p>") == 1:

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260" width="440" height="260">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="440" height="260" fill="#fff"/>
+<polygon points="30,50 120,50 205.0,197.22431864335456 30,197.22431864335456" class="thin" style="fill:#d6e6f5"/>
+<line x1="30" y1="50" x2="160" y2="50" class="thin"/>
+<polygon points="61,37.4 79,37.4 70,50" class="thin" style="fill:#fff"/>
+<line x1="62.8" y1="54" x2="77.2" y2="54" class="thin"/>
+<line x1="65.95" y1="58" x2="74.05" y2="58" class="thin"/>
+<line x1="30" y1="197.22431864335456" x2="245.0" y2="197.22431864335456" class="o"/>
+<line x1="120" y1="50" x2="205.0" y2="197.22431864335456" class="o"/>
+<line x1="125" y1="47" x2="210.0" y2="194.22431864335456" class="o"/>
+<path d="M120,50 L125,47 L210.0,194.22431864335456 L205.0,197.22431864335456" class="o" style="fill:#e4e4e4"/>
+<rect x="205.0" y="195.22431864335456" width="60" height="14" style="fill:url(#hatch);stroke:none"/>
+<path d="M165.0,197.22431864335456 A40,40 0 0,1 185.1,162.583302491977" class="thin" style="fill:none"/>
+<text x="153.0" y="185.22431864335456" text-anchor="end">60°</text>
+<text x="192.5" y="123.61215932167728" text-anchor="start">L = 3 m</text>
+<text x="80" y="150" text-anchor="middle" class="s">Water</text>
+<text x="300" y="240" text-anchor="middle" class="s">Gate width b = 1 m (into page)</text>
+<line x1="116.66666666666669" y1="183.14954576223636" x2="174.66666666666669" y2="149.14954576223636" class="thin"/>
+<line x1="116.66666666666669" y1="183.14954576223636" x2="172.66666666666669" y2="150.14954576223636" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="110.66666666666669" y="193.14954576223636" text-anchor="end" class="i">F</text>
+</svg>

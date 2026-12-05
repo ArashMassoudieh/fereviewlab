@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 290" width="540" height="290">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="540" height="290" fill="#fff"/>
+<path d="M20,150 L20,250 L120,250 L120,150" class="o" style="fill:none"/>
+<rect x="21" y="170" width="98" height="79" style="fill:#d6e6f5;stroke:none"/>
+<line x1="20" y1="170" x2="120" y2="170" class="thin"/>
+<polygon points="41,157.4 59,157.4 50,170" class="thin" style="fill:#fff"/>
+<line x1="42.8" y1="174" x2="57.2" y2="174" class="thin"/>
+<line x1="45.95" y1="178" x2="54.05" y2="178" class="thin"/>
+<rect x="120" y="228" width="120" height="14" style="fill:#d6e6f5;stroke:none"/>
+<line x1="120" y1="228" x2="240" y2="228" class="o"/>
+<line x1="120" y1="242" x2="240" y2="242" class="o"/>
+<circle cx="256" cy="235" r="16" class="o" style="fill:#fff"/>
+<text x="256" y="240" text-anchor="middle">P</text>
+<rect x="272" y="228" width="140" height="14" style="fill:#d6e6f5;stroke:none"/>
+<path d="M272,228 L412,228 L412,90" class="o" style="fill:none"/>
+<path d="M272,242 L426,242 L426,90" class="o" style="fill:none"/>
+<path d="M400,40 L400,110 L520,110 L520,40" class="o" style="fill:none"/>
+<rect x="401" y="60" width="118" height="49" style="fill:#d6e6f5;stroke:none"/>
+<line x1="400" y1="60" x2="520" y2="60" class="thin"/>
+<polygon points="471,47.4 489,47.4 480,60" class="thin" style="fill:#fff"/>
+<line x1="472.8" y1="64" x2="487.2" y2="64" class="thin"/>
+<line x1="475.95" y1="68" x2="484.05" y2="68" class="thin"/>
+<line x1="20" y1="170" x2="120" y2="172" class="dash"/>
+<line x1="120" y1="172" x2="240" y2="182" class="dash"/>
+<line x1="240" y1="182" x2="240" y2="40" class="dash"/>
+<line x1="240" y1="40" x2="400" y2="52" class="dash"/>
+<line x1="400" y1="52" x2="400" y2="60" class="dash"/>
+<line x1="120" y1="186" x2="240" y2="196" class="thin"/>
+<line x1="272" y1="54" x2="400" y2="64" class="thin"/>
+<text x="180" y="168" text-anchor="middle" class="s">EGL</text>
+<text x="180" y="212" text-anchor="middle" class="s">HGL</text>
+<text x="320" y="38" text-anchor="middle" class="s">EGL</text>
+<text x="320" y="80" text-anchor="middle" class="s">HGL</text>
+<text x="248" y="110" text-anchor="start" class="s">pump adds h_p</text>
+<text x="70" y="270" text-anchor="middle" class="s">Entrance loss: small drop</text>
+<text x="460" y="128" text-anchor="middle" class="s">Exit: EGL meets</text>
+<text x="460" y="142" text-anchor="middle" class="s">the water surface</text>
+</svg>

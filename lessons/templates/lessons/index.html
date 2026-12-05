@@ -3,25 +3,30 @@
 
 {% block content %}
   <h1>FE Civil subjects</h1>
-  <p class="muted">Each subject has a short lesson with videos, then a graded quiz with worked solutions. New subjects are added as they're written.</p>
+  <p class="muted">Each subject is a short series of lessons with worked examples and self-checks, followed by a graded quiz with full solutions. New subjects are added as they're written.</p>
 
   <div class="subject-list">
     {% for s in subjects %}
-      <div class="subject-row{% if not s.lesson %} upcoming{% endif %}">
+      <div class="subject-row{% if not s.parts %} upcoming{% endif %}">
         <div class="subject-main">
-          {% if s.lesson %}
-            <a class="subject-title" href="{{ s.lesson.get_absolute_url }}">{{ s.name }}</a>
-            <div class="muted small">{{ s.lesson.summary }}</div>
+          {% if s.parts %}
+            <a class="subject-title" href="{{ s.first.get_absolute_url }}">{{ s.name }}</a>
+            <div class="muted small">{{ s.first.summary }}</div>
+            {% if s.parts|length > 1 %}
+              <ol class="part-list">
+                {% for p in s.parts %}<li><a href="{{ p.get_absolute_url }}">{{ p.title }}</a>{% if p.reading_minutes %} <span class="muted small">· {{ p.reading_minutes }} min</span>{% endif %}</li>{% endfor %}
+              </ol>
+            {% endif %}
           {% else %}
             <span class="subject-title">{{ s.name }}</span>
             <div class="muted small">Coming soon</div>
           {% endif %}
         </div>
-        {% if s.lesson %}
+        {% if s.parts %}
           <div class="subject-meta muted small">
-            {% if s.lesson.reading_minutes %}📖 {{ s.lesson.reading_minutes }} min{% endif %}
-            {% if s.lesson.videos %} · 🎬 {{ s.lesson.videos|length }} video{{ s.lesson.videos|length|pluralize }}{% endif %}
-            {% if s.lesson.quiz %} · 📝 {{ s.lesson.quiz.num_questions }} questions{% endif %}
+            {% if s.minutes %}📖 about {% if s.minutes >= 90 %}{% widthratio s.minutes 60 1 %} hours{% else %}{{ s.minutes }} min{% endif %}{% endif %}
+            {% if s.parts|length > 1 %} · {{ s.parts|length }} parts{% endif %}
+            {% if s.quiz %} · 📝 {{ s.quiz.num_questions }}-question quiz{% endif %}
           </div>
           <div class="subject-best">
             {% if s.best is not None %}<span class="pill {% if s.best >= 70 %}good{% else %}skip{% endif %}">Best {{ s.best }}%</span>{% endif %}

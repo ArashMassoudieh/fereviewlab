@@ -1,12 +1,13 @@
 {% extends "base.html" %}
 {% load content %}
-{% block title %}{{ lesson.title }} · {{ site.site_name }}{% endblock %}
+{% block title %}{{ lesson.title }} · {{ lesson.domain_name }} · {{ site.site_name }}{% endblock %}
 {% block extra_head %}{% include "katex.html" %}{% endblock %}
 
 {% block content %}
-  <p class="muted small"><a href="{% url 'lessons:index' %}">Subjects</a> › {{ lesson.domain_name }}</p>
+  <p class="muted small"><a href="{% url 'lessons:index' %}">Subjects</a> › {{ lesson.domain_name }}{% if parts|length > 1 %} › Part {{ lesson.part }} of {{ parts|length }}{% endif %}</p>
   <div class="lesson-layout">
     <article class="lesson card">
+      {% if parts|length > 1 %}<p class="eyebrow">{{ lesson.domain_name }} · Part {{ lesson.part }}{% if lesson.reading_minutes %} · about {{ lesson.reading_minutes }} min{% endif %}</p>{% endif %}
       <h1>{{ lesson.title }}</h1>
       {% if lesson.summary %}<p class="lead">{{ lesson.summary }}</p>{% endif %}
       {% if not lesson.is_published %}<p class="pill skip">Draft: only staff can see this lesson.</p>{% endif %}
@@ -27,19 +28,42 @@
       {% endif %}
 
       <div class="content lesson-body">{{ lesson.body_with_static_urls|content }}</div>
+
+      <nav class="part-nav" aria-label="Lesson parts">
+        {% if previous %}<a class="btn secondary" href="{{ previous.get_absolute_url }}">← Part {{ previous.part }}: {{ previous.title }}</a>{% else %}<span></span>{% endif %}
+        {% if next %}<a class="btn" href="{{ next.get_absolute_url }}">Part {{ next.part }}: {{ next.title }} →</a>
+        {% elif quiz and quiz_ready and user.is_authenticated %}
+          <form method="post" action="{% url 'exams:start' quiz.pk %}">{% csrf_token %}<button class="btn" type="submit">Take the {{ lesson.domain_name }} quiz →</button></form>
+        {% endif %}
+      </nav>
     </article>
 
     <aside class="lesson-side">
+      {% if parts|length > 1 %}
+        <div class="card toc">
+          <h3>{{ lesson.domain_name }}</h3>
+          <p class="muted small">{{ parts|length }} parts{% if total_minutes %} · about {% if total_minutes >= 90 %}{% widthratio total_minutes 60 1 %} hours{% else %}{{ total_minutes }} min{% endif %}{% endif %}</p>
+          <ol>
+            {% for p in parts %}
+              <li{% if p.pk == lesson.pk %} class="current" aria-current="page"{% endif %}>
+                {% if p.pk == lesson.pk %}<strong>{{ p.title }}</strong>{% else %}<a href="{{ p.get_absolute_url }}">{{ p.title }}</a>{% endif %}
+                {% if p.reading_minutes %}<span class="muted small"> · {{ p.reading_minutes }} min</span>{% endif %}
+              </li>
+            {% endfor %}
+            {% if quiz %}<li class="toc-quiz">📝 Quiz: {{ quiz.num_questions }} questions</li>{% endif %}
+          </ol>
+        </div>
+      {% endif %}
       <div class="card">
         <h3>Check your understanding</h3>
-        {% if lesson.quiz %}
-          <p class="muted">{{ lesson.quiz.num_questions }} multiple-choice questions · {{ lesson.quiz.time_limit_minutes }} minutes. You're graded at the end and see a worked solution for every question.</p>
+        {% if quiz %}
+          <p class="muted">{{ quiz.num_questions }} multiple-choice questions · {{ quiz.time_limit_minutes }} minutes. You're graded at the end and see a worked solution for every question.{% if not is_last %} Best taken after the last part.{% endif %}</p>
           {% if not user.is_authenticated %}
             <a class="btn" href="{% url 'login' %}?next={{ request.path|urlencode }}">Log in to take the quiz</a>
             <p class="muted small">No account? <a href="{% url 'signup' %}">Sign up</a> — it's free.</p>
           {% elif quiz_ready %}
-            <form method="post" action="{% url 'exams:start' lesson.quiz.pk %}">{% csrf_token %}
-              <button class="btn" type="submit">Start the quiz</button>
+            <form method="post" action="{% url 'exams:start' quiz.pk %}">{% csrf_token %}
+              <button class="btn{% if not is_last %} secondary{% endif %}" type="submit">Start the quiz</button>
             </form>
           {% else %}
             <p class="muted">The quiz isn't available yet.</p>
