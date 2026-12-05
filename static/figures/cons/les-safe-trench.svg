@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-30 0 730 215" width="730" height="215">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="-30" width="730" height="215" fill="#fff"/>
+<polygon points="2,60 20,60 72.5,130 96.5,130 149.0,60 167.0,60 167.0,152 2,152" class="thin" style="fill:#e8d9b5"/>
+<line x1="20" y1="60" x2="72.5" y2="130" class="o"/>
+<line x1="96.5" y1="130" x2="149.0" y2="60" class="o"/>
+<line x1="72.5" y1="130" x2="96.5" y2="130" class="o"/>
+<text x="84.5" y="36" text-anchor="middle">Type A</text>
+<text x="84.5" y="174" text-anchor="middle" class="s">¾H:1V (53°)</text>
+<polygon points="177.0,60 195.0,60 265.0,130 289.0,130 359.0,60 377.0,60 377.0,152 177.0,152" class="thin" style="fill:#e8d9b5"/>
+<line x1="195.0" y1="60" x2="265.0" y2="130" class="o"/>
+<line x1="289.0" y1="130" x2="359.0" y2="60" class="o"/>
+<line x1="265.0" y1="130" x2="289.0" y2="130" class="o"/>
+<text x="277.0" y="36" text-anchor="middle">Type B</text>
+<text x="277.0" y="174" text-anchor="middle" class="s">1H:1V (45°)</text>
+<polygon points="387.0,60 405.0,60 510.0,130 534.0,130 639.0,60 657.0,60 657.0,152 387.0,152" class="thin" style="fill:#e8d9b5"/>
+<line x1="405.0" y1="60" x2="510.0" y2="130" class="o"/>
+<line x1="534.0" y1="130" x2="639.0" y2="60" class="o"/>
+<line x1="510.0" y1="130" x2="534.0" y2="130" class="o"/>
+<text x="522.0" y="36" text-anchor="middle">Type C</text>
+<text x="522.0" y="174" text-anchor="middle" class="s">1½H:1V (34°)</text>
+<line x1="-8" y1="60" x2="-8" y2="130" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="-16" y="100.0" text-anchor="end">H</text>
+</svg>

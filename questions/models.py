@@ -112,6 +112,13 @@ SKILLS["TRAN"] = [
     "Traffic control devices",
     "Transportation planning",
 ]
+SKILLS["CONS"] = [
+    "Project administration",
+    "Construction operations and methods",
+    "Project controls",
+    "Construction estimating",
+    "Interpretation of engineering drawings",
+]
 SKILLS["WRE"] = [
     "Basic hydrology",
     "Basic hydraulics",

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 230" width="540" height="230">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="540" height="230" fill="#fff"/>
+<rect x="40" y="105" width="70" height="44" fill="#f3f6fb" class="o" style="fill:#f3f6fb"/>
+<text x="75.0" y="124" text-anchor="middle">A</text>
+<text x="75.0" y="141" text-anchor="middle" class="s">4 days</text>
+<rect x="170" y="45" width="70" height="44" fill="#f3f6fb" class="o" style="fill:#f3f6fb"/>
+<text x="205.0" y="64" text-anchor="middle">B</text>
+<text x="205.0" y="81" text-anchor="middle" class="s">6 days</text>
+<rect x="170" y="165" width="70" height="44" fill="#f3f6fb" class="o" style="fill:#f3f6fb"/>
+<text x="205.0" y="184" text-anchor="middle">C</text>
+<text x="205.0" y="201" text-anchor="middle" class="s">3 days</text>
+<rect x="300" y="45" width="70" height="44" fill="#f3f6fb" class="o" style="fill:#f3f6fb"/>
+<text x="335.0" y="64" text-anchor="middle">D</text>
+<text x="335.0" y="81" text-anchor="middle" class="s">5 days</text>
+<rect x="300" y="165" width="70" height="44" fill="#f3f6fb" class="o" style="fill:#f3f6fb"/>
+<text x="335.0" y="184" text-anchor="middle">E</text>
+<text x="335.0" y="201" text-anchor="middle" class="s">5 days</text>
+<rect x="430" y="105" width="70" height="44" fill="#f3f6fb" class="o" style="fill:#f3f6fb"/>
+<text x="465.0" y="124" text-anchor="middle">F</text>
+<text x="465.0" y="141" text-anchor="middle" class="s">2 days</text>
+<line x1="110" y1="127.0" x2="168" y2="67.0" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="110" y1="127.0" x2="168" y2="187.0" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="240" y1="67.0" x2="298" y2="67.0" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="240" y1="187.0" x2="298" y2="187.0" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="370" y1="67.0" x2="428" y2="127.0" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="370" y1="187.0" x2="428" y2="127.0" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+</svg>

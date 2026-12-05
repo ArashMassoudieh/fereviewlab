@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-60 0 480 270" width="480" height="270">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="-60" width="480" height="270" fill="#fff"/>
+<rect x="80" y="30" width="40" height="220" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<text x="100" y="22" text-anchor="middle" class="s">wall</text>
+<polygon points="120,30 206.475,135.69166666666666 206.475,250 120,250" class="o" style="fill:#f2e2b0"/>
+<line x1="300.0" y1="250" x2="120" y2="30" class="dash"/>
+<text x="163.2375" y="241" text-anchor="middle" class="s">1,153 psf</text>
+<text x="239.25" y="153.75" text-anchor="start" class="s">150h (fluid head)</text>
+<line x1="60" y1="30" x2="60" y2="135.69166666666666" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="52" y="87.84583333333333" text-anchor="end">7.7 ft</text>
+<line x1="20" y1="30" x2="20" y2="250" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="12" y="145.0" text-anchor="end">16 ft</text>
+<line x1="120" y1="250" x2="330" y2="250" class="o"/>
+<line x1="140.45454545454544" y1="55" x2="123" y2="55" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="163.36363636363637" y1="83" x2="123" y2="83" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="186.27272727272725" y1="111" x2="123" y2="111" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="206.475" y1="139" x2="123" y2="139" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="206.475" y1="167" x2="123" y2="167" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="206.475" y1="195" x2="123" y2="195" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="206.475" y1="223" x2="123" y2="223" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+</svg>

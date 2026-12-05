@@ -1,0 +1,745 @@
+{
+  "questions": [
+    {
+      "id": "CONS-0001",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Project administration",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "An owner wants a single contract with one firm that is responsible for both the design and the construction of a project. The project delivery method is:",
+      "explanation": "Common delivery methods:\n\n- **Design-bid-build:** design is completed, then bid; lowest responsive, responsible bidder builds. Separate contracts; the owner carries the risk of design errors between them.\n- **Design-build:** one contract for design and construction; allows fast-tracking.\n- **CM at risk:** the CM advises during design, then builds under a guaranteed maximum price (GMP).\n- **CM as agent (CMa):** the CM advises the owner for a fee and holds no trade contracts.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Design-build",
+          "correct": true,
+          "rationale": "One entity holds a single contract for design and construction, so the owner has one point of responsibility."
+        },
+        {
+          "label": "B",
+          "text": "Design-bid-build",
+          "correct": false,
+          "rationale": "Here the owner holds separate contracts with the designer and the contractor."
+        },
+        {
+          "label": "C",
+          "text": "Construction manager at risk",
+          "correct": false,
+          "rationale": "The owner still hires the designer separately; the CM joins during design and later guarantees a price."
+        },
+        {
+          "label": "D",
+          "text": "Multiple prime contracts",
+          "correct": false,
+          "rationale": "The owner holds several construction contracts, plus a separate design contract."
+        }
+      ]
+    },
+    {
+      "id": "CONS-0002",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Project administration",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A highway contract includes a large quantity of rock excavation whose amount cannot be known until the work is under way. The contract type that best handles this uncertainty is:",
+      "explanation": "Match the contract to how well the scope is known:\n\n- **Lump sum:** scope fully defined; the contractor carries quantity and cost risk.\n- **Unit price:** quantities uncertain but the type of work known (earthwork, paving, piles); pay = unit price × measured quantity.\n- **Cost-plus (fixed or percentage fee, often with a GMP):** scope poorly defined or fast-tracked work; the owner carries more risk.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Lump sum (stipulated sum)",
+          "correct": false,
+          "rationale": "A single fixed price forces bidders to guess the rock quantity and add contingency for the risk."
+        },
+        {
+          "label": "B",
+          "text": "Unit price",
+          "correct": true,
+          "rationale": "The owner pays the bid price per cubic yard for the quantity actually measured, so the quantity risk stays with the owner."
+        },
+        {
+          "label": "C",
+          "text": "Cost plus a fixed fee with no estimate",
+          "correct": false,
+          "rationale": "This gives the contractor little incentive to control cost and is rarely used for bid highway work."
+        },
+        {
+          "label": "D",
+          "text": "Guaranteed maximum price",
+          "correct": false,
+          "rationale": "A GMP caps the total, which still makes the contractor price the unknown quantity."
+        }
+      ]
+    },
+    {
+      "id": "CONS-0003",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Project administration",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The surety bond that guarantees a contractor will pay its subcontractors, laborers and material suppliers is a:",
+      "explanation": "Bonds in construction:\n\n| Bond | Guarantees |\n|---|---|\n| Bid | the low bidder signs the contract (often 5–10% of the bid) |\n| Performance | the work is completed per the contract |\n| Payment | subcontractors, laborers and suppliers are paid |\n| Maintenance | defects during the warranty period are fixed |\n\nPerformance and payment bonds are usually 100% of the contract price on public work.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bid bond",
+          "correct": false,
+          "rationale": "A bid bond guarantees that the low bidder will sign the contract and furnish the other bonds."
+        },
+        {
+          "label": "B",
+          "text": "Performance bond",
+          "correct": false,
+          "rationale": "A performance bond guarantees completion of the work according to the contract."
+        },
+        {
+          "label": "C",
+          "text": "Maintenance (warranty) bond",
+          "correct": false,
+          "rationale": "This covers defects that appear during the warranty period after completion."
+        },
+        {
+          "label": "D",
+          "text": "Payment bond",
+          "correct": true,
+          "rationale": "It protects subcontractors and suppliers, who generally cannot place liens on public property."
+        }
+      ]
+    },
+    {
+      "id": "CONS-0004",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Project administration",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A contract allows 240 calendar days and specifies liquidated damages of $1,500 per day. The contractor finishes on day 262. The owner granted an 8-day time extension for an excusable delay. The liquidated damages assessed are most nearly:",
+      "explanation": "\\[\\text{Contract time} = 240 + 8 = 248\\ \\text{days}, \\qquad \\text{days late} = 262 - 248 = 14\\]\n\n\\[LD = 14(\\$1{,}500) = \\$21{,}000\\]\n\nLiquidated damages are a pre-agreed estimate of the owner's loss per day, not a penalty.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$12,000",
+          "correct": false,
+          "rationale": "This charges the 8 excused days; those are exactly the days that are not charged."
+        },
+        {
+          "label": "B",
+          "text": "$21,000",
+          "correct": true,
+          "rationale": "Days late = 262 − (240 + 8) = 14; LD = 14($1,500) = $21,000."
+        },
+        {
+          "label": "C",
+          "text": "$33,000",
+          "correct": false,
+          "rationale": "This ignores the 8-day extension; excusable delay moves the completion date."
+        },
+        {
+          "label": "D",
+          "text": "$45,000",
+          "correct": false,
+          "rationale": "This adds the extension to the delay; it is subtracted."
+        }
+      ]
+    },
+    {
+      "id": "CONS-0005",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Interpretation of engineering drawings",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "On a site plan drawn at 1 in = 40 ft, the distance between two property corners measures 3.25 in. The actual distance is most nearly:",
+      "explanation": "\\[\\text{actual} = 3.25\\ \\text{in} \\times 40\\ \\frac{\\text{ft}}{\\text{in}} = 130\\ \\text{ft}\\]\n\nEngineering scales (1 in = 10, 20, 30, 40, 50 or 60 ft) are used for site and civil plans; architectural scales (such as 1/4 in = 1 ft-0 in) for buildings.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.0813 ft",
+          "correct": false,
+          "rationale": "This divides by the scale; each inch on the drawing represents 40 ft."
+        },
+        {
+          "label": "B",
+          "text": "10.8 ft",
+          "correct": false,
+          "rationale": "This divides by 12, as if 40 were inches; the scale is 40 feet per inch."
+        },
+        {
+          "label": "C",
+          "text": "130 ft",
+          "correct": true,
+          "rationale": "3.25 in × 40 ft/in = 130 ft."
+        },
+        {
+          "label": "D",
+          "text": "1,560 ft",
+          "correct": false,
+          "rationale": "This multiplies by 12; the answer is already in feet."
+        }
+      ]
+    },
+    {
+      "id": "CONS-0006",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Interpretation of engineering drawings",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A floor plan is drawn at an architectural scale of 1/4 in = 1 ft-0 in. A wall measures 6-3/8 in on the drawing. Its actual length is:",
+      "explanation": "At 1/4 in = 1 ft-0 in, one drawing inch represents 4 ft:\n\n\\[6.375\\ \\text{in} \\times 4\\ \\frac{\\text{ft}}{\\text{in}} = 25.5\\ \\text{ft} = 25\\ \\text{ft-}6\\ \\text{in}\\]\n\nAlways check the scale printed under each view; details and sections are often at a larger scale than the plan.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "25 ft-6 in",
+          "correct": true,
+          "rationale": "At 1/4 in = 1 ft, each inch is 4 ft: 6.375 × 4 = 25.5 ft = 25 ft-6 in."
+        },
+        {
+          "label": "B",
+          "text": "12 ft-9 in",
+          "correct": false,
+          "rationale": "This uses 1/2 in = 1 ft-0 in (2 ft per inch)."
+        },
+        {
+          "label": "C",
+          "text": "51 ft-0 in",
+          "correct": false,
+          "rationale": "This uses 1/8 in = 1 ft-0 in (8 ft per inch)."
+        },
+        {
+          "label": "D",
+          "text": "6 ft-4-1/2 in",
+          "correct": false,
+          "rationale": "This reads the drawing at full size."
+        }
+      ]
+    },
+    {
+      "id": "CONS-0007",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Interpretation of engineering drawings",
+      "difficulty_score": 1,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "On a construction drawing, a line made of short, evenly spaced dashes represents:",
+      "explanation": "Line conventions:\n\n| Line | Meaning |\n|---|---|\n| thick solid | visible object edges |\n| short dashes | hidden edges |\n| long–short dash | centerlines |\n| heavy line with arrows and letters | cutting plane (section A–A) |\n| thin solid with arrows or ticks | dimension and extension lines |",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Edges hidden from view",
+          "correct": true,
+          "rationale": "Hidden lines show edges behind or below the visible surface, such as a footing under a slab."
+        },
+        {
+          "label": "B",
+          "text": "A centerline or axis of symmetry",
+          "correct": false,
+          "rationale": "Centerlines alternate long and short dashes."
+        },
+        {
+          "label": "C",
+          "text": "A cutting plane for a section",
+          "correct": false,
+          "rationale": "A cutting-plane line is heavy, with arrows showing the viewing direction and letters such as A–A."
+        },
+        {
+          "label": "D",
+          "text": "A dimension",
+          "correct": false,
+          "rationale": "Dimension lines are thin solid lines with arrowheads or ticks."
+        }
+      ]
+    },
+    {
+      "id": "CONS-0008",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Construction estimating",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A slab on grade is 60 ft by 40 ft and 6 in thick. Allowing 5% for waste, the concrete to order is most nearly:",
+      "explanation": "\\[V = 60(40)\\left(\\frac{6}{12}\\right) = 1{,}200\\ \\text{ft}^3 = \\frac{1{,}200}{27} = 44.4\\ \\text{yd}^3\\]\n\n\\[V_{order} = 44.4(1.05) = 46.7\\ \\text{yd}^3\\]\n\nThere are 27 ft³ in a cubic yard; concrete is ordered in cubic yards.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "44.4 yd³",
+          "correct": false,
+          "rationale": "This leaves out the 5% waste allowance."
+        },
+        {
+          "label": "B",
+          "text": "46.7 yd³",
+          "correct": true,
+          "rationale": "V = 60 × 40 × 0.5 = 1,200 ft³ = 44.4 yd³; × 1.05 = 46.7 yd³."
+        },
+        {
+          "label": "C",
+          "text": "140 yd³",
+          "correct": false,
+          "rationale": "This divides the cubic feet by 9; a cubic yard is 27 ft³ (9 is for square yards)."
+        },
+        {
+          "label": "D",
+          "text": "560 yd³",
+          "correct": false,
+          "rationale": "This uses the 6 in thickness as 6 ft."
+        }
+      ]
+    },
+    {
+      "id": "CONS-0009",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Construction estimating",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A concrete placing crew costs $310 per hour and places 160 yd³ in an 8-hour day. The delivered concrete costs $135/yd³. The unit cost of the placed concrete (materials plus crew) is most nearly:",
+      "explanation": "\\[\\text{crew cost} = \\frac{\\$310/\\text{h} \\times 8\\ \\text{h/day}}{160\\ \\text{yd}^3/\\text{day}} = \\$15.50/\\text{yd}^3\\]\n\n\\[\\text{unit cost} = 135 + 15.50 = \\$150.50/\\text{yd}^3\\]\n\nKeep both cost and production on the same time basis (per hour or per day).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$15.50",
+          "correct": false,
+          "rationale": "This is the crew cost alone; add the $135 material cost."
+        },
+        {
+          "label": "B",
+          "text": "$136.94",
+          "correct": false,
+          "rationale": "This divides the hourly crew cost by the daily production."
+        },
+        {
+          "label": "C",
+          "text": "$150.50",
+          "correct": true,
+          "rationale": "Crew cost per yd³ = 310(8)/160 = $15.50; unit cost = 135 + 15.50 = $150.50/yd³."
+        },
+        {
+          "label": "D",
+          "text": "$259.00",
+          "correct": false,
+          "rationale": "This divides the daily crew cost by the hourly production (20 yd³/h)."
+        }
+      ]
+    },
+    {
+      "id": "CONS-0010",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Construction estimating",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A project has 12,000 ft² of wall formwork. The labor productivity is 0.08 labor-hours per ft², and a 6-worker crew works 8-hour days. The time to complete the formwork is most nearly:",
+      "explanation": "\\[\\text{labor-hours} = 12{,}000(0.08) = 960, \\qquad \\text{duration} = \\frac{960\\ \\text{labor-h}}{6\\ \\text{workers} \\times 8\\ \\text{h/day}} = 20\\ \\text{days}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "20 days",
+          "correct": true,
+          "rationale": "Labor-hours = 12,000(0.08) = 960; crew-hours per day = 6(8) = 48; 960/48 = 20 days."
+        },
+        {
+          "label": "B",
+          "text": "120 days",
+          "correct": false,
+          "rationale": "This divides by the 8-hour day but not by the 6 workers."
+        },
+        {
+          "label": "C",
+          "text": "160 days",
+          "correct": false,
+          "rationale": "This divides by the crew size but not by the 8-hour day; it is crew-hours."
+        },
+        {
+          "label": "D",
+          "text": "960 days",
+          "correct": false,
+          "rationale": "This is the total labor-hours, not days."
+        }
+      ]
+    },
+    {
+      "id": "CONS-0011",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Project controls",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The activity-on-node network shown gives each activity's duration. The minimum project duration is most nearly:",
+      "explanation": "List the paths from start to finish:\n\n\\[A\\text{–}B\\text{–}D\\text{–}F: 4 + 6 + 5 + 2 = 17, \\qquad A\\text{–}C\\text{–}E\\text{–}F: 4 + 3 + 5 + 2 = 14\\]\n\nThe longest path, A–B–D–F, is critical: the project takes **17 days**.",
+      "figure": "cons/cons-network.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "14 days",
+          "correct": false,
+          "rationale": "This is path A–C–E–F, the shorter path; the project can't finish until the longest path is done."
+        },
+        {
+          "label": "B",
+          "text": "15 days",
+          "correct": false,
+          "rationale": "This is path A–B–D without the final activity F."
+        },
+        {
+          "label": "C",
+          "text": "17 days",
+          "correct": true,
+          "rationale": "Path A–B–D–F = 4 + 6 + 5 + 2 = 17 days; path A–C–E–F = 4 + 3 + 5 + 2 = 14 days. The critical path is the longest: 17 days."
+        },
+        {
+          "label": "D",
+          "text": "25 days",
+          "correct": false,
+          "rationale": "This adds every activity; activities on parallel paths run at the same time."
+        }
+      ]
+    },
+    {
+      "id": "CONS-0012",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Project controls",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "For the network of the previous problem, the total float of activity C is most nearly:",
+      "explanation": "Forward pass: \\(ES_C = 4\\), \\(EF_C = 7\\); \\(ES_E = 7\\), \\(EF_E = 12\\).\n\nBackward pass from \\(T = 17\\): \\(LF_F = 17\\), \\(LS_F = 15\\); \\(LF_E = 15\\), \\(LS_E = 10\\); \\(LF_C = 10\\), \\(LS_C = 7\\).\n\n\\[TF_C = LS_C - ES_C = 7 - 4 = 3\\ \\text{days}\\]\n\nC and E share these 3 days: if C uses them, E has none left. That is why C's free float, \\(ES_E - EF_C = 0\\), is zero.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0 days",
+          "correct": false,
+          "rationale": "This is the free float: C's successor E would start late if C slipped, but E itself has float."
+        },
+        {
+          "label": "B",
+          "text": "3 days",
+          "correct": true,
+          "rationale": "ES = 4, EF = 7; backward pass: LF = 10, LS = 7; TF = LS − ES = 3 days."
+        },
+        {
+          "label": "C",
+          "text": "4 days",
+          "correct": false,
+          "rationale": "This is C's early start, not its float."
+        },
+        {
+          "label": "D",
+          "text": "7 days",
+          "correct": false,
+          "rationale": "This is C's early finish."
+        }
+      ]
+    },
+    {
+      "id": "CONS-0013",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Project controls",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A project has a budget at completion of $800,000. At a status date the planned value is $320,000, the earned value is $280,000 and the actual cost is $300,000. Assuming the current cost performance continues, the estimate at completion is most nearly:",
+      "explanation": "\\[CPI = \\frac{EV}{AC} = \\frac{280{,}000}{300{,}000} = 0.933\\]\n\n\\[EAC = \\frac{BAC}{CPI} = \\frac{800{,}000}{0.933} = \\$857{,}143\\]\n\nThe estimate to complete is \\(ETC = EAC - AC = \\$557{,}143\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$746,667",
+          "correct": false,
+          "rationale": "This multiplies by the CPI; a CPI below 1 means the project will cost more than the budget, so divide."
+        },
+        {
+          "label": "B",
+          "text": "$820,000",
+          "correct": false,
+          "rationale": "This assumes the remaining work will be done on budget; the question says current cost performance continues."
+        },
+        {
+          "label": "C",
+          "text": "$857,143",
+          "correct": true,
+          "rationale": "CPI = EV/AC = 280/300 = 0.933; EAC = BAC/CPI = 800,000/0.933 = $857,143."
+        },
+        {
+          "label": "D",
+          "text": "$914,286",
+          "correct": false,
+          "rationale": "This divides by the SPI; cost forecasts use the CPI."
+        }
+      ]
+    },
+    {
+      "id": "CONS-0014",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Project controls",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "At a monthly update a project shows a planned value of $450,000, an earned value of $500,000 and an actual cost of $520,000. The project is:",
+      "explanation": "Earned value compares everything with EV, the budgeted cost of the work actually done:\n\n\\[SV = EV - PV = 500{,}000 - 450{,}000 = +\\$50{,}000, \\qquad SPI = \\frac{EV}{PV} = 1.11\\]\n\n\\[CV = EV - AC = 500{,}000 - 520{,}000 = -\\$20{,}000, \\qquad CPI = \\frac{EV}{AC} = 0.96\\]\n\nPositive variances and indexes above 1 are favorable.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Ahead of schedule and over budget",
+          "correct": true,
+          "rationale": "SV = 500,000 − 450,000 = +$50,000 (SPI = 1.11); CV = 500,000 − 520,000 = −$20,000 (CPI = 0.96)."
+        },
+        {
+          "label": "B",
+          "text": "Behind schedule and under budget",
+          "correct": false,
+          "rationale": "SV = EV − PV = +$50,000 is ahead of schedule, and CV = EV − AC = −$20,000 is over budget."
+        },
+        {
+          "label": "C",
+          "text": "Ahead of schedule and under budget",
+          "correct": false,
+          "rationale": "The cost variance EV − AC is negative, so the work cost more than it was worth."
+        },
+        {
+          "label": "D",
+          "text": "Behind schedule and over budget",
+          "correct": false,
+          "rationale": "The schedule variance EV − PV is positive: more work is done than planned."
+        }
+      ]
+    },
+    {
+      "id": "CONS-0015",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Project controls",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "An activity has a normal duration of 10 days at a cost of $20,000 and a crash duration of 7 days at a cost of $29,000. Its cost slope for crashing is most nearly:",
+      "explanation": "\\[\\text{cost slope} = \\frac{C_{crash} - C_{normal}}{D_{normal} - D_{crash}} = \\frac{29{,}000 - 20{,}000}{10 - 7} = \\$3{,}000\\ \\text{per day}\\]\n\nTo shorten a project, crash the critical activity with the lowest cost slope first, one day at a time, and recheck the critical path after each step.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$900",
+          "correct": false,
+          "rationale": "This divides by the normal duration; divide by the days saved, 10 − 7 = 3."
+        },
+        {
+          "label": "B",
+          "text": "$1,286",
+          "correct": false,
+          "rationale": "This divides by the crash duration; divide by the days saved, 10 − 7 = 3."
+        },
+        {
+          "label": "C",
+          "text": "$2,000",
+          "correct": false,
+          "rationale": "This is the normal cost per day of duration, not the extra cost per day saved."
+        },
+        {
+          "label": "D",
+          "text": "$3,000",
+          "correct": true,
+          "rationale": "Slope = (29,000 − 20,000)/(10 − 7) = $3,000 per day."
+        }
+      ]
+    },
+    {
+      "id": "CONS-0016",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Construction operations and methods",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "An excavation removes 12,000 bank cubic yards of soil with a swell of 25%. Trucks carry 15 loose cubic yards each. The number of truckloads is most nearly:",
+      "explanation": "\\[V_{loose} = V_{bank}(1 + \\text{swell}) = 12{,}000(1.25) = 15{,}000\\ \\text{LCY}, \\qquad \\frac{15{,}000}{15} = 1{,}000\\ \\text{loads}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "600 loads",
+          "correct": false,
+          "rationale": "This applies the swell as a reduction; soil swells when excavated."
+        },
+        {
+          "label": "B",
+          "text": "640 loads",
+          "correct": false,
+          "rationale": "This divides by 1.25; loose volume is bank volume times (1 + swell)."
+        },
+        {
+          "label": "C",
+          "text": "800 loads",
+          "correct": false,
+          "rationale": "This uses the bank volume; trucks carry loose soil, which takes up more space."
+        },
+        {
+          "label": "D",
+          "text": "1,000 loads",
+          "correct": true,
+          "rationale": "Loose volume = 12,000(1.25) = 15,000 LCY; 15,000/15 = 1,000 loads."
+        }
+      ]
+    },
+    {
+      "id": "CONS-0017",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Construction operations and methods",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "An embankment needs 20,000 compacted cubic yards of fill. The borrow soil shrinks 15% from bank to compacted volume. The bank volume to excavate is most nearly:",
+      "explanation": "Shrinkage is a fraction of the bank volume: \\(V_c = V_b(1 - s)\\).\n\n\\[V_b = \\frac{V_c}{1 - s} = \\frac{20{,}000}{0.85} = 23{,}529\\ \\text{BCY}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "17,000 BCY",
+          "correct": false,
+          "rationale": "This multiplies by 0.85, giving less bank soil than the fill needs."
+        },
+        {
+          "label": "B",
+          "text": "20,000 BCY",
+          "correct": false,
+          "rationale": "This ignores the shrinkage."
+        },
+        {
+          "label": "C",
+          "text": "23,000 BCY",
+          "correct": false,
+          "rationale": "This multiplies by 1.15; shrinkage is defined on the bank volume, so divide by 0.85."
+        },
+        {
+          "label": "D",
+          "text": "23,500 BCY",
+          "correct": true,
+          "rationale": "V_bank = V_compacted/(1 − shrinkage) = 20,000/0.85 = 23,529 BCY."
+        }
+      ]
+    },
+    {
+      "id": "CONS-0018",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Construction operations and methods",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A scraper carries 20 bank cubic yards per load. Its cycle is 1.0 min to load, 3.5 min to haul, 0.8 min to dump and spread, and 2.7 min to return. With a 50-minute working hour, its production is most nearly:",
+      "explanation": "\\[\\text{cycles per hour} = \\frac{50}{8.0} = 6.25, \\qquad \\text{production} = 20(6.25) = 125\\ \\text{BCY/h}\\]\n\nThe number of scrapers a pusher can serve is the scraper cycle time divided by the pusher cycle time.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "3.2 BCY/h",
+          "correct": false,
+          "rationale": "This inverts the cycles per hour."
+        },
+        {
+          "label": "B",
+          "text": "125 BCY/h",
+          "correct": true,
+          "rationale": "Cycle = 1.0 + 3.5 + 0.8 + 2.7 = 8.0 min; production = 20(50/8.0) = 125 BCY/h."
+        },
+        {
+          "label": "C",
+          "text": "150 BCY/h",
+          "correct": false,
+          "rationale": "This uses a 60-minute hour; the 50-minute hour accounts for delays and efficiency."
+        },
+        {
+          "label": "D",
+          "text": "161 BCY/h",
+          "correct": false,
+          "rationale": "This counts only haul and return; the cycle includes loading and dumping."
+        }
+      ]
+    },
+    {
+      "id": "CONS-0019",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Construction operations and methods",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Concrete for a 12 ft high wall is placed at 4 ft/h at 70°F. Using the ACI formwork pressure equation for walls with Cw = Cc = 1.0, the maximum lateral pressure is most nearly:",
+      "explanation": "For a wall with \\(R \\le 7\\) ft/h and a placement height of 14 ft or less:\n\n\\[p_{max} = C_wC_c\\left[150 + \\frac{9{,}000R}{T}\\right] = 150 + \\frac{9{,}000(4)}{70} = 664\\ \\text{psf}\\]\n\nCheck the limits: at least \\(600C_w = 600\\) psf and no more than \\(150h = 150(12) = 1{,}800\\) psf. Faster placement or colder concrete raises the pressure.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "514 psf",
+          "correct": false,
+          "rationale": "This leaves out the 150 psf term."
+        },
+        {
+          "label": "B",
+          "text": "600 psf",
+          "correct": false,
+          "rationale": "This is the 600Cw minimum, which applies only when the equation gives less."
+        },
+        {
+          "label": "C",
+          "text": "664 psf",
+          "correct": true,
+          "rationale": "p = Cw·Cc[150 + 9,000R/T] = 150 + 9,000(4)/70 = 664 psf, between the 600 psf minimum and 150h = 1,800 psf."
+        },
+        {
+          "label": "D",
+          "text": "1,800 psf",
+          "correct": false,
+          "rationale": "This is the full fluid-head pressure, 150h; for slow placement the ACI equation governs."
+        }
+      ]
+    },
+    {
+      "id": "CONS-0020",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Construction operations and methods",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A contractor recorded 6 OSHA-recordable injuries during 480,000 worker-hours. The OSHA incidence rate is most nearly:",
+      "explanation": "\\[IR = \\frac{N \\times 200{,}000}{\\text{hours worked}} = \\frac{6(200{,}000)}{480{,}000} = 2.50\\]\n\n200,000 hours is 100 workers × 40 h/week × 50 weeks, so the rate is injuries per 100 full-time workers per year.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.00125",
+          "correct": false,
+          "rationale": "This gives injuries per hour as a percent; OSHA rates are per 200,000 hours."
+        },
+        {
+          "label": "B",
+          "text": "0.025",
+          "correct": false,
+          "rationale": "This uses 2,000 hours, one worker for a year."
+        },
+        {
+          "label": "C",
+          "text": "1.25",
+          "correct": false,
+          "rationale": "This uses 100,000 hours; OSHA's base is 200,000 hours (100 full-time workers for a year)."
+        },
+        {
+          "label": "D",
+          "text": "2.5",
+          "correct": true,
+          "rationale": "IR = N(200,000)/hours = 6(200,000)/480,000 = 2.50."
+        }
+      ]
+    }
+  ]
+}

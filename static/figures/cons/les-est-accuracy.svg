@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-60 0 620 265" width="620" height="265">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="-60" width="620" height="265" fill="#fff"/>
+<line x1="300" y1="30" x2="300" y2="200" class="dash"/>
+<text x="300" y="222" text-anchor="middle" class="s">0%</text>
+<line x1="196.0" y1="196" x2="196.0" y2="204" class="thin"/>
+<text x="196.0" y="222" text-anchor="middle" class="s">-40%</text>
+<line x1="248.0" y1="196" x2="248.0" y2="204" class="thin"/>
+<text x="248.0" y="222" text-anchor="middle" class="s">-20%</text>
+<line x1="352.0" y1="196" x2="352.0" y2="204" class="thin"/>
+<text x="352.0" y="222" text-anchor="middle" class="s">+20%</text>
+<line x1="404.0" y1="196" x2="404.0" y2="204" class="thin"/>
+<text x="404.0" y="222" text-anchor="middle" class="s">+40%</text>
+<line x1="456.0" y1="196" x2="456.0" y2="204" class="thin"/>
+<text x="456.0" y="222" text-anchor="middle" class="s">+60%</text>
+<line x1="183.0" y1="200" x2="508.0" y2="200" class="thin"/>
+<rect x="196.0" y="45" width="299.0" height="26" fill="#d9e6f5" class="o" style="fill:#d9e6f5"/>
+<text x="188.0" y="63" text-anchor="end" class="s">Conceptual (order of magnitude)</text>
+<rect x="248.0" y="97" width="130.0" height="26" fill="#c4d8ef" class="o" style="fill:#c4d8ef"/>
+<text x="240.0" y="115" text-anchor="end" class="s">Preliminary / parametric</text>
+<rect x="281.8" y="149" width="44.2" height="26" fill="#a9c6e8" class="o" style="fill:#a9c6e8"/>
+<text x="273.8" y="167" text-anchor="end" class="s">Detailed (bid)</text>
+<text x="360" y="250" text-anchor="middle" class="s">typical range of actual cost relative to the estimate</text>
+</svg>

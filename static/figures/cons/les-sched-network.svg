@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 345" width="640" height="345">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="640" height="345" fill="#fff"/>
+<line x1="132" y1="160.0" x2="198" y2="80.0" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="132" y1="160.0" x2="198" y2="240.0" style="stroke:#b5452f;stroke-width:1.9" marker-end="url(#a)"/>
+<line x1="292" y1="80.0" x2="358" y2="80.0" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="292" y1="80.0" x2="358" y2="240.0" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="292" y1="240.0" x2="358" y2="240.0" style="stroke:#b5452f;stroke-width:1.9" marker-end="url(#a)"/>
+<line x1="452" y1="80.0" x2="518" y2="160.0" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="452" y1="240.0" x2="518" y2="160.0" style="stroke:#b5452f;stroke-width:1.9" marker-end="url(#a)"/>
+<rect x="40" y="130" width="92" height="60" style="fill:#f3f6fb;stroke:#b5452f;stroke-width:2.4"/>
+<line x1="40" y1="148" x2="132" y2="148" class="thin"/>
+<line x1="40" y1="172" x2="132" y2="172" class="thin"/>
+<text x="46" y="144" text-anchor="start" class="s">0</text>
+<text x="126" y="144" text-anchor="end" class="s">3</text>
+<text x="46" y="186" text-anchor="start" class="s">0</text>
+<text x="126" y="186" text-anchor="end" class="s">3</text>
+<text x="86.0" y="165" text-anchor="middle" class="s">A   3 d</text>
+<rect x="200" y="50" width="92" height="60" style="fill:#f3f6fb;stroke:#111;stroke-width:1.6"/>
+<line x1="200" y1="68" x2="292" y2="68" class="thin"/>
+<line x1="200" y1="92" x2="292" y2="92" class="thin"/>
+<text x="206" y="64" text-anchor="start" class="s">3</text>
+<text x="286" y="64" text-anchor="end" class="s">8</text>
+<text x="206" y="106" text-anchor="start" class="s">5</text>
+<text x="286" y="106" text-anchor="end" class="s">10</text>
+<text x="246.0" y="85" text-anchor="middle" class="s">B   5 d</text>
+<rect x="200" y="210" width="92" height="60" style="fill:#f3f6fb;stroke:#b5452f;stroke-width:2.4"/>
+<line x1="200" y1="228" x2="292" y2="228" class="thin"/>
+<line x1="200" y1="252" x2="292" y2="252" class="thin"/>
+<text x="206" y="224" text-anchor="start" class="s">3</text>
+<text x="286" y="224" text-anchor="end" class="s">10</text>
+<text x="206" y="266" text-anchor="start" class="s">3</text>
+<text x="286" y="266" text-anchor="end" class="s">10</text>
+<text x="246.0" y="245" text-anchor="middle" class="s">C   7 d</text>
+<rect x="360" y="50" width="92" height="60" style="fill:#f3f6fb;stroke:#111;stroke-width:1.6"/>
+<line x1="360" y1="68" x2="452" y2="68" class="thin"/>
+<line x1="360" y1="92" x2="452" y2="92" class="thin"/>
+<text x="366" y="64" text-anchor="start" class="s">8</text>
+<text x="446" y="64" text-anchor="end" class="s">12</text>
+<text x="366" y="106" text-anchor="start" class="s">12</text>
+<text x="446" y="106" text-anchor="end" class="s">16</text>
+<text x="406.0" y="85" text-anchor="middle" class="s">D   4 d</text>
+<rect x="360" y="210" width="92" height="60" style="fill:#f3f6fb;stroke:#b5452f;stroke-width:2.4"/>
+<line x1="360" y1="228" x2="452" y2="228" class="thin"/>
+<line x1="360" y1="252" x2="452" y2="252" class="thin"/>
+<text x="366" y="224" text-anchor="start" class="s">10</text>
+<text x="446" y="224" text-anchor="end" class="s">16</text>
+<text x="366" y="266" text-anchor="start" class="s">10</text>
+<text x="446" y="266" text-anchor="end" class="s">16</text>
+<text x="406.0" y="245" text-anchor="middle" class="s">E   6 d</text>
+<rect x="520" y="130" width="92" height="60" style="fill:#f3f6fb;stroke:#b5452f;stroke-width:2.4"/>
+<line x1="520" y1="148" x2="612" y2="148" class="thin"/>
+<line x1="520" y1="172" x2="612" y2="172" class="thin"/>
+<text x="526" y="144" text-anchor="start" class="s">16</text>
+<text x="606" y="144" text-anchor="end" class="s">19</text>
+<text x="526" y="186" text-anchor="start" class="s">16</text>
+<text x="606" y="186" text-anchor="end" class="s">19</text>
+<text x="566.0" y="165" text-anchor="middle" class="s">F   3 d</text>
+<rect x="40" y="270" width="92" height="60" style="fill:#fff;stroke:#111;stroke-width:1.2"/>
+<line x1="40" y1="288" x2="132" y2="288" class="thin"/>
+<line x1="40" y1="312" x2="132" y2="312" class="thin"/>
+<text x="46" y="284" text-anchor="start" class="s">ES</text>
+<text x="126" y="284" text-anchor="end" class="s">EF</text>
+<text x="46" y="326" text-anchor="start" class="s">LS</text>
+<text x="126" y="326" text-anchor="end" class="s">LF</text>
+<text x="86.0" y="305" text-anchor="middle" class="s">name, duration</text>
+<text x="148" y="296" text-anchor="start">Key</text>
+<line x1="252" y1="300" x2="292" y2="300" style="stroke:#b5452f;stroke-width:2.6"/>
+<text x="300" y="304" text-anchor="start" class="s">critical path A–C–E–F (19 days)</text>
+</svg>

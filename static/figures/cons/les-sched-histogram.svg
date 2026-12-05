@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="640" height="300" fill="#fff"/>
+<line x1="60" y1="230" x2="290" y2="230" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="60" y1="230" x2="60" y2="30" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="175" y="290" text-anchor="middle">Early start</text>
+<rect x="70" y="62" width="34" height="168" fill="#cfe0f3" class="o" style="fill:#cfe0f3"/>
+<text x="87" y="248" text-anchor="middle" class="s">1</text>
+<rect x="104" y="62" width="34" height="168" fill="#cfe0f3" class="o" style="fill:#cfe0f3"/>
+<text x="121" y="248" text-anchor="middle" class="s">2</text>
+<rect x="138" y="62" width="34" height="168" fill="#cfe0f3" class="o" style="fill:#cfe0f3"/>
+<text x="155" y="248" text-anchor="middle" class="s">3</text>
+<rect x="172" y="202" width="34" height="28" fill="#cfe0f3" class="o" style="fill:#cfe0f3"/>
+<text x="189" y="248" text-anchor="middle" class="s">4</text>
+<rect x="206" y="202" width="34" height="28" fill="#cfe0f3" class="o" style="fill:#cfe0f3"/>
+<text x="223" y="248" text-anchor="middle" class="s">5</text>
+<rect x="240" y="202" width="34" height="28" fill="#cfe0f3" class="o" style="fill:#cfe0f3"/>
+<text x="257" y="248" text-anchor="middle" class="s">6</text>
+<line x1="56" y1="230" x2="60" y2="230" class="thin"/>
+<text x="52" y="234" text-anchor="end" class="s">0</text>
+<line x1="56" y1="174" x2="60" y2="174" class="thin"/>
+<text x="52" y="178" text-anchor="end" class="s">4</text>
+<line x1="56" y1="118" x2="60" y2="118" class="thin"/>
+<text x="52" y="122" text-anchor="end" class="s">8</text>
+<line x1="56" y1="62" x2="60" y2="62" class="thin"/>
+<text x="52" y="66" text-anchor="end" class="s">12</text>
+<text x="280" y="266" text-anchor="end" class="s">day</text>
+<text x="30" y="25" text-anchor="start" class="s">workers</text>
+<line x1="360" y1="230" x2="590" y2="230" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="360" y1="230" x2="360" y2="30" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="475" y="290" text-anchor="middle">Leveled (Y delayed 3 days)</text>
+<rect x="370" y="132" width="34" height="98" fill="#cfe0f3" class="o" style="fill:#cfe0f3"/>
+<text x="387" y="248" text-anchor="middle" class="s">1</text>
+<rect x="404" y="132" width="34" height="98" fill="#cfe0f3" class="o" style="fill:#cfe0f3"/>
+<text x="421" y="248" text-anchor="middle" class="s">2</text>
+<rect x="438" y="132" width="34" height="98" fill="#cfe0f3" class="o" style="fill:#cfe0f3"/>
+<text x="455" y="248" text-anchor="middle" class="s">3</text>
+<rect x="472" y="132" width="34" height="98" fill="#cfe0f3" class="o" style="fill:#cfe0f3"/>
+<text x="489" y="248" text-anchor="middle" class="s">4</text>
+<rect x="506" y="132" width="34" height="98" fill="#cfe0f3" class="o" style="fill:#cfe0f3"/>
+<text x="523" y="248" text-anchor="middle" class="s">5</text>
+<rect x="540" y="132" width="34" height="98" fill="#cfe0f3" class="o" style="fill:#cfe0f3"/>
+<text x="557" y="248" text-anchor="middle" class="s">6</text>
+<line x1="356" y1="230" x2="360" y2="230" class="thin"/>
+<text x="352" y="234" text-anchor="end" class="s">0</text>
+<line x1="356" y1="174" x2="360" y2="174" class="thin"/>
+<text x="352" y="178" text-anchor="end" class="s">4</text>
+<line x1="356" y1="118" x2="360" y2="118" class="thin"/>
+<text x="352" y="122" text-anchor="end" class="s">8</text>
+<line x1="356" y1="62" x2="360" y2="62" class="thin"/>
+<text x="352" y="66" text-anchor="end" class="s">12</text>
+<text x="580" y="266" text-anchor="end" class="s">day</text>
+<text x="330" y="25" text-anchor="start" class="s">workers</text>
+</svg>
