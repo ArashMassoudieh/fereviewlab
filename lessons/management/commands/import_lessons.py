@@ -42,7 +42,7 @@ class Command(BaseCommand):
         parser.add_argument("--prune", action="store_true", help="Delete lessons whose slug is in none of the files.")
 
     @transaction.atomic
-    def handle(self, *files, publish=False, prune=False, **options):
+    def handle(self, *args, files=(), publish=False, prune=False, **options):
         paths = files or sorted(Path("content/lessons").glob("*.md"))
         slugs = []
         for path in paths:

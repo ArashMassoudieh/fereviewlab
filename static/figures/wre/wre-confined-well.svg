@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 300" width="540" height="300">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="540" height="300" fill="#fff"/>
+<rect x="20" y="140" width="500" height="90" style="fill:#d6e6f5;stroke:none"/>
+<rect x="20" y="230" width="500" height="14" style="fill:url(#hatch);stroke:none"/>
+<line x1="20" y1="230" x2="520" y2="230" class="o"/>
+<polygon points="20,112 520,112 520,140 20,140" class="thin" style="fill:#d9c7a7"/>
+<polygon points="20,60 520,60 520,112 20,112" class="thin" style="fill:#efe3cf"/>
+<line x1="20" y1="60" x2="520" y2="60" class="o"/>
+<text x="470" y="130" text-anchor="middle" class="s">Confining layer</text>
+<text x="300" y="195" text-anchor="middle" class="s">Confined aquifer</text>
+<rect x="54" y="30" width="12" height="200" fill="#fff" class="o" style="fill:#fff"/>
+<line x1="60" y1="30" x2="60" y2="8" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="212" y="40" width="6" height="100" fill="#fff" class="thin" style="fill:#fff"/>
+<rect x="392" y="40" width="6" height="100" fill="#fff" class="thin" style="fill:#fff"/>
+<path d="M70,96 C120,60 170,50 215,46 C280,40 340,36 395,34 L520,30" class="dash" style="fill:none"/>
+<text x="250" y="24" text-anchor="start" class="s">Piezometric surface</text>
+<text x="72" y="20" text-anchor="start" class="s">Q = 0.030 m³/s</text>
+<line x1="498" y1="140" x2="498" y2="230" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="490" y="190.0" text-anchor="end">b = 20 m</text>
+<line x1="60" y1="258" x2="215" y2="258" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="137.5" y="276" text-anchor="middle">r₁ = 15 m</text>
+<line x1="60" y1="282" x2="395" y2="282" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="227.5" y="300" text-anchor="middle">r₂ = 60 m</text>
+<text x="208" y="76" text-anchor="end" class="s">s₁ = 3.2 m</text>
+<text x="388" y="76" text-anchor="end" class="s">s₂ = 1.8 m</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 290" width="620" height="290">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="620" height="290" fill="#fff"/>
+<rect x="30" y="102" width="560" height="158" style="fill:#efe3c4;stroke:none"/>
+<polygon points="126,180.0 126,180.0 132,170.52613638859867 138,164.98428143898218 144,161.05227277719732 150,158.00236991355618 156,155.51041782758082 162,153.40350235963 168,151.57840916579596 174,149.96856287796433 180,148.52850630215482 186,147.22581667206086 192,146.0365542161795 198,144.94253880811885 204,143.92963874822868 210,142.98665135253833 216,142.10454555439463 222,141.27593452532327 228,140.49469926656298 234,139.75571410651622 240,139.0546426907535 246,138.3877837986122 252,137.75195306065953 258,137.144390990592 264,136.56269060477814 270,136.00473982711236 276,135.46867519671753 282,134.95284431694648 288,134.45577513682733 294,133.97615062538162 300,133.512787741137 306,133.064619851287 312,132.63068194299328 318,132.21009811104304 324,131.80207091392194 330,131.4058722731862 336,131.02083565516165 342,130.64634932407563 348,130.2818504951149 354,129.92682024710103 360,129.58077907935214 366,129.24328301725842 372,128.91392018721083 378,128.59230779459816 384,128.27808944925818 390,127.97093279152051 396,127.67052737919064 402,127.37658280179566 408,127.0888269933768 414,126.80700471926002 420,126.530876215711 426,126.26021596430543 432,125.99481158531619 438,125.73446283651228 444,125.47898070554515 450,125.22818658561704 456,124.98191152542599 462,124.7399955454984 468,124.50228701398028 474,124.26864207578782 480,124.03892412973566 486,123.8130033488837 492,123.59075623988565 498,123.37206523759434 504,123.15681833159195 510,122.94490872167505 516,122.73623449964168 522,122.53069835500709 528,122.32820730252058 534,122.12867242957415 540,121.93200866178485 546,121.73813454520437 552,121.5469720437603 558,121.35844635066825 564,121.1724857126743 570,120.98902126609451 576,120.80798688371355 590,120.39467127636968 590,260 126,260" class="thin" style="fill:#d6e6f5"/>
+<line x1="120" y1="118" x2="590" y2="118" class="dash"/>
+<text x="380" y="112" text-anchor="middle" class="s">Original water table</text>
+<text x="140" y="250" text-anchor="start" class="s">Unconfined aquifer</text>
+<text x="330" y="158" text-anchor="start" class="s">Cone of depression</text>
+<line x1="30" y1="100" x2="590" y2="100" class="o"/>
+<rect x="30" y="260" width="560" height="12" style="fill:url(#hatch);stroke:none"/>
+<line x1="30" y1="260" x2="590" y2="260" class="o"/>
+<rect x="112" y="80" width="16" height="180" fill="#fff" class="o" style="fill:#fff"/>
+<line x1="120" y1="96" x2="120" y2="66" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="134" y="76" text-anchor="start" class="i">Q</text>
+<rect x="256" y="90" width="8" height="170" fill="#fff" class="o" style="fill:#fff"/>
+<line x1="256" y1="136.94772722280268" x2="264" y2="136.94772722280268" class="thin"/>
+<line x1="278" y1="136.94772722280268" x2="278" y2="260" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="286" y="203.47386361140133" text-anchor="start">h<tspan dy="4" font-size="10">1</tspan><tspan dy="-4"> </tspan></text>
+<rect x="496" y="90" width="8" height="170" fill="#fff" class="o" style="fill:#fff"/>
+<line x1="496" y1="123.2999389696889" x2="504" y2="123.2999389696889" class="thin"/>
+<line x1="518" y1="123.2999389696889" x2="518" y2="260" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="526" y="196.64996948484446" text-anchor="start">h<tspan dy="4" font-size="10">2</tspan><tspan dy="-4"> </tspan></text>
+<line x1="120" y1="48" x2="260" y2="48" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="190.0" y="41" text-anchor="middle">r<tspan dy="4" font-size="10">1</tspan><tspan dy="-4"> </tspan></text>
+<line x1="120" y1="24" x2="500" y2="24" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="310.0" y="17" text-anchor="middle">r<tspan dy="4" font-size="10">2</tspan><tspan dy="-4"> </tspan></text>
+</svg>

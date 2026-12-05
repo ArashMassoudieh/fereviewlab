@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 0 530 330" width="530" height="330">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="-10" width="530" height="330" fill="#fff"/>
+<line x1="70" y1="280" x2="470" y2="280" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="70" y1="280" x2="70" y2="30" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="270.0" y="314" text-anchor="middle">Flow rate, Q (m³/s)</text>
+<text x="40" y="155.0" text-anchor="middle" transform="rotate(-90 40 155.0)">Head, H (m)</text>
+<line x1="70.0" y1="280" x2="70.0" y2="285" class="thin"/>
+<text x="70.0" y="299" text-anchor="middle" class="s">0</text>
+<line x1="165.0" y1="280" x2="165.0" y2="285" class="thin"/>
+<text x="165.0" y="299" text-anchor="middle" class="s">0.05</text>
+<line x1="260.0" y1="280" x2="260.0" y2="285" class="thin"/>
+<text x="260.0" y="299" text-anchor="middle" class="s">0.1</text>
+<line x1="354.99999999999994" y1="280" x2="354.99999999999994" y2="285" class="thin"/>
+<text x="354.99999999999994" y="299" text-anchor="middle" class="s">0.15</text>
+<line x1="450.0" y1="280" x2="450.0" y2="285" class="thin"/>
+<text x="450.0" y="299" text-anchor="middle" class="s">0.2</text>
+<line x1="65" y1="280.0" x2="70" y2="280.0" class="thin"/>
+<text x="61" y="284.0" text-anchor="end" class="s">0</text>
+<line x1="65" y1="203.33333333333334" x2="70" y2="203.33333333333334" class="thin"/>
+<text x="61" y="207.33333333333334" text-anchor="end" class="s">20</text>
+<line x1="65" y1="126.66666666666669" x2="70" y2="126.66666666666669" class="thin"/>
+<text x="61" y="130.66666666666669" text-anchor="end" class="s">40</text>
+<line x1="65" y1="50.0" x2="70" y2="50.0" class="thin"/>
+<text x="61" y="54.0" text-anchor="end" class="s">60</text>
+<path d="M70.0,88.3 L77.6,88.4 L85.2,88.6 L92.8,88.9 L100.4,89.3 L108.0,89.9 L115.6,90.5 L123.2,91.3 L130.8,92.3 L138.4,93.3 L146.0,94.5 L153.6,95.8 L161.2,97.2 L168.8,98.7 L176.4,100.4 L184.0,102.1 L191.6,104.0 L199.2,106.1 L206.8,108.2 L214.4,110.5 L222.0,112.9 L229.6,115.4 L237.2,118.0 L244.8,120.8 L252.4,123.7 L260.0,126.7 L267.6,129.8 L275.2,133.0 L282.8,136.4 L290.4,139.9 L298.0,143.5 L305.6,147.3 L313.2,151.1 L320.8,155.1 L328.4,159.2 L336.0,163.5 L343.6,167.8 L351.2,172.3 L358.8,176.9 L366.4,181.6 L374.0,186.5 L381.6,191.4 L389.2,196.5 L396.8,201.7 L404.4,207.1 L412.0,212.5 L419.6,218.1 L427.2,223.8 L434.8,229.6 L442.4,235.6 L450.0,241.7" class="o" style="fill:none"/>
+<path d="M70.0,203.3 L77.6,203.2 L85.2,203.0 L92.8,202.5 L100.4,201.9 L108.0,201.0 L115.6,200.0 L123.2,198.8 L130.8,197.4 L138.4,195.9 L146.0,194.1 L153.6,192.2 L161.2,190.1 L168.8,187.8 L176.4,185.3 L184.0,182.6 L191.6,179.8 L199.2,176.7 L206.8,173.5 L214.4,170.1 L222.0,166.5 L229.6,162.8 L237.2,158.8 L244.8,154.7 L252.4,150.3 L260.0,145.8 L267.6,141.1 L275.2,136.3 L282.8,131.2 L290.4,126.0 L298.0,120.5 L305.6,114.9 L313.2,109.1 L320.8,103.1 L328.4,97.0 L336.0,90.6 L343.6,84.1 L351.2,77.4 L358.8,70.5 L366.4,63.4 L374.0,56.1 L381.6,48.7 L389.2,41.0 L396.8,33.2 L404.4,25.2 L412.0,17.0" class="o" style="fill:none"/>
+<circle cx="278.1" cy="134.3" r="4" fill="#111"/>
+<line x1="70" y1="134.33333333333334" x2="278.1345718519631" y2="134.33333333333334" class="dash"/>
+<line x1="278.1345718519631" y1="134.33333333333334" x2="278.1345718519631" y2="280" class="dash"/>
+<line x1="282.1345718519631" y1="131.33333333333334" x2="353.09999999999997" y2="99.83333333333334" class="thin"/>
+<text x="356.9" y="103.83333333333334" text-anchor="start" class="s">Operating point</text>
+<text x="127.0" y="80.66666666666666" text-anchor="start" class="s">Pump curve</text>
+<text x="364.49999999999994" y="42.333333333333314" text-anchor="end" class="s">System curve</text>
+<line x1="98.5" y1="203.33333333333334" x2="98.5" y2="280" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="106.5" y="246.66666666666669" text-anchor="start">Static head</text>
+</svg>

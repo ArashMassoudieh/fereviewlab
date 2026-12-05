@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 0 530 300" width="530" height="300">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="-10" width="530" height="300" fill="#fff"/>
+<line x1="70" y1="250" x2="465" y2="250" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="70" y1="250" x2="70" y2="25" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="267.5" y="284" text-anchor="middle">Duration (min)</text>
+<text x="40" y="137.5" text-anchor="middle" transform="rotate(-90 40 137.5)">Intensity (in./h)</text>
+<line x1="70.0" y1="250" x2="70.0" y2="255" class="thin"/>
+<text x="70.0" y="269" text-anchor="middle" class="s">0</text>
+<line x1="165.0" y1="250" x2="165.0" y2="255" class="thin"/>
+<text x="165.0" y="269" text-anchor="middle" class="s">30</text>
+<line x1="260.0" y1="250" x2="260.0" y2="255" class="thin"/>
+<text x="260.0" y="269" text-anchor="middle" class="s">60</text>
+<line x1="355.0" y1="250" x2="355.0" y2="255" class="thin"/>
+<text x="355.0" y="269" text-anchor="middle" class="s">90</text>
+<line x1="450.0" y1="250" x2="450.0" y2="255" class="thin"/>
+<text x="450.0" y="269" text-anchor="middle" class="s">120</text>
+<line x1="65" y1="250.0" x2="70" y2="250.0" class="thin"/>
+<text x="61" y="254.0" text-anchor="end" class="s">0</text>
+<line x1="65" y1="197.5" x2="70" y2="197.5" class="thin"/>
+<text x="61" y="201.5" text-anchor="end" class="s">2</text>
+<line x1="65" y1="145.0" x2="70" y2="145.0" class="thin"/>
+<text x="61" y="149.0" text-anchor="end" class="s">4</text>
+<line x1="65" y1="92.5" x2="70" y2="92.5" class="thin"/>
+<text x="61" y="96.5" text-anchor="end" class="s">6</text>
+<line x1="65" y1="40.0" x2="70" y2="40.0" class="thin"/>
+<text x="61" y="44.0" text-anchor="end" class="s">8</text>
+<path d="M85.8,141.9 L92.2,153.3 L98.5,162.5 L104.8,170.1 L111.2,176.5 L117.5,181.9 L123.8,186.6 L130.2,190.7 L136.5,194.3 L142.8,197.5 L149.2,200.3 L155.5,202.9 L161.8,205.2 L168.2,207.3 L174.5,209.2 L180.8,210.9 L187.2,212.5 L193.5,214.0 L199.8,215.3 L206.2,216.6 L212.5,217.8 L218.8,218.9 L225.2,219.9 L231.5,220.8 L237.8,221.7 L244.2,222.6 L250.5,223.4 L256.8,224.1 L263.2,224.8 L269.5,225.5 L275.8,226.1 L282.2,226.7 L288.5,227.3 L294.8,227.9 L301.2,228.4 L307.5,228.9 L313.8,229.4 L320.2,229.8 L326.5,230.2 L332.8,230.7 L339.2,231.1 L345.5,231.4 L351.8,231.8 L358.2,232.2 L364.5,232.5 L370.8,232.8 L377.2,233.1 L383.5,233.4 L389.8,233.7 L396.2,234.0 L402.5,234.3 L408.8,234.6 L415.2,234.8 L421.5,235.1 L427.8,235.3 L434.2,235.5 L440.5,235.8 L446.8,236.0" class="o" style="fill:none"/>
+<line x1="446.83333333333337" y1="235.9732824427481" x2="460.83333333333337" y2="242" class="thin"/>
+<text x="463.83333333333337" y="246" text-anchor="start" class="s">10-yr</text>
+<path d="M85.8,103.3 L92.2,118.8 L98.5,131.2 L104.8,141.6 L111.2,150.2 L117.5,157.6 L123.8,164.0 L130.2,169.6 L136.5,174.4 L142.8,178.8 L149.2,182.6 L155.5,186.1 L161.8,189.2 L168.2,192.0 L174.5,194.6 L180.8,196.9 L187.2,199.1 L193.5,201.1 L199.8,202.9 L206.2,204.7 L212.5,206.2 L218.8,207.7 L225.2,209.1 L231.5,210.4 L237.8,211.6 L244.2,212.8 L250.5,213.9 L256.8,214.9 L263.2,215.8 L269.5,216.8 L275.8,217.6 L282.2,218.4 L288.5,219.2 L294.8,220.0 L301.2,220.7 L307.5,221.3 L313.8,222.0 L320.2,222.6 L326.5,223.2 L332.8,223.8 L339.2,224.3 L345.5,224.8 L351.8,225.3 L358.2,225.8 L364.5,226.2 L370.8,226.7 L377.2,227.1 L383.5,227.5 L389.8,227.9 L396.2,228.3 L402.5,228.7 L408.8,229.0 L415.2,229.4 L421.5,229.7 L427.8,230.1 L434.2,230.4 L440.5,230.7 L446.8,231.0" class="o" style="fill:none"/>
+<line x1="446.83333333333337" y1="230.96374045801525" x2="460.83333333333337" y2="224" class="thin"/>
+<text x="463.83333333333337" y="228" text-anchor="start" class="s">25-yr</text>
+<path d="M85.8,57.0 L92.2,77.3 L98.5,93.8 L104.8,107.3 L111.2,118.8 L117.5,128.5 L123.8,136.9 L130.2,144.2 L136.5,150.6 L142.8,156.2 L149.2,161.3 L155.5,165.9 L161.8,170.0 L168.2,173.7 L174.5,177.1 L180.8,180.2 L187.2,183.0 L193.5,185.7 L199.8,188.1 L206.2,190.3 L212.5,192.4 L218.8,194.4 L225.2,196.2 L231.5,197.9 L237.8,199.5 L244.2,201.0 L250.5,202.4 L256.8,203.8 L263.2,205.1 L269.5,206.2 L275.8,207.4 L282.2,208.5 L288.5,209.5 L294.8,210.5 L301.2,211.4 L307.5,212.3 L313.8,213.1 L320.2,213.9 L326.5,214.7 L332.8,215.5 L339.2,216.2 L345.5,216.9 L351.8,217.5 L358.2,218.1 L364.5,218.8 L370.8,219.3 L377.2,219.9 L383.5,220.4 L389.8,221.0 L396.2,221.5 L402.5,222.0 L408.8,222.4 L415.2,222.9 L421.5,223.3 L427.8,223.8 L434.2,224.2 L440.5,224.6 L446.8,225.0" class="o" style="fill:none"/>
+<line x1="446.83333333333337" y1="224.95229007633588" x2="460.83333333333337" y2="206" class="thin"/>
+<text x="463.83333333333337" y="210" text-anchor="start" class="s">100-yr</text>
+<line x1="165.0" y1="250" x2="165.0" y2="190.625" class="dash"/>
+<line x1="70" y1="190.625" x2="165.0" y2="190.625" class="dash"/>
+<text x="171.0" y="238" text-anchor="start" class="s">t = tc</text>
+<text x="76" y="184.625" text-anchor="start" class="i">i</text>
+</svg>

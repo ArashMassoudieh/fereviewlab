@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 200" width="500" height="200">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="500" height="200" fill="#fff"/>
+<path d="M20,60 L480,60 L480,140 L20,140 Z" class="thin" style="fill:#d6e6f5"/>
+<line x1="20" y1="60" x2="480" y2="60" class="o"/>
+<line x1="20" y1="140" x2="480" y2="140" class="o"/>
+<rect x="20" y="46" width="460" height="14" style="fill:url(#hatch);stroke:none"/>
+<rect x="20" y="140" width="200" height="14" style="fill:url(#hatch);stroke:none"/>
+<rect x="250" y="140" width="230" height="14" style="fill:url(#hatch);stroke:none"/>
+<rect x="220" y="140" width="30" height="50" fill="#d6e6f5" class="thin" style="fill:#d6e6f5"/>
+<line x1="235" y1="190" x2="235" y2="146" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="40" y1="100" x2="120" y2="100" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="80" y="88" text-anchor="middle" class="s">River</text>
+<text x="80" y="120" text-anchor="start" class="s">8.0 m³/s, BOD 2 mg/L</text>
+<text x="262" y="182" text-anchor="start" class="s">Wastewater: 0.5 m³/s, BOD 150 mg/L</text>
+<line x1="360" y1="100" x2="440" y2="100" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="400" y="88" text-anchor="middle" class="s">Mixed: C = ?</text>
+</svg>

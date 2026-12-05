@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 0 490 260" width="490" height="260">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="-10" width="490" height="260" fill="#fff"/>
+<rect x="60" y="40" width="70" height="50" fill="#d6e6f5" class="o" style="fill:#d6e6f5"/>
+<line x1="60" y1="40" x2="130" y2="40" class="o"/>
+<polygon points="86,37.4 104,37.4 95,50" class="thin" style="fill:#fff"/>
+<line x1="87.8" y1="54" x2="102.2" y2="54" class="thin"/>
+<line x1="90.95" y1="58" x2="99.05" y2="58" class="thin"/>
+<line x1="95" y1="90" x2="95" y2="200" class="o"/>
+<line x1="80" y1="90" x2="70" y2="220" class="thin"/>
+<line x1="110" y1="90" x2="120" y2="220" class="thin"/>
+<text x="140" y="52" text-anchor="start" class="s">El. 150 m (water surface)</text>
+<line x1="95" y1="200" x2="420" y2="215" class="o"/>
+<text x="260" y="198" text-anchor="middle" class="s">Head loss to J = 8 m</text>
+<rect x="20" y="220" width="440" height="12" style="fill:url(#hatch);stroke:none"/>
+<line x1="20" y1="220" x2="460" y2="220" class="thin"/>
+<path d="M415,215 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" class="o" style="fill:#111"/>
+<text x="420" y="245" text-anchor="middle" class="s">Junction J, El. 105 m</text>
+</svg>

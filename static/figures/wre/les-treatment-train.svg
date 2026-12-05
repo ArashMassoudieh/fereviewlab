@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 165" width="720" height="165">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="720" height="165" fill="#fff"/>
+<text x="40" y="90" text-anchor="middle" class="s">Raw</text>
+<text x="40" y="106" text-anchor="middle" class="s">water</text>
+<line x1="58" y1="96" x2="86" y2="96" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="90" y="70" width="92" height="52" fill="#fff" class="o" style="fill:#fff"/>
+<text x="136" y="101" text-anchor="middle" class="s">Rapid mix</text>
+<text x="136" y="142" text-anchor="middle" class="s">coagulant added</text>
+<line x1="182" y1="96" x2="202" y2="96" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="202" y="70" width="92" height="52" fill="#fff" class="o" style="fill:#fff"/>
+<text x="248" y="101" text-anchor="middle" class="s">Flocculation</text>
+<text x="248" y="142" text-anchor="middle" class="s">G ≈ 20–80 s⁻¹</text>
+<line x1="294" y1="96" x2="314" y2="96" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="314" y="70" width="92" height="52" fill="#d6e6f5" class="o" style="fill:#d6e6f5"/>
+<text x="360" y="101" text-anchor="middle" class="s">Sedimentation</text>
+<text x="360" y="142" text-anchor="middle" class="s">v₀ = Q/A</text>
+<line x1="406" y1="96" x2="426" y2="96" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="426" y="70" width="92" height="52" fill="#d6e6f5" class="o" style="fill:#d6e6f5"/>
+<text x="472" y="101" text-anchor="middle" class="s">Filtration</text>
+<text x="472" y="142" text-anchor="middle" class="s">≈ 5–15 m/h</text>
+<line x1="518" y1="96" x2="538" y2="96" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="538" y="70" width="92" height="52" fill="#fff" class="o" style="fill:#fff"/>
+<text x="584" y="101" text-anchor="middle" class="s">Disinfection</text>
+<text x="584" y="142" text-anchor="middle" class="s">CT credit</text>
+<line x1="630" y1="96" x2="660" y2="96" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="680" y="90" text-anchor="middle" class="s">To</text>
+<text x="680" y="106" text-anchor="middle" class="s">users</text>
+<text x="355" y="40" text-anchor="middle">Conventional surface-water treatment</text>
+</svg>

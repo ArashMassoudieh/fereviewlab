@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 0 570 280" width="570" height="280">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="-10" width="570" height="280" fill="#fff"/>
+<polygon points="70.0,230.0 180.0,71.66666666666666 194.66666666666666,82.22222222222223 209.33333333333331,92.77777777777777 224.0,103.33333333333334 238.66666666666669,113.8888888888889 253.33333333333334,124.44444444444444 268.0,135.0 282.66666666666663,145.55555555555554 297.33333333333337,156.11111111111111 312.0,166.66666666666669 312.0,166.66666666666669 304.66666666666663,166.7670731701599 290.0,167.56732450384564 275.33333333333337,169.15186990584186 260.6666666666667,171.48901558913713 246.0,174.5317626608425 231.33333333333331,178.21842801545583 216.66666666666666,182.4734198821608 202.0,187.2081145832144 187.33333333333331,192.3217526892302 172.66666666666669,197.70222475483453 158.0,203.22652705372124 143.33333333333331,208.76048198065132 128.66666666666666,214.15688717106735 114.0,219.25010561104386 99.33333333333333,223.841334912787 84.66666666666667,227.6514274948568 70.0,230.0" class="fillonly" style="fill:#cfe0f2"/>
+<line x1="70" y1="230" x2="520" y2="230" class="o"/>
+<line x1="70" y1="230" x2="70" y2="30" class="o"/>
+<path d="M70.0,230.0 L180.0,71.7 L400.0,230.0" class="o" style="fill:none"/>
+<path d="M70.0,230.0 L84.7,227.7 L99.3,223.8 L114.0,219.3 L128.7,214.2 L143.3,208.8 L158.0,203.2 L172.7,197.7 L187.3,192.3 L202.0,187.2 L216.7,182.5 L231.3,178.2 L246.0,174.5 L260.7,171.5 L275.3,169.2 L290.0,167.6 L304.7,166.8 L312.0,166.7 L326.7,177.2 L341.3,186.0 L356.0,193.3 L370.7,199.4 L385.3,204.5 L400.0,208.7 L414.7,212.3 L429.3,215.2 L444.0,217.7 L458.7,219.7 L473.3,221.4 L488.0,222.9 L502.7,224.0" class="dash" style="fill:none"/>
+<text x="290.0" y="266" text-anchor="middle" class="s">Time</text>
+<text x="30" y="135.0" text-anchor="middle" transform="rotate(-90 30 135.0)" class="s">Flow rate Q</text>
+<text x="180.0" y="63.66666666666666" text-anchor="middle" class="s">Inflow peak Qᵢ</text>
+<text x="342.0" y="156.66666666666669" text-anchor="start" class="s">Outflow peak Qₒ</text>
+<line x1="316.0" y1="164.66666666666669" x2="340.0" y2="154.66666666666669" class="thin"/>
+<text x="231.33333333333331" y="156.83333333333331" text-anchor="middle" class="s">Storage</text>
+<text x="418.3333333333333" y="180" text-anchor="start" class="s">— Inflow</text>
+<text x="418.3333333333333" y="198" text-anchor="start" class="s">- - Outflow</text>
+<text x="400.0" y="246" text-anchor="middle" class="s">t<tspan dy="4" font-size="10">b</tspan><tspan dy="-4"> </tspan></text>
+<line x1="400.0" y1="230" x2="400.0" y2="234" class="thin"/>
+</svg>

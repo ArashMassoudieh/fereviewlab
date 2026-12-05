@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 0 570 330" width="570" height="330">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="-10" width="570" height="330" fill="#fff"/>
+<line x1="70" y1="290" x2="370" y2="290" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="70" y1="290" x2="70" y2="30" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="220.0" y="324" text-anchor="middle">Specific energy, E</text>
+<text x="40" y="160.0" text-anchor="middle" transform="rotate(-90 40 160.0)">Depth, y</text>
+<path d="M454.8,245.0 L434.7,243.5 L416.6,242.0 L400.3,240.5 L385.5,239.0 L372.1,237.5 L360.0,236.0 L348.9,234.5 L338.8,233.0 L329.6,231.5 L321.1,230.0 L313.4,228.5 L306.4,227.0 L299.9,225.5 L294.0,224.0 L288.5,222.5 L283.5,221.0 L278.9,219.5 L274.7,218.0 L270.9,216.5 L267.3,215.0 L264.1,213.5 L261.1,212.0 L258.4,210.5 L255.9,209.0 L253.6,207.5 L251.5,206.0 L249.6,204.5 L247.9,203.0 L246.4,201.5 L244.9,200.0 L243.7,198.5 L242.6,197.0 L241.5,195.5 L240.7,194.0 L239.9,192.5 L239.2,191.0 L238.6,189.5 L238.1,188.0 L237.7,186.5 L237.4,185.0 L237.2,183.5 L237.0,182.0 L236.9,180.5 L236.8,179.0 L236.9,177.5 L236.9,176.0 L237.1,174.5 L237.3,173.0 L237.5,171.5 L237.8,170.0 L238.1,168.5 L238.5,167.0 L238.9,165.5 L239.3,164.0 L239.8,162.5 L240.3,161.0 L240.9,159.5 L241.5,158.0 L242.1,156.5 L242.8,155.0 L243.4,153.5 L244.1,152.0 L244.9,150.5 L245.6,149.0 L246.4,147.5 L247.2,146.0 L248.0,144.5 L248.8,143.0 L249.7,141.5 L250.6,140.0 L251.5,138.5 L252.4,137.0 L253.3,135.5 L254.3,134.0 L255.2,132.5 L256.2,131.0 L257.2,129.5 L258.2,128.0 L259.2,126.5 L260.3,125.0 L261.3,123.5 L262.4,122.0 L263.4,120.5 L264.5,119.0 L265.6,117.5 L266.7,116.0 L267.8,114.5 L269.0,113.0 L270.1,111.5 L271.2,110.0 L272.4,108.5 L273.5,107.0 L274.7,105.5 L275.9,104.0 L277.1,102.5 L278.3,101.0 L279.5,99.5 L280.7,98.0 L281.9,96.5 L283.1,95.0 L284.3,93.5 L285.6,92.0 L286.8,90.5 L288.0,89.0 L289.3,87.5 L290.5,86.0 L291.8,84.5 L293.1,83.0 L294.3,81.5 L295.6,80.0 L296.9,78.5 L298.2,77.0 L299.5,75.5 L300.7,74.0 L302.0,72.5 L303.3,71.0 L304.7,69.5 L306.0,68.0 L307.3,66.5 L308.6,65.0 L309.9,63.5 L311.2,62.0 L312.6,60.5 L313.9,59.0 L315.2,57.5 L316.6,56.0 L317.9,54.5 L319.3,53.0 L320.6,51.5 L321.9,50.0 L323.3,48.5 L324.7,47.0 L326.0,45.5 L327.4,44.0 L328.7,42.5 L330.1,41.0 L331.5,39.5 L332.8,38.0 L334.2,36.5 L335.6,35.0" class="o" style="fill:none"/>
+<line x1="70" y1="290" x2="320" y2="40" class="dash"/>
+<text x="285" y="62" text-anchor="end" class="s">E = y</text>
+<line x1="70" y1="178.77008968769485" x2="236.84486546845773" y2="178.77008968769485" class="dash"/>
+<line x1="236.84486546845773" y1="178.77008968769485" x2="236.84486546845773" y2="290" class="dash"/>
+<text x="64" y="182.77008968769485" text-anchor="end" class="i">yc</text>
+<text x="236.84486546845773" y="306" text-anchor="middle" class="s">Emin</text>
+<circle cx="236.8" cy="178.8" r="3" fill="#111"/>
+<line x1="308.5915732246008" y1="65.0" x2="308.5915732246008" y2="290" class="thin"/>
+<circle cx="308.6" cy="65.0" r="3" fill="#111"/>
+<circle cx="308.6" cy="227.5" r="3" fill="#111"/>
+<text x="316.5915732246008" y="69.0" text-anchor="start" class="s">y₁ (subcritical)</text>
+<text x="316.62360888624477" y="231.495" text-anchor="start" class="s">y₂ (supercritical)</text>
+<text x="304.5915732246008" y="306" text-anchor="start" class="s">E₁</text>
+<text x="320.5915732246008" y="130" text-anchor="start" class="s">Subcritical</text>
+<text x="320.5915732246008" y="144" text-anchor="start" class="s">branch, Fr &lt; 1</text>
+<text x="378.62360888624477" y="264" text-anchor="start" class="s">Supercritical branch, Fr > 1</text>
+</svg>

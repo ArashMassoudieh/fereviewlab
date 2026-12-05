@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 0 550 330" width="550" height="330">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="-10" width="550" height="330" fill="#fff"/>
+<line x1="70" y1="280" x2="505" y2="280" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="70" y1="280" x2="70" y2="85" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="287.5" y="314" text-anchor="middle">Time</text>
+<text x="40" y="182.5" text-anchor="middle" transform="rotate(-90 40 182.5)">Discharge, Q</text>
+<rect x="88" y="40" width="18" height="14" fill="#cfd8e6" class="thin" style="fill:#cfd8e6"/>
+<rect x="106" y="40" width="18" height="34" fill="#cfd8e6" class="thin" style="fill:#cfd8e6"/>
+<rect x="124" y="40" width="18" height="22" fill="#cfd8e6" class="thin" style="fill:#cfd8e6"/>
+<rect x="142" y="40" width="18" height="9" fill="#cfd8e6" class="thin" style="fill:#cfd8e6"/>
+<line x1="70" y1="40" x2="220" y2="40" class="thin"/>
+<text x="182" y="60" text-anchor="start" class="s">Rainfall</text>
+<path d="M70.0,262.0 L77.5,255.5 L85.0,239.9 L92.5,220.0 L100.0,198.8 L107.5,178.4 L115.0,160.1 L122.5,144.6 L130.0,132.2 L137.5,122.9 L145.0,116.6 L152.5,113.1 L160.0,112.0 L167.5,113.0 L175.0,115.7 L182.5,119.8 L190.0,125.1 L197.5,131.2 L205.0,137.8 L212.5,144.9 L220.0,152.2 L227.5,159.5 L235.0,166.8 L242.5,173.9 L250.0,180.8 L257.5,187.4 L265.0,193.7 L272.5,199.7 L280.0,205.3 L287.5,210.5 L295.0,215.3 L302.5,219.8 L310.0,223.9 L317.5,227.7 L325.0,231.2 L332.5,234.4 L340.0,237.3 L347.5,239.9 L355.0,242.3 L362.5,244.4 L370.0,246.3 L377.5,248.1 L385.0,249.6 L392.5,251.0 L400.0,252.3 L407.5,253.4 L415.0,254.4 L422.5,255.3 L430.0,256.1 L437.5,256.8 L445.0,257.4 L452.5,257.9 L460.0,258.4 L467.5,258.8 L475.0,259.2 L482.5,259.6 L490.0,259.9" class="o" style="fill:none"/>
+<line x1="70" y1="262.0" x2="490" y2="262.0" class="dash"/>
+<text x="486" y="256.0" text-anchor="end" class="s">Baseflow</text>
+<line x1="160.0" y1="112.0" x2="160.0" y2="280" class="dash"/>
+<text x="168.0" y="106.0" text-anchor="start" class="s">Peak discharge</text>
+<text x="290.0" y="150" text-anchor="start" class="s">Direct runoff: area between</text>
+<text x="290.0" y="166" text-anchor="start" class="s">curve and baseflow = volume</text>
+<line x1="286.0" y1="160" x2="200.0" y2="205" class="thin"/>
+<line x1="115" y1="175" x2="160.0" y2="175" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="137.5" y="168" text-anchor="middle">lag</text>
+<text x="78" y="100" text-anchor="start" class="s">Rising limb</text>
+<line x1="100" y1="104" x2="105.0" y2="190.42844324361283" class="thin"/>
+<text x="285.0" y="196" text-anchor="start" class="s">Recession limb</text>
+</svg>

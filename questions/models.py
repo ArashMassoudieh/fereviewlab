@@ -36,6 +36,17 @@ SKILLS["FLM"] = [
     "Energy, impulse, and momentum of fluids",
     "Flow measurement",
 ]
+SKILLS["WRE"] = [
+    "Basic hydrology",
+    "Basic hydraulics",
+    "Pumps",
+    "Water distribution systems",
+    "Flood control",
+    "Stormwater collection and drainage",
+    "Groundwater",
+    "Water quality",
+    "Water and wastewater treatment",
+]
 
 
 class Question(models.Model):

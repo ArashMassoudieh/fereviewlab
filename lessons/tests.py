@@ -138,3 +138,31 @@ def test_home_lists_lessons_and_best_score(client, lesson, bank, student):
     client.force_login(student)
     page = client.get("/").content.decode()
     assert "Study by subject" in page and lesson.get_absolute_url() in page and "Best 0%" in page
+
+
+def test_every_subject_module_is_consistent():
+    """For each subject: parts numbered 1..n, unique slugs, one shared quiz, about two hours of
+    reading, and every referenced figure present."""
+    import json
+    import re
+    from collections import defaultdict
+
+    from django.conf import settings
+
+    from questions.models import DOMAINS
+    modules = defaultdict(list)
+    for path in sorted((ROOT / "content" / "lessons").glob("*.md")):
+        text = path.read_text(encoding="utf-8")
+        header = json.loads(text.split("---")[1])
+        assert header["domain"] in DOMAINS, path.name
+        modules[header["domain"]].append((header, text))
+    assert {"FLM", "WRE"} <= set(modules)
+    for domain, parts in modules.items():
+        headers = [h for h, _ in parts]
+        assert sorted(h["part"] for h in headers) == list(range(1, len(parts) + 1)), domain
+        assert len({h["slug"] for h in headers}) == len(parts), domain
+        assert len({json.dumps(h["quiz"], sort_keys=True) for h in headers}) == 1, domain
+        assert 110 <= sum(h["reading_minutes"] for h in headers) <= 140, domain
+        for _, text in parts:
+            for name in re.findall(r"/static/(figures/[\w/.-]+\.svg)", text):
+                assert (settings.BASE_DIR / "static" / name).exists(), name

@@ -109,14 +109,25 @@ def test_import_rejects_bad_difficulty_score(bad):
         import_questions([entry])
 
 
+@pytest.mark.parametrize("domain, filename", [("FLM", "flm_batch1.json"), ("WRE", "wre_batch1.json")])
 @pytest.mark.django_db
-def test_fluid_mechanics_bank_matches_the_fe_taxonomy():
-    """Every FLM question is a four-choice MCQ in a real Fluid Mechanics skill, with a worked solution."""
+def test_subject_bank_matches_the_fe_taxonomy(domain, filename):
+    """Each subject's 25 questions are four-choice MCQs with one right answer, covering every
+    skill of the subject, with a rationale per choice, a worked solution, and real figures."""
+    from django.conf import settings
+
     from .models import SKILLS
-    entries = flm_entries()
+    entries = load_file(BANK / filename)
     assert len({e["id"] for e in entries}) == 25
-    assert {e["skill"] for e in entries} == set(SKILLS["FLM"])
+    assert {e["domain"] for e in entries} == {domain}
+    assert {e["skill"] for e in entries} == set(SKILLS[domain])
     for e in entries:
         assert e["answer_type"] == "MCQ" and len(e["choices"]) == 4, e["id"]
+        assert sum(c["correct"] for c in e["choices"]) == 1, e["id"]
         assert all(c["rationale"] for c in e["choices"]), e["id"]
         assert e["explanation"].strip(), e["id"]
+        if e.get("figure"):
+            assert (settings.BASE_DIR / "static" / "figures" / e["figure"]).exists(), e["id"]
+    # Answers are spread over the four positions, not bunched on one letter.
+    letters = [next(c["label"] for c in e["choices"] if c["correct"]) for e in entries]
+    assert max(letters.count(x) for x in "ABCD") <= 12

@@ -1,0 +1,939 @@
+{
+  "questions": [
+    {
+      "id": "WRE-0001",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Basic hydrology",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The 12-ha watershed shown is 4 ha of pavement (C = 0.90) and 8 ha of lawns (C = 0.20). For a design rainfall intensity of 60 mm/h (for a duration equal to the time of concentration), the peak runoff by the Rational Method is most nearly:",
+      "explanation": "**Area-weighted runoff coefficient:**\n\n\\[C = \\frac{\\sum C_i A_i}{\\sum A_i} = \\frac{0.90(4) + 0.20(8)}{12} = 0.433\\]\n\n**Rational Method** (SI form, with \\(i\\) in mm/h and \\(A\\) in hectares, giving m³/s):\n\n\\[Q = \\frac{CiA}{360} = \\frac{0.433(60)(12)}{360} = 0.867\\ \\text{m}^3/\\text{s}\\]\n\nThe 360 comes from unit conversion: (mm/h)(ha) = (10⁻³ m)(10⁴ m²)/(3600 s) = 1/360 m³/s. In USCS, \\(Q = CiA\\) gives cfs directly from in./h and acres.",
+      "figure": "wre/wre-watershed.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.867 m³/s",
+          "correct": true,
+          "rationale": "Area-weighted C = (4 × 0.90 + 8 × 0.20)/12 = 0.433; Q = CiA/360 = 0.433(60)(12)/360 = 0.867 m³/s."
+        },
+        {
+          "label": "B",
+          "text": "1.10 m³/s",
+          "correct": false,
+          "rationale": "This averages the two C values (0.55) without weighting them by area."
+        },
+        {
+          "label": "C",
+          "text": "1.80 m³/s",
+          "correct": false,
+          "rationale": "This uses the pavement's C = 0.90 for the whole watershed."
+        },
+        {
+          "label": "D",
+          "text": "312 m³/s",
+          "correct": false,
+          "rationale": "This leaves out the 360 unit-conversion factor, which is needed with i in mm/h and A in hectares."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0002",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Basic hydrology",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A culvert is designed for the 50-year flood. The probability that the design flood is equaled or exceeded at least once during the culvert's 25-year design life is most nearly:",
+      "explanation": "The annual exceedance probability is \\(p = 1/T = 1/50 = 0.02\\). The chance of **no** exceedance in one year is \\(1 - p\\), and in \\(n\\) independent years it is \\((1 - p)^n\\). So:\n\n\\[\\text{Risk} = 1 - \\left(1 - \\frac{1}{T}\\right)^n = 1 - (0.98)^{25} = 1 - 0.603 = 0.397\\]\n\nAbout a 40% chance: a \"50-year\" flood is far from rare over a structure's life.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.020",
+          "correct": false,
+          "rationale": "This is the probability in any single year, not over 25 years."
+        },
+        {
+          "label": "B",
+          "text": "0.397",
+          "correct": true,
+          "rationale": "Risk = 1 − (1 − 1/50)²⁵ = 1 − 0.98²⁵ = 0.397."
+        },
+        {
+          "label": "C",
+          "text": "0.500",
+          "correct": false,
+          "rationale": "This adds the annual probabilities (25 × 0.02), which overstates the risk because exceedances can repeat."
+        },
+        {
+          "label": "D",
+          "text": "0.603",
+          "correct": false,
+          "rationale": "This is the probability that the flood is *not* exceeded in 25 years."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0003",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Basic hydrology",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 4.0-in. storm falls on a watershed with an NRCS (SCS) curve number of 80. The direct runoff depth is most nearly:",
+      "explanation": "**Potential maximum retention:**\n\n\\[S = \\frac{1000}{CN} - 10 = \\frac{1000}{80} - 10 = 2.5\\ \\text{in.}\\]\n\nThe initial abstraction is \\(0.2S = 0.5\\) in. (rain lost before runoff starts). **Runoff depth:**\n\n\\[Q = \\frac{(P - 0.2S)^2}{P + 0.8S} = \\frac{(4.0 - 0.5)^2}{4.0 + 0.8(2.5)} = \\frac{12.25}{6.0} = 2.04\\ \\text{in.}\\]\n\nThe equation applies only when \\(P > 0.2S\\); otherwise there is no runoff.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.161 in.",
+          "correct": false,
+          "rationale": "This uses S = 1000/CN = 12.5 in., leaving out the − 10."
+        },
+        {
+          "label": "B",
+          "text": "2.04 in.",
+          "correct": true,
+          "rationale": "S = 1000/80 − 10 = 2.5 in.; Q = (4.0 − 0.5)²/(4.0 + 2.0) = 2.04 in."
+        },
+        {
+          "label": "C",
+          "text": "2.46 in.",
+          "correct": false,
+          "rationale": "This leaves out the initial abstraction (0.2S) entirely."
+        },
+        {
+          "label": "D",
+          "text": "2.72 in.",
+          "correct": false,
+          "rationale": "This uses P + 0.2S in the denominator instead of P + 0.8S."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0004",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Basic hydrology",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The 2-hour unit hydrograph for a watershed is triangular, as shown, with a peak of 30 m³/s per cm of runoff and a base of 10 h. The drainage area of the watershed is most nearly:",
+      "explanation": "A unit hydrograph is the runoff from **exactly 1 cm** (or 1 in.) of excess rainfall spread uniformly over the watershed. So the volume under it equals the watershed area times 1 cm.\n\n**Volume under the triangle:**\n\n\\[V = \\tfrac{1}{2}(t_b)(Q_p) = \\tfrac{1}{2}(10 \\times 3600\\ \\text{s})(30\\ \\text{m}^3/\\text{s}) = 540{,}000\\ \\text{m}^3\\]\n\n**Area:**\n\n\\[A = \\frac{V}{0.01\\ \\text{m}} = 5.4 \\times 10^7\\ \\text{m}^2 = 54\\ \\text{km}^2\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.540 km²",
+          "correct": false,
+          "rationale": "This sets the volume equal to the area without dividing by the 1-cm (0.01 m) runoff depth."
+        },
+        {
+          "label": "B",
+          "text": "54.0 km²",
+          "correct": true,
+          "rationale": "Volume under the hydrograph = ½(10 × 3600 s)(30) = 540,000 m³ = 1 cm over the area, so A = 540,000/0.01 = 5.4 × 10⁷ m² = 54 km²."
+        },
+        {
+          "label": "C",
+          "text": "108 km²",
+          "correct": false,
+          "rationale": "This takes the volume as base × peak, leaving out the ½ for a triangle."
+        },
+        {
+          "label": "D",
+          "text": "540 km²",
+          "correct": false,
+          "rationale": "This divides by 1 mm (0.001 m) instead of 1 cm (0.01 m)."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0005",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Basic hydraulics",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The rectangular concrete channel shown is 3.0 m wide and flows 1.2 m deep. Manning's n is 0.015, and the channel slope is 0.001. The flow rate is most nearly:",
+      "explanation": "**Geometry:** \\(A = by = 3.0(1.2) = 3.6\\ \\text{m}^2\\). The wetted perimeter is the bottom plus two sides (not the free surface): \\(P = 3.0 + 2(1.2) = 5.4\\ \\text{m}\\). So \\(R = A/P = 0.667\\ \\text{m}\\).\n\n**Manning (SI):**\n\n\\[Q = \\frac{1}{n} A R^{2/3} S^{1/2} = \\frac{1}{0.015}(3.6)(0.667)^{2/3}(0.001)^{1/2} = 5.79\\ \\text{m}^3/\\text{s}\\]\n\nIn USCS units the constant is 1.486 instead of 1.0.",
+      "figure": "wre/wre-channel.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.183 m³/s",
+          "correct": false,
+          "rationale": "This uses S instead of S^(1/2)."
+        },
+        {
+          "label": "B",
+          "text": "4.31 m³/s",
+          "correct": false,
+          "rationale": "This includes the free-surface width in the wetted perimeter. Only the wetted boundary counts."
+        },
+        {
+          "label": "C",
+          "text": "5.79 m³/s",
+          "correct": true,
+          "rationale": "A = 3.6 m², P = 5.4 m, R = 0.667 m; Q = (1/0.015)(3.6)(0.667)^(2/3)(0.001)^(1/2) = 5.79 m³/s."
+        },
+        {
+          "label": "D",
+          "text": "8.57 m³/s",
+          "correct": false,
+          "rationale": "This uses the depth (1.2 m) as the hydraulic radius."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0006",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Basic hydraulics",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A rectangular channel 4.0 m wide carries 12 m³/s. The critical depth is most nearly:",
+      "explanation": "For a rectangular channel, use the flow per unit width, \\(q = Q/b = 12/4 = 3.0\\ \\text{m}^2/\\text{s}\\).\n\n\\[y_c = \\left(\\frac{q^2}{g}\\right)^{1/3} = \\left(\\frac{3.0^2}{9.81}\\right)^{1/3} = 0.972\\ \\text{m}\\]\n\nAt critical depth the specific energy is a minimum, \\(E_c = 1.5\\,y_c\\), and the Froude number is 1. Deeper flow is subcritical; shallower flow is supercritical.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.674 m",
+          "correct": false,
+          "rationale": "This uses q instead of q² in y_c = (q²/g)^(1/3)."
+        },
+        {
+          "label": "B",
+          "text": "0.972 m",
+          "correct": true,
+          "rationale": "q = 12/4 = 3.0 m²/s; y_c = (q²/g)^(1/3) = (9/9.81)^(1/3) = 0.972 m."
+        },
+        {
+          "label": "C",
+          "text": "2.08 m",
+          "correct": false,
+          "rationale": "This leaves out g."
+        },
+        {
+          "label": "D",
+          "text": "2.45 m",
+          "correct": false,
+          "rationale": "This uses the total flow Q instead of the flow per unit width q = Q/b."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0007",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Basic hydraulics",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Water flows at 6.0 m/s and 0.40 m deep in a wide rectangular channel, and a hydraulic jump forms, as shown. The depth just downstream of the jump is most nearly:",
+      "explanation": "**Upstream Froude number:**\n\n\\[Fr_1 = \\frac{V_1}{\\sqrt{g y_1}} = \\frac{6.0}{\\sqrt{9.81(0.40)}} = 3.03\\]\n\nIt is supercritical (\\(Fr_1 > 1\\)), so a jump is possible. **Conjugate (sequent) depth:**\n\n\\[y_2 = \\frac{y_1}{2}\\left(\\sqrt{1 + 8Fr_1^2} - 1\\right) = \\frac{0.40}{2}\\left(\\sqrt{1 + 8(3.03)^2} - 1\\right) = 1.53\\ \\text{m}\\]\n\nEnergy lost in the jump: \\((y_2 - y_1)^3/(4y_1y_2) = 0.58\\ \\text{m}\\).",
+      "figure": "wre/wre-jump.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.805 m",
+          "correct": false,
+          "rationale": "This uses Fr₁ instead of Fr₁² under the square root."
+        },
+        {
+          "label": "B",
+          "text": "1.21 m",
+          "correct": false,
+          "rationale": "This multiplies the upstream depth by the Froude number, which is not the jump equation."
+        },
+        {
+          "label": "C",
+          "text": "1.53 m",
+          "correct": true,
+          "rationale": "Fr₁ = 6/√(9.81 × 0.40) = 3.03; y₂ = (0.40/2)(√(1 + 8 × 3.03²) − 1) = 1.53 m."
+        },
+        {
+          "label": "D",
+          "text": "3.05 m",
+          "correct": false,
+          "rationale": "This leaves out the ½ in the conjugate-depth equation."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0008",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Pumps",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A pump delivers 1,500 gpm of water against a total dynamic head of 150 ft. The pump efficiency is 78%. The brake horsepower required is most nearly:",
+      "explanation": "**Flow in cfs:** \\(Q = 1500/448.8 = 3.342\\ \\text{ft}^3/\\text{s}\\) (1 cfs = 448.8 gpm).\n\n**Brake (input) power:**\n\n\\[P = \\frac{\\gamma Q H}{\\eta} = \\frac{62.4(3.342)(150)}{0.78} = 40,107\\ \\text{ft·lbf/s}\\]\n\n\\[\\frac{40,107}{550} = 72.9\\ \\text{hp}\\]\n\nHandy shortcut: \\(\\text{hp} = Q_{gpm} H_{ft}/(3960\\,\\eta)\\) for water.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "44.4 hp",
+          "correct": false,
+          "rationale": "This multiplies by the efficiency. A pump needs more input power than it delivers, so divide."
+        },
+        {
+          "label": "B",
+          "text": "56.9 hp",
+          "correct": false,
+          "rationale": "This is the water horsepower, the power delivered to the water, without the efficiency."
+        },
+        {
+          "label": "C",
+          "text": "72.9 hp",
+          "correct": true,
+          "rationale": "Q = 1500/448.8 = 3.34 cfs; P = 62.4(3.34)(150)/(0.78 × 550) = 72.9 hp."
+        },
+        {
+          "label": "D",
+          "text": "4,380 hp",
+          "correct": false,
+          "rationale": "This converts gallons to cubic feet but leaves the flow per minute instead of per second."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0009",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Pumps",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A centrifugal pump running at 1,750 rpm delivers 0.05 m³/s at a head of 40 m and draws 25 kW. If the speed is reduced to 1,450 rpm, the power drawn is most nearly:",
+      "explanation": "**Affinity laws** for one pump at different speeds:\n\n\\[\\frac{Q_2}{Q_1} = \\frac{N_2}{N_1} \\qquad \\frac{H_2}{H_1} = \\left(\\frac{N_2}{N_1}\\right)^2 \\qquad \\frac{P_2}{P_1} = \\left(\\frac{N_2}{N_1}\\right)^3\\]\n\n\\[P_2 = 25\\left(\\frac{1450}{1750}\\right)^3 = 25(0.569) = 14.2\\ \\text{kW}\\]\n\nThe same exponents apply to a change in impeller diameter (at constant speed), approximately.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "14.2 kW",
+          "correct": true,
+          "rationale": "Power varies with speed cubed: 25(1450/1750)³ = 14.2 kW."
+        },
+        {
+          "label": "B",
+          "text": "17.2 kW",
+          "correct": false,
+          "rationale": "This uses the square of the speed ratio, which is the rule for head."
+        },
+        {
+          "label": "C",
+          "text": "20.7 kW",
+          "correct": false,
+          "rationale": "This uses the speed ratio to the first power, which is the rule for flow."
+        },
+        {
+          "label": "D",
+          "text": "43.9 kW",
+          "correct": false,
+          "rationale": "This inverts the speed ratio, so the power goes up instead of down."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0010",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Pumps",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The curves for a pump and the pipeline it serves are shown, with H in meters and Q in m³/s. The pump curve is \\(H = 50 - 1000Q^2\\), and the system curve is \\(H = 20 + 2000Q^2\\). The flow delivered is most nearly:",
+      "explanation": "The pump operates where it supplies exactly the head the system needs, at the **intersection** of the curves:\n\n\\[50 - 1000Q^2 = 20 + 2000Q^2 \\quad\\Rightarrow\\quad 3000Q^2 = 30 \\quad\\Rightarrow\\quad Q = 0.100\\ \\text{m}^3/\\text{s} = 100\\ \\text{L/s}\\]\n\nThe operating head is \\(H = 50 - 1000(0.1)^2 = 40\\ \\text{m}\\). The system curve's 20 m is the static lift; the \\(2000Q^2\\) term is friction and minor losses.",
+      "figure": "wre/wre-pump-curves.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "100 L/s",
+          "correct": true,
+          "rationale": "Set the curves equal: 50 − 1000Q² = 20 + 2000Q², so Q² = 30/3000 and Q = 0.100 m³/s = 100 L/s."
+        },
+        {
+          "label": "B",
+          "text": "129 L/s",
+          "correct": false,
+          "rationale": "This leaves out the 20-m static lift in the system curve."
+        },
+        {
+          "label": "C",
+          "text": "173 L/s",
+          "correct": false,
+          "rationale": "This sets the pump head equal to the static lift alone (20 m), ignoring friction in the system."
+        },
+        {
+          "label": "D",
+          "text": "224 L/s",
+          "correct": false,
+          "rationale": "This is the pump's runout flow (H = 0), not the operating point."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0011",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Water distribution systems",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "An elevated tank with its water surface at El. 150 m supplies junction J at El. 105 m, as shown. At the design flow, the head loss between the tank and J is 8 m. The pressure at J is most nearly:",
+      "explanation": "**Energy equation** from the tank surface (p = 0, V ≈ 0) to J (velocity head negligible):\n\n\\[150 = 105 + \\frac{p_J}{\\gamma} + 8 \\quad\\Rightarrow\\quad \\frac{p_J}{\\gamma} = 37\\ \\text{m}\\]\n\n\\[p_J = 9.81(37) = 363\\ \\text{kPa}\\ (\\approx 53\\ \\text{psi})\\]\n\nThat is within the usual distribution range of about 35–80 psi (240–550 kPa).",
+      "figure": "wre/wre-tank-node.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "52.6 kPa",
+          "correct": false,
+          "rationale": "This converts the answer to psi (52.6 psi), but the choices are in kPa."
+        },
+        {
+          "label": "B",
+          "text": "363 kPa",
+          "correct": true,
+          "rationale": "Available head = 150 − 105 − 8 = 37 m; p = 9.81(37) = 363 kPa."
+        },
+        {
+          "label": "C",
+          "text": "441 kPa",
+          "correct": false,
+          "rationale": "This leaves out the 8-m head loss, which is the static (no-flow) pressure."
+        },
+        {
+          "label": "D",
+          "text": "520 kPa",
+          "correct": false,
+          "rationale": "This adds the head loss instead of subtracting it."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0012",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Water distribution systems",
+      "difficulty_score": 8,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "The single pipe loop shown has head losses \\(h = kQ|Q|\\) (h in m, Q in m³/s). Assumed flows are 0.10 m³/s from A to B, 0.05 m³/s from B to C, and 0.12 m³/s from C to A. Taking clockwise flow as positive, the first Hardy Cross flow correction, ΔQ, is most nearly:",
+      "explanation": "Around any closed loop the head losses must sum to zero. **Signed losses** (clockwise positive):\n\n\\[h_{AB} = 200(0.10)^2 = 2.00 \\qquad h_{BC} = 300(0.05)^2 = 0.75 \\qquad h_{CA} = -150(0.12)^2 = -2.16\\]\n\n\\[\\sum h = 0.59\\ \\text{m} \\qquad \\sum 2k|Q| = 2(20 + 15 + 18) = 106\\]\n\n**Hardy Cross correction** (for \\(h = kQ^n\\), the denominator is \\(n\\sum |h/Q| = \\sum 2k|Q|\\)):\n\n\\[\\Delta Q = -\\frac{\\sum h}{\\sum 2k|Q|} = -\\frac{0.59}{106} = -0.0056\\ \\text{m}^3/\\text{s}\\]\n\nThe clockwise loss is too large, so the clockwise flows shrink: AB becomes 0.0944, BC 0.0444, and CA (counterclockwise) grows to 0.1256 m³/s. Repeat until ΔQ is negligible.",
+      "figure": "wre/wre-loop.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "−0.0463 m³/s",
+          "correct": false,
+          "rationale": "This adds the head losses without their signs (Σ|h|), so counterclockwise losses don't cancel."
+        },
+        {
+          "label": "B",
+          "text": "−0.0111 m³/s",
+          "correct": false,
+          "rationale": "This leaves out the 2 in the denominator, Σ2k|Q| (for h ∝ Q², n = 2)."
+        },
+        {
+          "label": "C",
+          "text": "−0.0056 m³/s",
+          "correct": true,
+          "rationale": "Σh = 2.00 + 0.75 − 2.16 = 0.59 m; Σ2k|Q| = 106; ΔQ = −0.59/106 = −0.0056 m³/s."
+        },
+        {
+          "label": "D",
+          "text": "+0.0056 m³/s",
+          "correct": false,
+          "rationale": "This drops the minus sign, so the correction moves the flows the wrong way."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0013",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Flood control",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A detention pond must limit the peak outflow to 5 m³/s. The post-development inflow hydrograph is triangular, peaking at 12 m³/s at 1 h, with a 3-h base, as shown. Using the simplified triangular-hydrograph method (storage = ½ × base × difference in peaks), the required storage is most nearly:",
+      "explanation": "Storage is the area between the inflow and outflow hydrographs. The quick approximation treats it as a triangle with the inflow's base and a height equal to the difference in peaks:\n\n\\[V_s = \\tfrac{1}{2}\\,t_b\\,(Q_{p,in} - Q_{p,out}) = \\tfrac{1}{2}(3 \\times 3600)(12 - 5) = 37,800\\ \\text{m}^3\\]\n\nA final design would route the inflow through the pond (level-pool or storage-indication routing) to confirm the peak outflow.",
+      "figure": "wre/wre-detention.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "630 m³",
+          "correct": false,
+          "rationale": "This converts the base time to minutes instead of seconds, while Q is in m³/s."
+        },
+        {
+          "label": "B",
+          "text": "27,000 m³",
+          "correct": false,
+          "rationale": "This uses the outflow peak (5 m³/s) instead of the difference in peaks."
+        },
+        {
+          "label": "C",
+          "text": "37,800 m³",
+          "correct": true,
+          "rationale": "V = ½(3 × 3600 s)(12 − 5) = 37,800 m³."
+        },
+        {
+          "label": "D",
+          "text": "64,800 m³",
+          "correct": false,
+          "rationale": "This is the whole inflow volume. Only the part above the allowed outflow must be stored."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0014",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Flood control",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "An overflow spillway with a crest length of 25 m and a discharge coefficient C = 2.2 (SI, for \\(Q = CLH^{3/2}\\)) must pass the 100-year flood of 100 m³/s. The head on the crest is most nearly:",
+      "explanation": "Solve the weir equation for the head:\n\n\\[Q = CLH^{3/2} \\quad\\Rightarrow\\quad H = \\left(\\frac{Q}{CL}\\right)^{2/3} = \\left(\\frac{100}{2.2(25)}\\right)^{2/3} = (1.818)^{2/3} = 1.49\\ \\text{m}\\]\n\nThe dam's crest must sit above the spillway crest by this head plus freeboard for waves.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.35 m",
+          "correct": false,
+          "rationale": "This takes the square root of Q/(CL) instead of raising it to the 2/3 power."
+        },
+        {
+          "label": "B",
+          "text": "1.49 m",
+          "correct": true,
+          "rationale": "H = [Q/(CL)]^(2/3) = (100/55)^(2/3) = 1.49 m."
+        },
+        {
+          "label": "C",
+          "text": "1.82 m",
+          "correct": false,
+          "rationale": "This treats Q as proportional to H, leaving out the 3/2 exponent."
+        },
+        {
+          "label": "D",
+          "text": "2.45 m",
+          "correct": false,
+          "rationale": "This raises Q/(CL) to the 3/2 power instead of the 2/3 power."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0015",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Stormwater collection and drainage",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 600-mm concrete storm sewer (n = 0.013) is laid on a slope of 0.5%. Its capacity flowing full is most nearly:",
+      "explanation": "For a circular pipe flowing full, \\(A = \\pi D^2/4 = 0.2827\\ \\text{m}^2\\) and \\(R = A/P = D/4 = 0.15\\ \\text{m}\\). The slope is 0.5% = 0.005.\n\n\\[V = \\frac{1}{n}R^{2/3}S^{1/2} = \\frac{1}{0.013}(0.15)^{2/3}(0.005)^{1/2} = 1.54\\ \\text{m/s}\\]\n\n\\[Q = AV = 0.2827(1.54) = 0.434\\ \\text{m}^3/\\text{s}\\]\n\nThe velocity exceeds the usual 0.6 m/s (2 ft/s) minimum for self-cleaning.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.434 m³/s",
+          "correct": true,
+          "rationale": "R = D/4 = 0.15 m; V = (1/0.013)(0.15)^(2/3)(0.005)^(1/2) = 1.54 m/s; Q = 0.283(1.54) = 0.435 m³/s."
+        },
+        {
+          "label": "B",
+          "text": "0.645 m³/s",
+          "correct": false,
+          "rationale": "This uses the USCS constant 1.486 with SI units."
+        },
+        {
+          "label": "C",
+          "text": "1.09 m³/s",
+          "correct": false,
+          "rationale": "This uses the diameter as the hydraulic radius. For a full pipe, R = D/4."
+        },
+        {
+          "label": "D",
+          "text": "1.74 m³/s",
+          "correct": false,
+          "rationale": "This uses A = πD² instead of πD²/4."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0016",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Stormwater collection and drainage",
+      "difficulty_score": 8,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "A 1.2-m-diameter concrete culvert 40 m long (n = 0.012, entrance loss coefficient \\(k_e = 0.5\\)) flows full under outlet control, carrying 3.0 m³/s, as shown. The difference H between the headwater and tailwater levels is most nearly:",
+      "explanation": "Under outlet control with the barrel flowing full, the head difference covers the entrance loss, friction, and the exit loss:\n\n\\[H = \\left(1 + k_e + \\frac{2g n^2 L}{R^{4/3}}\\right)\\frac{V^2}{2g}\\]\n\n**Velocity head:** \\(A = \\pi(1.2)^2/4 = 1.131\\ \\text{m}^2\\), \\(V = 3.0/1.131 = 2.65\\ \\text{m/s}\\), \\(V^2/2g = 0.359\\ \\text{m}\\).\n\n**Friction term** (\\(R = D/4 = 0.30\\ \\text{m}\\)): \\(\\dfrac{2(9.81)(0.012)^2(40)}{(0.30)^{4/3}} = 0.563\\)\n\n\\[H = (1 + 0.5 + 0.563)(0.359) = 0.740\\ \\text{m}\\]\n\nThe friction term is Manning's equation rewritten in velocity heads.",
+      "figure": "wre/wre-culvert.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.381 m",
+          "correct": false,
+          "rationale": "This leaves out the exit loss (1.0 velocity head) at the outlet."
+        },
+        {
+          "label": "B",
+          "text": "0.538 m",
+          "correct": false,
+          "rationale": "This leaves out pipe friction."
+        },
+        {
+          "label": "C",
+          "text": "0.740 m",
+          "correct": true,
+          "rationale": "V = 3.0/1.131 = 2.65 m/s, V²/2g = 0.359 m; friction term 2gn²L/R^(4/3) = 0.563; H = (1 + 0.5 + 0.563)(0.359) = 0.740 m."
+        },
+        {
+          "label": "D",
+          "text": "1.48 m",
+          "correct": false,
+          "rationale": "This uses V²/g instead of V²/2g for the velocity head."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0017",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Groundwater",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Groundwater heads in two monitoring wells 300 m apart are 25.0 m and 24.4 m. The aquifer's hydraulic conductivity is 15 m/day and its effective porosity is 0.25. The time for a conservative contaminant to travel between the wells is most nearly:",
+      "explanation": "**Hydraulic gradient:** \\(i = \\Delta h/L = (25.0 - 24.4)/300 = 0.002\\).\n\nThe **Darcy velocity** \\(Ki\\) is a flow per unit of *total* area. Water moves only through the pores, so the actual average (seepage) velocity is faster:\n\n\\[v_s = \\frac{Ki}{n_e} = \\frac{15(0.002)}{0.25} = 0.12\\ \\text{m/day}\\]\n\n\\[t = \\frac{L}{v_s} = \\frac{300}{0.12} = 2,500\\ \\text{days} = 6.85\\ \\text{years}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "6.85 years",
+          "correct": true,
+          "rationale": "i = 0.6/300 = 0.002; seepage velocity v = Ki/n = 15(0.002)/0.25 = 0.12 m/day; t = 300/0.12 = 2,500 days = 6.85 years."
+        },
+        {
+          "label": "B",
+          "text": "27.4 years",
+          "correct": false,
+          "rationale": "This uses the Darcy velocity (Ki), which is slower than the actual velocity in the pores."
+        },
+        {
+          "label": "C",
+          "text": "110 years",
+          "correct": false,
+          "rationale": "This multiplies the Darcy velocity by the porosity instead of dividing by it."
+        },
+        {
+          "label": "D",
+          "text": "2,500 years",
+          "correct": false,
+          "rationale": "This is the travel time in days (2,500), not years."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0018",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Groundwater",
+      "difficulty_score": 7,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "A well fully penetrating a confined aquifer 20 m thick is pumped at 0.030 m³/s. At steady state, observation wells 15 m and 60 m from the pumped well show drawdowns of 3.2 m and 1.8 m, as shown. The hydraulic conductivity of the aquifer is most nearly:",
+      "explanation": "**Thiem equation (confined aquifer, steady state):**\n\n\\[Q = \\frac{2\\pi K b\\,(h_2 - h_1)}{\\ln(r_2/r_1)}\\]\n\nThe head difference between the observation wells equals the difference in drawdowns: \\(h_2 - h_1 = s_1 - s_2 = 3.2 - 1.8 = 1.4\\ \\text{m}\\).\n\n\\[K = \\frac{Q\\ln(r_2/r_1)}{2\\pi b(h_2 - h_1)} = \\frac{0.030\\ln(60/15)}{2\\pi(20)(1.4)} = \\(2.36 \\times 10^{-4}\\)\\ \\text{m/s}\\]\n\nThe transmissivity is \\(T = Kb = \\(4.73 \\times 10^{-3}\\)\\ \\text{m}^2/\\text{s}\\), typical of a clean sand aquifer.",
+      "figure": "wre/wre-confined-well.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\(1.03 \\times 10^{-4}\\) m/s",
+          "correct": false,
+          "rationale": "This uses log₁₀ instead of the natural log in the Thiem equation."
+        },
+        {
+          "label": "B",
+          "text": "\\(2.36 \\times 10^{-4}\\) m/s",
+          "correct": true,
+          "rationale": "K = Q ln(r₂/r₁)/[2πb(h₂ − h₁)] = 0.030 ln 4/[2π(20)(1.4)] = 2.36 × 10⁻⁴ m/s."
+        },
+        {
+          "label": "C",
+          "text": "\\(4.73 \\times 10^{-4}\\) m/s",
+          "correct": false,
+          "rationale": "This uses π instead of 2π (mixing in the unconfined form)."
+        },
+        {
+          "label": "D",
+          "text": "\\(6.49 \\times 10^{-4}\\) m/s",
+          "correct": false,
+          "rationale": "This takes ln(r₂ − r₁) instead of ln(r₂/r₁)."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0019",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Groundwater",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A well fully penetrates an unconfined aquifer with K = \\(5 \\times 10^{-4}\\) m/s. At steady state, the saturated thickness (water-table height above the impermeable base) is 18 m at 10 m from the well and 20 m at 100 m. The pumping rate is most nearly:",
+      "explanation": "**Thiem equation (unconfined aquifer):** the saturated thickness changes with the water table, which gives squared heads:\n\n\\[Q = \\frac{\\pi K (h_2^2 - h_1^2)}{\\ln(r_2/r_1)} = \\frac{\\pi(5 \\times 10^{-4})(20^2 - 18^2)}{\\ln(100/10)} = \\frac{\\pi(5 \\times 10^{-4})(76)}{2.303} = 0.0518\\ \\text{m}^3/\\text{s}\\]\n\nHere \\(h\\) is measured from the base of the aquifer, not as a drawdown.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.00273 m³/s",
+          "correct": false,
+          "rationale": "This uses (h₂ − h₁)² instead of h₂² − h₁²."
+        },
+        {
+          "label": "B",
+          "text": "0.0518 m³/s",
+          "correct": true,
+          "rationale": "Q = πK(h₂² − h₁²)/ln(r₂/r₁) = π(5 × 10⁻⁴)(400 − 324)/ln 10 = 0.0518 m³/s."
+        },
+        {
+          "label": "C",
+          "text": "0.104 m³/s",
+          "correct": false,
+          "rationale": "This uses 2π (from the confined form) with the unconfined h² terms."
+        },
+        {
+          "label": "D",
+          "text": "0.119 m³/s",
+          "correct": false,
+          "rationale": "This uses log₁₀ instead of the natural log."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0020",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Water quality",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A treatment plant discharges 0.5 m³/s of effluent with a BOD of 150 mg/L into a river carrying 8.0 m³/s with a BOD of 2 mg/L, as shown. Assuming complete mixing, the BOD just downstream is most nearly:",
+      "explanation": "**Mass balance** at the outfall: the mass flow of BOD in equals the mass flow out.\n\n\\[C = \\frac{Q_r C_r + Q_w C_w}{Q_r + Q_w} = \\frac{8.0(2) + 0.5(150)}{8.0 + 0.5} = \\frac{91}{8.5} = 10.7\\ \\text{mg/L}\\]\n\nThe same weighting works for dissolved oxygen, temperature, and any other conservative quantity.",
+      "figure": "wre/wre-mixing.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "10.7 mg/L",
+          "correct": true,
+          "rationale": "C = (8.0 × 2 + 0.5 × 150)/(8.0 + 0.5) = 91/8.5 = 10.7 mg/L."
+        },
+        {
+          "label": "B",
+          "text": "11.4 mg/L",
+          "correct": false,
+          "rationale": "This divides by the river flow alone instead of the combined flow."
+        },
+        {
+          "label": "C",
+          "text": "76.0 mg/L",
+          "correct": false,
+          "rationale": "This averages the two concentrations without weighting them by flow."
+        },
+        {
+          "label": "D",
+          "text": "91.0 mg/L",
+          "correct": false,
+          "rationale": "This adds the mass flows (91 g/s) but never divides by the combined flow."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0021",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Water quality",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A wastewater has an ultimate BOD of 250 mg/L and a BOD rate constant (base e) of 0.23 per day at 20°C. Using θ = 1.047, the 5-day BOD exerted at 15°C is most nearly:",
+      "explanation": "**Temperature correction** (rates slow down in colder water):\n\n\\[k_T = k_{20}\\,\\theta^{T - 20} = 0.23(1.047)^{15 - 20} = 0.1828\\ \\text{day}^{-1}\\]\n\n**First-order BOD exertion:**\n\n\\[BOD_t = L_0\\left(1 - e^{-kt}\\right) = 250\\left(1 - e^{-0.1828(5)}\\right) = 150\\ \\text{mg/L}\\]\n\nAt 20°C the same sample would exert 171 mg/L in 5 days.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "150 mg/L",
+          "correct": true,
+          "rationale": "k₁₅ = 0.23(1.047)⁻⁵ = 0.183/day; BOD₅ = 250(1 − e^(−0.183 × 5)) = 150 mg/L."
+        },
+        {
+          "label": "B",
+          "text": "171 mg/L",
+          "correct": false,
+          "rationale": "This uses the 20°C rate constant without correcting it to 15°C."
+        },
+        {
+          "label": "C",
+          "text": "191 mg/L",
+          "correct": false,
+          "rationale": "This applies the temperature correction in the wrong direction, raising k at the lower temperature."
+        },
+        {
+          "label": "D",
+          "text": "220 mg/L",
+          "correct": false,
+          "rationale": "This uses a base-10 exponential with a base-e rate constant."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0022",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Water quality",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A water sample contains 60 mg/L of calcium (Ca²⁺) and 18 mg/L of magnesium (Mg²⁺). Its total hardness, in mg/L as CaCO₃, is most nearly:",
+      "explanation": "Hardness is the sum of the divalent cations, each expressed as CaCO₃:\n\n\\[\\text{mg/L as CaCO}_3 = (\\text{mg/L of ion})\\frac{\\text{EW of CaCO}_3}{\\text{EW of ion}}\\]\n\nEquivalent weight = molecular weight ÷ charge: CaCO₃ = 100/2 = 50.0, Ca²⁺ = 40.1/2 = 20.0, Mg²⁺ = 24.3/2 = 12.2.\n\n\\[TH = 60\\left(\\frac{50.0}{20.0}\\right) + 18\\left(\\frac{50.0}{12.2}\\right) = 150 + 74 = 224\\ \\text{mg/L as CaCO}_3\\]\n\nOn the usual scale (soft below 75, hard 150–300 mg/L as CaCO₃), this water is hard.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "78.0 mg/L as CaCO₃",
+          "correct": false,
+          "rationale": "This adds the ion concentrations without converting them to CaCO₃ equivalents."
+        },
+        {
+          "label": "B",
+          "text": "112 mg/L as CaCO₃",
+          "correct": false,
+          "rationale": "This divides by the atomic weights (40.1 and 24.3) instead of the equivalent weights (20.0 and 12.2)."
+        },
+        {
+          "label": "C",
+          "text": "150 mg/L as CaCO₃",
+          "correct": false,
+          "rationale": "This counts calcium only. Magnesium also causes hardness."
+        },
+        {
+          "label": "D",
+          "text": "224 mg/L as CaCO₃",
+          "correct": true,
+          "rationale": "Ca: 60(50.0/20.0) = 150; Mg: 18(50.0/12.2) = 74; total ≈ 224 mg/L as CaCO₃."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0023",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Water and wastewater treatment",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A circular primary clarifier treats 10,000 m³/day at a design overflow rate of 30 m³/m²·day. The required diameter is most nearly:",
+      "explanation": "The **overflow rate** (surface loading rate) is the flow divided by the surface area, so\n\n\\[A = \\frac{Q}{v_0} = \\frac{10{,}000\\ \\text{m}^3/\\text{d}}{30\\ \\text{m}^3/\\text{m}^2\\cdot\\text{d}} = 333\\ \\text{m}^2\\]\n\n\\[D = \\sqrt{\\frac{4A}{\\pi}} = \\sqrt{\\frac{4(333)}{\\pi}} = 20.6\\ \\text{m}\\]\n\nAny particle that settles faster than \\(v_0\\) (30 m/day here) is fully removed in an ideal basin, regardless of depth.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "4.21 m",
+          "correct": false,
+          "rationale": "This uses the flow per hour (417 m³/h) with a per-day overflow rate."
+        },
+        {
+          "label": "B",
+          "text": "10.3 m",
+          "correct": false,
+          "rationale": "This solves A = πD² (leaving out the 4), which gives the radius, not the diameter."
+        },
+        {
+          "label": "C",
+          "text": "18.3 m",
+          "correct": false,
+          "rationale": "This takes the square root of the area, as for a square tank."
+        },
+        {
+          "label": "D",
+          "text": "20.6 m",
+          "correct": true,
+          "rationale": "A = Q/v₀ = 10,000/30 = 333 m²; D = √(4A/π) = 20.6 m."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0024",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Water and wastewater treatment",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "An activated sludge aeration tank of 2,500 m³ treats 8,000 m³/day of primary effluent with a BOD of 200 mg/L. The mixed-liquor volatile suspended solids concentration is 2,500 mg/L. The food-to-microorganism (F/M) ratio is most nearly:",
+      "explanation": "**F/M** compares the BOD fed each day with the mass of microorganisms in the aeration tank:\n\n\\[\\frac{F}{M} = \\frac{Q S_0}{V X} = \\frac{(8000\\ \\text{m}^3/\\text{d})(200\\ \\text{mg/L})}{(2500\\ \\text{m}^3)(2500\\ \\text{mg/L})} = 0.256\\ \\text{day}^{-1}\\]\n\nThe mg/L and m³ units cancel. Conventional activated sludge runs at about 0.2–0.4 per day.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.0107 day⁻¹",
+          "correct": false,
+          "rationale": "This uses the flow per hour with the volume, giving F/M per hour, not per day."
+        },
+        {
+          "label": "B",
+          "text": "0.256 day⁻¹",
+          "correct": true,
+          "rationale": "F/M = QS₀/(VX) = 8000(200)/[2500(2500)] = 0.256 per day."
+        },
+        {
+          "label": "C",
+          "text": "0.312 day⁻¹",
+          "correct": false,
+          "rationale": "This is the hydraulic detention time V/Q in days, not the F/M ratio."
+        },
+        {
+          "label": "D",
+          "text": "3.91 day⁻¹",
+          "correct": false,
+          "rationale": "This inverts the ratio (microorganisms over food)."
+        }
+      ]
+    },
+    {
+      "id": "WRE-0025",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Water and wastewater treatment",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A chlorine contact tank has a volume of 500 m³ and a baffling factor (T₁₀/T) of 0.5. It treats 0.2 m³/s, and the required CT for the target inactivation is 120 mg·min/L. The minimum chlorine residual is most nearly:",
+      "explanation": "**Theoretical detention time:** \\(T = V/Q = 500/0.2 = 2{,}500\\ \\text{s} = 41.7\\ \\text{min}\\).\n\nReal tanks short-circuit, so CT credit uses \\(T_{10}\\), the time by which 10% of the water has passed through:\n\n\\[T_{10} = 0.5(41.7) = 20.8\\ \\text{min}\\]\n\n\\[C = \\frac{CT}{T_{10}} = \\frac{120}{20.8} = 5.76\\ \\text{mg/L}\\]\n\nBetter baffling (a higher \\(T_{10}/T\\)) would allow a lower residual.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.0960 mg/L",
+          "correct": false,
+          "rationale": "This uses the contact time in seconds with a CT in mg·min/L."
+        },
+        {
+          "label": "B",
+          "text": "1.44 mg/L",
+          "correct": false,
+          "rationale": "This divides the detention time by the baffling factor instead of multiplying, overstating the contact time."
+        },
+        {
+          "label": "C",
+          "text": "2.88 mg/L",
+          "correct": false,
+          "rationale": "This uses the theoretical detention time without the baffling factor."
+        },
+        {
+          "label": "D",
+          "text": "5.76 mg/L",
+          "correct": true,
+          "rationale": "T = V/Q = 2,500 s = 41.7 min; T₁₀ = 0.5(41.7) = 20.8 min; C = 120/20.8 = 5.76 mg/L."
+        }
+      ]
+    }
+  ]
+}
