@@ -22,7 +22,7 @@
           {% for v in videos %}
             <div class="video">
               {% if v.embed %}
-                <div class="video-frame"><iframe src="{{ v.embed }}" title="{{ v.title }}" loading="lazy" allowfullscreen
+                <div class="video-frame"><iframe src="{{ v.embed }}" title="{{ v.title }}" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"
                   allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"></iframe></div>
               {% endif %}
               <p><a href="{{ v.url }}" target="_blank" rel="noopener">{{ v.title }}</a>{% if v.minutes %} <span class="muted">· {{ v.minutes }} min</span>{% endif %}</p>

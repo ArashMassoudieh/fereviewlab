@@ -170,3 +170,13 @@ def test_every_subject_module_is_consistent():
         for _, text in parts:
             for name in re.findall(r"/static/(figures/[\w/.-]+\.svg)", text):
                 assert (settings.BASE_DIR / "static" / name).exists(), name
+
+
+def test_video_frames_send_the_origin_youtube_requires(client, lesson):
+    """YouTube refuses embedded playback (error 153) without a referrer; the site's
+    same-origin policy would strip it, so the iframe opts in to sending just the origin."""
+    lesson.videos = [{"title": "Demo", "url": "https://www.youtube.com/watch?v=XLJxeNvjyhI", "minutes": 6}]
+    lesson.save()
+    page = client.get(lesson.get_absolute_url()).content.decode()
+    assert 'src="https://www.youtube-nocookie.com/embed/XLJxeNvjyhI"' in page
+    assert 'referrerpolicy="strict-origin-when-cross-origin"' in page
