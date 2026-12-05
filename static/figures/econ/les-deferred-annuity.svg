@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 220" width="470" height="220">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="470" height="220" fill="#fff"/>
+<line x1="30" y1="110" x2="438" y2="110" class="o"/>
+<line x1="40" y1="106" x2="40" y2="114" class="thin"/>
+<text x="40" y="130" text-anchor="middle" class="s">0</text>
+<line x1="67" y1="106" x2="67" y2="114" class="thin"/>
+<line x1="94" y1="106" x2="94" y2="114" class="thin"/>
+<line x1="121" y1="106" x2="121" y2="114" class="thin"/>
+<line x1="148" y1="106" x2="148" y2="114" class="thin"/>
+<text x="148" y="130" text-anchor="middle" class="s">4</text>
+<line x1="175" y1="106" x2="175" y2="114" class="thin"/>
+<text x="175" y="130" text-anchor="middle" class="s">5</text>
+<line x1="202" y1="106" x2="202" y2="114" class="thin"/>
+<line x1="229" y1="106" x2="229" y2="114" class="thin"/>
+<line x1="256" y1="106" x2="256" y2="114" class="thin"/>
+<line x1="283" y1="106" x2="283" y2="114" class="thin"/>
+<line x1="310" y1="106" x2="310" y2="114" class="thin"/>
+<line x1="337" y1="106" x2="337" y2="114" class="thin"/>
+<line x1="364" y1="106" x2="364" y2="114" class="thin"/>
+<line x1="391" y1="106" x2="391" y2="114" class="thin"/>
+<line x1="418" y1="106" x2="418" y2="114" class="thin"/>
+<text x="418" y="130" text-anchor="middle" class="s">14</text>
+<line x1="175" y1="108" x2="175" y2="58" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="202" y1="108" x2="202" y2="58" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="229" y1="108" x2="229" y2="58" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="256" y1="108" x2="256" y2="58" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="283" y1="108" x2="283" y2="58" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="310" y1="108" x2="310" y2="58" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="337" y1="108" x2="337" y2="58" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="364" y1="108" x2="364" y2="58" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="391" y1="108" x2="391" y2="58" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="418" y1="108" x2="418" y2="58" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="296.5" y="48" text-anchor="middle" class="s">A = $10,000 per year, years 5–14</text>
+<line x1="40" y1="136" x2="40" y2="176" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="40" y="191" text-anchor="middle" class="s">P₀ = ?</text>
+<line x1="148" y1="180" x2="148" y2="140" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="148" y="196" text-anchor="middle" class="s">P₄ = A(P/A, 6%, 10)</text>
+<text x="202" y="15" text-anchor="middle" class="s">Step 1: P/A brings the series to year 4. Step 2: P/F brings P₄ to year 0.</text>
+</svg>

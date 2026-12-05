@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 250" width="580" height="250">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="580" height="250" fill="#fff"/>
+<line x1="28" y1="125.0" x2="538.0" y2="125.0" stroke="#111" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="542.0" y="129.0" text-anchor="start" class="s">Year</text>
+<line x1="40.0" y1="121.0" x2="40.0" y2="129.0" class="thin"/>
+<text x="40.0" y="117.0" text-anchor="middle" class="s">0</text>
+<line x1="92.22222222222223" y1="121.0" x2="92.22222222222223" y2="129.0" class="thin"/>
+<text x="92.22222222222223" y="117.0" text-anchor="middle" class="s">1</text>
+<line x1="144.44444444444446" y1="121.0" x2="144.44444444444446" y2="129.0" class="thin"/>
+<text x="144.44444444444446" y="117.0" text-anchor="middle" class="s">2</text>
+<line x1="196.66666666666666" y1="121.0" x2="196.66666666666666" y2="129.0" class="thin"/>
+<text x="196.66666666666666" y="117.0" text-anchor="middle" class="s">3</text>
+<line x1="248.88888888888889" y1="121.0" x2="248.88888888888889" y2="129.0" class="thin"/>
+<text x="248.88888888888889" y="117.0" text-anchor="middle" class="s">9</text>
+<line x1="301.1111111111111" y1="121.0" x2="301.1111111111111" y2="129.0" class="thin"/>
+<text x="301.1111111111111" y="117.0" text-anchor="middle" class="s">10</text>
+<line x1="353.3333333333333" y1="121.0" x2="353.3333333333333" y2="129.0" class="thin"/>
+<text x="353.3333333333333" y="117.0" text-anchor="middle" class="s">11</text>
+<line x1="405.55555555555554" y1="121.0" x2="405.55555555555554" y2="129.0" class="thin"/>
+<text x="405.55555555555554" y="117.0" text-anchor="middle" class="s">19</text>
+<line x1="457.77777777777777" y1="121.0" x2="457.77777777777777" y2="129.0" class="thin"/>
+<text x="457.77777777777777" y="117.0" text-anchor="middle" class="s">20</text>
+<line x1="510.0" y1="121.0" x2="510.0" y2="129.0" class="thin"/>
+<text x="510.0" y="117.0" text-anchor="middle" class="s">21</text>
+<line x1="217.77777777777777" y1="131.0" x2="221.77777777777777" y2="119.0" class="thin"/>
+<line x1="223.77777777777777" y1="131.0" x2="227.77777777777777" y2="119.0" class="thin"/>
+<line x1="374.44444444444446" y1="131.0" x2="378.44444444444446" y2="119.0" class="thin"/>
+<line x1="380.44444444444446" y1="131.0" x2="384.44444444444446" y2="119.0" class="thin"/>
+<line x1="40.0" y1="125.0" x2="40.0" y2="210.0" stroke="#111" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="40.0" y="226.0" text-anchor="middle" class="s">$5,000,000</text>
+<line x1="92.22222222222223" y1="125.0" x2="92.22222222222223" y2="139.0" stroke="#111" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="92.22222222222223" y="155.0" text-anchor="middle" class="s">$100k</text>
+<line x1="144.44444444444446" y1="125.0" x2="144.44444444444446" y2="139.0" stroke="#111" stroke-width="1.4" marker-end="url(#a)"/>
+<line x1="196.66666666666666" y1="125.0" x2="196.66666666666666" y2="139.0" stroke="#111" stroke-width="1.4" marker-end="url(#a)"/>
+<line x1="248.88888888888889" y1="125.0" x2="248.88888888888889" y2="139.0" stroke="#111" stroke-width="1.4" marker-end="url(#a)"/>
+<line x1="301.1111111111111" y1="125.0" x2="301.1111111111111" y2="142.0" stroke="#111" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="301.1111111111111" y="158.0" text-anchor="middle" class="s">$600k</text>
+<line x1="353.3333333333333" y1="125.0" x2="353.3333333333333" y2="139.0" stroke="#111" stroke-width="1.4" marker-end="url(#a)"/>
+<line x1="405.55555555555554" y1="125.0" x2="405.55555555555554" y2="139.0" stroke="#111" stroke-width="1.4" marker-end="url(#a)"/>
+<line x1="457.77777777777777" y1="125.0" x2="457.77777777777777" y2="142.0" stroke="#111" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="457.77777777777777" y="158.0" text-anchor="middle" class="s">$600k</text>
+<line x1="510.0" y1="125.0" x2="510.0" y2="139.0" stroke="#111" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="280.0" y="242" text-anchor="middle" class="s">$100,000 every year, plus $500,000 more every 10 years, forever; i = 5%</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" width="560" height="260">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="560" height="260" fill="#fff"/>
+<rect x="40" y="112" width="26" height="26" fill="#fff" class="o" style="fill:#fff"/>
+<line x1="66" y1="125" x2="120" y2="70" class="o"/>
+<line x1="120" y1="70" x2="230" y2="70" class="o"/>
+<line x1="66" y1="125" x2="120" y2="190" class="o"/>
+<line x1="120" y1="190" x2="470" y2="190" class="o"/>
+<text x="150" y="62" text-anchor="middle" class="s">Bid (−$5,000)</text>
+<text x="150" y="182" text-anchor="middle" class="s">Don't bid</text>
+<circle cx="243" cy="70" r="13" fill="#fff" stroke="#111" stroke-width="1.6"/>
+<line x1="256" y1="70" x2="300" y2="35" class="o"/>
+<line x1="300" y1="35" x2="400" y2="35" class="o"/>
+<line x1="256" y1="70" x2="300" y2="105" class="o"/>
+<line x1="300" y1="105" x2="400" y2="105" class="o"/>
+<text x="345" y="27" text-anchor="middle" class="s">Win (0.30)</text>
+<text x="345" y="97" text-anchor="middle" class="s">Lose (0.70)</text>
+<text x="408" y="40" text-anchor="start" class="s">$40,000</text>
+<text x="408" y="110" text-anchor="start" class="s">$0</text>
+<text x="478" y="195" text-anchor="start" class="s">$0</text>
+<text x="330" y="134" text-anchor="middle" class="s">EV = 0.30(40,000) − 5,000</text>
+<text x="330" y="150" text-anchor="middle" class="s">= $7,000 > $0, so bid</text>
+<text x="53" y="160" text-anchor="middle" class="s">Choose</text>
+<text x="53" y="175" text-anchor="middle" class="s">bid</text>
+<text x="280" y="240" text-anchor="middle" class="s">Square = decision, circle = chance. Solve from right to left.</text>
+</svg>

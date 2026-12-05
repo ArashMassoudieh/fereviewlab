@@ -1,0 +1,747 @@
+{
+  "questions": [
+    {
+      "id": "ECON-0001",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Time value of money",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "How much must be invested today at 6% per year, compounded annually, to have $50,000 in 8 years?",
+      "explanation": "Draw the cash-flow diagram: one unknown P at year 0, one $50,000 at year 8.\n\n\\[P = F(P/F, 6\\%, 8) = 50{,}000(0.6274) = \\$31{,}370\\]\n\n\\((P/F, i, n) = (1 + i)^{-n}\\); the value comes straight from the 6% table.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$26,000",
+          "correct": false,
+          "rationale": "This subtracts 6% simple interest for 8 years from the future amount (a discount, not compounding)."
+        },
+        {
+          "label": "B",
+          "text": "$31,370",
+          "correct": true,
+          "rationale": "P = F(P/F, 6%, 8) = 50,000(0.6274) = $31,370."
+        },
+        {
+          "label": "C",
+          "text": "$33,780",
+          "correct": false,
+          "rationale": "This uses simple interest: 50,000/(1 + 0.06 × 8)."
+        },
+        {
+          "label": "D",
+          "text": "$79,690",
+          "correct": false,
+          "rationale": "This uses (F/P) instead of (P/F), which compounds the $50,000 forward 8 more years."
+        }
+      ]
+    },
+    {
+      "id": "ECON-0002",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Time value of money",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A $200,000 loan is to be repaid in 15 equal end-of-year payments at 5% interest. The annual payment is most nearly:",
+      "explanation": "\\[A = P(A/P, 5\\%, 15) = 200{,}000(0.0963) = \\$19{,}260\\]\n\nCheck: \\((A/P) = (A/F) + i\\), so \\(0.0463 + 0.05 = 0.0963\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$9,260",
+          "correct": false,
+          "rationale": "This uses (A/F), which finds deposits toward a future amount, not payments on a present loan."
+        },
+        {
+          "label": "B",
+          "text": "$10,000",
+          "correct": false,
+          "rationale": "This is the interest alone; it never repays the principal."
+        },
+        {
+          "label": "C",
+          "text": "$13,330",
+          "correct": false,
+          "rationale": "This divides the principal by 15, ignoring interest."
+        },
+        {
+          "label": "D",
+          "text": "$19,260",
+          "correct": true,
+          "rationale": "A = P(A/P, 5%, 15) = 200,000(0.0963) = $19,260."
+        }
+      ]
+    },
+    {
+      "id": "ECON-0003",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Time value of money",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A credit line charges 12% per year, compounded monthly. The effective annual interest rate is most nearly:",
+      "explanation": "\\[i_{eff} = \\left(1 + \\frac{r}{m}\\right)^m - 1 = \\left(1 + \\frac{0.12}{12}\\right)^{12} - 1 = 0.1268 = 12.68\\%\\]\n\nThe more often interest compounds, the higher the effective rate; continuous compounding gives the upper limit, \\(e^{0.12} - 1 = 12.75\\%\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.00 %",
+          "correct": false,
+          "rationale": "This is the monthly rate, 1% per month."
+        },
+        {
+          "label": "B",
+          "text": "12.00 %",
+          "correct": false,
+          "rationale": "This is the nominal rate; with monthly compounding the effective rate is higher."
+        },
+        {
+          "label": "C",
+          "text": "12.68 %",
+          "correct": true,
+          "rationale": "i_eff = (1 + 0.12/12)¹² − 1 = 12.68%."
+        },
+        {
+          "label": "D",
+          "text": "12.75 %",
+          "correct": false,
+          "rationale": "This is the effective rate for continuous compounding, e^0.12 − 1."
+        }
+      ]
+    },
+    {
+      "id": "ECON-0004",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Time value of money",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "At 8% interest, the present worth of the cash flows shown ($10,000 per year at the end of years 4 through 10) is most nearly:",
+      "explanation": "There are 7 payments (years 4–10). The \\((P/A)\\) factor gives their value **one period before the first payment**, at year 3:\n\n\\[P_3 = 10{,}000(P/A, 8\\%, 7) = 10{,}000(5.2064) = \\$52{,}064\\]\n\nThen bring it to year 0:\n\n\\[P_0 = P_3(P/F, 8\\%, 3) = 52{,}064(0.7938) = \\$41{,}328\\]\n\nAlternatively, \\(10{,}000[(P/A, 8\\%, 10) - (P/A, 8\\%, 3)]\\) gives the same result.",
+      "figure": "econ/econ-deferred.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$33,980",
+          "correct": false,
+          "rationale": "This subtracts (P/A, 8%, 4) from (P/A, 8%, 10), removing four years instead of the three empty ones."
+        },
+        {
+          "label": "B",
+          "text": "$38,270",
+          "correct": false,
+          "rationale": "This discounts from year 4 instead of year 3. (P/A) puts the value one period before the first payment."
+        },
+        {
+          "label": "C",
+          "text": "$41,330",
+          "correct": true,
+          "rationale": "(P/A, 8%, 7) moves the seven payments to year 3; (P/F, 8%, 3) moves that to year 0: 10,000(5.2064)(0.7938) = $41,330."
+        },
+        {
+          "label": "D",
+          "text": "$52,060",
+          "correct": false,
+          "rationale": "This finds the series value at year 3 but never discounts it to year 0."
+        }
+      ]
+    },
+    {
+      "id": "ECON-0005",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Time value of money",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Maintenance on a pump station will cost $2,000 at the end of year 1 and increase by $500 each year through year 10, as shown. At 6%, the present worth of these costs is most nearly:",
+      "explanation": "Split the costs into a **uniform series** of $2,000 plus an **arithmetic gradient** of $500 (which starts at year 2: zero at year 1, $500 at year 2, …, $4,500 at year 10):\n\n\\[P = 2{,}000(P/A, 6\\%, 10) + 500(P/G, 6\\%, 10)\\]\n\n\\[P = 2{,}000(7.3601) + 500(29.6023) = 14{,}720 + 14{,}801 = \\$29{,}521\\]",
+      "figure": "econ/econ-gradient.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$14,720",
+          "correct": false,
+          "rationale": "This includes only the $2,000 base series and leaves out the gradient."
+        },
+        {
+          "label": "B",
+          "text": "$18,400",
+          "correct": false,
+          "rationale": "This treats the $500 gradient as a uniform series, but the increase grows each year."
+        },
+        {
+          "label": "C",
+          "text": "$29,520",
+          "correct": true,
+          "rationale": "P = 2,000(P/A, 6%, 10) + 500(P/G, 6%, 10) = 2,000(7.3601) + 500(29.6023) = $29,520."
+        },
+        {
+          "label": "D",
+          "text": "$42,500",
+          "correct": false,
+          "rationale": "This adds the costs without discounting them."
+        }
+      ]
+    },
+    {
+      "id": "ECON-0006",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Time value of money",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "An engineer deposits $5,000 at the end of each year for 20 years in an account earning 4% per year. The balance just after the last deposit is most nearly:",
+      "explanation": "\\[F = A(F/A, 4\\%, 20) = 5{,}000(29.7781) = \\$148{,}890\\]\n\nWith end-of-year deposits, the \\((F/A)\\) factor gives the balance at the time of the last deposit.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$10,960",
+          "correct": false,
+          "rationale": "This compounds a single $5,000 deposit for 20 years instead of the whole series."
+        },
+        {
+          "label": "B",
+          "text": "$67,950",
+          "correct": false,
+          "rationale": "This uses (P/A), which gives the present worth, not the future balance."
+        },
+        {
+          "label": "C",
+          "text": "$100,000",
+          "correct": false,
+          "rationale": "This adds the deposits without interest."
+        },
+        {
+          "label": "D",
+          "text": "$148,900",
+          "correct": true,
+          "rationale": "F = A(F/A, 4%, 20) = 5,000(29.7781) = $148,900."
+        }
+      ]
+    },
+    {
+      "id": "ECON-0007",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Time value of money",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A $10,000 investment grows to $16,105 in 5 years. The annual compound interest rate earned is most nearly:",
+      "explanation": "\\[(F/P, i, 5) = \\frac{16{,}105}{10{,}000} = 1.6105 \\quad\\Rightarrow\\quad i = 1.6105^{1/5} - 1 = 0.1000\\]\n\nSo \\(i = 10.0\\%\\). The 10% table confirms it: \\((F/P, 10\\%, 5) = 1.6105\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "9.5 %",
+          "correct": false,
+          "rationale": "This takes ln(1.6105)/5, the continuous-compounding rate."
+        },
+        {
+          "label": "B",
+          "text": "10.0 %",
+          "correct": true,
+          "rationale": "(F/P, i, 5) = 1.6105, so i = 1.6105^(1/5) − 1 = 10.0%."
+        },
+        {
+          "label": "C",
+          "text": "12.2 %",
+          "correct": false,
+          "rationale": "This is the simple-interest rate: 61.05% spread over 5 years."
+        },
+        {
+          "label": "D",
+          "text": "61.1 %",
+          "correct": false,
+          "rationale": "This is the total return over all 5 years, not an annual rate."
+        }
+      ]
+    },
+    {
+      "id": "ECON-0008",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Cost",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A grader bought 3 years ago for $80,000 has a book value of $40,000 and could be sold today for $25,000. In an analysis of whether to replace it now, the first cost assigned to keeping the grader is:",
+      "explanation": "In a replacement study, the existing asset (\"defender\") is valued at its **current market value**: that's the cash the firm gives up by keeping it (an opportunity cost).\n\nThe original cost and the difference between it and the sale price are **sunk costs**: already spent, and the same whichever alternative is chosen, so they are ignored. Book value matters only for taxes.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$25,000",
+          "correct": true,
+          "rationale": "The relevant value is what the firm gives up by keeping it: its current market value."
+        },
+        {
+          "label": "B",
+          "text": "$40,000",
+          "correct": false,
+          "rationale": "Book value is an accounting figure; it doesn't measure what the grader is worth today."
+        },
+        {
+          "label": "C",
+          "text": "$55,000",
+          "correct": false,
+          "rationale": "This is the loss compared with the purchase price ($80,000 − $25,000), which is a sunk cost."
+        },
+        {
+          "label": "D",
+          "text": "$80,000",
+          "correct": false,
+          "rationale": "The original price is a sunk cost; it can't be recovered by any decision made now."
+        }
+      ]
+    },
+    {
+      "id": "ECON-0009",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Cost",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Equipment costs $120,000, has an 8-year life, and has an estimated salvage value of $20,000. With straight-line depreciation, its book value at the end of year 5 is most nearly:",
+      "explanation": "**Straight-line depreciation:**\n\n\\[D = \\frac{B - S}{n} = \\frac{120{,}000 - 20{,}000}{8} = \\$12{,}500\\ \\text{per year}\\]\n\n**Book value** = cost − accumulated depreciation:\n\n\\[BV_5 = 120{,}000 - 5(12{,}500) = \\$57{,}500\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$37,500",
+          "correct": false,
+          "rationale": "This subtracts the salvage value again after depreciating down toward it."
+        },
+        {
+          "label": "B",
+          "text": "$57,500",
+          "correct": true,
+          "rationale": "D = (120,000 − 20,000)/8 = $12,500 per year; BV₅ = 120,000 − 5(12,500) = $57,500."
+        },
+        {
+          "label": "C",
+          "text": "$62,500",
+          "correct": false,
+          "rationale": "This is the accumulated depreciation after 5 years, not the book value."
+        },
+        {
+          "label": "D",
+          "text": "$70,000",
+          "correct": false,
+          "rationale": "This is the book value at the end of year 4; five years of depreciation have been taken by the end of year 5."
+        }
+      ]
+    },
+    {
+      "id": "ECON-0010",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Cost",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A $50,000 piece of 5-year MACRS property is placed in service. Using the Handbook's MACRS rates (20%, 32%, 19.2%, 11.52%, 11.52%, 5.76%), the depreciation in year 2 is:",
+      "explanation": "MACRS depreciation = **rate for that year × original cost basis**. Salvage value is ignored.\n\n\\[D_2 = 0.32(50{,}000) = \\$16{,}000\\]\n\nThe six rates sum to 100%. There are six years for \"5-year\" property because of the half-year convention in years 1 and 6.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$9,600",
+          "correct": false,
+          "rationale": "This uses the year-3 rate (19.2%)."
+        },
+        {
+          "label": "B",
+          "text": "$10,000",
+          "correct": false,
+          "rationale": "This is straight-line over 5 years (or the year-1 MACRS amount), not the year-2 MACRS amount."
+        },
+        {
+          "label": "C",
+          "text": "$12,000",
+          "correct": false,
+          "rationale": "This is plain double-declining balance (40% of the remaining $30,000), without the MACRS half-year convention."
+        },
+        {
+          "label": "D",
+          "text": "$16,000",
+          "correct": true,
+          "rationale": "MACRS applies the year-2 rate to the full cost basis: 0.32 × 50,000 = $16,000."
+        }
+      ]
+    },
+    {
+      "id": "ECON-0011",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Cost",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A precast plant has fixed costs of $45,000 per year and variable costs of $12 per unit. Units sell for $30. The breakeven production is most nearly:",
+      "explanation": "At breakeven, revenue equals total cost:\n\n\\[pQ = FC + vQ \\quad\\Rightarrow\\quad Q = \\frac{FC}{p - v} = \\frac{45{,}000}{30 - 12} = 2{,}500\\ \\text{units}\\]\n\nEach unit contributes $18 (its *contribution margin*) toward covering the fixed costs.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1,071 units",
+          "correct": false,
+          "rationale": "This adds the variable cost to the price instead of subtracting it."
+        },
+        {
+          "label": "B",
+          "text": "1,500 units",
+          "correct": false,
+          "rationale": "This divides by the price, ignoring the variable cost of each unit."
+        },
+        {
+          "label": "C",
+          "text": "2,500 units",
+          "correct": true,
+          "rationale": "Q = FC/(price − VC) = 45,000/(30 − 12) = 2,500 units per year."
+        },
+        {
+          "label": "D",
+          "text": "3,750 units",
+          "correct": false,
+          "rationale": "This divides by the variable cost instead of the profit per unit."
+        }
+      ]
+    },
+    {
+      "id": "ECON-0012",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Analyses",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Two pumps are being compared at 10% interest. Pump A costs $30,000, costs $4,000 per year to operate, and lasts 6 years. Pump B costs $45,000, costs $2,500 per year to operate, and lasts 9 years. Neither has a salvage value. The equivalent uniform annual cost (EUAC) of Pump B is most nearly:",
+      "explanation": "With **unequal lives**, compare annual worths: each alternative's EUAC repeats over every cycle, so no common study period is needed.\n\n\\[EUAC_B = 45{,}000(A/P, 10\\%, 9) + 2{,}500 = 45{,}000(0.1736) + 2{,}500 = \\$10{,}312\\]\n\n\\[EUAC_A = 30{,}000(A/P, 10\\%, 6) + 4{,}000 = 30{,}000(0.2296) + 4{,}000 = \\$10{,}888\\]\n\nPump B has the lower annual cost.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$5,812",
+          "correct": false,
+          "rationale": "This uses (A/F) instead of (A/P) to annualize the first cost."
+        },
+        {
+          "label": "B",
+          "text": "$7,500",
+          "correct": false,
+          "rationale": "This spreads the first cost over 9 years without interest."
+        },
+        {
+          "label": "C",
+          "text": "$10,310",
+          "correct": true,
+          "rationale": "EUAC_B = 45,000(A/P, 10%, 9) + 2,500 = 45,000(0.1736) + 2,500 = $10,310. (Pump A: $10,890, so B is cheaper.)"
+        },
+        {
+          "label": "D",
+          "text": "$12,830",
+          "correct": false,
+          "rationale": "This uses Pump A's 6-year life for Pump B."
+        }
+      ]
+    },
+    {
+      "id": "ECON-0013",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Analyses",
+      "difficulty_score": 7,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "A bridge costs $5,000,000 to build, $100,000 per year to maintain, and $500,000 to resurface every 10 years, forever. At 5% interest, its capitalized cost is most nearly:",
+      "explanation": "**Capitalized cost** is the present worth of a perpetual project: for a uniform annual amount, \\(P = A/i\\).\n\n* Construction: $5,000,000\n* Maintenance: \\(100{,}000/0.05 = \\$2{,}000{,}000\\)\n* Resurfacing every 10 years, starting at year 10: first convert to an annual amount with \\((A/F, 5\\%, 10) = 0.0795\\): \\(500{,}000(0.0795) = \\$39{,}750\\) per year, so its capitalized cost is \\(39{,}750/0.05 = \\$795{,}000\\).\n\n\\[CC = 5{,}000{,}000 + 2{,}000{,}000 + 795{,}000 = \\$7{,}795{,}000\\]",
+      "figure": "econ/econ-capitalized.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$2,795,000",
+          "correct": false,
+          "rationale": "This leaves out the $5,000,000 construction cost, which is part of the capitalized cost."
+        },
+        {
+          "label": "B",
+          "text": "$7,000,000",
+          "correct": false,
+          "rationale": "This leaves out the resurfacing."
+        },
+        {
+          "label": "C",
+          "text": "$7,307,000",
+          "correct": false,
+          "rationale": "This counts only the first resurfacing, at year 10, but it recurs every 10 years forever."
+        },
+        {
+          "label": "D",
+          "text": "$7,795,000",
+          "correct": true,
+          "rationale": "CC = 5,000,000 + 100,000/0.05 + 500,000(A/F, 5%, 10)/0.05 = 5,000,000 + 2,000,000 + 795,000 = $7,795,000."
+        }
+      ]
+    },
+    {
+      "id": "ECON-0014",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Analyses",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "An investment of $20,000 returns $5,000 at the end of each year for 6 years, with no salvage value. Its rate of return is most nearly:",
+      "explanation": "The rate of return is the rate that makes the present worth zero:\n\n\\[20{,}000 = 5{,}000(P/A, i, 6) \\quad\\Rightarrow\\quad (P/A, i, 6) = 4.000\\]\n\nFrom the tables, \\((P/A, 12\\%, 6) = 4.1114\\) and \\((P/A, 15\\%, 6) = 3.7845\\). Interpolating:\n\n\\[i \\approx 12\\% + \\frac{4.1114 - 4.000}{4.1114 - 3.7845}(3\\%) = 13.0\\%\\]\n\nA calculator's equation solver gives 12.98%.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "8.3 %",
+          "correct": false,
+          "rationale": "This is the average simple return: $10,000 profit over 6 years on $20,000, about 8.3% per year."
+        },
+        {
+          "label": "B",
+          "text": "13.0 %",
+          "correct": true,
+          "rationale": "(P/A, i, 6) = 20,000/5,000 = 4.000; between 12% (4.1114) and 15% (3.7845), interpolation gives about 13.0%."
+        },
+        {
+          "label": "C",
+          "text": "25.0 %",
+          "correct": false,
+          "rationale": "This divides one year's return by the investment, which ignores that the investment must also be recovered."
+        },
+        {
+          "label": "D",
+          "text": "50.0 %",
+          "correct": false,
+          "rationale": "This is the total profit as a percentage of the investment, not an annual rate."
+        }
+      ]
+    },
+    {
+      "id": "ECON-0015",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Analyses",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A treatment-plant upgrade costs $100,000 now, saves $18,000 per year for 10 years, and has a $20,000 salvage value at year 10. At 8%, its net present worth is most nearly:",
+      "explanation": "\\[PW = -100{,}000 + 18{,}000(P/A, 8\\%, 10) + 20{,}000(P/F, 8\\%, 10)\\]\n\n\\[PW = -100{,}000 + 18{,}000(6.7101) + 20{,}000(0.4632) = \\$30{,}046\\]\n\nPW > 0 at the MARR, so the upgrade is economically justified.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$30,050",
+          "correct": true,
+          "rationale": "PW = −100,000 + 18,000(6.7101) + 20,000(0.4632) = $30,050."
+        },
+        {
+          "label": "B",
+          "text": "$40,780",
+          "correct": false,
+          "rationale": "This adds the salvage value without discounting it from year 10."
+        },
+        {
+          "label": "C",
+          "text": "$63,960",
+          "correct": false,
+          "rationale": "This compounds the salvage value with (F/P) instead of discounting it with (P/F)."
+        },
+        {
+          "label": "D",
+          "text": "$100,000",
+          "correct": false,
+          "rationale": "This adds the cash flows without discounting any of them."
+        }
+      ]
+    },
+    {
+      "id": "ECON-0016",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Analyses",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A levee costs $3,000,000 to build and $80,000 per year to maintain over its 50-year life. It provides $450,000 per year in benefits and causes $50,000 per year in disbenefits (lost farmland). At 6%, the conventional benefit-cost ratio is most nearly:",
+      "explanation": "Put everything on the same basis (annual worth at 6%).\n\n**Annual capital cost:** \\(3{,}000{,}000(A/P, 6\\%, 50) = 3{,}000{,}000(0.0634) = \\$190{,}200\\)\n\n**Conventional B/C:**\n\n\\[\\frac{B - D}{C + O\\&M} = \\frac{450{,}000 - 50{,}000}{190{,}200 + 80{,}000} = 1.48\\]\n\nB/C ≥ 1, so the levee is justified. (The *modified* ratio subtracts O&M from the numerator instead; it gives a different number but the same accept/reject decision.)",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.41",
+          "correct": false,
+          "rationale": "This puts the disbenefits in the denominator with the costs; the conventional ratio subtracts them from the benefits."
+        },
+        {
+          "label": "B",
+          "text": "1.48",
+          "correct": true,
+          "rationale": "Annual capital cost = 3,000,000(0.0634) = $190,200; B/C = (450,000 − 50,000)/(190,200 + 80,000) = 1.48."
+        },
+        {
+          "label": "C",
+          "text": "1.67",
+          "correct": false,
+          "rationale": "This leaves out the disbenefits."
+        },
+        {
+          "label": "D",
+          "text": "2.10",
+          "correct": false,
+          "rationale": "This leaves out the annual maintenance cost."
+        }
+      ]
+    },
+    {
+      "id": "ECON-0017",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Analyses",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Two mutually exclusive projects are evaluated with a MARR of 10%. Project A costs $50,000 and has a rate of return of 20%. Project B costs $80,000 and has a rate of return of 16%. The incremental rate of return on the extra $30,000 for B is 12%. Which project should be chosen?",
+      "explanation": "For mutually exclusive alternatives, use **incremental analysis**:\n\n1. Check that the cheaper alternative (A) is acceptable on its own: 20% ≥ 10%. ✓\n2. Evaluate the increment (B − A): does the extra $30,000 earn at least the MARR? 12% ≥ 10%. ✓\n3. If so, choose the more expensive alternative.\n\nChoose **B**. Its total PW at 10% is higher than A's, even though A has the higher ROR. The same logic applies to incremental B/C ratios.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Project A, because it has the higher rate of return.",
+          "correct": false,
+          "rationale": "Ranking by individual ROR can pick the wrong project. The question is whether the extra investment in B earns at least the MARR."
+        },
+        {
+          "label": "B",
+          "text": "Neither, because the incremental rate of return is below both projects' rates.",
+          "correct": false,
+          "rationale": "Both projects beat the MARR on their own; the incremental ROR only decides between them."
+        },
+        {
+          "label": "C",
+          "text": "Project B, because it costs more and so produces more benefit.",
+          "correct": false,
+          "rationale": "A larger investment is justified only if the increment earns at least the MARR, not just because it's bigger."
+        },
+        {
+          "label": "D",
+          "text": "Project B, because its incremental rate of return (12%) exceeds the MARR (10%).",
+          "correct": true,
+          "rationale": "The extra $30,000 earns 12%, more than the 10% available elsewhere, so the larger project is worth it."
+        }
+      ]
+    },
+    {
+      "id": "ECON-0018",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Uncertainty",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "In any year, a town has a 20% chance of a minor flood causing $100,000 in damage and a 5% chance of a major flood causing $1,000,000 in damage. Otherwise there is no flood damage. The expected annual flood damage is:",
+      "explanation": "The **expected value** is the probability-weighted sum of all outcomes:\n\n\\[E[\\text{damage}] = \\sum p_i x_i = 0.20(100{,}000) + 0.05(1{,}000{,}000) + 0.75(0) = \\$70{,}000\\ \\text{per year}\\]\n\nFlood-control benefits are often measured as the reduction in this expected annual damage.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$70,000",
+          "correct": true,
+          "rationale": "E = 0.20(100,000) + 0.05(1,000,000) + 0.75(0) = $70,000."
+        },
+        {
+          "label": "B",
+          "text": "$275,000",
+          "correct": false,
+          "rationale": "This multiplies the 25% chance of any flood by both damages added together."
+        },
+        {
+          "label": "C",
+          "text": "$550,000",
+          "correct": false,
+          "rationale": "This averages the two damage amounts without weighting by probability."
+        },
+        {
+          "label": "D",
+          "text": "$1,100,000",
+          "correct": false,
+          "rationale": "This adds the damages as if both floods happened every year."
+        }
+      ]
+    },
+    {
+      "id": "ECON-0019",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Uncertainty",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A development project's net present worth depends on demand: $200,000 with probability 0.5, $50,000 with probability 0.3, and −$150,000 with probability 0.2. Its expected present worth is:",
+      "explanation": "\\[E[PW] = 0.5(200{,}000) + 0.3(50{,}000) + 0.2(-150{,}000) = 100{,}000 + 15{,}000 - 30{,}000 = \\$85{,}000\\]\n\nExpected PW > 0, so the project is attractive on average, though there is a 20% chance of losing money. That risk is what sensitivity and risk analysis examine.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$85,000",
+          "correct": true,
+          "rationale": "E[PW] = 0.5(200,000) + 0.3(50,000) + 0.2(−150,000) = $85,000."
+        },
+        {
+          "label": "B",
+          "text": "$100,000",
+          "correct": false,
+          "rationale": "This adds the outcomes without probabilities."
+        },
+        {
+          "label": "C",
+          "text": "$115,000",
+          "correct": false,
+          "rationale": "This leaves out the loss scenario."
+        },
+        {
+          "label": "D",
+          "text": "$145,000",
+          "correct": false,
+          "rationale": "This treats the −$150,000 loss as a gain (the sign was dropped)."
+        }
+      ]
+    },
+    {
+      "id": "ECON-0020",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Uncertainty",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A city is considering three flood protection options. Their equivalent annual costs and the expected annual flood damage remaining with each are: no levee, $0 cost and $90,000 damage; low levee, $20,000 cost and $40,000 damage; high levee, $45,000 cost and $10,000 damage. The minimum expected total annual cost (cost + expected damage) is:",
+      "explanation": "Compare **expected total annual cost** = annual cost + expected annual damage:\n\n| Option | Cost | Expected damage | Total |\n|---|---|---|---|\n| No levee | $0 | $90,000 | $90,000 |\n| Low levee | $20,000 | $40,000 | $60,000 |\n| High levee | $45,000 | $10,000 | **$55,000** |\n\nThinking incrementally gives the same answer: going from low to high costs $25,000 more per year but cuts expected damage by $30,000.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$55,000",
+          "correct": true,
+          "rationale": "Totals: none $90,000; low $60,000; high $55,000. The high levee has the minimum expected total, $55,000."
+        },
+        {
+          "label": "B",
+          "text": "$60,000",
+          "correct": false,
+          "rationale": "This is the low levee's total. The high levee's extra $25,000 of cost avoids $30,000 of expected damage, so it is cheaper overall."
+        },
+        {
+          "label": "C",
+          "text": "$90,000",
+          "correct": false,
+          "rationale": "This is the expected damage with no protection, the most expensive option."
+        },
+        {
+          "label": "D",
+          "text": "$135,000",
+          "correct": false,
+          "rationale": "This adds the high levee's cost to the damage expected with no levee; the levee reduces the damage to $10,000."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 260" width="470" height="260">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="470" height="260" fill="#fff"/>
+<line x1="40" y1="200" x2="430" y2="200" class="o"/>
+<line x1="50" y1="196" x2="50" y2="204" class="thin"/>
+<text x="50" y="220" text-anchor="middle" class="s">0</text>
+<line x1="86" y1="196" x2="86" y2="204" class="thin"/>
+<text x="86" y="220" text-anchor="middle" class="s">1</text>
+<line x1="122" y1="196" x2="122" y2="204" class="thin"/>
+<text x="122" y="220" text-anchor="middle" class="s">2</text>
+<line x1="158" y1="196" x2="158" y2="204" class="thin"/>
+<text x="158" y="220" text-anchor="middle" class="s">3</text>
+<line x1="194" y1="196" x2="194" y2="204" class="thin"/>
+<text x="194" y="220" text-anchor="middle" class="s">4</text>
+<line x1="230" y1="196" x2="230" y2="204" class="thin"/>
+<text x="230" y="220" text-anchor="middle" class="s">5</text>
+<line x1="266" y1="196" x2="266" y2="204" class="thin"/>
+<text x="266" y="220" text-anchor="middle" class="s">6</text>
+<line x1="302" y1="196" x2="302" y2="204" class="thin"/>
+<text x="302" y="220" text-anchor="middle" class="s">7</text>
+<line x1="338" y1="196" x2="338" y2="204" class="thin"/>
+<text x="338" y="220" text-anchor="middle" class="s">8</text>
+<line x1="374" y1="196" x2="374" y2="204" class="thin"/>
+<text x="374" y="220" text-anchor="middle" class="s">9</text>
+<line x1="410" y1="196" x2="410" y2="204" class="thin"/>
+<text x="410" y="220" text-anchor="middle" class="s">10</text>
+<line x1="86" y1="202" x2="86" y2="172" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="122" y1="202" x2="122" y2="162" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="158" y1="202" x2="158" y2="152" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="194" y1="202" x2="194" y2="142" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="230" y1="202" x2="230" y2="132" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="266" y1="202" x2="266" y2="122" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="302" y1="202" x2="302" y2="112" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="338" y1="202" x2="338" y2="102" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="374" y1="202" x2="374" y2="92" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="410" y1="202" x2="410" y2="82" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="86" y="162" text-anchor="middle" class="s">$2,000</text>
+<text x="410" y="72" text-anchor="middle" class="s">$6,500</text>
+<text x="230" y="50" text-anchor="middle" class="s">Base A = $2,000 plus gradient G = $500 per year</text>
+<text x="230" y="66" text-anchor="middle" class="s">The gradient starts in year 2: G in year 2, 2G in year 3, …</text>
+</svg>

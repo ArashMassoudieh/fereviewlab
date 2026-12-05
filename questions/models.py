@@ -48,6 +48,12 @@ SKILLS["ETH"] = [
     "Licensure",
     "Contracts and contract law",
 ]
+SKILLS["ECON"] = [
+    "Time value of money",
+    "Cost",
+    "Analyses",
+    "Uncertainty",
+]
 SKILLS["WRE"] = [
     "Basic hydrology",
     "Basic hydraulics",

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 210" width="470" height="210">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="470" height="210" fill="#fff"/>
+<text x="118" y="65" text-anchor="end" class="s">Pump A</text>
+<line x1="130" y1="60" x2="280" y2="60" class="o"/>
+<line x1="130" y1="53" x2="130" y2="67" class="thin"/>
+<line x1="280" y1="53" x2="280" y2="67" class="thin"/>
+<text x="205.0" y="48" text-anchor="middle" class="s">5-year life</text>
+<line x1="280" y1="60" x2="430" y2="60" class="o"/>
+<line x1="280" y1="53" x2="280" y2="67" class="thin"/>
+<line x1="430" y1="53" x2="430" y2="67" class="thin"/>
+<text x="355.0" y="48" text-anchor="middle" class="s">5-year life</text>
+<text x="118" y="125" text-anchor="end" class="s">Pump B</text>
+<line x1="130" y1="120" x2="430" y2="120" class="o"/>
+<line x1="130" y1="113" x2="130" y2="127" class="thin"/>
+<line x1="430" y1="113" x2="430" y2="127" class="thin"/>
+<text x="280.0" y="108" text-anchor="middle" class="s">10-year life</text>
+<line x1="120" y1="170" x2="450" y2="170" class="o"/>
+<line x1="130" y1="166" x2="130" y2="174" class="thin"/>
+<text x="130" y="190" text-anchor="middle" class="s">0</text>
+<line x1="160" y1="166" x2="160" y2="174" class="thin"/>
+<line x1="190" y1="166" x2="190" y2="174" class="thin"/>
+<line x1="220" y1="166" x2="220" y2="174" class="thin"/>
+<line x1="250" y1="166" x2="250" y2="174" class="thin"/>
+<line x1="280" y1="166" x2="280" y2="174" class="thin"/>
+<text x="280" y="190" text-anchor="middle" class="s">5</text>
+<line x1="310" y1="166" x2="310" y2="174" class="thin"/>
+<line x1="340" y1="166" x2="340" y2="174" class="thin"/>
+<line x1="370" y1="166" x2="370" y2="174" class="thin"/>
+<line x1="400" y1="166" x2="400" y2="174" class="thin"/>
+<line x1="430" y1="166" x2="430" y2="174" class="thin"/>
+<text x="430" y="190" text-anchor="middle" class="s">10</text>
+<text x="280" y="205" text-anchor="middle" class="s">One life cycle of each in AW gives the same answer as 10 years</text>
+</svg>
