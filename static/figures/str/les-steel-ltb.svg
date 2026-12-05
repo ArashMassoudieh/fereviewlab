@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-60 0 600 290" width="600" height="290">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="-60" width="600" height="290" fill="#fff"/>
+<line x1="70" y1="230" x2="70" y2="30" stroke="#111" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="70" y1="230" x2="510" y2="230" stroke="#111" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="78" y="34" text-anchor="start">M<tspan baseline-shift='sub' font-size='10'>n</tspan></text>
+<text x="510" y="252" text-anchor="end">L<tspan baseline-shift='sub' font-size='10'>b</tspan></text>
+<path d="M 70 70 L 150 70 L 300 135 C 360 167 420 187 470 197" class="o" style="fill:none"/>
+<line x1="150" y1="70" x2="150" y2="230" class="dash"/>
+<line x1="300" y1="135" x2="300" y2="230" class="dash"/>
+<line x1="70" y1="135" x2="300" y2="135" class="dash"/>
+<text x="150" y="250" text-anchor="middle">L<tspan baseline-shift='sub' font-size='10'>p</tspan></text>
+<text x="300" y="250" text-anchor="middle">L<tspan baseline-shift='sub' font-size='10'>r</tspan></text>
+<text x="64" y="75" text-anchor="end">M<tspan baseline-shift='sub' font-size='10'>p</tspan></text>
+<text x="64" y="140" text-anchor="end" class="s">0.7F<tspan baseline-shift='sub' font-size='10'>y</tspan>S<tspan baseline-shift='sub' font-size='10'>x</tspan></text>
+<text x="110.0" y="58" text-anchor="middle" class="s">plastic</text>
+<text x="245.0" y="92" text-anchor="middle" class="s">inelastic LTB</text>
+<text x="395.0" y="165" text-anchor="middle" class="s">elastic LTB</text>
+</svg>

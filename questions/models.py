@@ -82,6 +82,16 @@ SKILLS["SURV"] = [
     "Coordinate systems",
     "Leveling",
 ]
+SKILLS["STR"] = [
+    "Analysis of determinate structures",
+    "Deflection of determinate structures",
+    "Column analysis",
+    "Determinacy and stability",
+    "Indeterminate structures",
+    "Loads and load combinations",
+    "Steel design",
+    "Reinforced concrete design",
+]
 SKILLS["WRE"] = [
     "Basic hydrology",
     "Basic hydraulics",

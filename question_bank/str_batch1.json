@@ -1,0 +1,930 @@
+{
+  "questions": [
+    {
+      "id": "STR-0001",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Loads and load combinations",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A floor beam carries a service dead load of 0.8 kip/ft and a service live load of 1.0 kip/ft (no roof, snow, wind or seismic load). Using the ASCE 7 strength (LRFD) load combinations, the governing factored load is:",
+      "explanation": "Check the combinations that include only D and L:\n\n\\[w_u = 1.4D = 1.4(0.8) = 1.12\\ \\text{kip/ft}\\]\n\n\\[w_u = 1.2D + 1.6L = 1.2(0.8) + 1.6(1.0) = 2.56\\ \\text{kip/ft} \\quad \\leftarrow \\text{governs}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.12 kip/ft",
+          "correct": false,
+          "rationale": "This is 1.4D, which governs only when the live load is small."
+        },
+        {
+          "label": "B",
+          "text": "1.80 kip/ft",
+          "correct": false,
+          "rationale": "This is D + L, the ASD (service) combination, not a factored LRFD load."
+        },
+        {
+          "label": "C",
+          "text": "2.56 kip/ft",
+          "correct": true,
+          "rationale": "1.4D = 1.12 kip/ft; 1.2D + 1.6L = 0.96 + 1.60 = 2.56 kip/ft, which governs."
+        },
+        {
+          "label": "D",
+          "text": "2.82 kip/ft",
+          "correct": false,
+          "rationale": "This uses the old ACI factors 1.4D + 1.7L; ASCE 7 uses 1.2D + 1.6L."
+        }
+      ]
+    },
+    {
+      "id": "STR-0002",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Loads and load combinations",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A floor is framed on a regular column grid with bays 25 ft wide along the building's edge and 30 ft deep. The tributary floor area of a typical edge (exterior, non-corner) column is:",
+      "explanation": "A column carries the floor out to halfway to each neighboring column.\n\n| Column | Tributary area |\n|---|---|\n| Interior | 25 × 30 = 750 ft² |\n| Edge | 25 × 15 = **375 ft²** |\n| Corner | 12.5 × 15 = 187.5 ft² |",
+      "choices": [
+        {
+          "label": "A",
+          "text": "187.5 ft²",
+          "correct": false,
+          "rationale": "This is a corner column's area, a quarter of a bay."
+        },
+        {
+          "label": "B",
+          "text": "375 ft²",
+          "correct": true,
+          "rationale": "An edge column collects half a bay on each side along the edge (25 ft) and half a bay inward (15 ft): 25 × 15 = 375 ft²."
+        },
+        {
+          "label": "C",
+          "text": "750 ft²",
+          "correct": false,
+          "rationale": "This is an interior column's area; an edge column has floor on one side only."
+        },
+        {
+          "label": "D",
+          "text": "1,500 ft²",
+          "correct": false,
+          "rationale": "This counts a full bay on each side; a column supports half the distance to each neighbor."
+        }
+      ]
+    },
+    {
+      "id": "STR-0003",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Loads and load combinations",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 40 ft simply supported beam carries a moving 20 kip concentrated load and a moving uniform load of 1.0 kip/ft that can occupy any part of the span. Using the influence line for moment at midspan, the maximum midspan moment is:",
+      "explanation": "The influence line for midspan moment is a triangle with peak \\(ab/L = 20(20)/40 = 10\\) ft at midspan.\n\n- Concentrated load at the peak: \\(20(10) = 200\\) kip-ft.\n- Uniform load over the positive area: \\(1.0 \\times \\tfrac12(40)(10) = 200\\) kip-ft.\n\n\\[M_{max} = 200 + 200 = 400\\ \\text{kip-ft}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "200 kip-ft",
+          "correct": false,
+          "rationale": "This includes only the concentrated load; the uniform load also adds moment over the whole span."
+        },
+        {
+          "label": "B",
+          "text": "300 kip-ft",
+          "correct": false,
+          "rationale": "This places the uniform load on half the span; every ordinate is positive, so load the whole span."
+        },
+        {
+          "label": "C",
+          "text": "400 kip-ft",
+          "correct": true,
+          "rationale": "Peak ordinate L/4 = 10 ft; M = 20(10) + 1.0 × (area ½ × 40 × 10) = 400 kip-ft."
+        },
+        {
+          "label": "D",
+          "text": "600 kip-ft",
+          "correct": false,
+          "rationale": "This multiplies the uniform load by the span times the peak ordinate; use the area under the influence line."
+        }
+      ]
+    },
+    {
+      "id": "STR-0004",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Determinacy and stability",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A plane truss has 14 members, 8 joints and 4 support reaction components, and its geometry is stable. The truss is:",
+      "explanation": "For a plane truss compare the unknowns (m member forces + r reactions) with the equations (2 per joint):\n\n\\[m + r - 2j = 14 + 4 - 2(8) = 2\\]\n\nSo the truss is statically indeterminate to the **second degree** (two redundants). If the result were negative, the truss would be unstable.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Statically determinate",
+          "correct": false,
+          "rationale": "Determinate needs m + r = 2j; here 18 > 16."
+        },
+        {
+          "label": "B",
+          "text": "Indeterminate to the first degree",
+          "correct": false,
+          "rationale": "This would be m + r − 2j = 1; here it is 2."
+        },
+        {
+          "label": "C",
+          "text": "Unstable",
+          "correct": false,
+          "rationale": "A truss is unstable when m + r < 2j or the members or supports are badly arranged; here m + r > 2j and the geometry is stable."
+        },
+        {
+          "label": "D",
+          "text": "Indeterminate to the second degree",
+          "correct": true,
+          "rationale": "m + r − 2j = 14 + 4 − 16 = 2."
+        }
+      ]
+    },
+    {
+      "id": "STR-0005",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Determinacy and stability",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A beam is fixed at its left end, rests on rollers at two other points, and has one internal hinge. All loads are in the plane. The beam is:",
+      "explanation": "The fixed support gives 3 reactions and each roller 1, so r = 5. Each internal hinge adds one condition equation (zero moment), c = 1:\n\n\\[\\text{degree} = r - (3 + c) = 5 - (3 + 1) = 1\\]\n\nThe beam is indeterminate to the **first degree**. Always check stability too: a hinge with no support beyond it can make a mechanism.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Indeterminate to the first degree",
+          "correct": true,
+          "rationale": "r − 3 − c = 5 − 3 − 1 = 1."
+        },
+        {
+          "label": "B",
+          "text": "Statically determinate",
+          "correct": false,
+          "rationale": "That would need r = 3 + c = 4; there are 5 reaction components."
+        },
+        {
+          "label": "C",
+          "text": "Indeterminate to the second degree",
+          "correct": false,
+          "rationale": "This forgets the hinge, which adds one equation (M = 0)."
+        },
+        {
+          "label": "D",
+          "text": "Unstable",
+          "correct": false,
+          "rationale": "There are more reactions than the equations need, and the hinge does not create a mechanism here."
+        }
+      ]
+    },
+    {
+      "id": "STR-0006",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Determinacy and stability",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A single-bay, single-story rectangular portal frame has both column bases fixed and rigid beam-to-column joints. The frame is:",
+      "explanation": "For a plane frame:\n\n\\[\\text{degree} = (3m + r) - (3j + c) = (3 \\cdot 3 + 6) - (3 \\cdot 4 + 0) = 3\\]\n\n(m = 3 members, j = 4 joints, r = 3 + 3 for two fixed bases, c = 0 hinges.) With two pinned bases the frame would be indeterminate to the first degree; a hinge at midspan of the beam would make that three-hinged frame determinate.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Statically determinate",
+          "correct": false,
+          "rationale": "A frame with two fixed bases has 6 reactions and only 3 equilibrium equations."
+        },
+        {
+          "label": "B",
+          "text": "Indeterminate to the first degree",
+          "correct": false,
+          "rationale": "That is the count with two pinned bases (r = 4)."
+        },
+        {
+          "label": "C",
+          "text": "Indeterminate to the second degree",
+          "correct": false,
+          "rationale": "That is the count with one fixed and one pinned base (r = 5)."
+        },
+        {
+          "label": "D",
+          "text": "Indeterminate to the third degree",
+          "correct": true,
+          "rationale": "3m + r − 3j − c = 3(3) + 6 − 3(4) − 0 = 3."
+        }
+      ]
+    },
+    {
+      "id": "STR-0007",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Analysis of determinate structures",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A beam is simply supported at A and B, 20 ft apart, and overhangs B by 5 ft. It carries a uniform load of 2 kip/ft over its full 25 ft length. The reaction at B is most nearly:",
+      "explanation": "The total load is \\(2(25) = 50\\) kips, acting at 12.5 ft from A.\n\n\\[\\Sigma M_A = 0: \\quad 20R_B = 50(12.5) \\quad\\Rightarrow\\quad R_B = 31.25\\ \\text{kips}, \\qquad R_A = 50 - 31.25 = 18.75\\ \\text{kips}\\]\n\nThe moment at B is \\(-2(5)^2/2 = -25\\) kip-ft (top in tension).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "18.75 kips",
+          "correct": false,
+          "rationale": "This is the reaction at A."
+        },
+        {
+          "label": "B",
+          "text": "20 kips",
+          "correct": false,
+          "rationale": "This leaves out the 5 ft overhang load."
+        },
+        {
+          "label": "C",
+          "text": "25 kips",
+          "correct": false,
+          "rationale": "This splits the load equally; the overhang shifts more of it to B."
+        },
+        {
+          "label": "D",
+          "text": "31.25 kips",
+          "correct": true,
+          "rationale": "ΣM_A = 0: 20R_B = 50(12.5), so R_B = 31.25 kips."
+        }
+      ]
+    },
+    {
+      "id": "STR-0008",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Analysis of determinate structures",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The truss shown has four 10 ft panels, a depth of 10 ft and a 10 kip load at each interior bottom joint. The force in top-chord member CD at midspan is most nearly:",
+      "explanation": "By symmetry each reaction is \\(30/2 = 15\\) kips. Cut through CD and take moments about the bottom-chord joint directly below midspan (where the other cut members meet):\n\n\\[F_{CD}(10) = 15(20) - 10(10) = 200 \\quad\\Rightarrow\\quad F_{CD} = 20\\ \\text{kips (compression)}\\]\n\nThe top chord of a simply supported truss is in compression, like the top of a beam.",
+      "figure": "str/str-truss.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "15.0 kips (C)",
+          "correct": false,
+          "rationale": "This is the support reaction, not the chord force."
+        },
+        {
+          "label": "B",
+          "text": "20.0 kips (C)",
+          "correct": true,
+          "rationale": "R = 15 kips. Section through midspan, moments about the bottom-center joint: F(10) = 15(20) − 10(10), F = 20 kips (compression)."
+        },
+        {
+          "label": "C",
+          "text": "28.3 kips (C)",
+          "correct": false,
+          "rationale": "This multiplies by √2, as for a diagonal; the chord is horizontal."
+        },
+        {
+          "label": "D",
+          "text": "30.0 kips (C)",
+          "correct": false,
+          "rationale": "This leaves out the 10 kip load at the first interior joint when summing moments."
+        }
+      ]
+    },
+    {
+      "id": "STR-0009",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Analysis of determinate structures",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A symmetric three-hinged arch spans 40 ft between pinned supports at the same level and has a rise of 16 ft to the crown hinge. It carries a uniform load of 2 kip/ft over the full span. The horizontal thrust at each support is most nearly:",
+      "explanation": "Each vertical reaction is \\(wL/2 = 40\\) kips. Cut at the crown hinge (M = 0) and take moments of the left half about it:\n\n\\[H h = V\\frac{L}{2} - w\\frac{L}{2}\\cdot\\frac{L}{4} \\quad\\Rightarrow\\quad H = \\frac{wL^2}{8h} = \\frac{2(40)^2}{8(16)} = 25\\ \\text{kips}\\]\n\nThe thrust is the simple-beam midspan moment, \\(wL^2/8 = 400\\) kip-ft, divided by the rise.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "12.5 kips",
+          "correct": false,
+          "rationale": "This takes moments of only half the half-span load."
+        },
+        {
+          "label": "B",
+          "text": "25.0 kips",
+          "correct": true,
+          "rationale": "H = wL²/(8h) = 2(40)²/(8 × 16) = 25 kips."
+        },
+        {
+          "label": "C",
+          "text": "40.0 kips",
+          "correct": false,
+          "rationale": "This is the vertical reaction, wL/2."
+        },
+        {
+          "label": "D",
+          "text": "50.0 kips",
+          "correct": false,
+          "rationale": "This uses half the rise; h is the full rise to the crown hinge."
+        }
+      ]
+    },
+    {
+      "id": "STR-0010",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Deflection of determinate structures",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A 12 ft steel cantilever (E = 29,000 ksi, I = 500 in⁴) carries a 10 kip load at its free end. The tip deflection is most nearly:",
+      "explanation": "\\[\\delta = \\frac{PL^3}{3EI} = \\frac{10(144)^3}{3(29{,}000)(500)} = 0.686\\ \\text{in}\\]\n\nKeep units consistent: L = 12 ft = 144 in.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.000397 in",
+          "correct": false,
+          "rationale": "This uses L in feet with E and I in inches."
+        },
+        {
+          "label": "B",
+          "text": "0.0429 in",
+          "correct": false,
+          "rationale": "This uses PL³/(48EI), the simply supported beam with a midspan load."
+        },
+        {
+          "label": "C",
+          "text": "0.257 in",
+          "correct": false,
+          "rationale": "This uses the 8EI of a uniformly loaded cantilever."
+        },
+        {
+          "label": "D",
+          "text": "0.686 in",
+          "correct": true,
+          "rationale": "δ = PL³/(3EI) = 10(144)³/[3(29,000)(500)] = 0.686 in."
+        }
+      ]
+    },
+    {
+      "id": "STR-0011",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Deflection of determinate structures",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A truss joint deflection is found by virtual work. Every member has A = 2 in² and E = 29,000 ksi, and only three members carry force under both the real loads (N) and the unit load (n): AB, N = +30 kips, n = +1.0, L = 120 in; BC, N = −20 kips, n = −0.5, L = 160 in; CD, N = +25 kips, n = +0.8, L = 200 in. The joint deflection is most nearly:",
+      "explanation": "\\[\\Delta = \\sum \\frac{nNL}{AE} = \\frac{(1.0)(30)(120) + (-0.5)(-20)(160) + (0.8)(25)(200)}{2(29{,}000)} = \\frac{9{,}200.0}{58{,}000} = 0.159\\ \\text{in}\\]\n\nA positive result means the joint moves in the direction of the unit load.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.0132 in",
+          "correct": false,
+          "rationale": "This divides the lengths by 12, using feet with E in ksi and A in in²."
+        },
+        {
+          "label": "B",
+          "text": "0.0931 in",
+          "correct": false,
+          "rationale": "This leaves out the unit-load forces n; each term is n × N × L."
+        },
+        {
+          "label": "C",
+          "text": "0.103 in",
+          "correct": false,
+          "rationale": "This drops a sign: (−20)(−0.5) is positive, so BC adds to the deflection."
+        },
+        {
+          "label": "D",
+          "text": "0.159 in",
+          "correct": true,
+          "rationale": "Σ nNL = 3,600 + 1,600 + 4,000 = 9,200.0 kip-in; Δ = 9,200.0/(2 × 29,000) = 0.159 in."
+        }
+      ]
+    },
+    {
+      "id": "STR-0012",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Deflection of determinate structures",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A 30 ft simply supported steel beam (E = 29,000 ksi, I = 800 in⁴) carries a uniform service live load of 1.5 kip/ft. The midspan deflection is most nearly:",
+      "explanation": "\\[\\delta = \\frac{5wL^4}{384EI} = \\frac{5(0.125)(360)^4}{384(29{,}000)(800)} = 1.18\\ \\text{in}\\]\n\nThe live-load limit L/360 = 360/360 = 1.0 in, so this beam fails the serviceability check.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.18 in",
+          "correct": true,
+          "rationale": "w = 0.125 kip/in, L = 360 in: δ = 5wL⁴/(384EI) = 1.18 in (more than L/360 = 1.0 in)."
+        },
+        {
+          "label": "B",
+          "text": "1.89 in",
+          "correct": false,
+          "rationale": "This lumps the load into one midspan force, wL, and uses PL³/(48EI)."
+        },
+        {
+          "label": "C",
+          "text": "11.3 in",
+          "correct": false,
+          "rationale": "This uses wL⁴/(8EI), the cantilever formula."
+        },
+        {
+          "label": "D",
+          "text": "14.1 in",
+          "correct": false,
+          "rationale": "This leaves w in kip/ft while L is in inches."
+        }
+      ]
+    },
+    {
+      "id": "STR-0013",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Column analysis",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A 20 ft column is fixed at its base and pinned at its top, with no sidesway. Using the AISC recommended design value of K, the effective length is:",
+      "explanation": "| End conditions | Theoretical K | Recommended K |\n|---|---|---|\n| Fixed–fixed | 0.5 | 0.65 |\n| Fixed–pinned | 0.7 | **0.80** |\n| Pinned–pinned | 1.0 | 1.0 |\n| Fixed–free | 2.0 | 2.1 |\n\n\\[KL = 0.80(20) = 16\\ \\text{ft}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "10 ft",
+          "correct": false,
+          "rationale": "This uses K = 0.5, the theoretical fixed–fixed value."
+        },
+        {
+          "label": "B",
+          "text": "13 ft",
+          "correct": false,
+          "rationale": "This uses K = 0.65, the recommended fixed–fixed value; the top is pinned, not fixed."
+        },
+        {
+          "label": "C",
+          "text": "14 ft",
+          "correct": false,
+          "rationale": "This uses the theoretical K = 0.7; AISC recommends 0.80 because real bases are not perfectly fixed."
+        },
+        {
+          "label": "D",
+          "text": "16 ft",
+          "correct": true,
+          "rationale": "The recommended K for fixed–pinned is 0.80, so KL = 0.80(20) = 16 ft."
+        }
+      ]
+    },
+    {
+      "id": "STR-0014",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Column analysis",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A W10×49 column (rx = 4.35 in, ry = 2.54 in) has an effective length of 16 ft about both axes. Its governing slenderness ratio is most nearly:",
+      "explanation": "\\[\\frac{KL}{r_y} = \\frac{16(12)}{2.54} = 75.6, \\qquad \\frac{KL}{r_x} = \\frac{192}{4.35} = 44.1\\]\n\nWith the same KL about both axes, the weak (y) axis governs. Bracing the weak axis at midheight would halve its KL.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "6.3",
+          "correct": false,
+          "rationale": "This uses KL in feet with r in inches."
+        },
+        {
+          "label": "B",
+          "text": "44.1",
+          "correct": false,
+          "rationale": "This uses the strong-axis r; the column buckles about the axis with the larger KL/r."
+        },
+        {
+          "label": "C",
+          "text": "75.6",
+          "correct": true,
+          "rationale": "KL/r is largest about the weak axis: 192/2.54 = 75.6."
+        },
+        {
+          "label": "D",
+          "text": "94.5",
+          "correct": false,
+          "rationale": "This uses a 20 ft length; the given effective length is 16 ft."
+        }
+      ]
+    },
+    {
+      "id": "STR-0015",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Column analysis",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "An A992 steel column (Fy = 50 ksi, E = 29,000 ksi) has a governing slenderness ratio KL/r = 140. Using the AISC flexural buckling equations, the nominal critical stress Fcr is most nearly:",
+      "explanation": "\\[F_e = \\frac{\\pi^2 E}{(KL/r)^2} = \\frac{\\pi^2(29{,}000)}{140^2} = 14.6\\ \\text{ksi}\\]\n\n\\[4.71\\sqrt{E/F_y} = 4.71\\sqrt{29{,}000/50} = 113 < 140 \\quad\\Rightarrow\\quad F_{cr} = 0.877F_e = 12.8\\ \\text{ksi}\\]\n\nThe design strength is \\(\\phi_c F_{cr} A_g\\) with \\(\\phi_c = 0.90\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "11.5 ksi",
+          "correct": false,
+          "rationale": "This is the design stress φFcr; the question asks for the nominal Fcr."
+        },
+        {
+          "label": "B",
+          "text": "11.9 ksi",
+          "correct": false,
+          "rationale": "This uses the inelastic equation; KL/r = 140 is above the 4.71√(E/Fy) = 113 limit."
+        },
+        {
+          "label": "C",
+          "text": "12.8 ksi",
+          "correct": true,
+          "rationale": "Fe = π²E/140² = 14.6 ksi. KL/r > 4.71√(E/Fy) = 113, so the buckling is elastic: Fcr = 0.877Fe = 12.8 ksi."
+        },
+        {
+          "label": "D",
+          "text": "14.6 ksi",
+          "correct": false,
+          "rationale": "This is the Euler stress Fe; AISC reduces it to 0.877Fe for initial crookedness."
+        }
+      ]
+    },
+    {
+      "id": "STR-0016",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Indeterminate structures",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A 24 ft propped cantilever (fixed at one end, simply supported at the other) carries a uniform load of 2 kip/ft. The reaction at the simple support is:",
+      "explanation": "Remove the prop and restore compatibility: the cantilever's tip deflection under w, \\(wL^4/8EI\\), must be cancelled by the prop's \\(RL^3/3EI\\):\n\n\\[R = \\frac{3wL}{8} = \\frac{3(2)(24)}{8} = 18\\ \\text{kips}\\]\n\nThe fixed end carries \\(5wL/8 = 30\\) kips and a moment of \\(wL^2/8 = 144\\) kip-ft.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "18 kips",
+          "correct": true,
+          "rationale": "R = 3wL/8 = 3(2)(24)/8 = 18 kips."
+        },
+        {
+          "label": "B",
+          "text": "24 kips",
+          "correct": false,
+          "rationale": "This is wL/2, the simple-beam reaction; the fixed end takes more of the load."
+        },
+        {
+          "label": "C",
+          "text": "30 kips",
+          "correct": false,
+          "rationale": "This is the reaction at the fixed end, 5wL/8."
+        },
+        {
+          "label": "D",
+          "text": "48 kips",
+          "correct": false,
+          "rationale": "This is the total load on the beam, wL."
+        }
+      ]
+    },
+    {
+      "id": "STR-0017",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Indeterminate structures",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A 20 ft beam fixed at both ends carries a uniform load of 3 kip/ft. The moment at each fixed end is:",
+      "explanation": "\\[M_{end} = \\frac{wL^2}{12} = \\frac{3(20)^2}{12} = 100\\ \\text{kip-ft}, \\qquad M_{mid} = \\frac{wL^2}{24} = 50\\ \\text{kip-ft}\\]\n\nThe two add to the simple-beam value: 100 + 50 = 150 = wL²/8.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "50 kip-ft",
+          "correct": false,
+          "rationale": "This is wL²/24, the midspan moment of the fixed-fixed beam."
+        },
+        {
+          "label": "B",
+          "text": "100 kip-ft",
+          "correct": true,
+          "rationale": "FEM = wL²/12 = 3(400)/12 = 100 kip-ft."
+        },
+        {
+          "label": "C",
+          "text": "150 kip-ft",
+          "correct": false,
+          "rationale": "This is wL²/8, the simple-span midspan moment."
+        },
+        {
+          "label": "D",
+          "text": "600 kip-ft",
+          "correct": false,
+          "rationale": "This is wL²/2, the fixed-end moment of a cantilever."
+        }
+      ]
+    },
+    {
+      "id": "STR-0018",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Indeterminate structures",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A continuous beam has two equal 20 ft spans and carries a uniform load of 1.5 kip/ft on both spans. The reaction at the interior support is:",
+      "explanation": "For two equal spans under full uniform load:\n\n- End reactions: \\(0.375wL = 11.25\\) kips each.\n- Interior reaction: \\(1.25wL = 37.5\\) kips.\n- Moment over the interior support: \\(-wL^2/8 = -75\\) kip-ft.\n\nCheck: \\(2(11.25) + 37.5 = 60 = 1.5(40)\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "11.25 kips",
+          "correct": false,
+          "rationale": "This is an end reaction, 0.375wL."
+        },
+        {
+          "label": "B",
+          "text": "30 kips",
+          "correct": false,
+          "rationale": "This treats the spans as two simple beams (wL/2 from each); continuity puts more load on the middle support."
+        },
+        {
+          "label": "C",
+          "text": "37.5 kips",
+          "correct": true,
+          "rationale": "R = 1.25wL = 1.25(1.5)(20) = 37.5 kips."
+        },
+        {
+          "label": "D",
+          "text": "60 kips",
+          "correct": false,
+          "rationale": "This is the total load on both spans."
+        }
+      ]
+    },
+    {
+      "id": "STR-0019",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Steel design",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "An 8 in × ½ in A36 plate (Fy = 36 ksi, Fu = 58 ksi) is a tension member connected by two 1 in diameter bolts in one row across its width, using standard holes. Taking U = 1.0, the LRFD design tensile strength is most nearly:",
+      "explanation": "Check both limit states and take the smaller:\n\n\\[\\phi P_n = 0.90F_yA_g = 0.90(36)(8 \\times 0.5) = 129.6\\ \\text{kips}\\]\n\n\\[A_n = \\left[8 - 2(1 + \\tfrac18)\\right](0.5) = 2.875\\ \\text{in}^2, \\qquad \\phi P_n = 0.75F_uA_e = 0.75(58)(2.875) = 125.1\\ \\text{kips}\\]\n\nRupture governs: **125 kips**. A bolt hole is taken 1/8 in larger than the bolt.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "125 kips",
+          "correct": true,
+          "rationale": "Yielding: 0.90(36)(4.0) = 130 kips. Rupture: An = (8 − 2 × 1.125)(0.5) = 2.875 in², 0.75(58)(2.875) = 125 kips, which governs."
+        },
+        {
+          "label": "B",
+          "text": "130 kips",
+          "correct": false,
+          "rationale": "This is gross-section yielding; net-section rupture is smaller here."
+        },
+        {
+          "label": "C",
+          "text": "144 kips",
+          "correct": false,
+          "rationale": "This is the nominal yield strength, FyAg, without φ = 0.90."
+        },
+        {
+          "label": "D",
+          "text": "167 kips",
+          "correct": false,
+          "rationale": "This is the nominal rupture strength, FuAe, without φ = 0.75."
+        }
+      ]
+    },
+    {
+      "id": "STR-0020",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Steel design",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A W18×50 beam of A992 steel (Fy = 50 ksi, Zx = 101 in³, Sx = 88.9 in³) has continuous lateral support and a compact section. Its LRFD design flexural strength is most nearly:",
+      "explanation": "With full lateral support (\\(L_b \\le L_p\\)) and a compact section, the beam reaches its plastic moment:\n\n\\[\\phi M_n = \\phi F_y Z_x = 0.90(50)(101) = 4{,}545\\ \\text{kip-in} = 379\\ \\text{kip-ft}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "273 kip-ft",
+          "correct": false,
+          "rationale": "This uses Fy = 36 ksi (A36); A992 steel has Fy = 50 ksi."
+        },
+        {
+          "label": "B",
+          "text": "333 kip-ft",
+          "correct": false,
+          "rationale": "This uses Sx; a compact, fully braced beam reaches the plastic moment, FyZx."
+        },
+        {
+          "label": "C",
+          "text": "379 kip-ft",
+          "correct": true,
+          "rationale": "φMn = φFyZx = 0.90(50)(101)/12 = 379 kip-ft."
+        },
+        {
+          "label": "D",
+          "text": "421 kip-ft",
+          "correct": false,
+          "rationale": "This is the nominal Mp without φ = 0.90."
+        }
+      ]
+    },
+    {
+      "id": "STR-0021",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Steel design",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A ¼ in fillet weld made with E70 electrodes has a total length of 10 in. Its LRFD design strength (load in the direction of the weld axis) is most nearly:",
+      "explanation": "\\[\\phi R_n = \\phi(0.60F_{EXX})(0.707w)L = 0.75(0.60)(70)(0.707)(0.25)(10) = 55.7\\ \\text{kips}\\]\n\nA handy figure: each 1/16 in of E70 fillet weld is worth \\(0.75(0.6)(70)(0.707)/16 = 1.39\\) kips per inch.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "55.7 kips",
+          "correct": true,
+          "rationale": "φRn = 0.75(0.60)(70)(0.707 × 0.25)(10) = 55.7 kips."
+        },
+        {
+          "label": "B",
+          "text": "66.8 kips",
+          "correct": false,
+          "rationale": "This uses φ = 0.90; welds use φ = 0.75."
+        },
+        {
+          "label": "C",
+          "text": "78.7 kips",
+          "correct": false,
+          "rationale": "This uses the leg size as the throat; the effective throat is 0.707 × leg."
+        },
+        {
+          "label": "D",
+          "text": "92.8 kips",
+          "correct": false,
+          "rationale": "This leaves out the 0.60 factor on FEXX."
+        }
+      ]
+    },
+    {
+      "id": "STR-0022",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Steel design",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A lap splice uses four ¾ in diameter Group A (A325) bolts in single shear with threads included in the shear plane (Fnv = 54 ksi). The LRFD design shear strength of the bolt group is most nearly:",
+      "explanation": "\\[\\phi R_n = \\phi F_{nv} A_b \\times (\\text{bolts}) \\times (\\text{shear planes}) = 0.75(54)(0.442)(4)(1) = 71.6\\ \\text{kips}\\]\n\nBearing and tearout at the holes must also be checked.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "71.6 kips",
+          "correct": true,
+          "rationale": "Ab = π(0.75)²/4 = 0.442 in²; φRn = 0.75(54)(0.442)(4) = 71.6 kips."
+        },
+        {
+          "label": "B",
+          "text": "90.1 kips",
+          "correct": false,
+          "rationale": "This uses Fnv = 68 ksi, the value with threads excluded from the shear plane."
+        },
+        {
+          "label": "C",
+          "text": "95.4 kips",
+          "correct": false,
+          "rationale": "This is the nominal strength without φ = 0.75."
+        },
+        {
+          "label": "D",
+          "text": "143.1 kips",
+          "correct": false,
+          "rationale": "This counts two shear planes per bolt; a lap splice is in single shear."
+        }
+      ]
+    },
+    {
+      "id": "STR-0023",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Reinforced concrete design",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A rectangular beam has b = 12 in, d = 20 in and As = 3.0 in² of Grade 60 steel, with f′c = 4,000 psi. Its design moment strength φMn is most nearly:",
+      "explanation": "\\[a = \\frac{A_s f_y}{0.85f'_c b} = \\frac{3.0(60)}{0.85(4)(12)} = 4.41\\ \\text{in}, \\qquad c = \\frac{a}{\\beta_1} = \\frac{4.41}{0.85} = 5.19\\ \\text{in}\\]\n\n\\[\\varepsilon_t = 0.003\\frac{d - c}{c} = 0.0086 > 0.005 \\quad\\Rightarrow\\quad \\text{tension-controlled},\\ \\phi = 0.90\\]\n\n\\[\\phi M_n = 0.90A_s f_y\\left(d - \\frac{a}{2}\\right) = 0.90(3.0)(60)(20 - 2.21) = 2{,}883\\ \\text{kip-in} = 240\\ \\text{kip-ft}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "210 kip-ft",
+          "correct": false,
+          "rationale": "This uses d − a; the compression resultant acts at a/2 from the top."
+        },
+        {
+          "label": "B",
+          "text": "240 kip-ft",
+          "correct": true,
+          "rationale": "a = 3.0(60)/[0.85(4)(12)] = 4.41 in; εt = 0.0086 > 0.005, so φ = 0.90; φMn = 0.90(3.0)(60)(20 − 2.21)/12 = 240 kip-ft."
+        },
+        {
+          "label": "C",
+          "text": "267 kip-ft",
+          "correct": false,
+          "rationale": "This is the nominal Mn without φ = 0.90."
+        },
+        {
+          "label": "D",
+          "text": "270 kip-ft",
+          "correct": false,
+          "rationale": "This uses d as the lever arm, ignoring the depth of the stress block."
+        }
+      ]
+    },
+    {
+      "id": "STR-0024",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Reinforced concrete design",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A rectangular beam has bw = 12 in and d = 20 in, with normal-weight concrete of f′c = 4,000 psi. Using the simplified ACI expression, the design shear strength provided by the concrete, φVc, is most nearly:",
+      "explanation": "\\[V_c = 2\\lambda\\sqrt{f'_c}\\,b_w d = 2(1.0)\\sqrt{4{,}000}(12)(20) = 30{,}358\\ \\text{lb} = 30.4\\ \\text{kips}\\]\n\n\\[\\phi V_c = 0.75(30.4) = 22.8\\ \\text{kips}\\]\n\nStirrups are required where \\(V_u > \\phi V_c/2\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.72 kips",
+          "correct": false,
+          "rationale": "This puts f′c in ksi under the root; the 2√f′c expression needs psi."
+        },
+        {
+          "label": "B",
+          "text": "22.8 kips",
+          "correct": true,
+          "rationale": "Vc = 2√4,000(12)(20) = 30,358 lb = 30.4 kips; φVc = 0.75(30.4) = 22.8 kips."
+        },
+        {
+          "label": "C",
+          "text": "27.3 kips",
+          "correct": false,
+          "rationale": "This uses φ = 0.90; shear uses φ = 0.75."
+        },
+        {
+          "label": "D",
+          "text": "30.4 kips",
+          "correct": false,
+          "rationale": "This is the nominal Vc without φ = 0.75."
+        }
+      ]
+    },
+    {
+      "id": "STR-0025",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Reinforced concrete design",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 16 in × 16 in tied column has eight No. 9 bars (Ast = 8.0 in²), f′c = 5,000 psi and fy = 60,000 psi. Its maximum design axial strength φPn,max is most nearly:",
+      "explanation": "\\[P_0 = 0.85f'_c(A_g - A_{st}) + f_yA_{st} = 0.85(5)(256 - 8) + 60(8) = 1{,}534\\ \\text{kips}\\]\n\n\\[\\phi P_{n,max} = 0.80\\phi P_0 = 0.80(0.65)(1{,}534) = 798\\ \\text{kips}\\]\n\nTied columns use φ = 0.65 and 0.80; spiral columns use φ = 0.75 and 0.85. The steel ratio, 8/256 = 3.1%, is within the 1–8% limits.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "798 kips",
+          "correct": true,
+          "rationale": "P₀ = 0.85(5)(256 − 8) + 60(8) = 1,534 kips; φPn,max = 0.80(0.65)(1,534) = 798 kips."
+        },
+        {
+          "label": "B",
+          "text": "815 kips",
+          "correct": false,
+          "rationale": "This uses the gross area for the concrete without subtracting the steel area."
+        },
+        {
+          "label": "C",
+          "text": "997 kips",
+          "correct": false,
+          "rationale": "This leaves out the 0.80 factor that caps the strength of a tied column for accidental eccentricity."
+        },
+        {
+          "label": "D",
+          "text": "1,530 kips",
+          "correct": false,
+          "rationale": "This is the nominal P₀ with neither φ nor the 0.80 factor."
+        }
+      ]
+    }
+  ]
+}

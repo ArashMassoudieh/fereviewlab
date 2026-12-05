@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" width="520" height="300">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="520" height="300" fill="#fff"/>
+<line x1="60.0" y1="170.0" x2="420.0" y2="170.0" class="o"/>
+<line x1="150.0" y1="80.0" x2="330.0" y2="80.0" class="o"/>
+<line x1="60.0" y1="170.0" x2="150.0" y2="80.0" class="o"/>
+<line x1="420.0" y1="170.0" x2="330.0" y2="80.0" class="o"/>
+<line x1="150.0" y1="80.0" x2="150.0" y2="170.0" class="o"/>
+<line x1="240.0" y1="80.0" x2="240.0" y2="170.0" class="o"/>
+<line x1="330.0" y1="80.0" x2="330.0" y2="170.0" class="o"/>
+<line x1="150.0" y1="80.0" x2="240.0" y2="170.0" class="o"/>
+<line x1="330.0" y1="80.0" x2="240.0" y2="170.0" class="o"/>
+<circle cx="60.0" cy="170.0" r="3" class="o" style="fill:#fff"/>
+<circle cx="150.0" cy="170.0" r="3" class="o" style="fill:#fff"/>
+<circle cx="240.0" cy="170.0" r="3" class="o" style="fill:#fff"/>
+<circle cx="330.0" cy="170.0" r="3" class="o" style="fill:#fff"/>
+<circle cx="420.0" cy="170.0" r="3" class="o" style="fill:#fff"/>
+<circle cx="150.0" cy="80.0" r="3" class="o" style="fill:#fff"/>
+<circle cx="240.0" cy="80.0" r="3" class="o" style="fill:#fff"/>
+<circle cx="330.0" cy="80.0" r="3" class="o" style="fill:#fff"/>
+<polygon points="60.0,170.0 50.0,186.0 70.0,186.0" class="o" style="fill:#fff"/>
+<circle cx="60.0" cy="170.0" r="3.0" class="o" style="fill:#fff"/>
+<line x1="44.0" y1="186.0" x2="76.0" y2="186.0" class="o"/>
+<rect x="44.0" y="186.0" width="32.0" height="6.0" style="fill:url(#hatch);stroke:none"/>
+<polygon points="420.0,170.0 410.0,182.0 430.0,182.0" class="o" style="fill:#fff"/>
+<circle cx="415.0" cy="186.0" r="3.5" class="o" style="fill:#fff"/>
+<circle cx="425.0" cy="186.0" r="3.5" class="o" style="fill:#fff"/>
+<line x1="404.0" y1="190.0" x2="436.0" y2="190.0" class="o"/>
+<rect x="404.0" y="190.0" width="32.0" height="6.0" style="fill:url(#hatch);stroke:none"/>
+<line x1="150.0" y1="180.0" x2="150.0" y2="214.0" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="156.0" y="210.0" text-anchor="start" class="s">10 k</text>
+<line x1="240.0" y1="180.0" x2="240.0" y2="214.0" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="246.0" y="210.0" text-anchor="start" class="s">10 k</text>
+<line x1="330.0" y1="180.0" x2="330.0" y2="214.0" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="336.0" y="210.0" text-anchor="start" class="s">10 k</text>
+<line x1="195.0" y1="53.0" x2="195.0" y2="188.0" style="stroke:#2f6db5;stroke-width:2;stroke-dasharray:6 4"/>
+<text x="195.0" y="47.0" text-anchor="middle" class="s">section</text>
+<text x="56.0" y="210.0" text-anchor="middle">L0</text>
+<text x="144.0" y="188.0" text-anchor="end" class="s">L1</text>
+<text x="234.0" y="188.0" text-anchor="end" class="s">L2</text>
+<text x="150.0" y="72.0" text-anchor="middle" class="s">U1</text>
+<text x="240.0" y="72.0" text-anchor="middle" class="s">U2</text>
+<text x="330.0" y="72.0" text-anchor="middle" class="s">U3</text>
+<line x1="60.0" y1="240.0" x2="150.0" y2="240.0" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="105.0" y="258.0" text-anchor="middle">10 ft</text>
+<line x1="454.0" y1="80.0" x2="454.0" y2="170.0" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="462.0" y="130.0" text-anchor="start">10 ft</text>
+<text x="240.0" y="278.0" text-anchor="middle" class="s">4 panels at 10 ft</text>
+</svg>

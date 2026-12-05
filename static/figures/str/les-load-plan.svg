@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 0 510 400" width="510" height="400">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="-10" width="510" height="400" fill="#fff"/>
+<rect x="154.0" y="130.0" width="168.0" height="140.0" style="fill:#d6e6f5;stroke:none"/>
+<rect x="98.0" y="60.0" width="56.0" height="140.0" style="fill:#f2e2b0;stroke:none"/>
+<line x1="70.0" y1="60.0" x2="406.0" y2="60.0" style="stroke:#111;stroke-width:3.2"/>
+<line x1="70.0" y1="200.0" x2="406.0" y2="200.0" style="stroke:#111;stroke-width:3.2"/>
+<line x1="70.0" y1="340.0" x2="406.0" y2="340.0" style="stroke:#111;stroke-width:3.2"/>
+<line x1="70.0" y1="60.0" x2="70.0" y2="340.0" class="thin"/>
+<line x1="126.0" y1="60.0" x2="126.0" y2="340.0" class="thin"/>
+<line x1="182.0" y1="60.0" x2="182.0" y2="340.0" class="thin"/>
+<line x1="238.0" y1="60.0" x2="238.0" y2="340.0" class="thin"/>
+<line x1="294.0" y1="60.0" x2="294.0" y2="340.0" class="thin"/>
+<line x1="350.0" y1="60.0" x2="350.0" y2="340.0" class="thin"/>
+<line x1="406.0" y1="60.0" x2="406.0" y2="340.0" class="thin"/>
+<rect x="65.0" y="55.0" width="10" height="10" fill="#111" class="o" style="fill:#111"/>
+<rect x="65.0" y="195.0" width="10" height="10" fill="#111" class="o" style="fill:#111"/>
+<rect x="65.0" y="335.0" width="10" height="10" fill="#111" class="o" style="fill:#111"/>
+<rect x="233.0" y="55.0" width="10" height="10" fill="#111" class="o" style="fill:#111"/>
+<rect x="233.0" y="195.0" width="10" height="10" fill="#111" class="o" style="fill:#111"/>
+<rect x="233.0" y="335.0" width="10" height="10" fill="#111" class="o" style="fill:#111"/>
+<rect x="401.0" y="55.0" width="10" height="10" fill="#111" class="o" style="fill:#111"/>
+<rect x="401.0" y="195.0" width="10" height="10" fill="#111" class="o" style="fill:#111"/>
+<rect x="401.0" y="335.0" width="10" height="10" fill="#111" class="o" style="fill:#111"/>
+<line x1="154.0" y1="130.0" x2="322.0" y2="130.0" class="dash"/>
+<line x1="154.0" y1="270.0" x2="322.0" y2="270.0" class="dash"/>
+<line x1="154.0" y1="130.0" x2="154.0" y2="270.0" class="dash"/>
+<line x1="322.0" y1="130.0" x2="322.0" y2="270.0" class="dash"/>
+<line x1="70.0" y1="34.0" x2="238.0" y2="34.0" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="154.0" y="27.0" text-anchor="middle">30 ft</text>
+<line x1="238.0" y1="34.0" x2="406.0" y2="34.0" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="322.0" y="27.0" text-anchor="middle">30 ft</text>
+<line x1="40.0" y1="60.0" x2="40.0" y2="200.0" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="32.0" y="135.0" text-anchor="end">25 ft</text>
+<line x1="40.0" y1="200.0" x2="40.0" y2="340.0" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="32.0" y="275.0" text-anchor="end">25 ft</text>
+<line x1="70.0" y1="362.0" x2="126.0" y2="362.0" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="98.0" y="380.0" text-anchor="middle">10 ft</text>
+<text x="238.0" y="252.0" text-anchor="middle" class="s">interior column</text>
+<text x="238.0" y="266.0" text-anchor="middle" class="s">30 ft × 25 ft = 750 ft²</text>
+<text x="126.0" y="134.0" text-anchor="middle" class="s">beam</text>
+<text x="439.59999999999997" y="64.0" text-anchor="start" class="s">girder</text>
+<text x="439.59999999999997" y="204.0" text-anchor="start" class="s">girder</text>
+</svg>

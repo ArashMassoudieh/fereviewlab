@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" width="720" height="240">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="720" height="240" fill="#fff"/>
+<text x="176" y="22" text-anchor="middle">(a) Real load: forces N</text>
+<line x1="40" y1="170" x2="128" y2="104" class="o"/>
+<line x1="128" y1="104" x2="216" y2="170" class="o"/>
+<line x1="40" y1="170" x2="216" y2="170" class="o"/>
+<circle cx="40" cy="170" r="4" class="o" style="fill:#fff"/>
+<circle cx="128" cy="104" r="4" class="o" style="fill:#fff"/>
+<circle cx="216" cy="170" r="4" class="o" style="fill:#fff"/>
+<polygon points="40,174 29,192 51,192" class="o" style="fill:#fff"/>
+<circle cx="40" cy="174" r="3" class="o" style="fill:#fff"/>
+<line x1="22" y1="192" x2="58" y2="192" class="o"/>
+<rect x="22" y="192" width="36" height="7" style="fill:url(#hatch);stroke:none"/>
+<polygon points="216,174 205,188 227,188" class="o" style="fill:#fff"/>
+<circle cx="210" cy="192" r="4" class="o" style="fill:#fff"/>
+<circle cx="222" cy="192" r="4" class="o" style="fill:#fff"/>
+<line x1="198" y1="196" x2="234" y2="196" class="o"/>
+<rect x="198" y="196" width="36" height="7" style="fill:url(#hatch);stroke:none"/>
+<line x1="128" y1="58" x2="128" y2="98" stroke="#111" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="136" y="74" text-anchor="start">60 kN</text>
+<text x="30" y="166" text-anchor="end">A</text>
+<text x="128" y="52" text-anchor="middle"></text>
+<text x="118" y="108" text-anchor="end">B</text>
+<text x="228" y="166" text-anchor="start">C</text>
+<text x="74.0" y="133.0" text-anchor="end" class="s">−50 kN</text>
+<text x="182.0" y="133.0" text-anchor="start" class="s">−50 kN</text>
+<text x="128.0" y="210" text-anchor="middle" class="s">+40 kN</text>
+<text x="544" y="22" text-anchor="middle">(b) Unit load at B: forces n</text>
+<line x1="408" y1="170" x2="496" y2="104" class="o"/>
+<line x1="496" y1="104" x2="584" y2="170" class="o"/>
+<line x1="408" y1="170" x2="584" y2="170" class="o"/>
+<circle cx="408" cy="170" r="4" class="o" style="fill:#fff"/>
+<circle cx="496" cy="104" r="4" class="o" style="fill:#fff"/>
+<circle cx="584" cy="170" r="4" class="o" style="fill:#fff"/>
+<polygon points="408,174 397,192 419,192" class="o" style="fill:#fff"/>
+<circle cx="408" cy="174" r="3" class="o" style="fill:#fff"/>
+<line x1="390" y1="192" x2="426" y2="192" class="o"/>
+<rect x="390" y="192" width="36" height="7" style="fill:url(#hatch);stroke:none"/>
+<polygon points="584,174 573,188 595,188" class="o" style="fill:#fff"/>
+<circle cx="578" cy="192" r="4" class="o" style="fill:#fff"/>
+<circle cx="590" cy="192" r="4" class="o" style="fill:#fff"/>
+<line x1="566" y1="196" x2="602" y2="196" class="o"/>
+<rect x="566" y="196" width="36" height="7" style="fill:url(#hatch);stroke:none"/>
+<line x1="496" y1="58" x2="496" y2="98" stroke="#111" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="504" y="74" text-anchor="start">1</text>
+<text x="398" y="166" text-anchor="end">A</text>
+<text x="496" y="52" text-anchor="middle"></text>
+<text x="486" y="108" text-anchor="end">B</text>
+<text x="596" y="166" text-anchor="start">C</text>
+<text x="442.0" y="133.0" text-anchor="end" class="s">−0.833</text>
+<text x="550.0" y="133.0" text-anchor="start" class="s">−0.833</text>
+<text x="496.0" y="210" text-anchor="middle" class="s">+0.667</text>
+<text x="176" y="232" text-anchor="middle" class="s">AB = BC = 5 m, AC = 8 m</text>
+<text x="544" y="232" text-anchor="middle" class="s">same truss, P replaced by 1</text>
+</svg>
