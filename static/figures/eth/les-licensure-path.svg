@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 714 150" width="714" height="150">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="714" height="150" fill="#fff"/>
+<rect x="10" y="40" width="118" height="64" fill="#f6f6f6" class="o" style="fill:#f6f6f6"/>
+<text x="69.0" y="68" text-anchor="middle">ABET degree</text>
+<text x="69.0" y="88" text-anchor="middle" class="s">(typically 4 years)</text>
+<line x1="130" y1="72.0" x2="152" y2="72.0" stroke="#111" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="154" y="40" width="118" height="64" fill="#f6f6f6" class="o" style="fill:#f6f6f6"/>
+<text x="213.0" y="68" text-anchor="middle">FE exam</text>
+<text x="213.0" y="88" text-anchor="middle" class="s">→ Engineer Intern</text>
+<line x1="274" y1="72.0" x2="296" y2="72.0" stroke="#111" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="298" y="40" width="118" height="64" fill="#f6f6f6" class="o" style="fill:#f6f6f6"/>
+<text x="357.0" y="68" text-anchor="middle">Experience</text>
+<text x="357.0" y="88" text-anchor="middle" class="s">(about 4 years)</text>
+<line x1="418" y1="72.0" x2="440" y2="72.0" stroke="#111" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="442" y="40" width="118" height="64" fill="#f6f6f6" class="o" style="fill:#f6f6f6"/>
+<text x="501.0" y="68" text-anchor="middle">PE exam</text>
+<text x="501.0" y="88" text-anchor="middle" class="s">(your discipline)</text>
+<line x1="562" y1="72.0" x2="584" y2="72.0" stroke="#111" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="586" y="40" width="118" height="64" fill="#dce8f6" class="o" style="fill:#dce8f6"/>
+<text x="645.0" y="68" text-anchor="middle">PE license</text>
+<text x="645.0" y="88" text-anchor="middle" class="s">(state board)</text>
+<text x="357.0" y="136" text-anchor="middle" class="s">Typical path; requirements vary by state.</text>
+</svg>

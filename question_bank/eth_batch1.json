@@ -1,0 +1,744 @@
+{
+  "questions": [
+    {
+      "id": "ETH-0001",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Codes of ethics",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Dana, a PE, concludes that a retaining wall in her firm's design will not be safe. Her supervisor, also a PE, disagrees and tells her to release the drawings for construction. What should Dana do?",
+      "explanation": "The first obligation is to **hold paramount the safety, health, and welfare of the public**. When a licensee's judgment is overruled in a way that endangers the public, the Model Rules expect the licensee to:\n\n1. Notify the employer or client of the possible consequences, and\n2. If the danger is not resolved, notify the **appropriate authority** (for example, the building official or the state board).\n\nSilence, quiet resignation, and going to the press all skip this sequence.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Release the drawings, because her supervisor is responsible for the final design.",
+          "correct": false,
+          "rationale": "Being overruled doesn't end her obligation; public safety comes first, ahead of loyalty to the employer."
+        },
+        {
+          "label": "B",
+          "text": "Resign immediately without explanation.",
+          "correct": false,
+          "rationale": "Resigning silently leaves the hazard in place. She must first make the danger known."
+        },
+        {
+          "label": "C",
+          "text": "Explain the safety concern and its consequences to her employer and, if overruled while the public is endangered, notify the appropriate authority.",
+          "correct": true,
+          "rationale": "This is the sequence the Model Rules expect: raise it with the employer or client, then report to the proper authority if the danger remains."
+        },
+        {
+          "label": "D",
+          "text": "Post her concerns anonymously on social media.",
+          "correct": false,
+          "rationale": "Going public is not the proper channel. Reports go to the employer or client and then to the appropriate authority."
+        }
+      ]
+    },
+    {
+      "id": "ETH-0002",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Codes of ethics",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A contractor whose submittals Raj reviews for a city project offers him two season tickets worth $1,500. What should Raj do?",
+      "explanation": "The Model Rules bar licensees from **soliciting or accepting** gifts or other valuable consideration from contractors, suppliers, or others dealing with their client or employer in connection with work for which the licensee is responsible.\n\nRaj reviews this contractor's submittals, so he must decline. (Small courtesies such as a working lunch may be allowed by employer policy; $1,500 tickets are not a courtesy.)",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Accept, as long as he tells his supervisor afterward.",
+          "correct": false,
+          "rationale": "Disclosure after the fact doesn't cure it; the gift is offered by a party whose work he judges."
+        },
+        {
+          "label": "B",
+          "text": "Decline the tickets.",
+          "correct": true,
+          "rationale": "Licensees must not accept gifts or other valuable consideration from parties dealing with their employer or client in connection with work for which they are responsible."
+        },
+        {
+          "label": "C",
+          "text": "Accept, because the tickets won't affect his engineering judgment.",
+          "correct": false,
+          "rationale": "The rule doesn't depend on whether the gift actually sways him; even the appearance compromises his independence."
+        },
+        {
+          "label": "D",
+          "text": "Accept and share the tickets with his team.",
+          "correct": false,
+          "rationale": "Sharing a gift doesn't change who gave it or why."
+        }
+      ]
+    },
+    {
+      "id": "ETH-0003",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Codes of ethics",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A client asks Maya, a PE, to review and comment on the design another engineer is still preparing for the same project. The client does not want the other engineer to know. Maya may proceed:",
+      "explanation": "Licensees owe obligations to **other licensees**: no false or malicious statements about them, and no reviewing another licensee's work for the same client **without that licensee's knowledge**, unless their connection with the work has ended.\n\nSo Maya can do the review, but the other engineer must be informed first.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Never; engineers may not review each other's work.",
+          "correct": false,
+          "rationale": "Peer review is allowed. What's required is that the other licensee know about it."
+        },
+        {
+          "label": "B",
+          "text": "Confidentially, because the client is paying for the review.",
+          "correct": false,
+          "rationale": "Client confidentiality doesn't override the rule; a secret review of a colleague's active work is exactly what it prohibits."
+        },
+        {
+          "label": "C",
+          "text": "Only if she charges more than the original engineer.",
+          "correct": false,
+          "rationale": "Fees have nothing to do with it."
+        },
+        {
+          "label": "D",
+          "text": "Only after the other engineer is notified, or after that engineer's involvement in the project has ended.",
+          "correct": true,
+          "rationale": "The Model Rules permit reviewing another licensee's work for the same client only with that licensee's knowledge or once their connection with the work has ended."
+        }
+      ]
+    },
+    {
+      "id": "ETH-0004",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Codes of ethics",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Luis, a PE, is selecting pipe for a county water project. He owns a significant amount of stock in one of the pipe manufacturers. What should he do?",
+      "explanation": "Licensees must **disclose to their employers or clients all known or potential conflicts of interest** that could influence, or appear to influence, their judgment or the quality of their services.\n\nDisclosure lets the client decide (for example, by having someone else make the selection). It doesn't necessarily disqualify Luis.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Disclose his ownership to the county before specifying, and let the county decide how to proceed.",
+          "correct": true,
+          "rationale": "Known or potential conflicts of interest must be disclosed to the employer or client, who can then decide."
+        },
+        {
+          "label": "B",
+          "text": "Specify that manufacturer's pipe if it is the best product, without mentioning the stock.",
+          "correct": false,
+          "rationale": "Even a sound choice must be accompanied by disclosure; the client is entitled to know about the conflict."
+        },
+        {
+          "label": "C",
+          "text": "Sell the stock after the project is finished.",
+          "correct": false,
+          "rationale": "Selling later does nothing about the conflict while he is making the decision."
+        },
+        {
+          "label": "D",
+          "text": "Specify a competitor's pipe to avoid any appearance of favoritism.",
+          "correct": false,
+          "rationale": "Avoiding the best product to dodge appearances shortchanges the client, and he still hasn't disclosed the conflict."
+        }
+      ]
+    },
+    {
+      "id": "ETH-0005",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Codes of ethics",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Priya is a PE whose experience is entirely in geotechnical engineering. A client asks her to design and seal the structural steel for a 40-m communications tower as well as its foundation. She should:",
+      "explanation": "Licensees **perform services only in areas of their competence**, meaning where they are qualified by education or experience.\n\nA licensee may accept a larger assignment and coordinate it, provided each technical segment is prepared and sealed by a licensee qualified in that area. Priya should seal only the foundation work.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Accept the whole job, because her PE license covers all engineering.",
+          "correct": false,
+          "rationale": "Licensure isn't the limit; competence is. Licensees may practice only in areas where they are qualified by education or experience."
+        },
+        {
+          "label": "B",
+          "text": "Accept and learn structural steel design as the project proceeds.",
+          "correct": false,
+          "rationale": "Learning on a client's safety-critical project is practicing outside her competence."
+        },
+        {
+          "label": "C",
+          "text": "Design and seal the foundation, and have a qualified structural engineer design and seal the tower.",
+          "correct": true,
+          "rationale": "She may take on a project and coordinate it, as long as each technical part is done and sealed by a licensee competent in that area."
+        },
+        {
+          "label": "D",
+          "text": "Decline the entire project.",
+          "correct": false,
+          "rationale": "Declining is allowed but not required: she can do the part within her competence and bring in a qualified engineer for the rest."
+        }
+      ]
+    },
+    {
+      "id": "ETH-0006",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Licensure",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Which of the following may a PE properly seal?",
+      "explanation": "A licensee may seal only documents **prepared by the licensee or under the licensee's responsible charge** (direct control and personal supervision), and only in areas of the licensee's competence.\n\nUnlicensed staff can do much of the work, provided the sealing PE actually directs and supervises it. Reviewing someone else's finished work and sealing it is **plan stamping**, a common ground for discipline.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Drawings prepared by an engineer intern working under her direct supervision.",
+          "correct": true,
+          "rationale": "Work prepared under the licensee's responsible charge (direct control and personal supervision) may be sealed by that licensee."
+        },
+        {
+          "label": "B",
+          "text": "Drawings prepared by an outside designer she has never worked with, after a quick review.",
+          "correct": false,
+          "rationale": "Sealing work not done under one's responsible charge is 'plan stamping', which the rules prohibit."
+        },
+        {
+          "label": "C",
+          "text": "Drawings a client prepared himself, if she agrees with them.",
+          "correct": false,
+          "rationale": "Agreement isn't supervision. She didn't prepare or control the work."
+        },
+        {
+          "label": "D",
+          "text": "Drawings in a discipline she is not competent in, prepared by her staff.",
+          "correct": false,
+          "rationale": "Responsible charge doesn't override competence; she may seal only work within her areas of competence."
+        }
+      ]
+    },
+    {
+      "id": "ETH-0007",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Licensure",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Ken graduated from an ABET-accredited civil engineering program and has just passed the FE exam. Which statement is true?",
+      "explanation": "The usual path to licensure:\n\n**Accredited degree → FE exam → engineer intern (EI/EIT) → about 4 years of qualifying experience → PE exam → PE license**\n\nAn EI works under a PE's responsible charge. Only a licensed PE may seal documents, offer engineering services to the public, or use the title \"Professional Engineer\".",
+      "choices": [
+        {
+          "label": "A",
+          "text": "He may now offer engineering services to the public on his own.",
+          "correct": false,
+          "rationale": "Offering engineering services to the public requires a PE license."
+        },
+        {
+          "label": "B",
+          "text": "He may work under the supervision of a PE, but he may not seal documents or practice independently.",
+          "correct": true,
+          "rationale": "Passing the FE leads to engineer intern (EI or EIT) status: a step toward licensure, not a license to practice."
+        },
+        {
+          "label": "C",
+          "text": "He may seal drawings for projects of limited size.",
+          "correct": false,
+          "rationale": "Only licensed professional engineers may seal engineering documents."
+        },
+        {
+          "label": "D",
+          "text": "He may use the title 'Professional Engineer' once he has two years of experience.",
+          "correct": false,
+          "rationale": "'Professional Engineer' is a protected title that requires licensure, which typically follows about four years of experience and passing the PE exam."
+        }
+      ]
+    },
+    {
+      "id": "ETH-0008",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Licensure",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Ana is a PE licensed only in Virginia. A client asks her to design a culvert for a site in Maryland. Before offering or performing the work, she must:",
+      "explanation": "Engineering is licensed **state by state**, under each state's authority to protect its public. A licensee must hold a license in the state where the project is located before offering or practicing engineering there.\n\nMost states grant licenses by **comity** (also called endorsement) to licensees in good standing elsewhere, especially NCEES Record holders.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Do nothing extra, because a PE license is valid in every state.",
+          "correct": false,
+          "rationale": "Licenses are issued by each state and are valid only in that state."
+        },
+        {
+          "label": "B",
+          "text": "Have the Virginia board approve the Maryland project.",
+          "correct": false,
+          "rationale": "Virginia's board has no authority over practice in Maryland."
+        },
+        {
+          "label": "C",
+          "text": "Have a Maryland contractor co-sign the drawings.",
+          "correct": false,
+          "rationale": "A contractor's signature has no bearing on engineering licensure."
+        },
+        {
+          "label": "D",
+          "text": "Obtain a Maryland license, typically by comity (endorsement) based on her existing license.",
+          "correct": true,
+          "rationale": "Licensure is required in the jurisdiction where the work is done; comity lets a licensee in good standing get licensed in another state without retaking the exams."
+        }
+      ]
+    },
+    {
+      "id": "ETH-0009",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Licensure",
+      "difficulty_score": 1,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The primary purpose of engineering licensure is to:",
+      "explanation": "States regulate engineering under their **police power** to protect the **health, safety, and welfare of the public**. Licensure ensures that people offering engineering services meet minimum standards of education, examination, and experience, and it gives boards a way to discipline those who don't follow the rules.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Protect the health, safety, and welfare of the public.",
+          "correct": true,
+          "rationale": "States license engineers under their police power, to protect the public from unqualified practice."
+        },
+        {
+          "label": "B",
+          "text": "Guarantee engineers higher salaries.",
+          "correct": false,
+          "rationale": "Better pay may follow, but that isn't why states license engineers."
+        },
+        {
+          "label": "C",
+          "text": "Require membership in a professional society.",
+          "correct": false,
+          "rationale": "Licensure is a state function and doesn't depend on society membership."
+        },
+        {
+          "label": "D",
+          "text": "Limit competition among engineering firms.",
+          "correct": false,
+          "rationale": "Licensure sets minimum qualifications to protect the public, not to restrict competition."
+        }
+      ]
+    },
+    {
+      "id": "ETH-0010",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Licensure",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Which of the following is generally NOT a ground for disciplinary action by a state licensing board?",
+      "explanation": "Typical grounds for discipline include **negligence, incompetence, misconduct, fraud or deceit** (including in obtaining a license), **felony convictions**, plan stamping, and practicing on an expired license.\n\nBoard actions range from a reprimand or fine to **suspension** or **revocation** of the license. Charging low fees is not a violation in itself.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Negligence or incompetence in the practice of engineering.",
+          "correct": false,
+          "rationale": "Negligence and incompetence are standard grounds for discipline."
+        },
+        {
+          "label": "B",
+          "text": "Fraud or misrepresentation in obtaining a license.",
+          "correct": false,
+          "rationale": "Lying on an application is grounds for revocation."
+        },
+        {
+          "label": "C",
+          "text": "Conviction of a felony.",
+          "correct": false,
+          "rationale": "Most state laws list a felony conviction as grounds for discipline."
+        },
+        {
+          "label": "D",
+          "text": "Charging lower fees than other engineers in the area.",
+          "correct": true,
+          "rationale": "Fee levels are a business decision, not a licensing violation. (Lowering fees can't come at the expense of public safety or competence, though.)"
+        }
+      ]
+    },
+    {
+      "id": "ETH-0011",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Professional liability",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "In a negligence claim against an engineer, the standard of care is best described as:",
+      "explanation": "To prove **negligence**, a plaintiff must show four things:\n\n1. A **duty** owed by the engineer,\n2. A **breach** of the standard of care,\n3. **Causation**: the breach caused the harm, and\n4. **Damages**.\n\nThe **standard of care** is what a reasonably prudent engineer would have done under similar circumstances, not perfection.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A guarantee that the design contains no errors.",
+          "correct": false,
+          "rationale": "Engineers don't guarantee perfection; an error is not automatically negligence."
+        },
+        {
+          "label": "B",
+          "text": "The care and skill a reasonably prudent engineer would use in similar circumstances at the same time and place.",
+          "correct": true,
+          "rationale": "This is the professional standard of care; breaching it is one element of negligence."
+        },
+        {
+          "label": "C",
+          "text": "The highest level of care any engineer could possibly provide.",
+          "correct": false,
+          "rationale": "The standard is reasonable, ordinary professional care, not the best conceivable."
+        },
+        {
+          "label": "D",
+          "text": "Whatever level of care satisfies the client.",
+          "correct": false,
+          "rationale": "Client satisfaction is not a legal standard."
+        }
+      ]
+    },
+    {
+      "id": "ETH-0012",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Professional liability",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A state law bars lawsuits over a construction defect filed more than 10 years after the project's substantial completion, even if the defect is not discovered until later. This kind of law is a:",
+      "explanation": "Two deadlines limit claims:\n\n* **Statute of limitations:** a period that starts when the injury occurs or is discovered.\n* **Statute of repose:** an absolute cutoff measured from a fixed event (typically substantial completion), **whatever** the discovery date.\n\nRepose statutes protect designers and builders from claims decades after a project is finished. The periods vary by state.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Statute of limitations.",
+          "correct": false,
+          "rationale": "A statute of limitations runs from when the claim arises or is discovered, not from a fixed project date."
+        },
+        {
+          "label": "B",
+          "text": "Statute of frauds.",
+          "correct": false,
+          "rationale": "The statute of frauds requires certain contracts to be in writing."
+        },
+        {
+          "label": "C",
+          "text": "Statute of repose.",
+          "correct": true,
+          "rationale": "A statute of repose sets an outside deadline measured from a fixed event (such as substantial completion), regardless of when the injury is discovered."
+        },
+        {
+          "label": "D",
+          "text": "Good Samaritan law.",
+          "correct": false,
+          "rationale": "Good Samaritan laws protect volunteers who give emergency help."
+        }
+      ]
+    },
+    {
+      "id": "ETH-0013",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Professional liability",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "An engineering firm designs a pedestrian bridge for a city. The contract says nothing about intellectual property. Who generally owns the copyright in the design drawings?",
+      "explanation": "Engineering drawings and specifications are **original works of authorship** protected by copyright, which belongs to the creator (for employees' work, the employer).\n\nTypical contracts grant the client a **license** to use the documents for the project. Clients who want ownership must negotiate it in the contract. Reusing the drawings on another project without permission can infringe the copyright.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The engineering firm that created them.",
+          "correct": true,
+          "rationale": "Copyright belongs to the creator (here, the firm whose employees produced the drawings) unless a contract transfers it."
+        },
+        {
+          "label": "B",
+          "text": "The city, because it paid for them.",
+          "correct": false,
+          "rationale": "Paying for a design gives the client the right to use it for that project, but not ownership of the copyright, unless the contract says so."
+        },
+        {
+          "label": "C",
+          "text": "The contractor that builds the bridge.",
+          "correct": false,
+          "rationale": "The contractor has no claim to the design's copyright."
+        },
+        {
+          "label": "D",
+          "text": "No one; engineering drawings can't be copyrighted.",
+          "correct": false,
+          "rationale": "Drawings are original works and are protected by copyright."
+        }
+      ]
+    },
+    {
+      "id": "ETH-0014",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Professional liability",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Which form of intellectual property is protected only as long as it is kept confidential, and has no fixed expiration?",
+      "explanation": "| Type | Protects | Term |\n|---|---|---|\n| Patent | Inventions (publicly disclosed) | About 20 years from filing (utility) |\n| Copyright | Original works, including drawings and software | Long fixed term |\n| Trademark | Names, logos, brands | As long as in use |\n| **Trade secret** | **Confidential business information** | **As long as it stays secret** |\n\nEngineers who change jobs may not take or use a former employer's trade secrets.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Patent.",
+          "correct": false,
+          "rationale": "Patents require public disclosure and last a fixed term (about 20 years from filing for a utility patent)."
+        },
+        {
+          "label": "B",
+          "text": "Copyright.",
+          "correct": false,
+          "rationale": "Copyright protects published and unpublished works for a fixed, long term; secrecy is not required."
+        },
+        {
+          "label": "C",
+          "text": "Trademark.",
+          "correct": false,
+          "rationale": "Trademarks protect names and logos in public use and last as long as they are used."
+        },
+        {
+          "label": "D",
+          "text": "Trade secret.",
+          "correct": true,
+          "rationale": "A trade secret (such as a firm's proprietary design method or cost database) is protected as long as reasonable steps keep it secret."
+        }
+      ]
+    },
+    {
+      "id": "ETH-0015",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Professional liability",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Professional liability (errors and omissions) insurance for an engineering firm primarily covers:",
+      "explanation": "Firms carry several kinds of coverage:\n\n* **Professional liability (errors and omissions):** negligence in professional services, such as design errors.\n* **Commercial general liability:** bodily injury or property damage from the firm's premises and operations.\n* **Workers' compensation:** employees' work injuries.\n\nConstruction **bonds** (bid, performance, payment) are guarantees the contractor provides, not insurance for the engineer.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Injuries to visitors who slip and fall in the firm's office.",
+          "correct": false,
+          "rationale": "That is covered by commercial general liability insurance."
+        },
+        {
+          "label": "B",
+          "text": "Claims that the firm's negligent errors or omissions in professional services caused a client or third party a loss.",
+          "correct": true,
+          "rationale": "This is exactly what professional liability (E&O) insurance is for."
+        },
+        {
+          "label": "C",
+          "text": "Injuries to the firm's own employees on the job.",
+          "correct": false,
+          "rationale": "Workers' compensation insurance covers employee injuries."
+        },
+        {
+          "label": "D",
+          "text": "A contractor's failure to finish construction.",
+          "correct": false,
+          "rationale": "That risk is covered by a performance bond, not the engineer's insurance."
+        }
+      ]
+    },
+    {
+      "id": "ETH-0016",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Contracts and contract law",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Which of the following is NOT an essential element of a valid contract?",
+      "explanation": "A valid contract requires:\n\n1. **Offer and acceptance** (mutual agreement),\n2. **Consideration** (each side gives something of value),\n3. **Competent parties** (legal capacity), and\n4. A **lawful purpose**.\n\nWritten contracts are strongly recommended, and some (such as those involving real estate or lasting over a year) must be written under the **statute of frauds**. An engineer's seal belongs on engineering documents, not on contracts.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "An offer and an acceptance.",
+          "correct": false,
+          "rationale": "Mutual agreement (an offer and its acceptance) is essential."
+        },
+        {
+          "label": "B",
+          "text": "Consideration: something of value exchanged by each party.",
+          "correct": false,
+          "rationale": "Consideration is essential."
+        },
+        {
+          "label": "C",
+          "text": "A lawful purpose.",
+          "correct": false,
+          "rationale": "A contract to do something illegal is void."
+        },
+        {
+          "label": "D",
+          "text": "A written document sealed by a professional engineer.",
+          "correct": true,
+          "rationale": "Many contracts are valid without any writing, and no contract needs an engineer's seal. Some contracts must be written under the statute of frauds, but a seal is never required."
+        }
+      ]
+    },
+    {
+      "id": "ETH-0017",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Contracts and contract law",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Under which type of construction contract does the owner carry the most cost risk, with the contractor having the least incentive to control costs?",
+      "explanation": "| Contract type | Who carries cost risk |\n|---|---|\n| Lump sum (fixed price) | Contractor |\n| Unit price | Shared: owner carries quantities, contractor carries unit costs |\n| Guaranteed maximum price | Mostly the contractor, above the GMP |\n| Cost plus fixed fee | Owner, but the fee doesn't grow with cost |\n| **Cost plus percentage** | **Owner, and the fee rewards higher cost** |\n\nCost-plus-percentage contracts are discouraged, and banned on many public projects, for exactly this reason.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Lump sum (fixed price).",
+          "correct": false,
+          "rationale": "The contractor carries the cost risk: overruns come out of its profit."
+        },
+        {
+          "label": "B",
+          "text": "Unit price.",
+          "correct": false,
+          "rationale": "Quantity risk falls on the owner, but the contractor carries the cost risk for each unit."
+        },
+        {
+          "label": "C",
+          "text": "Cost plus a percentage of cost.",
+          "correct": true,
+          "rationale": "The owner pays all costs, and the contractor's fee grows as costs grow, so the contractor has no incentive to save."
+        },
+        {
+          "label": "D",
+          "text": "Guaranteed maximum price (GMP).",
+          "correct": false,
+          "rationale": "The contractor absorbs costs above the guaranteed maximum, which limits the owner's risk."
+        }
+      ]
+    },
+    {
+      "id": "ETH-0018",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Contracts and contract law",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A highway contract requires the contractor to pay the state $5,000 for each day it finishes late. This provision is called:",
+      "explanation": "**Liquidated damages** are a fixed sum per day of delay, agreed in the contract because actual delay costs are hard to prove. To be enforceable, the amount must be a **reasonable estimate** of the owner's losses, not a penalty.\n\n**Retainage** (often 5–10% of each payment) and **bonds** are other ways owners protect themselves.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Liquidated damages.",
+          "correct": true,
+          "rationale": "An agreed amount per day of delay, set in advance as a reasonable estimate of the owner's actual losses."
+        },
+        {
+          "label": "B",
+          "text": "Consequential damages.",
+          "correct": false,
+          "rationale": "Consequential damages are indirect losses (such as lost business) proven after a breach, not a preset daily rate."
+        },
+        {
+          "label": "C",
+          "text": "Retainage.",
+          "correct": false,
+          "rationale": "Retainage is a percentage of each progress payment the owner withholds until completion."
+        },
+        {
+          "label": "D",
+          "text": "A performance bond.",
+          "correct": false,
+          "rationale": "A performance bond is a surety's guarantee that the work will be completed."
+        }
+      ]
+    },
+    {
+      "id": "ETH-0019",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Contracts and contract law",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Which bond guarantees that a contractor's subcontractors and suppliers will be paid?",
+      "explanation": "Three bonds are common on public projects; each is issued by a **surety** on the contractor's behalf:\n\n* **Bid bond:** the bidder will enter the contract if it is awarded.\n* **Performance bond:** the work will be completed as contracted.\n* **Payment bond:** subcontractors and suppliers will be paid. (On public land they can't file liens, so this bond protects them.)",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Bid bond.",
+          "correct": false,
+          "rationale": "A bid bond guarantees that the low bidder will sign the contract and provide the required bonds."
+        },
+        {
+          "label": "B",
+          "text": "Payment bond.",
+          "correct": true,
+          "rationale": "A payment bond protects subcontractors, laborers, and suppliers if the contractor fails to pay them."
+        },
+        {
+          "label": "C",
+          "text": "Performance bond.",
+          "correct": false,
+          "rationale": "A performance bond guarantees that the work will be completed according to the contract."
+        },
+        {
+          "label": "D",
+          "text": "Professional liability insurance.",
+          "correct": false,
+          "rationale": "That covers an engineer's negligence, not a contractor's unpaid bills."
+        }
+      ]
+    },
+    {
+      "id": "ETH-0020",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Contracts and contract law",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Under which project delivery method does the owner hold a single contract with one entity responsible for both design and construction?",
+      "explanation": "* **Design-bid-build (traditional):** the owner contracts with the engineer for design, then bids the construction to a separate contractor. The engineer often represents the owner during construction.\n* **Design-build:** one contract, one entity responsible for design and construction. This often means faster delivery but less owner control over design details.\n* **CM at risk / CM agency:** a construction manager joins early; at risk, it also guarantees the price.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Design-bid-build.",
+          "correct": false,
+          "rationale": "The owner holds separate contracts with the designer and the contractor."
+        },
+        {
+          "label": "B",
+          "text": "Construction manager as agent.",
+          "correct": false,
+          "rationale": "The CM advises the owner, who still contracts separately with the designer and the builders."
+        },
+        {
+          "label": "C",
+          "text": "Design-build.",
+          "correct": true,
+          "rationale": "One design-builder holds a single contract for both design and construction, giving the owner single-point responsibility."
+        },
+        {
+          "label": "D",
+          "text": "Multiple prime contracts.",
+          "correct": false,
+          "rationale": "The owner contracts separately with several trade contractors."
+        }
+      ]
+    }
+  ]
+}

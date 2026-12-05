@@ -141,8 +141,8 @@ def test_home_lists_lessons_and_best_score(client, lesson, bank, student):
 
 
 def test_every_subject_module_is_consistent():
-    """For each subject: parts numbered 1..n, unique slugs, one shared quiz, about two hours of
-    reading, and every referenced figure present."""
+    """For each subject: parts numbered 1..n, unique slugs, one shared quiz whose size matches the
+    question bank, a reading time in proportion to the subject's exam weight, and real figures."""
     import json
     import re
     from collections import defaultdict
@@ -156,13 +156,18 @@ def test_every_subject_module_is_consistent():
         header = json.loads(text.split("---")[1])
         assert header["domain"] in DOMAINS, path.name
         modules[header["domain"]].append((header, text))
-    assert {"MTH", "FLM", "WRE"} <= set(modules)
+    assert {"MTH", "ETH", "FLM", "WRE"} <= set(modules)
+    # Minutes of reading: about two hours for heavily tested subjects, about one hour for Ethics.
+    expected = {"ETH": (50, 80)}
     for domain, parts in modules.items():
         headers = [h for h, _ in parts]
         assert sorted(h["part"] for h in headers) == list(range(1, len(parts) + 1)), domain
         assert len({h["slug"] for h in headers}) == len(parts), domain
         assert len({json.dumps(h["quiz"], sort_keys=True) for h in headers}) == 1, domain
-        assert 110 <= sum(h["reading_minutes"] for h in headers) <= 140, domain
+        low, high = expected.get(domain, (110, 140))
+        assert low <= sum(h["reading_minutes"] for h in headers) <= high, domain
+        bank = settings.BASE_DIR / "question_bank" / f"{domain.lower()}_batch1.json"
+        assert headers[0]["quiz"]["num_questions"] == len(json.loads(bank.read_text(encoding="utf-8"))["questions"]), domain
         for h in headers:
             for v in h["videos"]:
                 assert v["title"] and v["minutes"] > 0, h["slug"]

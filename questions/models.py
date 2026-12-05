@@ -42,6 +42,12 @@ SKILLS["MTH"] = [
     "Vector operations",
     "Statistics",
 ]
+SKILLS["ETH"] = [
+    "Codes of ethics",
+    "Professional liability",
+    "Licensure",
+    "Contracts and contract law",
+]
 SKILLS["WRE"] = [
     "Basic hydrology",
     "Basic hydraulics",

@@ -109,16 +109,18 @@ def test_import_rejects_bad_difficulty_score(bad):
         import_questions([entry])
 
 
-@pytest.mark.parametrize("domain, filename", [("FLM", "flm_batch1.json"), ("WRE", "wre_batch1.json"), ("MTH", "mth_batch1.json")])
+@pytest.mark.parametrize("domain, filename, count", [
+    ("FLM", "flm_batch1.json", 25), ("WRE", "wre_batch1.json", 25), ("MTH", "mth_batch1.json", 25), ("ETH", "eth_batch1.json", 20),
+])
 @pytest.mark.django_db
-def test_subject_bank_matches_the_fe_taxonomy(domain, filename):
-    """Each subject's 25 questions are four-choice MCQs with one right answer, covering every
+def test_subject_bank_matches_the_fe_taxonomy(domain, filename, count):
+    """Each subject's questions are four-choice MCQs with one right answer, covering every
     skill of the subject, with a rationale per choice, a worked solution, and real figures."""
     from django.conf import settings
 
     from .models import SKILLS
     entries = load_file(BANK / filename)
-    assert len({e["id"] for e in entries}) == 25
+    assert len({e["id"] for e in entries}) == count
     assert {e["domain"] for e in entries} == {domain}
     assert {e["skill"] for e in entries} == set(SKILLS[domain])
     for e in entries:
@@ -130,4 +132,4 @@ def test_subject_bank_matches_the_fe_taxonomy(domain, filename):
             assert (settings.BASE_DIR / "static" / "figures" / e["figure"]).exists(), e["id"]
     # Answers are spread over the four positions, not bunched on one letter.
     letters = [next(c["label"] for c in e["choices"] if c["correct"]) for e in entries]
-    assert max(letters.count(x) for x in "ABCD") <= 12
+    assert max(letters.count(x) for x in "ABCD") <= count // 2
