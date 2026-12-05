@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 280" width="300" height="280">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="300" height="280" fill="#fff"/>
+<rect x="70" y="10" width="160" height="14" style="fill:url(#hatch);stroke:none"/>
+<line x1="70" y1="24" x2="230" y2="24" class="o"/>
+<line x1="150" y1="24" x2="150" y2="40" class="o"/>
+<rect x="135" y="40" width="30" height="46" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<text x="175" y="66" text-anchor="start" class="s">Spring scale</text>
+<line x1="150" y1="86" x2="150" y2="150" class="thin"/>
+<path d="M60,110 L60,260 L240,260 L240,110" class="o" style="fill:none"/>
+<rect x="61" y="130" width="178" height="129" style="fill:#d6e6f5;stroke:none"/>
+<line x1="60" y1="130" x2="240" y2="130" class="thin"/>
+<polygon points="201,117.4 219,117.4 210,130" class="thin" style="fill:#fff"/>
+<line x1="202.8" y1="134" x2="217.2" y2="134" class="thin"/>
+<line x1="205.95" y1="138" x2="214.05" y2="138" class="thin"/>
+<rect x="125" y="150" width="50" height="50" fill="#bdbdbd" class="o" style="fill:#bdbdbd"/>
+<text x="150" y="230" text-anchor="middle" class="s">Object</text>
+<text x="150" y="275" text-anchor="middle" class="s">Reads 500 N in air, 320 N in water</text>
+</svg>

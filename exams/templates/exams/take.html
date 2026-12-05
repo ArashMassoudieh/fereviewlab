@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+{% load static content %}
+{% block title %}{{ attempt.title }} · {{ site.site_name }}{% endblock %}
+{% block body_class %}taking{% endblock %}
+{% block extra_head %}{% include "katex.html" %}{% endblock %}
+{% block header %}{% endblock %}
+{% block footer %}{% endblock %}
+
+{% block content %}
+<div class="test-bar">
+  <span class="title">{{ attempt.title }}</span>
+  <span class="timer" id="timer" aria-live="off">--:--</span>
+  <button class="linklike" type="button" id="toggle-timer">Hide timer</button>
+  <span class="save-status" id="save-status" role="status"></span>
+</div>
+
+<div id="test"
+     data-answer-url="{% url 'exams:answer' attempt.pk %}"
+     data-seconds-remaining="{{ seconds_remaining }}"
+     data-total="{{ items|length }}">
+  {% for item in items %}
+    {% with q=item.question %}
+    <section class="question" data-position="{{ item.position }}" hidden>
+      <div>
+        <div class="q-head">
+          <span class="q-num">{{ item.position }}</span>
+          <button class="flag-btn" type="button" aria-pressed="false" data-flag>Mark for review</button>
+        </div>
+        {% if q.passage %}<div class="content">{{ q.passage|content }}</div>{% endif %}
+        {% if q.figure %}<figure class="q-figure"><img src="{% static 'figures/'|add:q.figure %}" alt="Diagram for this question"></figure>{% endif %}
+        <div class="content">{{ q.stem|content }}</div>
+        {% if q.answer_type == "MCQ" %}
+          <fieldset class="choices">
+            <legend class="sr-only">Answer choices for question {{ item.position }}</legend>
+            {% for c in q.choices.all %}
+              <label class="choice">
+                <input type="radio" name="q{{ item.position }}" value="{{ c.label }}">
+                <span class="letter">{{ c.label }}</span>
+                <span class="content">{{ c.text|inline_content }}</span>
+              </label>
+            {% endfor %}
+          </fieldset>
+        {% else %}
+          <div class="spr">
+            <label for="spr-{{ item.position }}">Your answer</label>
+            <input id="spr-{{ item.position }}" type="text" maxlength="6" autocomplete="off" spellcheck="false" data-spr>
+            <p class="muted">Enter a whole number, fraction (like 3/4), or decimal. Don't enter symbols such as $ or %.</p>
+          </div>
+        {% endif %}
+      </div>
+    </section>
+    {% endwith %}
+  {% endfor %}
+</div>
+
+<div class="test-nav">
+  <button class="btn secondary" type="button" id="prev">Back</button>
+  <span class="spacer"></span>
+  <button class="linklike" type="button" id="open-overview">Question <span id="current-num">1</span> of {{ items|length }} ▾</button>
+  <span class="spacer"></span>
+  <button class="btn" type="button" id="next">Next</button>
+</div>
+
+<dialog id="overview" aria-labelledby="overview-title">
+  <h2 id="overview-title" style="margin-top:0">Check your work</h2>
+  <p class="muted" id="overview-summary"></p>
+  <div class="legend">
+    <span>■ Answered</span><span>□ Unanswered</span><span style="color:var(--warn)">● Marked for review</span>
+  </div>
+  <div class="navigator" id="navigator"></div>
+  <form method="post" action="{% url 'exams:submit' attempt.pk %}" id="submit-form" style="display:flex;gap:12px;flex-wrap:wrap">
+    {% csrf_token %}
+    <input type="hidden" name="auto" value="0">
+    <button class="btn" type="submit">Submit test</button>
+    <button class="btn secondary" type="button" id="close-overview">Keep working</button>
+  </form>
+</dialog>
+
+{{ state|json_script:"attempt-state" }}
+{% endblock %}
+
+{% block scripts %}<script src="{% static 'js/take.js' %}"></script>{% endblock %}

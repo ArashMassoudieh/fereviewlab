@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="400" height="260" fill="#fff"/>
+<path d="M60,30 L60,220 L260,220 L260,30" class="o" style="fill:none"/>
+<rect x="61" y="60" width="198" height="159" style="fill:#d6e6f5;stroke:none"/>
+<line x1="60" y1="60" x2="260" y2="60" class="thin"/>
+<polygon points="101,47.4 119,47.4 110,60" class="thin" style="fill:#fff"/>
+<line x1="102.8" y1="64" x2="117.2" y2="64" class="thin"/>
+<line x1="105.95" y1="68" x2="114.05" y2="68" class="thin"/>
+<line x1="258" y1="186" x2="262" y2="186" class="o"/>
+<line x1="258" y1="202" x2="262" y2="202" class="o"/>
+<path d="M262,186 Q310,190 340,240" class="thin" style="fill:none"/>
+<path d="M262,202 Q300,206 324,240" class="thin" style="fill:none"/>
+<rect x="258" y="187" width="4" height="14" style="fill:#d6e6f5;stroke:none"/>
+<line x1="290" y1="60" x2="290" y2="194" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<line x1="260" y1="60" x2="295" y2="60" class="dim"/>
+<line x1="260" y1="194" x2="295" y2="194" class="dim"/>
+<text x="298" y="132.0" text-anchor="start">4 m</text>
+<line x1="240" y1="194" x2="300" y2="194" class="dash"/>
+<text x="160" y="150" text-anchor="middle" class="s">Water</text>
+<text x="160" y="245" text-anchor="middle" class="s">Orifice: d = 50 mm, C = 0.62</text>
+</svg>

@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% load content %}
+{% block title %}{{ lesson.title }} · {{ site.site_name }}{% endblock %}
+{% block extra_head %}{% include "katex.html" %}{% endblock %}
+
+{% block content %}
+  <p class="muted small"><a href="{% url 'lessons:index' %}">Subjects</a> › {{ lesson.domain_name }}</p>
+  <div class="lesson-layout">
+    <article class="lesson card">
+      <h1>{{ lesson.title }}</h1>
+      {% if lesson.summary %}<p class="lead">{{ lesson.summary }}</p>{% endif %}
+      {% if not lesson.is_published %}<p class="pill skip">Draft: only staff can see this lesson.</p>{% endif %}
+
+      {% if videos %}
+        <section class="videos">
+          <h2>Videos</h2>
+          {% for v in videos %}
+            <div class="video">
+              {% if v.embed %}
+                <div class="video-frame"><iframe src="{{ v.embed }}" title="{{ v.title }}" loading="lazy" allowfullscreen
+                  allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"></iframe></div>
+              {% endif %}
+              <p><a href="{{ v.url }}" target="_blank" rel="noopener">{{ v.title }}</a>{% if v.minutes %} <span class="muted">· {{ v.minutes }} min</span>{% endif %}</p>
+            </div>
+          {% endfor %}
+        </section>
+      {% endif %}
+
+      <div class="content lesson-body">{{ lesson.body_with_static_urls|content }}</div>
+    </article>
+
+    <aside class="lesson-side">
+      <div class="card">
+        <h3>Check your understanding</h3>
+        {% if lesson.quiz %}
+          <p class="muted">{{ lesson.quiz.num_questions }} multiple-choice questions · {{ lesson.quiz.time_limit_minutes }} minutes. You're graded at the end and see a worked solution for every question.</p>
+          {% if not user.is_authenticated %}
+            <a class="btn" href="{% url 'login' %}?next={{ request.path|urlencode }}">Log in to take the quiz</a>
+            <p class="muted small">No account? <a href="{% url 'signup' %}">Sign up</a> — it's free.</p>
+          {% elif quiz_ready %}
+            <form method="post" action="{% url 'exams:start' lesson.quiz.pk %}">{% csrf_token %}
+              <button class="btn" type="submit">Start the quiz</button>
+            </form>
+          {% else %}
+            <p class="muted">The quiz isn't available yet.</p>
+          {% endif %}
+          {% if attempts %}
+            <h4>Your attempts</h4>
+            <ul class="attempt-list">
+              {% for a in attempts %}
+                <li><a href="{% url 'exams:results' a.pk %}">{{ a.submitted_at|date:"M j" }}</a> — {{ a.correct_count }}/{{ a.total_count }} ({{ a.percent }}%)</li>
+              {% endfor %}
+            </ul>
+          {% endif %}
+        {% else %}
+          <p class="muted">A quiz for this subject is coming soon.</p>
+        {% endif %}
+      </div>
+    </aside>
+  </div>
+{% endblock %}

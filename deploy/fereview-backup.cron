@@ -1,0 +1,2 @@
+# Nightly database dump at 03:30 UTC, keeping 14 days. Installed as /etc/cron.d/fereview-backup.
+30 3 * * * fereview pg_dump -Fc fereview > /srv/fereview/backups/fereview-$(date +\%F).dump && find /srv/fereview/backups -name '*.dump' -mtime +14 -delete

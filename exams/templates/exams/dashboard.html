@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}Practice tests · {{ site.site_name }}{% endblock %}
+{% block content %}
+  <h1>Practice tests</h1>
+
+  {% if open_attempt %}
+    <div class="banner">
+      <div>
+        <strong>Test in progress:</strong> {{ open_attempt.title }}<br>
+        <span class="muted">About {{ open_attempt.minutes_remaining }} minute{{ open_attempt.minutes_remaining|pluralize }} left · the timer keeps running while you're away.</span>
+      </div>
+      <a class="btn" href="{% url 'exams:take' open_attempt.pk %}">Resume</a>
+    </div>
+  {% endif %}
+
+  <div class="grid">
+    {% for t in templates %}
+      <div class="card test-card">
+        <h3>{{ t.name }}</h3>
+        <span class="muted">{{ t.get_section_display }} · {{ t.num_questions }} questions · {{ t.time_limit_minutes }} minutes</span>
+        {% if t.description %}<span>{{ t.description }}</span>{% endif %}
+        {% if t.available %}
+          <form method="post" action="{% url 'exams:start' t.pk %}">
+            {% csrf_token %}
+            <button class="btn" type="submit" {% if open_attempt %}disabled title="Finish your current test first"{% endif %}>Start</button>
+          </form>
+        {% else %}
+          <p class="muted">Staff only: needs {{ t.num_questions }} approved questions; the bank has {{ t.available_question_count }}.</p>
+        {% endif %}
+      </div>
+    {% empty %}
+      <p class="muted">No tests are available yet. Check back soon.</p>
+    {% endfor %}
+  </div>
+
+  <h2>Your results</h2>
+  {% if history %}
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>Date</th><th>Test</th><th>Score</th><th></th></tr></thead>
+        <tbody>
+          {% for a in history %}
+            <tr>
+              <td>{{ a.started_at|date:"M j, Y g:i A" }}</td>
+              <td>{{ a.title }}{% if a.timed_out %} <span class="muted">(time ran out)</span>{% endif %}</td>
+              <td>{{ a.correct_count }} / {{ a.total_count }} ({{ a.percent }}%)</td>
+              <td><a href="{% url 'exams:results' a.pk %}">Review</a></td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% else %}
+    <p class="muted">You haven't finished any tests yet.</p>
+  {% endif %}
+{% endblock %}

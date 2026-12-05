@@ -1,0 +1,252 @@
+{% extends "base.html" %}
+{% load static content %}
+{% block title %}Home · {{ site.site_name }}{% endblock %}
+
+{% block content %}
+  <section class="hello">
+    <div>
+      <h1>Hi, {{ user.first_name|default:user.username }} 👋</h1>
+      {% if not progress.tests %}
+        <p class="muted">Take your first practice test to start earning points and badges.</p>
+      {% elif progress.practiced_today %}
+        <p class="muted">You practiced today. Nice work — come back tomorrow to keep your streak going.</p>
+      {% elif progress.current_streak %}
+        <p class="streak-nudge">🔥 You're on a {{ progress.current_streak }}-day streak. Practice today to keep it alive!</p>
+      {% else %}
+        <p class="muted">Ready for some practice? Every test earns points toward your next level.</p>
+      {% endif %}
+    </div>
+    <div class="level-card" aria-label="Level {{ progress.level }}, {{ progress.points }} points">
+      <div class="level-top">
+        <span class="level-badge">Level {{ progress.level }}</span>
+        <span><strong>{{ progress.points }}</strong> <span class="muted">points</span></span>
+      </div>
+      <div class="level-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="{{ progress.level_percent }}">
+        <span style="width: {{ progress.level_percent }}%"></span>
+      </div>
+      <div class="muted small">{{ progress.points_to_next_level }} points to level {{ progress.level|add:1 }}</div>
+    </div>
+  </section>
+
+  {% if open_attempt %}
+    <div class="banner">
+      <div>
+        <strong>Test in progress:</strong> {{ open_attempt.title }}<br>
+        <span class="muted">About {{ open_attempt.minutes_remaining }} minute{{ open_attempt.minutes_remaining|pluralize }} left · the timer keeps running while you're away.</span>
+      </div>
+      <a class="btn" href="{% url 'exams:take' open_attempt.pk %}">Resume</a>
+    </div>
+  {% endif %}
+
+  <div class="score-row">
+    {% if site.composite_sections %}
+      <div class="score-tile composite-tile">
+        <div class="stat-label">Composite score</div>
+        {% if composite is not None %}
+          <div class="score-value">{{ composite }}<span class="muted small"> / {{ site.scale.high }}</span></div>
+          <div class="score-bar"><span style="width: {% widthratio composite site.scale.high 100 %}%"></span></div>
+          <div class="muted small">Average of English, Math, and Reading, like the real ACT.</div>
+        {% else %}
+          <div class="score-value muted">–</div>
+          <div class="muted small">Appears once you have English, Math, and Reading scores.</div>
+        {% endif %}
+      </div>
+    {% endif %}
+    {% for s in sections %}
+      <div class="score-tile">
+        <div class="stat-label">{% if s.code == 'FEC' %}FE readiness{% else %}{{ s.name }} score{% endif %}</div>
+        {% if s.score is not None %}
+          <div class="score-value">{{ s.score }}<span class="muted small"> / {{ s.max }}</span>
+            {% if s.change %}<span class="score-change {% if s.change > 0 %}up{% else %}down{% endif %}">{% if s.change > 0 %}▲{% else %}▼{% endif %} {% if s.change > 0 %}{{ s.change }}{% else %}{{ s.change|stringformat:"d"|slice:"1:" }}{% endif %}</span>{% endif %}
+          </div>
+          <div class="score-bar"><span style="width: {% widthratio s.score s.max 100 %}%"></span></div>
+          <div class="muted small">Based on {{ s.answers }} answer{{ s.answers|pluralize }}. 70+ means you're on track to pass.</div>
+        {% else %}
+          <div class="score-value muted">–</div>
+          <div class="muted small">Your score appears after your first {{ s.name }} test.</div>
+        {% endif %}
+      </div>
+    {% endfor %}
+  </div>
+
+  <div class="stat-row">
+    <div class="stat-tile">
+      <div class="stat-label">Current streak</div>
+      <div class="stat-value">{% if progress.current_streak %}🔥 {% endif %}{{ progress.current_streak }} day{{ progress.current_streak|pluralize }}</div>
+      <div class="muted small">Best: {{ progress.best_streak }} day{{ progress.best_streak|pluralize }}</div>
+    </div>
+    <div class="stat-tile">
+      <div class="stat-label">Tests finished</div>
+      <div class="stat-value">{{ progress.tests }}</div>
+      <div class="muted small">{{ progress.answered }} questions answered</div>
+    </div>
+    <div class="stat-tile">
+      <div class="stat-label">Accuracy</div>
+      <div class="stat-value">{% if progress.accuracy is not None %}{{ progress.accuracy }}%{% else %}–{% endif %}</div>
+      <div class="muted small">of questions you answered</div>
+    </div>
+    <div class="stat-tile">
+      <div class="stat-label">Badges</div>
+      <div class="stat-value">{{ earned_count }} <span class="muted small">/ {{ badges|length }}</span></div>
+      <div class="muted small"><a href="#badges">See all</a></div>
+    </div>
+  </div>
+
+  <h2>Study by subject</h2>
+  <div class="grid">
+    {% for lesson in lessons %}
+      <a class="card test-card lesson-card" href="{{ lesson.get_absolute_url }}">
+        <h3>{{ lesson.title }}</h3>
+        <span class="muted">{% if lesson.reading_minutes %}{{ lesson.reading_minutes }}-min lesson{% else %}Lesson{% endif %}{% if lesson.quiz %} · {{ lesson.quiz.num_questions }}-question quiz{% endif %}</span>
+        {% if lesson.pk in best_scores %}<span class="pill {% if best_scores|get_item:lesson.pk >= 70 %}good{% else %}skip{% endif %}">Best {{ best_scores|get_item:lesson.pk }}%</span>{% endif %}
+      </a>
+    {% empty %}
+      <p class="muted">Lessons are on the way.</p>
+    {% endfor %}
+  </div>
+  <p><a href="{% url 'lessons:index' %}">All FE Civil subjects →</a></p>
+
+  <h2>Practice tests</h2>
+  <div class="grid">
+    {% for t in templates %}
+      <div class="card test-card">
+        <h3>{{ t.name }}</h3>
+        <span class="muted">{{ t.num_questions }} questions · {{ t.time_limit_minutes }} minutes</span>
+        <form method="post" action="{% url 'exams:start' t.pk %}">
+          {% csrf_token %}
+          <button class="btn" type="submit" {% if open_attempt %}disabled title="Finish your current test first"{% endif %}>Start</button>
+        </form>
+      </div>
+    {% empty %}
+      <p class="muted">No tests are available yet. Check back soon.</p>
+    {% endfor %}
+  </div>
+
+  {% if scored_tests >= 2 %}
+    <h2>Your scores over time</h2>
+    <div class="card trend-card">
+      <div class="legend" id="trend-legend"></div>
+      <div id="trend-chart" class="trend-chart"></div>
+      <details class="table-view">
+        <summary>Show as a table</summary>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Date</th><th>Test</th><th>FE readiness</th><th>Correct</th></tr></thead>
+            <tbody>
+              {% for p in progress.trend reversed %}
+                <tr><td>{{ p.date }}</td><td>{{ p.test }}</td><td>{{ p.score|default:"–" }}</td><td>{{ p.correct }} ({{ p.percent }}%)</td></tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </details>
+    </div>
+    {{ progress.trend|json_script:"trend-data" }}
+  {% endif %}
+
+  <div class="two-col">
+    <div>
+      <h2>Practice calendar</h2>
+      <div class="card">
+        <div class="calendar" role="img" aria-label="Days you practiced in the last five weeks">
+          {% for label in "MTWTFSS" %}<span class="cal-head">{{ label }}</span>{% endfor %}
+          {% for week in calendar %}{% for day in week %}
+            <span class="cal-day{% if day.active %} active{% endif %}{% if day.today %} today{% endif %}{% if day.future %} future{% endif %}"
+                  title="{{ day.date|date:'D, M j' }}{% if day.active %} · practiced{% endif %}"></span>
+          {% endfor %}{% endfor %}
+        </div>
+        <div class="muted small cal-legend"><span class="cal-day active"></span> practiced <span class="cal-day today"></span> today</div>
+      </div>
+    </div>
+    <div>
+      <h2>Needs improvement</h2>
+      <div class="card">
+        {% if needs_work %}
+          <p class="muted small" style="margin-top:0">Based on all your past tests, with recent ones counting more. Practice quizzes mix questions you missed before with new ones at your level.</p>
+          {% for s in needs_work %}
+            <div class="focus-row">
+              <div><strong>{{ s.name }}</strong><div class="muted small">{{ s.section }} · {{ s.domain }} · {{ s.correct }}/{{ s.answers }} correct</div></div>
+              <div class="focus-actions">
+                <span class="focus-score">{{ s.score }} <span class="muted small">(−{{ s.gap }})</span></span>
+                <form method="post" action="{% url 'exams:practice_skill' %}">
+                  {% csrf_token %}<input type="hidden" name="skill" value="{{ s.name }}">
+                  <button class="btn btn-sm" type="submit" {% if open_attempt %}disabled title="Finish your current test first"{% endif %}>Practice this skill</button>
+                </form>
+              </div>
+            </div>
+          {% endfor %}
+          <div class="weak-actions">
+            {% for code, name in weak_sections %}
+              <form method="post" action="{% url 'exams:practice_weak_skills' %}">
+                {% csrf_token %}<input type="hidden" name="section" value="{{ code }}">
+                <button class="btn secondary btn-sm" type="submit" {% if open_attempt %}disabled title="Finish your current test first"{% endif %}>Practice my weak {{ name }} skills</button>
+              </form>
+            {% endfor %}
+          </div>
+        {% elif has_history %}
+          <p style="margin:0">No weak spots right now: all your skills are close to your overall level. 🎉</p>
+        {% else %}
+          <p class="muted" style="margin:0">After a few tests, the skills that need the most work show up here.</p>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+
+  {% if has_history %}
+    <h2>Skill scores</h2>
+    <div class="two-col skill-cols">
+      {% for s in sections %}{% if s.skills %}
+        <div class="card">
+          <h3 class="skill-head">{{ s.name }}</h3>
+          {% for k in s.skills %}
+            <div class="skill-row" title="{{ k.correct }}/{{ k.answers }} correct">
+              <span>{{ k.name }}</span>
+              <div class="bar"><span style="width: {% widthratio k.score s.max 100 %}%"></span></div>
+              <span class="small skill-num">{{ k.score }}</span>
+              <form method="post" action="{% url 'exams:practice_skill' %}">
+                {% csrf_token %}<input type="hidden" name="skill" value="{{ k.name }}">
+                <button class="linklike small" type="submit" {% if open_attempt %}disabled{% endif %} aria-label="Practice {{ k.name }}">Practice</button>
+              </form>
+            </div>
+          {% endfor %}
+        </div>
+      {% endif %}{% endfor %}
+    </div>
+  {% endif %}
+
+  <h2 id="badges">Badges</h2>
+  <div class="badge-grid">
+    {% for b in badges %}
+      <div class="badge{% if not b.earned %} locked{% endif %}" title="{{ b.badge.description }}">
+        <div class="badge-icon" aria-hidden="true">{{ b.badge.icon }}</div>
+        <div>
+          <div class="badge-name">{{ b.badge.name }}</div>
+          <div class="muted small">{% if b.earned %}Earned {{ b.earned_at|date:"M j" }}{% else %}🔒 {{ b.badge.description }}{% endif %}</div>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+
+  {% if recent %}
+    <h2>Recent tests</h2>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>Date</th><th>Test</th><th>Score</th><th></th></tr></thead>
+        <tbody>
+          {% for a in recent %}
+            <tr>
+              <td>{{ a.submitted_at|date:"M j, g:i A" }}</td>
+              <td>{{ a.title }}</td>
+              <td>{{ a.correct_count }} / {{ a.total_count }} ({{ a.percent }}%)</td>
+              <td><a href="{% url 'exams:results' a.pk %}">Review</a></td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% endif %}
+{% endblock %}
+
+{% block scripts %}
+  {% if scored_tests >= 2 %}<script src="{% static 'js/trend.js' %}"></script>{% endif %}
+{% endblock %}

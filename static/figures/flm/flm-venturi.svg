@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 210" width="480" height="210">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="480" height="210" fill="#fff"/>
+<rect x="20" y="60" width="110" height="90" style="fill:#d6e6f5;stroke:none"/>
+<polygon points="130,60 200,82 200,128 130,150" class="thin" style="fill:#d6e6f5"/>
+<rect x="200" y="82" width="50" height="46" style="fill:#d6e6f5;stroke:none"/>
+<polygon points="250,82 380,60 380,150 250,128" class="thin" style="fill:#d6e6f5"/>
+<rect x="380" y="60" width="80" height="90" style="fill:#d6e6f5;stroke:none"/>
+<path d="M20,60 L130,60 L200,82 L250,82 L380,60 L460,60" class="o" style="fill:none"/>
+<path d="M20,150 L130,150 L200,128 L250,128 L380,150 L460,150" class="o" style="fill:none"/>
+<line x1="20" y1="105" x2="460" y2="105" class="dash"/>
+<line x1="40" y1="105" x2="90" y2="105" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="80" y1="60" x2="80" y2="30" class="thin"/>
+<line x1="225" y1="82" x2="225" y2="30" class="thin"/>
+<text x="80" y="22" text-anchor="middle">p₁</text>
+<text x="225" y="22" text-anchor="middle">p₂</text>
+<text x="75" y="180" text-anchor="middle" class="s">D₁ = 200 mm</text>
+<text x="225" y="180" text-anchor="middle" class="s">D₂ = 100 mm</text>
+<text x="380" y="25" text-anchor="middle" class="s">p₁ − p₂ = 30 kPa</text>
+<text x="380" y="42" text-anchor="middle" class="s">C = 0.98</text>
+</svg>

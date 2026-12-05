@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}{{ site.site_name }} · FE Civil review: lessons and practice exams{% endblock %}
+
+{% block content %}
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">{{ site.test_name }} exam review</p>
+      <h1>{{ site.tagline }}</h1>
+      <p class="lead">Short lessons and videos for every FE Civil subject, followed by timed, FE-style quizzes with diagrams. You're graded the moment you finish and see a worked solution for every question.</p>
+      <div class="hero-actions">
+        <a class="btn btn-lg" href="{% url 'signup' %}">Create a free account</a>
+        <a class="btn btn-lg secondary" href="{% url 'lessons:index' %}">Browse subjects</a>
+      </div>
+    </div>
+
+    <div class="preview" aria-hidden="true">
+      <div class="preview-bar"><span>Fluid Mechanics quiz</span><span class="preview-timer">52:18</span></div>
+      <div class="preview-body">
+        <div class="q-head"><span class="q-num">9</span><span class="muted small">Mark for review</span></div>
+        <img src="{% static 'figures/flm/flm-vertical-gate.svg' %}" alt="" style="max-width:100%;max-height:150px;display:block;margin:0 auto 8px">
+        <p class="small">The resultant hydrostatic force on the 2-m-wide gate is most nearly:</p>
+        <div class="preview-choice"><span class="letter">A</span>58.9 kN</div>
+        <div class="preview-choice"><span class="letter">B</span>88.3 kN</div>
+        <div class="preview-choice picked"><span class="letter">C</span>147 kN</div>
+        <div class="preview-choice"><span class="letter">D</span>235 kN</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="feature">
+      <div class="feature-icon">📖</div>
+      <h3>Learn each subject</h3>
+      <p>Concise lessons organized like the NCEES specification, with worked examples, videos, and the exact equations you'll find in the FE Reference Handbook.</p>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">📝</div>
+      <h3>Practice like the real exam</h3>
+      <p>Timed multiple-choice quizzes with FE-style diagrams. Every wrong choice comes from a real, common mistake, so you learn what to avoid.</p>
+    </div>
+    <div class="feature">
+      <div class="feature-icon">✅</div>
+      <h3>See every solution</h3>
+      <p>Instant grading with a step-by-step solution for each question, your readiness score, and the skills that need more work.</p>
+    </div>
+  </section>
+
+  <section class="how">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><strong>Pick a subject</strong><span class="muted">Start with Fluid Mechanics; more subjects are on the way.</span></li>
+      <li><strong>Read and watch</strong><span class="muted">A focused lesson with examples and videos.</span></li>
+      <li><strong>Take the quiz</strong><span class="muted">25 questions in 75 minutes, graded with full solutions.</span></li>
+    </ol>
+  </section>
+
+  <section class="cta">
+    <h2>Ready to start?</h2>
+    <a class="btn btn-lg" href="{% url 'signup' %}">Create a free account</a>
+  </section>
+{% endblock %}

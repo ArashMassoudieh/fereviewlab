@@ -1,0 +1,207 @@
+{% extends "base.html" %}
+{% load content static %}
+{% block title %}Results · {{ attempt.title }} · {{ site.site_name }}{% endblock %}
+{% block extra_head %}{% include "katex.html" %}{% endblock %}
+
+{% block content %}
+  <p class="muted">{% if lesson %}<a href="{{ lesson.get_absolute_url }}">← Back to the {{ lesson.title }} lesson</a>{% else %}<a href="{% url 'exams:dashboard' %}">← Practice tests</a>{% endif %}</p>
+  <h1>{{ attempt.title }}</h1>
+
+  {% if reward %}
+  <section class="celebrate" id="celebrate" data-attempt="{{ attempt.pk }}">
+    <div class="confetti" aria-hidden="true"></div>
+    <h2>{% if attempt.percent == 100 %}Perfect score! 💯{% elif reward.personal_best %}New high score! 📈{% elif attempt.percent >= 80 %}Great work! 🎉{% elif attempt.percent >= 50 %}Nice effort! 💪{% else %}Every test makes you sharper. 💪{% endif %}</h2>
+    <div class="celebrate-grid">
+      <div>
+        <div class="points-earned">+{{ reward.points }} points</div>
+        <ul class="breakdown">
+          {% for label, points in reward.breakdown %}<li><span>{{ label }}</span><span>+{{ points }}</span></li>{% endfor %}
+        </ul>
+      </div>
+      {% if reward.new_badges %}
+        <div>
+          <div class="muted small" style="margin-bottom:6px">New badge{{ reward.new_badges|length|pluralize }} unlocked</div>
+          <div class="new-badges">
+            {% for b in reward.new_badges %}
+              <div class="new-badge"><span style="font-size:1.6rem" aria-hidden="true">{{ b.icon }}</span><div><strong>{{ b.name }}</strong><div class="muted small">{{ b.description }}</div></div></div>
+            {% endfor %}
+          </div>
+        </div>
+      {% endif %}
+    </div>
+    {% if reward.score is not None %}
+      <div class="score-callout">
+        Your FE readiness: <strong>{{ reward.score }}</strong> / {{ score_max }}
+        {% if reward.score_change %}<span class="score-change {% if reward.score_change > 0 %}up{% else %}down{% endif %}">{% if reward.score_change > 0 %}▲ {{ reward.score_change }}{% else %}▼ {{ reward.score_change|stringformat:"d"|slice:"1:" }}{% endif %}</span>{% endif %}
+      </div>
+    {% endif %}
+    <div class="highlights">
+      {% if reward.level_after > reward.level_before %}<span class="highlight">⬆️ Level up! You're now level {{ reward.level_after }}</span>{% endif %}
+      {% if reward.personal_best %}<span class="highlight">📈 New high score, up from {{ reward.previous_best }}</span>{% endif %}
+      {% if reward.streak_after >= 2 %}<span class="highlight">🔥 {{ reward.streak_after }}-day streak</span>{% endif %}
+    </div>
+  </section>
+  {% endif %}
+
+  <div class="card score-head">
+    <div>
+      <div class="score-big">{{ attempt.correct_count }}<span class="muted" style="font-size:1.4rem"> / {{ attempt.total_count }}</span></div>
+      <div class="muted">{{ attempt.percent }}% correct</div>
+    </div>
+    <div>
+      <div>Answered {{ answered_count }} of {{ attempt.total_count }}</div>
+      <div class="muted">{{ attempt.started_at|date:"M j, Y g:i A" }} · time used: {{ attempt.started_at|timesince:attempt.submitted_at }}</div>
+      {% if attempt.timed_out %}<div style="color:var(--warn)">Time ran out; the test was submitted automatically.</div>{% endif %}
+    </div>
+  </div>
+
+  <h2>By skill</h2>
+  <div class="table-wrap">
+    <table class="data">
+      <thead><tr><th>Skill</th><th>Correct</th><th style="width:30%"></th></tr></thead>
+      <tbody>
+        {% for d in breakdown %}
+          <tr><td><strong>{{ d.name }}</strong></td><td><strong>{{ d.correct }} / {{ d.total }}</strong></td>
+            <td><div class="bar"><span style="width:{% widthratio d.correct d.total 100 %}%"></span></div></td></tr>
+          {% for s in d.skills %}
+            <tr><td style="padding-left:28px">{{ s.name }}</td><td>{{ s.correct }} / {{ s.total }}</td><td></td></tr>
+          {% endfor %}
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Questions</h2>
+  <p><label><input type="checkbox" id="only-missed"> Show only questions I missed</label></p>
+  {% for item in items %}
+    {% with q=item.question %}
+    <details class="review-item" data-correct="{{ item.is_correct|yesno:'1,0' }}">
+      <summary>
+        <strong>Question {{ item.position }}</strong>
+        {% if item.is_correct %}<span class="pill good">Correct</span>
+        {% elif item.response %}<span class="pill bad">Incorrect</span>
+        {% else %}<span class="pill skip">Not answered</span>{% endif %}
+        <span class="muted">{{ q.skill }} · {% if q.difficulty_score %}Difficulty {{ q.difficulty_score }}/10{% else %}{{ q.get_difficulty_display }}{% endif %}</span>
+      </summary>
+      <div class="body">
+        {% if q.passage %}<div class="content">{{ q.passage|content }}</div><hr>{% endif %}
+        {% if q.figure %}<figure class="q-figure"><img src="{% static 'figures/'|add:q.figure %}" alt="Diagram for this question"></figure>{% endif %}
+        <div class="content">{{ q.stem|content }}</div>
+        {% if q.answer_type == "MCQ" %}
+          {% for c in q.choices.all %}
+            <div class="review-choice{% if c.is_correct %} correct{% elif c.label == item.response %} picked-wrong{% endif %}">
+              <strong>{{ c.label }}.</strong> <span class="content">{{ c.text|inline_content }}</span>
+              {% if c.is_correct %} <span class="pill good">Correct answer</span>{% endif %}
+              {% if c.label == item.response %} <span class="pill {% if c.is_correct %}good{% else %}bad{% endif %}">Your answer</span>{% endif %}
+              {% if c.rationale %}<div class="rationale">{{ c.rationale }}</div>{% endif %}
+            </div>
+          {% endfor %}
+        {% else %}
+          <p>Your answer: <strong>{{ item.response|default:"(none)" }}</strong></p>
+          <p>Correct answer{{ q.accepted_answers|length|pluralize }}: <strong>{{ q.accepted_answers|join:", " }}</strong></p>
+        {% endif %}
+        <div class="explanation content"><p><strong>Explanation</strong></p>{{ q.explanation|content }}</div>
+        <div class="report" data-position="{{ item.position }}">
+          {% if item.position in reported %}
+            <p class="muted report-done">✓ You reported a problem with this question. Thanks!</p>
+          {% else %}
+            <button type="button" class="linklike report-open">⚑ Report a problem with this question</button>
+            <form class="report-form" hidden>
+              <label for="report-cat-{{ item.position }}">What's wrong?</label>
+              <select id="report-cat-{{ item.position }}" name="category" required>
+                <option value="">Choose one…</option>
+                {% for value, label in report_categories %}<option value="{{ value }}">{{ label }}</option>{% endfor %}
+              </select>
+              <label for="report-msg-{{ item.position }}">Details <span class="muted">(optional, but helpful)</span></label>
+              <textarea id="report-msg-{{ item.position }}" name="message" rows="3" maxlength="1000"
+                        placeholder="e.g. I think C is also correct because…"></textarea>
+              <div class="report-actions">
+                <button class="btn" type="submit">Send report</button>
+                <button class="linklike report-cancel" type="button">Cancel</button>
+                <span class="report-error" role="alert"></span>
+              </div>
+            </form>
+          {% endif %}
+        </div>
+      </div>
+    </details>
+    {% endwith %}
+  {% endfor %}
+{% endblock %}
+
+{% block scripts %}
+<script>
+  // A short confetti burst the first time a student sees these results.
+  (function () {
+    const box = document.getElementById("celebrate");
+    if (!box || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const key = "celebrated-" + box.dataset.attempt;
+    try { if (sessionStorage.getItem(key) || localStorage.getItem(key)) return; localStorage.setItem(key, "1"); } catch {}
+    const colors = ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4"];
+    const layer = box.querySelector(".confetti");
+    for (let i = 0; i < 60; i++) {
+      const bit = document.createElement("i");
+      bit.style.left = Math.random() * 100 + "%";
+      bit.style.background = colors[i % colors.length];
+      bit.style.animationDelay = Math.random() * 0.6 + "s";
+      bit.style.transform = `rotate(${Math.random() * 360}deg)`;
+      layer.append(bit);
+    }
+  })();
+</script>
+<form id="csrf-holder" hidden>{% csrf_token %}</form>
+<script>
+  // "Report a problem" forms: open, cancel, and send without leaving the page.
+  const reportUrl = "{% url 'exams:report' attempt.pk %}";
+  const csrfToken = document.querySelector("#csrf-holder [name=csrfmiddlewaretoken]").value;
+  document.addEventListener("click", (e) => {
+    const box = e.target.closest(".report");
+    if (!box) return;
+    if (e.target.matches(".report-open")) {
+      e.target.hidden = true;
+      box.querySelector(".report-form").hidden = false;
+      box.querySelector("select").focus();
+    } else if (e.target.matches(".report-cancel")) {
+      box.querySelector(".report-form").hidden = true;
+      box.querySelector(".report-open").hidden = false;
+    }
+  });
+  document.addEventListener("submit", async (e) => {
+    if (!e.target.matches(".report-form")) return;
+    e.preventDefault();
+    const form = e.target;
+    const box = form.closest(".report");
+    const error = form.querySelector(".report-error");
+    const button = form.querySelector("[type=submit]");
+    button.disabled = true;
+    error.textContent = "";
+    try {
+      const res = await fetch(reportUrl, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "X-CSRFToken": csrfToken },
+        body: JSON.stringify({
+          position: Number(box.dataset.position),
+          category: form.elements.category.value,
+          message: form.elements.message.value,
+        }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok || res.status === 409) {
+        box.innerHTML = '<p class="muted report-done">✓ Thanks! Your report was sent and we\'ll review this question.</p>';
+        return;
+      }
+      error.textContent = data.error || "Couldn't send the report. Please try again.";
+    } catch {
+      error.textContent = "Couldn't reach the server. Check your connection and try again.";
+    }
+    button.disabled = false;
+  });
+</script>
+<script>
+  document.getElementById("only-missed").addEventListener("change", (e) => {
+    for (const d of document.querySelectorAll(".review-item")) {
+      d.hidden = e.target.checked && d.dataset.correct === "1";
+    }
+  });
+</script>
+{% endblock %}

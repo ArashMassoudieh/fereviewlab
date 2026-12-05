@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" width="520" height="260">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="520" height="260" fill="#fff"/>
+<rect x="20" y="150" width="430" height="70" style="fill:#d6e6f5;stroke:none"/>
+<line x1="20" y1="150" x2="450" y2="150" class="o"/>
+<line x1="20" y1="220" x2="450" y2="220" class="o"/>
+<line x1="20" y1="185" x2="450" y2="185" class="dash"/>
+<line x1="40" y1="185" x2="95" y2="185" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="68" y="177" text-anchor="middle">V = ?</text>
+<path d="M200,181 L304,181 L304,40" class="o" style="fill:none"/>
+<path d="M200,189 L312,189 L312,48" class="o" style="fill:none"/>
+<line x1="200" y1="181" x2="200" y2="189" class="o"/>
+<text x="200" y="205" text-anchor="middle" class="s">Pitot-static tube</text>
+<path d="M304,40 L352,40 L352,128" class="thin" style="fill:none"/>
+<path d="M312,48 L340,48 L340,128" class="thin" style="fill:none"/>
+<path d="M312,48 L404,48" class="o" style="fill:none"/>
+<path d="M304,40 L416,40" class="o" style="fill:none"/>
+<rect x="353" y="40" width="14" height="72" style="fill:#d6e6f5;stroke:none"/>
+<rect x="405" y="48" width="14" height="44" style="fill:#d6e6f5;stroke:none"/>
+<rect x="353" y="112" width="14" height="16" style="fill:#a9adb3;stroke:none"/>
+<rect x="405" y="92" width="14" height="36" style="fill:#a9adb3;stroke:none"/>
+<rect x="353" y="122" width="66" height="14" style="fill:#a9adb3;stroke:none"/>
+<path d="M352,40 L352,128 Q352,138 362,138 L410,138 Q420,138 420,128 L420,40" class="o" style="fill:none"/>
+<path d="M368,52 L368,122 L404,122 L404,52" class="o" style="fill:none"/>
+<line x1="353" y1="112" x2="367" y2="112" class="thin"/>
+<line x1="405" y1="92" x2="419" y2="92" class="thin"/>
+<line x1="420" y1="112" x2="450" y2="112" class="dim"/>
+<line x1="420" y1="92" x2="450" y2="92" class="dim"/>
+<line x1="450" y1="92" x2="450" y2="112" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="458" y="107.0" text-anchor="start">80 mm</text>
+<text x="386" y="18" text-anchor="middle" class="s">Mercury manometer, SG = 13.6</text>
+<text x="344" y="100" text-anchor="end" class="s">p₀</text>
+<text x="428" y="75" text-anchor="start" class="s">pₛ</text>
+</svg>

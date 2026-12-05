@@ -1,0 +1,946 @@
+{
+  "questions": [
+    {
+      "id": "FLM-0001",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Fluid properties",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A tank holds \\(0.50\\ \\text{m}^3\\) of oil with a mass of 425 kg. The specific gravity of the oil is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.425",
+          "correct": false,
+          "rationale": "This divides the mass by 1,000 without first dividing by the volume to get density."
+        },
+        {
+          "label": "B",
+          "text": "0.850",
+          "correct": true,
+          "rationale": "SG = ρ/ρ_water = 850/1000 = 0.85."
+        },
+        {
+          "label": "C",
+          "text": "1.18",
+          "correct": false,
+          "rationale": "This is ρ_water/ρ_oil, the inverse of the specific gravity."
+        },
+        {
+          "label": "D",
+          "text": "8.34",
+          "correct": false,
+          "rationale": "This is the specific weight in kN/m³ (ρg), not the specific gravity."
+        }
+      ],
+      "explanation": "**Density:** \\(\\rho = m/V = 425/0.50 = 850\\ \\text{kg/m}^3\\)\n\n**Specific gravity** compares the density with that of water at 4°C (1000 kg/m³):\n\n\\[SG = \\frac{\\rho}{\\rho_w} = \\frac{850}{1000} = 0.85\\]\n\nSG is dimensionless. SG < 1, so the oil floats on water."
+    },
+    {
+      "id": "FLM-0002",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Fluid properties",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "An oil has a specific gravity of 0.90 and an absolute (dynamic) viscosity of \\(0.29\\ \\text{Pa·s}\\). Its kinematic viscosity, in m²/s, is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "\\(2.90 \\times 10^{-4}\\)",
+          "correct": false,
+          "rationale": "This uses the density of water (1000 kg/m³) instead of the oil's 900 kg/m³."
+        },
+        {
+          "label": "B",
+          "text": "\\(3.22 \\times 10^{-4}\\)",
+          "correct": true,
+          "rationale": "ν = μ/ρ = 0.29/900."
+        },
+        {
+          "label": "C",
+          "text": "\\(3.22 \\times 10^{-1}\\)",
+          "correct": false,
+          "rationale": "This divides by SG instead of by the density in kg/m³."
+        },
+        {
+          "label": "D",
+          "text": "\\(2.61 \\times 10^{2}\\)",
+          "correct": false,
+          "rationale": "This multiplies μ by ρ; kinematic viscosity divides μ by ρ."
+        }
+      ],
+      "explanation": "Kinematic viscosity is dynamic viscosity divided by density:\n\n\\[\\nu = \\frac{\\mu}{\\rho} = \\frac{0.29\\ \\text{Pa·s}}{0.90(1000\\ \\text{kg/m}^3)} = \\(3.22 \\times 10^{-4}\\)\\ \\text{m}^2/\\text{s}\\]\n\nUnits check: Pa·s = N·s/m² = kg/(m·s), so (kg/(m·s)) / (kg/m³) = m²/s."
+    },
+    {
+      "id": "FLM-0003",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Fluid properties",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A thin plate with an area of \\(0.5\\ \\text{m}^2\\) slides at a constant 2 m/s over a 2-mm-thick film of oil (μ = 0.05 Pa·s) on a fixed surface, as shown. Assuming a linear velocity profile, the force needed to move the plate is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.0250 N",
+          "correct": false,
+          "rationale": "This uses the gap as 2 m instead of 0.002 m (a units error)."
+        },
+        {
+          "label": "B",
+          "text": "25.0 N",
+          "correct": true,
+          "rationale": "F = τA = (μU/h)A = (0.05 × 2/0.002)(0.5) = 25 N."
+        },
+        {
+          "label": "C",
+          "text": "50.0 N",
+          "correct": false,
+          "rationale": "This is the shear stress in Pa; it still has to be multiplied by the plate area."
+        },
+        {
+          "label": "D",
+          "text": "100 N",
+          "correct": false,
+          "rationale": "This divides the shear stress by the area instead of multiplying."
+        }
+      ],
+      "explanation": "For a Newtonian fluid with a linear velocity profile, the shear stress is\n\n\\[\\tau = \\mu \\frac{dv}{dy} = \\mu \\frac{U}{h} = (0.05)\\frac{2}{0.002} = 50\\ \\text{Pa}\\]\n\nThe force on the plate is the shear stress times the wetted area:\n\n\\[F = \\tau A = (50)(0.5) = 25\\ \\text{N}\\]",
+      "figure": "flm/flm-plates.svg"
+    },
+    {
+      "id": "FLM-0004",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Fluid properties",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A clean glass tube with an inside diameter of 1 mm is placed vertically in water at 20°C (surface tension σ = 0.0728 N/m, contact angle θ = 0°). The capillary rise \\(h\\) is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "14.8 mm",
+          "correct": false,
+          "rationale": "This uses 2σ/(γd); the formula with the diameter is 4σ cosθ/(γd) (or 2σ cosθ/(γr) with the radius)."
+        },
+        {
+          "label": "B",
+          "text": "29.7 mm",
+          "correct": true,
+          "rationale": "h = 4σ cosθ/(γd) = 4(0.0728)/(9810 × 0.001) = 0.0297 m."
+        },
+        {
+          "label": "C",
+          "text": "59.4 mm",
+          "correct": false,
+          "rationale": "This puts the radius (0.5 mm) into the diameter formula 4σ/(γd)."
+        },
+        {
+          "label": "D",
+          "text": "291 mm",
+          "correct": false,
+          "rationale": "This uses the density (1000 kg/m³) where the specific weight (9810 N/m³) belongs."
+        }
+      ],
+      "explanation": "A force balance on the raised column (surface tension around the perimeter vs. the column's weight) gives\n\n\\[h = \\frac{4\\sigma \\cos\\theta}{\\gamma d} = \\frac{4(0.0728)(1)}{(9810)(0.001)} = 0.0297\\ \\text{m} \\approx 29.7\\ \\text{mm}\\]\n\nThis is why piezometer tubes should be wide (at least ~10 mm): narrow tubes read high because of capillarity.",
+      "figure": "flm/flm-capillary.svg"
+    },
+    {
+      "id": "FLM-0005",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Fluid properties",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Water has a bulk modulus of elasticity of 2.2 GPa. If the pressure on a volume of water is increased by 10 MPa, the percent decrease in its volume is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.00455 %",
+          "correct": false,
+          "rationale": "This is the fraction ΔV/V (0.00455) reported as if it were already a percentage."
+        },
+        {
+          "label": "B",
+          "text": "0.0455 %",
+          "correct": false,
+          "rationale": "This mixes MPa and GPa by a factor of 10."
+        },
+        {
+          "label": "C",
+          "text": "0.455 %",
+          "correct": true,
+          "rationale": "ΔV/V = Δp/E_v = 10 MPa/2,200 MPa = 0.00455 = 0.455%."
+        },
+        {
+          "label": "D",
+          "text": "4.55 %",
+          "correct": false,
+          "rationale": "This is ten times too large (a unit slip between MPa and GPa)."
+        }
+      ],
+      "explanation": "The bulk modulus relates a pressure change to the fractional change in volume:\n\n\\[E_v = -\\frac{\\Delta p}{\\Delta V / V} \\quad\\Rightarrow\\quad \\frac{\\Delta V}{V} = -\\frac{\\Delta p}{E_v} = -\\frac{10 \\times 10^6}{2.2 \\times 10^9} = -0.00455\\]\n\nThe volume drops by about **0.455%**. Water is nearly incompressible, which is why it is treated as incompressible in most FE problems."
+    },
+    {
+      "id": "FLM-0006",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Fluid statics",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "An open tank contains 2 m of oil (SG = 0.80) floating on 3 m of water, as shown. The gauge pressure at the bottom of the tank (point B) is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "29.4 kPa",
+          "correct": false,
+          "rationale": "This counts only the water layer and leaves out the weight of the oil above it."
+        },
+        {
+          "label": "B",
+          "text": "39.2 kPa",
+          "correct": false,
+          "rationale": "This treats the whole 5 m as oil."
+        },
+        {
+          "label": "C",
+          "text": "45.1 kPa",
+          "correct": true,
+          "rationale": "p = γ_w(0.80 × 2 + 3) = 9.81(4.6) = 45.1 kPa."
+        },
+        {
+          "label": "D",
+          "text": "49.1 kPa",
+          "correct": false,
+          "rationale": "This treats the whole 5 m as water; the oil is lighter than water."
+        }
+      ],
+      "explanation": "Pressure increases by \\(\\gamma \\Delta h\\) through each layer, starting from zero gauge pressure at the free surface:\n\n\\[p_B = \\gamma_{oil} h_{oil} + \\gamma_w h_w = (0.80)(9.81)(2) + (9.81)(3)\\]\n\n\\[p_B = 15.7 + 29.4 = 45.1\\ \\text{kPa (gauge)}\\]",
+      "figure": "flm/flm-layered-tank.svg"
+    },
+    {
+      "id": "FLM-0007",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Fluid statics",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A mercury U-tube manometer (SG = 13.6) is connected to a water pipe as shown. The mercury surface in the open leg is 0.40 m above the mercury–water interface in the left leg, and the center of the pipe (point A) is 0.25 m above that interface. The gauge pressure at A is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "49.4 kPa",
+          "correct": false,
+          "rationale": "This uses (SG_Hg − 1), the differential-manometer form, which applies only when water sits on both sides."
+        },
+        {
+          "label": "B",
+          "text": "50.9 kPa",
+          "correct": true,
+          "rationale": "p_A + γ_w(0.25) − γ_Hg(0.40) = 0 → p_A = 9.81(13.6 × 0.40 − 0.25) = 50.9 kPa."
+        },
+        {
+          "label": "C",
+          "text": "53.4 kPa",
+          "correct": false,
+          "rationale": "This ignores the 0.25 m column of water between A and the interface."
+        },
+        {
+          "label": "D",
+          "text": "55.8 kPa",
+          "correct": false,
+          "rationale": "This adds the water column; moving down from A to the interface increases pressure, so it must be subtracted to find p_A."
+        }
+      ],
+      "explanation": "Start at A and move through the manometer to the open end, adding \\(\\gamma h\\) going down and subtracting going up:\n\n\\[p_A + \\gamma_w (0.25) - \\gamma_{Hg}(0.40) = 0\\]\n\n\\[p_A = (9.81)\\left[(13.6)(0.40) - 0.25\\right] = (9.81)(5.19) = 50.9\\ \\text{kPa (gauge)}\\]",
+      "figure": "flm/flm-manometer.svg"
+    },
+    {
+      "id": "FLM-0008",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Fluid statics",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A differential mercury manometer (SG = 13.6) connects two water pipes, A and B, whose centers are at the same elevation. The mercury levels differ by 150 mm, as shown. The pressure difference \\(p_A - p_B\\) is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.47 kPa",
+          "correct": false,
+          "rationale": "This uses the specific weight of water only."
+        },
+        {
+          "label": "B",
+          "text": "18.5 kPa",
+          "correct": true,
+          "rationale": "p_A − p_B = (γ_Hg − γ_w)Δh = 9.81(13.6 − 1)(0.15) = 18.5 kPa."
+        },
+        {
+          "label": "C",
+          "text": "20.0 kPa",
+          "correct": false,
+          "rationale": "This uses γ_Hg alone; the water above the mercury in the other leg reduces the difference to (γ_Hg − γ_w)."
+        },
+        {
+          "label": "D",
+          "text": "185 kPa",
+          "correct": false,
+          "rationale": "This is 10 times too large (mm converted to m incorrectly)."
+        }
+      ],
+      "explanation": "Trace from A down the left leg to the lower mercury surface, then up the right leg to B. Because both legs are full of water above the mercury, the water columns cancel except across \\(\\Delta h\\):\n\n\\[p_A - p_B = (\\gamma_{Hg} - \\gamma_w)\\,\\Delta h = (9.81)(13.6 - 1)(0.150) = 18.5\\ \\text{kPa}\\]\n\nThe mercury is pushed down on the A side, so A is at the higher pressure.",
+      "figure": "flm/flm-diff-manometer.svg"
+    },
+    {
+      "id": "FLM-0009",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Fluid statics",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A vertical rectangular gate 2 m wide and 3 m tall holds back water, as shown. The top of the gate is 1 m below the free surface. The resultant hydrostatic force on the gate is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "58.9 kN",
+          "correct": false,
+          "rationale": "This uses the depth of the top edge (1 m) instead of the depth of the centroid."
+        },
+        {
+          "label": "B",
+          "text": "88.3 kN",
+          "correct": false,
+          "rationale": "This uses half the gate height (1.5 m) as the centroid depth, forgetting the 1 m of water above the gate."
+        },
+        {
+          "label": "C",
+          "text": "147 kN",
+          "correct": true,
+          "rationale": "F = γ h_c A = 9.81(1 + 1.5)(2 × 3) = 147 kN."
+        },
+        {
+          "label": "D",
+          "text": "235 kN",
+          "correct": false,
+          "rationale": "This uses the depth of the bottom edge (4 m); the average pressure acts at the centroid."
+        }
+      ],
+      "explanation": "The resultant force on a plane surface equals the pressure at its centroid times its area:\n\n\\[h_c = 1 + \\frac{3}{2} = 2.5\\ \\text{m}, \\qquad A = (2)(3) = 6\\ \\text{m}^2\\]\n\n\\[F = \\gamma h_c A = (9.81)(2.5)(6) = 147\\ \\text{kN}\\]\n\nThe force acts below the centroid, at the center of pressure: \\(y_{cp} = y_c + \\dfrac{I_c}{y_c A} = 2.5 + \\dfrac{(2)(3)^3/12}{(2.5)(6)} = 2.80\\ \\text{m}\\) below the surface.",
+      "figure": "flm/flm-vertical-gate.svg"
+    },
+    {
+      "id": "FLM-0010",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Fluid statics",
+      "difficulty_score": 7,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "A 1.5-m-wide rectangular gate, 2 m tall, is hinged at its top edge, which is level with the free surface of the water. The gate is held closed by a stop at its bottom edge. Neglecting the gate's weight and hinge friction, the force the stop exerts on the gate is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "9.81 kN",
+          "correct": false,
+          "rationale": "This uses the wrong moment arm (1/3 of the height from the hinge)."
+        },
+        {
+          "label": "B",
+          "text": "14.7 kN",
+          "correct": false,
+          "rationale": "This places the resultant at the centroid (1 m down) instead of at the center of pressure."
+        },
+        {
+          "label": "C",
+          "text": "19.6 kN",
+          "correct": true,
+          "rationale": "F = 29.4 kN acting 2/3 of the way down (1.33 m); moments about the hinge: R(2) = 29.4(1.33) → R = 19.6 kN."
+        },
+        {
+          "label": "D",
+          "text": "29.4 kN",
+          "correct": false,
+          "rationale": "This is the total hydrostatic force; the hinge carries part of it, so the stop carries less."
+        }
+      ],
+      "explanation": "**Resultant force:** the centroid is 1 m deep and \\(A = (1.5)(2) = 3\\ \\text{m}^2\\):\n\n\\[F = \\gamma h_c A = (9.81)(1)(3) = 29.43\\ \\text{kN}\\]\n\n**Location:** for a rectangle starting at the free surface, the pressure is triangular and the resultant acts at \\(2H/3\\) below the surface:\n\n\\[y_{cp} = y_c + \\frac{I_c}{y_c A} = 1 + \\frac{(1.5)(2)^3/12}{(1)(3)} = 1.333\\ \\text{m}\\]\n\n**Moments about the hinge:**\n\n\\[R(2) = F(1.333) \\quad\\Rightarrow\\quad R = \\frac{(29.43)(1.333)}{2} = 19.6\\ \\text{kN}\\]",
+      "figure": "flm/flm-hinged-gate.svg"
+    },
+    {
+      "id": "FLM-0011",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Fluid statics",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A solid wooden cube, 0.30 m on each side, with a specific gravity of 0.60 floats upright in fresh water. The depth of the cube below the water surface is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.120 m",
+          "correct": false,
+          "rationale": "This is the height above the water (0.40 × 0.30), not the depth below it."
+        },
+        {
+          "label": "B",
+          "text": "0.150 m",
+          "correct": false,
+          "rationale": "This assumes the cube floats half submerged, which is true only for SG = 0.5."
+        },
+        {
+          "label": "C",
+          "text": "0.180 m",
+          "correct": true,
+          "rationale": "Weight = buoyancy: 0.60(0.30) = submerged depth = 0.18 m."
+        },
+        {
+          "label": "D",
+          "text": "0.253 m",
+          "correct": false,
+          "rationale": "This treats the submerged part as a smaller cube (d³ = SG × 0.30³); only the depth changes, not the plan area."
+        }
+      ],
+      "explanation": "A floating body displaces its own weight of water:\n\n\\[\\gamma_{wood}\\,(0.30)^3 = \\gamma_w\\,(0.30)^2\\,d\\]\n\n\\[d = SG \\times 0.30 = (0.60)(0.30) = 0.18\\ \\text{m}\\]\n\nShortcut: for a prism floating upright, the submerged fraction of its height equals its specific gravity."
+    },
+    {
+      "id": "FLM-0012",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Fluid statics",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "An object weighs 500 N in air. When it is fully submerged in water and hung from a spring scale, as shown, the scale reads 320 N. The specific gravity of the object is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.360",
+          "correct": false,
+          "rationale": "This is the buoyant force divided by the weight, the inverse of the specific gravity."
+        },
+        {
+          "label": "B",
+          "text": "0.640",
+          "correct": false,
+          "rationale": "This is the ratio of the two scale readings."
+        },
+        {
+          "label": "C",
+          "text": "1.56",
+          "correct": false,
+          "rationale": "This divides the weight by the submerged reading instead of by the buoyant force."
+        },
+        {
+          "label": "D",
+          "text": "2.78",
+          "correct": true,
+          "rationale": "Buoyancy = 500 − 320 = 180 N = weight of displaced water; SG = 500/180 = 2.78."
+        }
+      ],
+      "explanation": "The loss of weight in water is the buoyant force, which equals the weight of the displaced water:\n\n\\[F_B = 500 - 320 = 180\\ \\text{N} = \\gamma_w V\\]\n\nThe object's weight is \\(\\gamma_{obj} V = 500\\ \\text{N}\\). Dividing the two:\n\n\\[SG = \\frac{\\gamma_{obj}}{\\gamma_w} = \\frac{500}{180} = 2.78\\]",
+      "figure": "flm/flm-weighing.svg"
+    },
+    {
+      "id": "FLM-0013",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Fluid statics",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The gauge pressure 20 ft below the surface of seawater (SG = 1.03) is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.744 psi",
+          "correct": false,
+          "rationale": "This divides by 12 instead of by 144 (in² per ft²)."
+        },
+        {
+          "label": "B",
+          "text": "8.41 psi",
+          "correct": false,
+          "rationale": "This divides by the specific gravity instead of multiplying by it."
+        },
+        {
+          "label": "C",
+          "text": "8.67 psi",
+          "correct": false,
+          "rationale": "This uses fresh water (62.4 lbf/ft³) instead of seawater."
+        },
+        {
+          "label": "D",
+          "text": "8.93 psi",
+          "correct": true,
+          "rationale": "p = γh = (1.03 × 62.4)(20) = 1,285 lbf/ft², ÷ 144 = 8.93 psi."
+        }
+      ],
+      "explanation": "\\[p = \\gamma h = (1.03)(62.4\\ \\text{lbf/ft}^3)(20\\ \\text{ft}) = 1{,}285\\ \\text{lbf/ft}^2\\]\n\nConvert to psi using 144 in²/ft²:\n\n\\[p = \\frac{1{,}285}{144} = 8.93\\ \\text{psi (gauge)}\\]"
+    },
+    {
+      "id": "FLM-0014",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Energy, impulse, and momentum of fluids",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Water flows through a pipe that reduces from 300 mm to 150 mm in diameter, as shown. The velocity in the 300-mm pipe is 1.5 m/s. The velocity in the 150-mm pipe is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.375 m/s",
+          "correct": false,
+          "rationale": "This inverts the area ratio; the velocity increases where the pipe is smaller."
+        },
+        {
+          "label": "B",
+          "text": "3.00 m/s",
+          "correct": false,
+          "rationale": "This scales velocity by the diameter ratio; it scales by the area ratio, the diameter ratio squared."
+        },
+        {
+          "label": "C",
+          "text": "6.00 m/s",
+          "correct": true,
+          "rationale": "V₂ = V₁(D₁/D₂)² = 1.5(2)² = 6.0 m/s."
+        },
+        {
+          "label": "D",
+          "text": "12.0 m/s",
+          "correct": false,
+          "rationale": "This uses the cube of the diameter ratio."
+        }
+      ],
+      "explanation": "Continuity for incompressible flow: \\(Q = A_1 V_1 = A_2 V_2\\). With \\(A = \\pi D^2/4\\):\n\n\\[V_2 = V_1 \\left(\\frac{D_1}{D_2}\\right)^2 = (1.5)\\left(\\frac{300}{150}\\right)^2 = 6.0\\ \\text{m/s}\\]\n\nHalving the diameter quarters the area, so the velocity is four times larger.",
+      "figure": "flm/flm-reducer.svg"
+    },
+    {
+      "id": "FLM-0015",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Energy, impulse, and momentum of fluids",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Water flows at \\(0.05\\ \\text{m}^3/\\text{s}\\) through a horizontal pipe that contracts from 200 mm to 100 mm in diameter, as shown. The pressure in the 200-mm section is 200 kPa. Neglecting losses, the pressure in the 100-mm section is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "162 kPa",
+          "correct": false,
+          "rationale": "This leaves out the 1/2 in the kinetic-energy term ρV²/2."
+        },
+        {
+          "label": "B",
+          "text": "181 kPa",
+          "correct": true,
+          "rationale": "V₁ = 1.59 m/s, V₂ = 6.37 m/s; p₂ = 200 − 1000(6.37² − 1.59²)/2 ÷ 1000 = 181 kPa."
+        },
+        {
+          "label": "C",
+          "text": "188 kPa",
+          "correct": false,
+          "rationale": "This computes the velocities as Q/D², leaving out the π/4 in the area."
+        },
+        {
+          "label": "D",
+          "text": "219 kPa",
+          "correct": false,
+          "rationale": "This has the sign reversed: pressure drops where the velocity rises."
+        }
+      ],
+      "explanation": "**Velocities** from continuity:\n\n\\[V_1 = \\frac{Q}{A_1} = \\frac{0.05}{\\pi(0.2)^2/4} = 1.59\\ \\text{m/s}, \\qquad V_2 = \\frac{0.05}{\\pi(0.1)^2/4} = 6.37\\ \\text{m/s}\\]\n\n**Bernoulli** between 1 and 2 (horizontal, so \\(z_1 = z_2\\)):\n\n\\[p_2 = p_1 - \\frac{\\rho}{2}\\left(V_2^2 - V_1^2\\right) = 200 - \\frac{1000}{2}\\left(6.37^2 - 1.59^2\\right)\\frac{1}{1000} = 181\\ \\text{kPa}\\]",
+      "figure": "flm/flm-contraction.svg"
+    },
+    {
+      "id": "FLM-0016",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Flow measurement",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Water discharges to the atmosphere through a 50-mm-diameter sharp-edged orifice in the side of a large open tank. The water surface is held 4 m above the center of the orifice, as shown. The orifice discharge coefficient is 0.62. The flow rate is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "7.63 L/s",
+          "correct": false,
+          "rationale": "This uses √(gh) instead of √(2gh)."
+        },
+        {
+          "label": "B",
+          "text": "10.8 L/s",
+          "correct": true,
+          "rationale": "Q = C A √(2gh) = 0.62(0.001963)√(2 × 9.81 × 4) = 0.0108 m³/s = 10.8 L/s."
+        },
+        {
+          "label": "C",
+          "text": "17.4 L/s",
+          "correct": false,
+          "rationale": "This leaves out the discharge coefficient (ideal flow)."
+        },
+        {
+          "label": "D",
+          "text": "43.1 L/s",
+          "correct": false,
+          "rationale": "This uses πd² for the area, which is four times too large."
+        }
+      ],
+      "explanation": "**Torricelli's theorem** gives the ideal jet velocity, and the discharge coefficient accounts for contraction and friction:\n\n\\[Q = C A_0 \\sqrt{2gh}, \\qquad A_0 = \\frac{\\pi (0.05)^2}{4} = 0.001963\\ \\text{m}^2\\]\n\n\\[Q = (0.62)(0.001963)\\sqrt{2(9.81)(4)} = (0.62)(0.001963)(8.86) = 0.0108\\ \\text{m}^3/\\text{s} \\approx 10.8\\ \\text{L/s}\\]",
+      "figure": "flm/flm-orifice-tank.svg"
+    },
+    {
+      "id": "FLM-0017",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Energy, impulse, and momentum of fluids",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Water flows at 2 m/s through a 500-m-long pipe with a diameter of 0.30 m. The Darcy friction factor is 0.020. The head loss due to friction is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.00680 m",
+          "correct": false,
+          "rationale": "This uses D = 300 (mm) in L/D; both lengths must be in meters (L/D = 1,667)."
+        },
+        {
+          "label": "B",
+          "text": "3.40 m",
+          "correct": false,
+          "rationale": "This uses V instead of V² in the velocity head."
+        },
+        {
+          "label": "C",
+          "text": "6.80 m",
+          "correct": true,
+          "rationale": "h_f = f(L/D)(V²/2g) = 0.020(500/0.30)(2²/19.62) = 6.80 m."
+        },
+        {
+          "label": "D",
+          "text": "13.6 m",
+          "correct": false,
+          "rationale": "This leaves out the 2 in the velocity head V²/2g."
+        }
+      ],
+      "explanation": "Darcy–Weisbach equation:\n\n\\[h_f = f \\frac{L}{D} \\frac{V^2}{2g} = (0.020)\\left(\\frac{500}{0.30}\\right)\\left(\\frac{2^2}{2(9.81)}\\right) = (0.020)(1{,}667)(0.204) = 6.80\\ \\text{m}\\]"
+    },
+    {
+      "id": "FLM-0018",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Energy, impulse, and momentum of fluids",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Water (kinematic viscosity \\(\\nu = 1.0 \\times 10^{-6}\\ \\text{m}^2/\\text{s}\\)) flows at 0.05 m/s through a tube with a 25-mm inside diameter. The Darcy friction factor is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.0128",
+          "correct": false,
+          "rationale": "This is the Fanning friction factor (16/Re), which is one-quarter of the Darcy factor."
+        },
+        {
+          "label": "B",
+          "text": "0.0256",
+          "correct": false,
+          "rationale": "This uses 32/Re; the Darcy friction factor for laminar flow is 64/Re (16/Re is the Fanning factor)."
+        },
+        {
+          "label": "C",
+          "text": "0.0512",
+          "correct": true,
+          "rationale": "Re = VD/ν = 0.05(0.025)/10⁻⁶ = 1,250 → laminar, so f = 64/Re = 0.0512."
+        },
+        {
+          "label": "D",
+          "text": "0.1024",
+          "correct": false,
+          "rationale": "This uses the radius instead of the diameter in the Reynolds number."
+        }
+      ],
+      "explanation": "**Check the flow regime first:**\n\n\\[Re = \\frac{VD}{\\nu} = \\frac{(0.05)(0.025)}{1.0 \\times 10^{-6}} = 1,250\\]\n\n\\(Re < 2{,}100\\), so the flow is **laminar** and the Moody diagram is not needed:\n\n\\[f = \\frac{64}{Re} = \\frac{64}{1,250} = 0.0512\\]"
+    },
+    {
+      "id": "FLM-0019",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Energy, impulse, and momentum of fluids",
+      "difficulty_score": 7,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "A pump delivers \\(0.10\\ \\text{m}^3/\\text{s}\\) of water from reservoir A (water surface elevation 10 m) to reservoir B (water surface elevation 60 m), as shown. The total head loss in the pipes is 8 m, and the pump efficiency is 80%. The power that must be supplied to the pump is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "45.5 kW",
+          "correct": false,
+          "rationale": "This multiplies by the efficiency; input power is larger than the power given to the water, so divide by η."
+        },
+        {
+          "label": "B",
+          "text": "56.9 kW",
+          "correct": false,
+          "rationale": "This is the power delivered to the water (water power); the input must also cover the pump's 20% losses."
+        },
+        {
+          "label": "C",
+          "text": "61.3 kW",
+          "correct": false,
+          "rationale": "This leaves out the 8 m of head loss."
+        },
+        {
+          "label": "D",
+          "text": "71.1 kW",
+          "correct": true,
+          "rationale": "h_p = 50 + 8 = 58 m; P = γQh_p/η = 9.81(0.10)(58)/0.80 = 71.1 kW."
+        }
+      ],
+      "explanation": "**Energy equation** from surface A to surface B (both open, velocities negligible):\n\n\\[z_A + h_p = z_B + h_L \\quad\\Rightarrow\\quad h_p = (60 - 10) + 8 = 58\\ \\text{m}\\]\n\n**Power:** the water receives \\(\\gamma Q h_p\\); the motor must supply that divided by the efficiency:\n\n\\[P = \\frac{\\gamma Q h_p}{\\eta} = \\frac{(9.81)(0.10)(58)}{0.80} = 71.1\\ \\text{kW}\\]",
+      "figure": "flm/flm-pump-system.svg"
+    },
+    {
+      "id": "FLM-0020",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Energy, impulse, and momentum of fluids",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 50-mm-diameter water jet with a velocity of 20 m/s strikes a fixed flat plate at right angles and spreads out along the plate, as shown. The force of the jet on the plate is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "39.3 N",
+          "correct": false,
+          "rationale": "This is the mass flow rate ρQ in kg/s; the force is ρQ times the change in velocity."
+        },
+        {
+          "label": "B",
+          "text": "393 N",
+          "correct": false,
+          "rationale": "This uses ρQV/2, mixing in the kinetic-energy form."
+        },
+        {
+          "label": "C",
+          "text": "785 N",
+          "correct": true,
+          "rationale": "F = ρQV = 1000(0.0393)(20) = 785 N."
+        },
+        {
+          "label": "D",
+          "text": "1,570 N",
+          "correct": false,
+          "rationale": "This is the force for a cup that turns the jet back 180° (ρQ · 2V), not a flat plate."
+        }
+      ],
+      "explanation": "**Flow rate:** \\(Q = AV = \\dfrac{\\pi (0.05)^2}{4}(20) = 0.0393\\ \\text{m}^3/\\text{s}\\)\n\n**Momentum in the jet direction:** the water arrives at 20 m/s and leaves along the plate with no velocity component in the jet direction:\n\n\\[F = \\rho Q (V_{in} - V_{out}) = (1000)(0.0393)(20 - 0) = 785\\ \\text{N}\\]",
+      "figure": "flm/flm-jet-plate.svg"
+    },
+    {
+      "id": "FLM-0021",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Energy, impulse, and momentum of fluids",
+      "difficulty_score": 8,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "A horizontal water jet (\\(Q = 0.010\\ \\text{m}^3/\\text{s}\\), V = 25 m/s) is deflected 60° by a fixed vane, as shown. Neglecting friction and gravity, the magnitude of the resultant force of the water on the vane is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "125 N",
+          "correct": false,
+          "rationale": "This is only the horizontal component, ρQV(1 − cos θ)."
+        },
+        {
+          "label": "B",
+          "text": "217 N",
+          "correct": false,
+          "rationale": "This is only the vertical component, ρQV sin θ."
+        },
+        {
+          "label": "C",
+          "text": "250 N",
+          "correct": true,
+          "rationale": "F_x = ρQV(1 − cos 60°) = 125 N, F_y = ρQV sin 60° = 217 N; R = √(125² + 217²) = 250 N."
+        },
+        {
+          "label": "D",
+          "text": "375 N",
+          "correct": false,
+          "rationale": "This uses (1 + cos θ), which applies to a jet turned back past 90°, and ignores the vertical component."
+        }
+      ],
+      "explanation": "With no friction the speed is unchanged, so the jet leaves at 25 m/s at 60° above the horizontal. Mass flow: \\(\\rho Q = (1000)(0.010) = 10\\ \\text{kg/s}\\).\n\n\\[F_x = \\rho Q V(1 - \\cos 60^\\circ) = (10)(25)(0.5) = 125\\ \\text{N}\\]\n\n\\[F_y = \\rho Q V \\sin 60^\\circ = (10)(25)(0.866) = 217\\ \\text{N}\\]\n\n\\[R = \\sqrt{F_x^2 + F_y^2} = \\sqrt{125^2 + 217^2} = 250\\ \\text{N}\\]\n\nShortcut: \\(R = 2\\rho Q V \\sin(\\theta/2) = 2(10)(25)\\sin 30^\\circ = 250\\ \\text{N}\\).",
+      "figure": "flm/flm-vane.svg"
+    },
+    {
+      "id": "FLM-0022",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Energy, impulse, and momentum of fluids",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Water flows from a reservoir through a pipe of constant diameter, as shown. Line 1 is the energy grade line (EGL) and Line 2 is the hydraulic grade line (HGL). The vertical distance \\(x\\) between them equals the:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "pressure head, \\(p/\\gamma\\)",
+          "correct": false,
+          "rationale": "The pressure head is the distance from the pipe up to the HGL."
+        },
+        {
+          "label": "B",
+          "text": "velocity head, \\(V^2/2g\\)",
+          "correct": true,
+          "rationale": "EGL = HGL + V²/2g, so the gap between them is the velocity head."
+        },
+        {
+          "label": "C",
+          "text": "elevation head, \\(z\\)",
+          "correct": false,
+          "rationale": "The elevation head is the height of the pipe above the datum."
+        },
+        {
+          "label": "D",
+          "text": "head loss due to friction, \\(h_f\\)",
+          "correct": false,
+          "rationale": "Friction loss is shown by the downward slope of both lines, not the gap between them."
+        }
+      ],
+      "explanation": "The total head along a pipe is\n\n\\[H = z + \\frac{p}{\\gamma} + \\frac{V^2}{2g}\\]\n\n* The **HGL** is at height \\(z + p/\\gamma\\): where the water would rise in a piezometer.\n* The **EGL** is at height \\(z + p/\\gamma + V^2/2g\\): where it would rise in a Pitot tube.\n\nSo the EGL lies above the HGL by the **velocity head**, \\(V^2/2g\\). In a pipe of constant diameter, V is constant and the two lines are parallel. Both slope down at the friction slope \\(h_f/L\\).",
+      "figure": "flm/flm-egl-hgl.svg"
+    },
+    {
+      "id": "FLM-0023",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Flow measurement",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A Pitot-static tube in a water pipe is connected to a mercury manometer (SG = 13.6), as shown. The manometer reading is 80 mm. The velocity of the water at the tip of the tube is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.25 m/s",
+          "correct": false,
+          "rationale": "This treats the 80 mm as a column of water; the reading is in mercury."
+        },
+        {
+          "label": "B",
+          "text": "4.45 m/s",
+          "correct": true,
+          "rationale": "V = √(2g h (SG_Hg − 1)) = √(2 × 9.81 × 0.080 × 12.6) = 4.45 m/s."
+        },
+        {
+          "label": "C",
+          "text": "4.62 m/s",
+          "correct": false,
+          "rationale": "This uses SG_Hg instead of (SG_Hg − 1); the water above the mercury in both legs must be accounted for."
+        },
+        {
+          "label": "D",
+          "text": "19.8 m/s",
+          "correct": false,
+          "rationale": "This forgets to take the square root."
+        }
+      ],
+      "explanation": "The Pitot-static tube measures the difference between stagnation and static pressure:\n\n\\[\\frac{p_0 - p_s}{\\gamma_w} = \\frac{V^2}{2g}\\]\n\nThe manometer converts the mercury reading to an equivalent water head:\n\n\\[\\frac{p_0 - p_s}{\\gamma_w} = h\\left(SG_{Hg} - 1\\right) = (0.080)(12.6) = 1.008\\ \\text{m of water}\\]\n\n\\[V = \\sqrt{2g(1.008)} = \\sqrt{2(9.81)(1.008)} = 4.45\\ \\text{m/s}\\]",
+      "figure": "flm/flm-pitot.svg"
+    },
+    {
+      "id": "FLM-0024",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Flow measurement",
+      "difficulty_score": 7,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "Water flows through a horizontal Venturi meter with a 200-mm inlet and a 100-mm throat, as shown. The pressure difference between the inlet and the throat is 30 kPa, and the meter coefficient is 0.98. The flow rate is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.00195 m³/s",
+          "correct": false,
+          "rationale": "This uses Δp = 30 (kPa) instead of 30,000 Pa, so the velocity is far too small."
+        },
+        {
+          "label": "B",
+          "text": "0.0154 m³/s",
+          "correct": false,
+          "rationale": "This uses 50 mm (the throat radius) as the diameter when computing the throat area."
+        },
+        {
+          "label": "C",
+          "text": "0.0616 m³/s",
+          "correct": true,
+          "rationale": "V₂ = 0.98√(2(30,000)/1000 ÷ (1 − 0.5⁴)) = 7.84 m/s; Q = 7.84 × π(0.1)²/4 = 0.0616 m³/s."
+        },
+        {
+          "label": "D",
+          "text": "0.246 m³/s",
+          "correct": false,
+          "rationale": "This multiplies the throat velocity by the inlet area."
+        }
+      ],
+      "explanation": "Combining Bernoulli and continuity between the inlet (1) and the throat (2):\n\n\\[V_2 = C\\sqrt{\\frac{2(p_1 - p_2)/\\rho}{1 - (D_2/D_1)^4}} = 0.98\\sqrt{\\frac{2(30{,}000)/1000}{1 - (0.5)^4}} = 0.98\\sqrt{64} = 7.84\\ \\text{m/s}\\]\n\n\\[Q = A_2 V_2 = \\frac{\\pi(0.10)^2}{4}(7.84) = 0.0616\\ \\text{m}^3/\\text{s}\\]",
+      "figure": "flm/flm-venturi.svg"
+    },
+    {
+      "id": "FLM-0025",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Flow measurement",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A Pitot-static tube in an air duct (air density 1.2 kg/m³) measures a difference of 500 Pa between the stagnation and static pressures. The air velocity is most nearly:",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.913 m/s",
+          "correct": false,
+          "rationale": "This uses Δp = 0.5 (kPa) instead of 500 Pa."
+        },
+        {
+          "label": "B",
+          "text": "1.00 m/s",
+          "correct": false,
+          "rationale": "This uses the density of water instead of air."
+        },
+        {
+          "label": "C",
+          "text": "20.4 m/s",
+          "correct": false,
+          "rationale": "This leaves out the 2 in V = √(2Δp/ρ)."
+        },
+        {
+          "label": "D",
+          "text": "28.9 m/s",
+          "correct": true,
+          "rationale": "V = √(2Δp/ρ) = √(2 × 500/1.2) = 28.9 m/s."
+        }
+      ],
+      "explanation": "Bernoulli between the free stream and the stagnation point (V = 0 there):\n\n\\[p_0 - p_s = \\frac{\\rho V^2}{2} \\quad\\Rightarrow\\quad V = \\sqrt{\\frac{2(p_0 - p_s)}{\\rho}} = \\sqrt{\\frac{2(500)}{1.2}} = 28.9\\ \\text{m/s}\\]\n\nUse the density of the **flowing** fluid (air), not of water."
+    }
+  ]
+}
