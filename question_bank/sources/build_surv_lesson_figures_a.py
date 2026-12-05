@@ -259,6 +259,54 @@ for st in range(0, 21, 4):
 FIGURES["les-earth-mass.svg"] = svg(760, 330, *parts)
 
 
+# ---------------------------------------------------------------------
+# 1.5 Inaccessible distance across a river (Example 1.7), drawn to scale
+# ---------------------------------------------------------------------
+k = 0.8                   # px per ft
+angA, angB = 58 + 40 / 60, 71 + 15 / 60
+AC7 = 250 * math.sin(math.radians(angB)) / math.sin(math.radians(180 - angA - angB))
+A7 = (150, 290)
+B7 = (A7[0] + 250 * k, A7[1])
+C7 = (A7[0] + AC7 * k * math.cos(math.radians(angA)), A7[1] - AC7 * k * math.sin(math.radians(angA)))
+
+
+def az(p, q):
+    """Compass azimuth (clockwise from screen north) from p to q."""
+    return math.degrees(math.atan2(q[0] - p[0], p[1] - q[1])) % 360
+
+
+def mid_label(p, q, s, off, anchor="middle", color="#111"):
+    mx, my = (p[0] + q[0]) / 2, (p[1] + q[1]) / 2
+    return f'<text x="{mx + off[0]:.1f}" y="{my + off[1]:.1f}" text-anchor="{anchor}" class="s" style="fill:{color}">{s}</text>'
+
+
+parts = [
+    path("M 0 0 L 560 0 L 560 112 C 450 104 320 122 200 110 C 120 102 60 116 0 108 Z", "bank", GROUND),
+    path("M 0 108 C 60 116 120 102 200 110 C 320 122 450 104 560 112 L 560 250 "
+         "C 470 258 360 244 240 254 C 140 262 70 248 0 254 Z", "bank", "#dbe9f6"),
+    path("M 0 254 C 70 248 140 262 240 254 C 360 244 470 258 560 250 L 560 340 L 0 340 Z", "bank", GROUND),
+    path("M 0 108 C 60 116 120 102 200 110 C 320 122 450 104 560 112", "thin"),
+    path("M 0 254 C 70 248 140 262 240 254 C 360 244 470 258 560 250", "thin"),
+    text(470, 185, "river", cls="s"),
+    colored(*A7, *B7, "#111", 3),
+    colored(*A7, *C7, BLUE, 2, True), colored(*B7, *C7, BLUE, 2, True),
+    dot(*A7), dot(*B7), dot(*C7),
+    text(A7[0] - 10, A7[1] + 6, "A", "end"), text(B7[0] + 10, B7[1] + 6, "B", "start"),
+    text(C7[0] - 12, C7[1] - 6, "C", "end"),
+    arc(*A7, 36, az(A7, C7), az(A7, B7), RED, 1.6),
+    arc(*B7, 36, az(B7, A7), az(B7, C7), RED, 1.6),
+    arc(*C7, 40, az(C7, B7), az(C7, A7), RED, 1.6),
+    f'<text x="{A7[0] - 22}" y="{A7[1] - 22}" text-anchor="end" class="s" style="fill:{RED}">A = 58°40′</text>',
+    f'<text x="{B7[0] + 22}" y="{B7[1] - 22}" class="s" style="fill:{RED}">B = 71°15′</text>',
+    f'<text x="{C7[0] + 16}" y="{C7[1] - 6}" class="s" style="fill:{RED}">C = 50°05′</text>',
+    mid_label(A7, B7, "c = AB = 250.00 ft (baseline, measured)", (0, 24)),
+    mid_label(A7, C7, "b = AC = ?", (-14, 0), "end", BLUE),
+    mid_label(B7, C7, "a = BC = ?", (14, 0), "start", BLUE),
+    text(280, 328, "Each side is named for the angle opposite it: a faces A, b faces B, c faces C.", cls="s"),
+]
+FIGURES["les-angle-river.svg"] = svg(560, 340, *parts)
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for name, content in FIGURES.items():

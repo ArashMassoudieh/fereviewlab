@@ -153,6 +153,8 @@ When a line can't be measured directly (across a river or a pond), measure a bas
 
 Use the **law of sines** when you know a side and two angles (or two sides and the angle opposite one of them). Use the **law of cosines** when you know two sides and the angle between them, or all three sides.
 
+![A river crossing, as in Example 1.7. Baseline AB (side c, 250.00 ft) is measured on the near bank, and angles A and B are turned to point C on the far bank. Sides b = AC and a = BC cross the river and are found with the law of sines. Each side is named for the angle opposite it.](/static/figures/surv/les-angle-river.svg)
+
 > **Example 1.6.** Points B and C are on opposite sides of a pond. From A, AB = 312.40 ft, AC = 278.15 ft and the angle BAC = 64°22′. Find BC.
 >
 > \(BC^2 = 312.40^2 + 278.15^2 - 2(312.40)(278.15)\cos 64^\circ22'\), so \(BC = 315.88\) ft.
