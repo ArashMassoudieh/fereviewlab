@@ -65,7 +65,7 @@ FE = Exam(
     trademark="FE® and NCEES® are registered trademarks of the National Council of Examiners for Engineering and Surveying, which is not affiliated with and does not endorse this site.",
     score_badges=((70, "On Track", "🥉"), (85, "Exam Ready", "🏆")),
     tagline="Learn it, then prove it: FE Civil review, one subject at a time.",
-    authors=("Arash Massoudieh", "Bruno"),
+    authors=("Arash Massoudieh", "Bruno Guidio"),
 )
 
 EXAMS = {FE.code: FE}
