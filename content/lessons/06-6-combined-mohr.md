@@ -1,7 +1,7 @@
 ---
 {"slug": "mechanics-6-combined-mohr", "domain": "MOM", "part": 6,
  "title": "Combined Stresses and Mohr's Circle",
- "summary": "Eccentric loads and the kern, thin-walled pressure vessels, plane stress transformation, principal stresses and maximum shear, Mohr's circle step by step, combined torsion and bending in shafts, and the Tresca and von Mises criteria. Ends with the module summary and exam strategy for Mechanics of Materials.",
+ "summary": "Eccentric loads, thin-walled pressure vessels, principal stresses, Mohr's circle, combined torsion and bending, and the Tresca and von Mises criteria, with the module summary and exam strategy.",
  "sort_order": 6, "reading_minutes": 22,
  "videos": [{"title": "FE Exam Review - Mechanics Of Materials - Mohr's Circle", "url": "https://www.youtube.com/watch?v=FCjTeG6mhSM", "minutes": 5},
             {"title": "FE Review - Mechanics of Materials - Combined stresses, principal stresses, and Mohr's circle", "url": "https://www.youtube.com/watch?v=ueSXW9UDe3U", "minutes": 32}],

@@ -50,6 +50,9 @@ class Command(BaseCommand):
             domain = header["domain"]
             if domain not in DOMAINS:
                 raise CommandError(f"{path}: unknown domain {domain!r}")
+            limit = Lesson._meta.get_field("summary").max_length
+            if len(header.get("summary", "")) > limit:
+                raise CommandError(f"{path}: summary is longer than {limit} characters")
 
             quiz = None
             if q := header.get("quiz"):
