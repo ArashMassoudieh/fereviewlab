@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 360" width="500" height="360">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="500" height="360" fill="#fff"/>
+<line x1="80" y1="300" x2="460" y2="300" class="o"/>
+<line x1="80" y1="300" x2="80" y2="50" class="o"/>
+<line x1="80.0" y1="300" x2="80.0" y2="305" class="thin"/>
+<line x1="80.0" y1="300" x2="80.0" y2="50" class="dim" style="stroke:#ccc"/>
+<text x="80.0" y="320" text-anchor="middle" class="s">0.3</text>
+<line x1="143.33333333333334" y1="300" x2="143.33333333333334" y2="305" class="thin"/>
+<line x1="143.33333333333334" y1="300" x2="143.33333333333334" y2="50" class="dim" style="stroke:#ccc"/>
+<text x="143.33333333333334" y="320" text-anchor="middle" class="s">0.4</text>
+<line x1="206.66666666666666" y1="300" x2="206.66666666666666" y2="305" class="thin"/>
+<line x1="206.66666666666666" y1="300" x2="206.66666666666666" y2="50" class="dim" style="stroke:#ccc"/>
+<text x="206.66666666666666" y="320" text-anchor="middle" class="s">0.5</text>
+<line x1="270.0" y1="300" x2="270.0" y2="305" class="thin"/>
+<line x1="270.0" y1="300" x2="270.0" y2="50" class="dim" style="stroke:#ccc"/>
+<text x="270.0" y="320" text-anchor="middle" class="s">0.6</text>
+<line x1="333.33333333333326" y1="300" x2="333.33333333333326" y2="305" class="thin"/>
+<line x1="333.33333333333326" y1="300" x2="333.33333333333326" y2="50" class="dim" style="stroke:#ccc"/>
+<text x="333.33333333333326" y="320" text-anchor="middle" class="s">0.7</text>
+<line x1="396.66666666666663" y1="300" x2="396.66666666666663" y2="305" class="thin"/>
+<line x1="396.66666666666663" y1="300" x2="396.66666666666663" y2="50" class="dim" style="stroke:#ccc"/>
+<text x="396.66666666666663" y="320" text-anchor="middle" class="s">0.8</text>
+<line x1="460.0" y1="300" x2="460.0" y2="305" class="thin"/>
+<line x1="460.0" y1="300" x2="460.0" y2="50" class="dim" style="stroke:#ccc"/>
+<text x="460.0" y="320" text-anchor="middle" class="s">0.9</text>
+<line x1="75" y1="300.0" x2="80" y2="300.0" class="thin"/>
+<line x1="80" y1="300.0" x2="460" y2="300.0" class="dim" style="stroke:#ccc"/>
+<text x="71" y="304.0" text-anchor="end" class="s">1,000</text>
+<line x1="75" y1="264.2857142857143" x2="80" y2="264.2857142857143" class="thin"/>
+<line x1="80" y1="264.2857142857143" x2="460" y2="264.2857142857143" class="dim" style="stroke:#ccc"/>
+<text x="71" y="268.2857142857143" text-anchor="end" class="s">2,000</text>
+<line x1="75" y1="228.57142857142856" x2="80" y2="228.57142857142856" class="thin"/>
+<line x1="80" y1="228.57142857142856" x2="460" y2="228.57142857142856" class="dim" style="stroke:#ccc"/>
+<text x="71" y="232.57142857142856" text-anchor="end" class="s">3,000</text>
+<line x1="75" y1="192.85714285714286" x2="80" y2="192.85714285714286" class="thin"/>
+<line x1="80" y1="192.85714285714286" x2="460" y2="192.85714285714286" class="dim" style="stroke:#ccc"/>
+<text x="71" y="196.85714285714286" text-anchor="end" class="s">4,000</text>
+<line x1="75" y1="157.14285714285714" x2="80" y2="157.14285714285714" class="thin"/>
+<line x1="80" y1="157.14285714285714" x2="460" y2="157.14285714285714" class="dim" style="stroke:#ccc"/>
+<text x="71" y="161.14285714285714" text-anchor="end" class="s">5,000</text>
+<line x1="75" y1="121.42857142857142" x2="80" y2="121.42857142857142" class="thin"/>
+<line x1="80" y1="121.42857142857142" x2="460" y2="121.42857142857142" class="dim" style="stroke:#ccc"/>
+<text x="71" y="125.42857142857142" text-anchor="end" class="s">6,000</text>
+<line x1="75" y1="85.71428571428572" x2="80" y2="85.71428571428572" class="thin"/>
+<line x1="80" y1="85.71428571428572" x2="460" y2="85.71428571428572" class="dim" style="stroke:#ccc"/>
+<text x="71" y="89.71428571428572" text-anchor="end" class="s">7,000</text>
+<line x1="75" y1="50.0" x2="80" y2="50.0" class="thin"/>
+<line x1="80" y1="50.0" x2="460" y2="50.0" class="dim" style="stroke:#ccc"/>
+<text x="71" y="54.0" text-anchor="end" class="s">8,000</text>
+<text x="270.0" y="342" text-anchor="middle">Water–cement ratio, w/c (by mass)</text>
+<text x="28" y="175.0" text-anchor="middle" transform="rotate(-90 28 175.0)">28-day strength, f′c (psi)</text>
+<polyline points="99.0,85.7 149.7,121.4 194.0,157.1 251.0,192.9 320.7,228.6 409.3,264.3" fill="none" stroke="#111" stroke-width="2"/>
+<circle cx="99.00000000000001" cy="85.71428571428572" r="3.5" style="fill:#111;stroke:none"/>
+<circle cx="149.66666666666666" cy="121.42857142857142" r="3.5" style="fill:#111;stroke:none"/>
+<circle cx="193.99999999999997" cy="157.14285714285714" r="3.5" style="fill:#111;stroke:none"/>
+<circle cx="250.99999999999994" cy="192.85714285714286" r="3.5" style="fill:#111;stroke:none"/>
+<circle cx="320.66666666666663" cy="228.57142857142856" r="3.5" style="fill:#111;stroke:none"/>
+<circle cx="409.3333333333333" cy="264.2857142857143" r="3.5" style="fill:#111;stroke:none"/>
+<polyline points="92.7,121.4 143.3,157.1 194.0,192.9 263.7,228.6 358.7,264.3" fill="none" stroke="#2f6db5" stroke-width="2" stroke-dasharray="7 4"/>
+<circle cx="92.66666666666667" cy="121.42857142857142" r="3.5" style="fill:#2f6db5;stroke:none"/>
+<circle cx="143.33333333333334" cy="157.14285714285714" r="3.5" style="fill:#2f6db5;stroke:none"/>
+<circle cx="193.99999999999997" cy="192.85714285714286" r="3.5" style="fill:#2f6db5;stroke:none"/>
+<circle cx="263.66666666666663" cy="228.57142857142856" r="3.5" style="fill:#2f6db5;stroke:none"/>
+<circle cx="358.66666666666663" cy="264.2857142857143" r="3.5" style="fill:#2f6db5;stroke:none"/>
+<text x="282.66666666666663" y="182.14285714285714" text-anchor="start">Non-air-entrained</text>
+<text x="118.0" y="217.85714285714286" text-anchor="start" style="fill:#2f6db5">Air-entrained</text>
+</svg>

@@ -1,0 +1,747 @@
+{
+  "questions": [
+    {
+      "id": "MATL-0001",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Mix design of concrete and asphalt",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A concrete mix contains 6.5 sacks of portland cement and 290 lb of water per cubic yard. The water–cement ratio is most nearly:",
+      "explanation": "\\[\\frac{w}{c} = \\frac{\\text{mass of water}}{\\text{mass of cement}} = \\frac{290}{6.5(94)} = \\frac{290}{611} = 0.47\\]\n\nThe ratio is by **weight** and is dimensionless. Lower w/c gives higher strength and lower permeability (Abrams' law).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.47",
+          "correct": true,
+          "rationale": "One sack of cement weighs 94 lb, so cement = 6.5(94) = 611 lb and w/c = 290/611 = 0.47."
+        },
+        {
+          "label": "B",
+          "text": "2.11",
+          "correct": false,
+          "rationale": "This is the cement–water ratio, c/w, upside down."
+        },
+        {
+          "label": "C",
+          "text": "5.35",
+          "correct": false,
+          "rationale": "This is gallons of water per sack, an older way of stating the ratio, not w/c by weight."
+        },
+        {
+          "label": "D",
+          "text": "44.62",
+          "correct": false,
+          "rationale": "This divides by the number of sacks; w/c uses the cement weight, 94 lb per sack."
+        }
+      ]
+    },
+    {
+      "id": "MATL-0002",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Mix design of concrete and asphalt",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 1 yd³ concrete batch contains 564 lb of cement (SG 3.15), 282 lb of water, 1,800 lb of coarse aggregate (SSD, bulk SG 2.68) and 6% entrained air. Using the absolute-volume method, the SSD weight of fine aggregate (bulk SG 2.64) is most nearly:",
+      "explanation": "Each ingredient's absolute volume is \\(V = W/(SG \\times 62.4)\\):\n\n| Ingredient | Volume (ft³) |\n|---|---|\n| Cement: 564/(3.15 × 62.4) | 2.87 |\n| Water: 282/62.4 | 4.52 |\n| Coarse aggregate: 1,800/(2.68 × 62.4) | 10.76 |\n| Air: 0.06 × 27 | 1.62 |\n| **Total** | **19.77** |\n\n\\[V_{fa} = 27 - 19.77 = 7.23\\ \\text{ft}^3, \\qquad W_{fa} = 7.23(2.64)(62.4) = 1{,}191\\ \\text{lb (SSD)}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "174 lb",
+          "correct": false,
+          "rationale": "This finds the cement volume without its specific gravity of 3.15."
+        },
+        {
+          "label": "B",
+          "text": "451 lb",
+          "correct": false,
+          "rationale": "This converts the fine aggregate volume to weight without its specific gravity."
+        },
+        {
+          "label": "C",
+          "text": "1,190 lb",
+          "correct": true,
+          "rationale": "Fine aggregate volume = 27 − 19.77 = 7.23 ft³; weight = 7.23(2.64)(62.4) = 1,191 lb."
+        },
+        {
+          "label": "D",
+          "text": "1,460 lb",
+          "correct": false,
+          "rationale": "This leaves out the 6% air, 1.62 ft³ of the batch."
+        }
+      ]
+    },
+    {
+      "id": "MATL-0003",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Mix design of concrete and asphalt",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A mix design calls for 1,200 lb of fine aggregate in the saturated surface-dry (SSD) condition. The stockpiled sand has an absorption of 2.5% and a moisture content of 6.5%, both based on oven-dry weight. The mixing water must be reduced by most nearly:",
+      "explanation": "Only the water **above** the SSD condition is free to join the paste.\n\n\\[W_{od} = \\frac{W_{SSD}}{1 + \\text{absorption}} = \\frac{1{,}200}{1.025} = 1{,}170.7\\ \\text{lb}\\]\n\n\\[\\text{free water} = W_{od}(MC - \\text{absorption}) = 1{,}170.7(0.065 - 0.025) = 46.8\\ \\text{lb}\\]\n\nReduce the mixing water by 46.8 lb and weigh out 1,247 lb of wet sand.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "30.0 lb",
+          "correct": false,
+          "rationale": "This is the absorbed water, which stays inside the aggregate and does not add to the mix."
+        },
+        {
+          "label": "B",
+          "text": "46.8 lb",
+          "correct": true,
+          "rationale": "Oven-dry sand = 1,200/1.025 = 1,170.7 lb; free water = 1,170.7(0.065 − 0.025) = 46.8 lb."
+        },
+        {
+          "label": "C",
+          "text": "78.0 lb",
+          "correct": false,
+          "rationale": "This is the total moisture; the absorbed part (2.5%) is not free water."
+        },
+        {
+          "label": "D",
+          "text": "108 lb",
+          "correct": false,
+          "rationale": "This adds the absorption to the moisture content; the free water is their difference."
+        }
+      ]
+    },
+    {
+      "id": "MATL-0004",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Mix design of concrete and asphalt",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A concrete producer has a record of 35 consecutive tests with a standard deviation of 450 psi. For a specified strength f′c = 4,000 psi, the required average compressive strength f′cr under ACI 318 is most nearly:",
+      "explanation": "With at least 30 tests, ACI 318 (for f′c ≤ 5,000 psi) takes the larger of:\n\n\\[f'_{cr} = f'_c + 1.34s = 4{,}000 + 1.34(450) = 4{,}603\\ \\text{psi}\\]\n\n\\[f'_{cr} = f'_c + 2.33s - 500 = 4{,}000 + 2.33(450) - 500 = 4{,}548\\ \\text{psi}\\]\n\nSo f′cr = 4,603 psi. The first keeps the average of three tests below f′c only 1% of the time; the second does the same for a single test below f′c − 500.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "4,450 psi",
+          "correct": false,
+          "rationale": "This adds one standard deviation; ACI uses 1.34s and 2.33s − 500."
+        },
+        {
+          "label": "B",
+          "text": "4,550 psi",
+          "correct": false,
+          "rationale": "This takes the smaller of the two equations; ACI requires the larger."
+        },
+        {
+          "label": "C",
+          "text": "4,600 psi",
+          "correct": true,
+          "rationale": "f′cr is the larger of 4,000 + 1.34(450) = 4,603 and 4,000 + 2.33(450) − 500 = 4,548: 4,603 psi."
+        },
+        {
+          "label": "D",
+          "text": "5,200 psi",
+          "correct": false,
+          "rationale": "This is the rule for no test record (f′c + 1,200); a record of 30 or more tests is available."
+        }
+      ]
+    },
+    {
+      "id": "MATL-0005",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Mix design of concrete and asphalt",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The main reason for specifying air-entrained concrete is to:",
+      "explanation": "Air-entraining admixtures create billions of microscopic bubbles (about 0.01–1 mm). When pore water freezes and expands, the bubbles relieve the pressure, so the paste does not crack. Typical air contents are 4–7% for concrete exposed to freezing.\n\nSide effects: better workability, but lower strength (roughly 5% per 1% air), which the mix design offsets with a lower w/c.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Increase the compressive strength",
+          "correct": false,
+          "rationale": "Entrained air lowers strength, by roughly 5% for each 1% of air."
+        },
+        {
+          "label": "B",
+          "text": "Speed up the strength gain",
+          "correct": false,
+          "rationale": "That is the job of an accelerating admixture or Type III cement."
+        },
+        {
+          "label": "C",
+          "text": "Reduce the water–cement ratio",
+          "correct": false,
+          "rationale": "A water reducer does that; air entrainment adds tiny bubbles."
+        },
+        {
+          "label": "D",
+          "text": "Improve resistance to freezing and thawing",
+          "correct": true,
+          "rationale": "The tiny bubbles give freezing water room to expand, which protects the paste."
+        }
+      ]
+    },
+    {
+      "id": "MATL-0006",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Mix design of concrete and asphalt",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A compacted asphalt specimen has a bulk specific gravity Gmb = 2.35. The theoretical maximum specific gravity of the mix is Gmm = 2.45. The air voids (VTM) are most nearly:",
+      "explanation": "\\[VTM = 100\\left(1 - \\frac{G_{mb}}{G_{mm}}\\right) = 100\\left(1 - \\frac{2.35}{2.45}\\right) = 4.1\\%\\]\n\nSuperpave and Marshall designs target about 4% air voids at the design compaction.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "4.08%",
+          "correct": true,
+          "rationale": "VTM = 100(1 − 2.35/2.45) = 4.1%."
+        },
+        {
+          "label": "B",
+          "text": "4.26%",
+          "correct": false,
+          "rationale": "This divides by Gmb instead of Gmm."
+        },
+        {
+          "label": "C",
+          "text": "10.0%",
+          "correct": false,
+          "rationale": "This multiplies the difference in specific gravities by 100 without dividing by Gmm."
+        },
+        {
+          "label": "D",
+          "text": "95.9%",
+          "correct": false,
+          "rationale": "This is the percent of the volume that is solid, not the air voids."
+        }
+      ]
+    },
+    {
+      "id": "MATL-0007",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Mix design of concrete and asphalt",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "For the asphalt mix of the earlier problem (Gmb = 2.35), the aggregate makes up 95% of the mix by weight and has a bulk specific gravity Gsb = 2.65. The voids in the mineral aggregate (VMA) are most nearly:",
+      "explanation": "\\[VMA = 100 - \\frac{G_{mb} P_s}{G_{sb}} = 100 - \\frac{2.35(95)}{2.65} = 15.8\\%\\]\n\nVMA is the space between aggregate particles, filled with binder and air. With VTM = 4.1%, the voids filled with asphalt are \\(VFA = (VMA - VTM)/VMA = 74\\%\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "8.88%",
+          "correct": false,
+          "rationale": "This uses Gmm in place of the aggregate's bulk specific gravity."
+        },
+        {
+          "label": "B",
+          "text": "11.3%",
+          "correct": false,
+          "rationale": "This leaves out Ps, treating the whole mix as aggregate."
+        },
+        {
+          "label": "C",
+          "text": "15.8%",
+          "correct": true,
+          "rationale": "VMA = 100 − 2.35(95)/2.65 = 15.8%."
+        },
+        {
+          "label": "D",
+          "text": "95.6%",
+          "correct": false,
+          "rationale": "This uses the binder content (5%) where the aggregate content (95%) belongs."
+        }
+      ]
+    },
+    {
+      "id": "MATL-0008",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Test methods and specifications",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A standard 6 in × 12 in concrete cylinder fails at a load of 113,000 lb in a compression test (ASTM C39). The compressive strength is most nearly:",
+      "explanation": "\\[f'_c = \\frac{P}{A} = \\frac{113{,}000}{\\pi(6)^2/4} = \\frac{113{,}000}{28.27} = 3{,}997\\ \\text{psi}\\]\n\nA strength test is normally the average of two 6 × 12 in (or three 4 × 8 in) cylinders tested at 28 days.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "999 psi",
+          "correct": false,
+          "rationale": "This uses πd² for the area; with the diameter, the area is πd²/4."
+        },
+        {
+          "label": "B",
+          "text": "1,570 psi",
+          "correct": false,
+          "rationale": "This divides by the side profile, d × L; the load acts on the circular end."
+        },
+        {
+          "label": "C",
+          "text": "3,140 psi",
+          "correct": false,
+          "rationale": "This divides by d² and leaves out π/4."
+        },
+        {
+          "label": "D",
+          "text": "4,000 psi",
+          "correct": true,
+          "rationale": "A = π(6)²/4 = 28.27 in²; f = 113,000/28.27 = 3,997 psi."
+        }
+      ]
+    },
+    {
+      "id": "MATL-0009",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Test methods and specifications",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A 150 mm × 300 mm concrete cylinder is tested on its side in a splitting tensile test (ASTM C496), as shown, and splits at a load of 180 kN. The splitting tensile strength is most nearly:",
+      "explanation": "\\[T = \\frac{2P}{\\pi L D} = \\frac{2(180{,}000)}{\\pi(300)(150)} = 2.55\\ \\text{MPa}\\]\n\nThe line load produces nearly uniform tension across the vertical diameter. Splitting strength is roughly 10% of the compressive strength.",
+      "figure": "matl/matl-split.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.27 MPa",
+          "correct": false,
+          "rationale": "This leaves out the 2 in T = 2P/(πLD)."
+        },
+        {
+          "label": "B",
+          "text": "2.55 MPa",
+          "correct": true,
+          "rationale": "T = 2P/(πLD) = 2(180,000)/(π × 300 × 150) = 2.55 MPa."
+        },
+        {
+          "label": "C",
+          "text": "8.00 MPa",
+          "correct": false,
+          "rationale": "This leaves out π."
+        },
+        {
+          "label": "D",
+          "text": "10.19 MPa",
+          "correct": false,
+          "rationale": "This is P over the end area, the compression-test formula."
+        }
+      ]
+    },
+    {
+      "id": "MATL-0010",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Test methods and specifications",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 6 in × 6 in concrete beam is tested in flexure over an 18 in span with third-point loading (ASTM C78), as shown. It fails in the middle third at a total load of 7,000 lb. The modulus of rupture is most nearly:",
+      "explanation": "For third-point loading, the moment in the middle third is \\(M = PL/6\\), so\n\n\\[R = \\frac{Mc}{I} = \\frac{(PL/6)(d/2)}{bd^3/12} = \\frac{PL}{bd^2} = \\frac{7{,}000(18)}{6(6)^2} = 583\\ \\text{psi}\\]\n\nThe modulus of rupture is about \\(7.5\\sqrt{f'_c}\\) psi, used for cracking and pavement design.",
+      "figure": "matl/matl-flexure.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "97.2 psi",
+          "correct": false,
+          "rationale": "This uses bd³ in place of bd²."
+        },
+        {
+          "label": "B",
+          "text": "583 psi",
+          "correct": true,
+          "rationale": "R = PL/(bd²) = 7,000(18)/(6 × 6²) = 583 psi."
+        },
+        {
+          "label": "C",
+          "text": "681 psi",
+          "correct": false,
+          "rationale": "This uses a 21 in beam length; L is the 18 in span between supports."
+        },
+        {
+          "label": "D",
+          "text": "875 psi",
+          "correct": false,
+          "rationale": "This is the center-point loading formula, 3PL/(2bd²)."
+        }
+      ]
+    },
+    {
+      "id": "MATL-0011",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Test methods and specifications",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Concrete with f′c = 4,000 psi has five consecutive strength tests (each the average of two cylinders): 4,400, 4,200, 3,450, 4,500 and 4,300 psi. Under ACI 318 acceptance criteria, the concrete is:",
+      "explanation": "ACI 318 accepts the strength level when **both** hold:\n\n1. Every average of three consecutive tests is at least f′c. Here the averages are 4,017, 4,050, 4,083 psi, so this passes.\n2. No single test falls below f′c − 500 psi = 3,500 psi (for f′c ≤ 5,000 psi; above that, below 0.90f′c). The 3,450 psi test fails.\n\nSo the concrete is not acceptable, and the low result calls for investigation (for example, cores).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Not acceptable, because one test is more than 500 psi below f′c",
+          "correct": true,
+          "rationale": "3,450 psi is below f′c − 500 = 3,500 psi, which fails the individual-test criterion."
+        },
+        {
+          "label": "B",
+          "text": "Acceptable, because every average of three consecutive tests is at least 4,000 psi",
+          "correct": false,
+          "rationale": "That is only one of the two criteria; a single test also may not fall more than 500 psi below f′c."
+        },
+        {
+          "label": "C",
+          "text": "Not acceptable, because one test is below f′c",
+          "correct": false,
+          "rationale": "A single test may fall below f′c; the limit is f′c − 500 psi for f′c ≤ 5,000 psi."
+        },
+        {
+          "label": "D",
+          "text": "Acceptable, because the average of all five tests exceeds f′c",
+          "correct": false,
+          "rationale": "ACI uses averages of three consecutive tests plus a limit on each test, not the overall average."
+        }
+      ]
+    },
+    {
+      "id": "MATL-0012",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Test methods and specifications",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Which test measures the consistency (hardness) of an asphalt binder by the depth a standard needle sinks into it at 25°C?",
+      "explanation": "In the penetration test, a 100 g needle rests on the binder for 5 s at 25°C. The depth, in units of 0.1 mm, is the penetration grade (for example, 60–70). Higher penetration means a softer binder.\n\nThe newer Performance Grade (PG) system replaces it with tests at the actual service temperatures: the dynamic shear rheometer (DSR) and the bending beam rheometer (BBR).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Ductility",
+          "correct": false,
+          "rationale": "Ductility measures how far a binder specimen stretches before breaking."
+        },
+        {
+          "label": "B",
+          "text": "Flash point",
+          "correct": false,
+          "rationale": "Flash point is a safety test: the temperature at which vapors ignite."
+        },
+        {
+          "label": "C",
+          "text": "Penetration",
+          "correct": true,
+          "rationale": "The penetration test reports the needle depth in 0.1 mm units; softer binders penetrate more."
+        },
+        {
+          "label": "D",
+          "text": "Los Angeles abrasion",
+          "correct": false,
+          "rationale": "LA abrasion measures an aggregate's resistance to wear, not a binder property."
+        }
+      ]
+    },
+    {
+      "id": "MATL-0013",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Test methods and specifications",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The Charpy V-notch test is used to measure a steel's:",
+      "explanation": "A pendulum strikes a notched bar, and the drop in the pendulum's swing gives the energy absorbed (ft-lb or J). Tests over a range of temperatures show the **ductile-to-brittle transition**: below it, steel absorbs little energy and fractures in a brittle way. That is why bridge steels have Charpy requirements at a specified service temperature.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Impact toughness, the energy absorbed in fracture",
+          "correct": true,
+          "rationale": "A swinging pendulum breaks a notched bar, and the energy it absorbs is the toughness."
+        },
+        {
+          "label": "B",
+          "text": "Hardness",
+          "correct": false,
+          "rationale": "Hardness is measured by indentation tests such as Brinell or Rockwell."
+        },
+        {
+          "label": "C",
+          "text": "Fatigue endurance limit",
+          "correct": false,
+          "rationale": "Fatigue needs many load cycles, plotted as an S-N curve."
+        },
+        {
+          "label": "D",
+          "text": "Yield strength",
+          "correct": false,
+          "rationale": "Yield strength comes from a tension test."
+        }
+      ]
+    },
+    {
+      "id": "MATL-0014",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Physical and mechanical properties",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Using the ACI expression for normal-weight concrete, the modulus of elasticity of concrete with f′c = 4,000 psi is most nearly:",
+      "explanation": "\\[E_c = 57{,}000\\sqrt{f'_c} = 57{,}000\\sqrt{4{,}000} = 3{,}604{,}997\\ \\text{psi} \\approx 3{,}605\\ \\text{ksi}\\]\n\n(f′c in psi.) In SI, \\(E_c = 4{,}700\\sqrt{f'_c}\\) with f′c in MPa. Concrete's modulus is roughly one-eighth of steel's 29,000 ksi.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.474 ksi",
+          "correct": false,
+          "rationale": "This is the modulus of rupture, 7.5√f′c, not the modulus of elasticity."
+        },
+        {
+          "label": "B",
+          "text": "114 ksi",
+          "correct": false,
+          "rationale": "This uses f′c in ksi inside the square root; the formula needs psi."
+        },
+        {
+          "label": "C",
+          "text": "297 ksi",
+          "correct": false,
+          "rationale": "This is the SI form, 4,700√f′c, which needs f′c in MPa and gives MPa."
+        },
+        {
+          "label": "D",
+          "text": "3,600 ksi",
+          "correct": true,
+          "rationale": "Ec = 57,000√4,000 = 3,604,997 psi ≈ 3,605 ksi."
+        }
+      ]
+    },
+    {
+      "id": "MATL-0015",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Physical and mechanical properties",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "For normal-weight concrete with f′c = 5,000 psi, the modulus of rupture given by ACI 318 is most nearly:",
+      "explanation": "\\[f_r = 7.5\\lambda\\sqrt{f'_c} = 7.5(1.0)\\sqrt{5{,}000} = 530\\ \\text{psi}\\]\n\n(f′c in psi; λ = 1.0 for normal-weight concrete.) In SI, \\(f_r = 0.62\\lambda\\sqrt{f'_c}\\) MPa.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "16.8 psi",
+          "correct": false,
+          "rationale": "This takes the square root of f′c in ksi; the formula needs psi."
+        },
+        {
+          "label": "B",
+          "text": "43.8 psi",
+          "correct": false,
+          "rationale": "This uses the SI coefficient 0.62, which works only with MPa."
+        },
+        {
+          "label": "C",
+          "text": "500 psi",
+          "correct": false,
+          "rationale": "This uses the rough 10% rule for tensile strength, not the ACI expression."
+        },
+        {
+          "label": "D",
+          "text": "530 psi",
+          "correct": true,
+          "rationale": "fr = 7.5√5,000 = 530 psi."
+        }
+      ]
+    },
+    {
+      "id": "MATL-0016",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Physical and mechanical properties",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "In a coarse aggregate specific gravity test (ASTM C127), a sample has an oven-dry mass of 2,000 g, an SSD mass of 2,030 g and a mass in water of 1,260 g. The bulk (oven-dry) specific gravity is most nearly:",
+      "explanation": "With A = oven-dry, B = SSD and C = in water (all in grams):\n\n\\[G_{bulk} = \\frac{A}{B - C} = \\frac{2{,}000}{770} = 2.60, \\quad G_{SSD} = \\frac{B}{B - C} = 2.64, \\quad G_{app} = \\frac{A}{A - C} = 2.70\\]\n\nAbsorption = (B − A)/A = 1.5%. Mix design uses the bulk values.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.59",
+          "correct": false,
+          "rationale": "This divides by the mass in water; the volume is B − C."
+        },
+        {
+          "label": "B",
+          "text": "2.60",
+          "correct": true,
+          "rationale": "Bulk SG = A/(B − C) = 2,000/(2,030 − 1,260) = 2.60."
+        },
+        {
+          "label": "C",
+          "text": "2.64",
+          "correct": false,
+          "rationale": "This is the bulk SSD specific gravity, B/(B − C)."
+        },
+        {
+          "label": "D",
+          "text": "2.70",
+          "correct": false,
+          "rationale": "This is the apparent specific gravity, A/(A − C), which excludes the permeable pores."
+        }
+      ]
+    },
+    {
+      "id": "MATL-0017",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Physical and mechanical properties",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A sieve analysis of sand gives these cumulative percentages retained: No. 4, 3%; No. 8, 15%; No. 16, 35%; No. 30, 60%; No. 50, 82%; No. 100, 96%. The fineness modulus is most nearly:",
+      "explanation": "\\[FM = \\frac{\\sum \\text{cumulative \\% retained (No. 100 and coarser)}}{100} = \\frac{291}{100} = 2.91\\]\n\nSand for concrete typically has FM between 2.3 and 3.1; a higher FM means a coarser sand.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "2.91",
+          "correct": true,
+          "rationale": "FM = (3 + 15 + 35 + 60 + 82 + 96)/100 = 2.91."
+        },
+        {
+          "label": "B",
+          "text": "3.09",
+          "correct": false,
+          "rationale": "This sums the percentages passing; FM uses cumulative percent retained."
+        },
+        {
+          "label": "C",
+          "text": "3.91",
+          "correct": false,
+          "rationale": "This adds the pan (100%); only the standard sieves No. 100 and coarser count."
+        },
+        {
+          "label": "D",
+          "text": "48.50",
+          "correct": false,
+          "rationale": "This averages the six values instead of dividing their sum by 100."
+        }
+      ]
+    },
+    {
+      "id": "MATL-0018",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Physical and mechanical properties",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A steel tension specimen with a 2.000 in gauge length measures 2.480 in between the gauge marks after fracture. The percent elongation is most nearly:",
+      "explanation": "\\[\\%\\ \\text{elongation} = \\frac{L_f - L_0}{L_0} \\times 100 = \\frac{2.480 - 2.000}{2.000} \\times 100 = 24\\%\\]\n\nPercent elongation and percent reduction of area both measure **ductility**. Structural steels typically elongate 20% or more.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.24%",
+          "correct": false,
+          "rationale": "This is the strain as a decimal (0.24), labeled as a percent."
+        },
+        {
+          "label": "B",
+          "text": "19.4%",
+          "correct": false,
+          "rationale": "This divides by the final length; elongation is based on the original gauge length."
+        },
+        {
+          "label": "C",
+          "text": "24%",
+          "correct": true,
+          "rationale": "Elongation = (2.480 − 2.000)/2.000 = 0.24 = 24%."
+        },
+        {
+          "label": "D",
+          "text": "124%",
+          "correct": false,
+          "rationale": "This is the final length as a percent of the original, not the increase."
+        }
+      ]
+    },
+    {
+      "id": "MATL-0019",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Physical and mechanical properties",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The shaded area under the entire engineering stress–strain curve of a steel, from the origin to fracture, as shown, represents the steel's:",
+      "explanation": "Areas under the stress–strain curve are energy per unit volume (in-lb/in³ or J/m³):\n\n- **Modulus of resilience:** area up to the proportional limit, \\(u_r = \\sigma_{pl}^2/(2E)\\), the energy recovered when unloaded.\n- **Toughness:** the whole area to fracture, the energy absorbed before breaking.\n\nA tough material needs both strength and ductility.",
+      "figure": "matl/matl-curve.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Modulus of elasticity",
+          "correct": false,
+          "rationale": "The modulus is the slope of the straight, elastic part of the curve."
+        },
+        {
+          "label": "B",
+          "text": "Modulus of resilience",
+          "correct": false,
+          "rationale": "Resilience is the area under only the elastic part, up to the proportional limit."
+        },
+        {
+          "label": "C",
+          "text": "Ductility",
+          "correct": false,
+          "rationale": "Ductility is the strain at fracture, a length along the strain axis, not an area."
+        },
+        {
+          "label": "D",
+          "text": "Toughness",
+          "correct": true,
+          "rationale": "The total area is the energy absorbed per unit volume up to fracture."
+        }
+      ]
+    },
+    {
+      "id": "MATL-0020",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Physical and mechanical properties",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A wood specimen weighs 46.0 g as received and 38.5 g after oven drying. Its moisture content is most nearly:",
+      "explanation": "\\[MC = \\frac{W_{wet} - W_{dry}}{W_{dry}} \\times 100 = \\frac{46.0 - 38.5}{38.5} \\times 100 = 19.5\\%\\]\n\nBelow the fiber saturation point (about 25–30%), wood shrinks and gains strength as it dries. Lumber is called dry at 19% or less.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "16.3%",
+          "correct": false,
+          "rationale": "This divides by the wet weight; wood moisture content is based on the oven-dry weight."
+        },
+        {
+          "label": "B",
+          "text": "19.5%",
+          "correct": true,
+          "rationale": "MC = (46.0 − 38.5)/38.5 = 19.5%, on the oven-dry basis used for wood."
+        },
+        {
+          "label": "C",
+          "text": "83.7%",
+          "correct": false,
+          "rationale": "This is the dry weight as a percent of the wet weight."
+        },
+        {
+          "label": "D",
+          "text": "119%",
+          "correct": false,
+          "rationale": "This is the wet weight as a percent of the dry weight, not the water content."
+        }
+      ]
+    }
+  ]
+}

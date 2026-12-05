@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 285" width="500" height="285">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="500" height="285" fill="#fff"/>
+<line x1="80" y1="230" x2="480" y2="230" stroke="#111" stroke-width="1.3" marker-end="url(#a)"/>
+<line x1="80" y1="230" x2="80" y2="30" stroke="#111" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="480" y="264" text-anchor="end">cycles to failure, N (log scale)</text>
+<text x="40" y="130.0" text-anchor="middle" transform="rotate(-90 40 130.0)">stress amplitude S</text>
+<polyline points="80.0,50 156.0,85 232.0,120 308.0,150" class="o"/>
+<line x1="308.0" y1="150" x2="460.0" y2="150" class="o"/>
+<polyline points="80.0,62 156.0,100 232.0,133 308.0,160 384.0,183 460.0,200" class="dash"/>
+<text x="384.0" y="142" text-anchor="middle" class="s">steel: endurance limit S<tspan baseline-shift='sub' font-size='10'>e</tspan></text>
+<text x="194.0" y="205" text-anchor="middle" class="s">aluminum (dashed): no endurance limit</text>
+<line x1="308.0" y1="150" x2="308.0" y2="230" class="thin"/>
+<text x="163.59999999999997" y="66" text-anchor="start" class="s">steel</text>
+<line x1="80.0" y1="230" x2="80.0" y2="235" class="thin"/>
+<text x="80.0" y="250" text-anchor="middle" class="s">10<tspan dy='-6' font-size='10'>3</tspan></text>
+<line x1="156.0" y1="230" x2="156.0" y2="235" class="thin"/>
+<text x="156.0" y="250" text-anchor="middle" class="s">10<tspan dy='-6' font-size='10'>4</tspan></text>
+<line x1="232.0" y1="230" x2="232.0" y2="235" class="thin"/>
+<text x="232.0" y="250" text-anchor="middle" class="s">10<tspan dy='-6' font-size='10'>5</tspan></text>
+<line x1="308.0" y1="230" x2="308.0" y2="235" class="thin"/>
+<text x="308.0" y="250" text-anchor="middle" class="s">10<tspan dy='-6' font-size='10'>6</tspan></text>
+<line x1="384.0" y1="230" x2="384.0" y2="235" class="thin"/>
+<text x="384.0" y="250" text-anchor="middle" class="s">10<tspan dy='-6' font-size='10'>7</tspan></text>
+<line x1="460.0" y1="230" x2="460.0" y2="235" class="thin"/>
+<text x="460.0" y="250" text-anchor="middle" class="s">10<tspan dy='-6' font-size='10'>8</tspan></text>
+</svg>

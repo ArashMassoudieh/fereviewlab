@@ -70,6 +70,11 @@ SKILLS["MOM"] = [
     "Deformations",
     "Combined stresses, principal stresses, and Mohr's circle",
 ]
+SKILLS["MATL"] = [
+    "Mix design of concrete and asphalt",
+    "Test methods and specifications",
+    "Physical and mechanical properties",
+]
 SKILLS["WRE"] = [
     "Basic hydrology",
     "Basic hydraulics",

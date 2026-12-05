@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 280" width="500" height="280">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="500" height="280" fill="#fff"/>
+<line x1="80" y1="220" x2="480" y2="220" stroke="#111" stroke-width="1.3" marker-end="url(#a)"/>
+<line x1="80" y1="220" x2="80" y2="40" stroke="#111" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="480" y="254" text-anchor="end">moisture content, % (oven-dry basis)</text>
+<text x="40" y="130.0" text-anchor="middle" transform="rotate(-90 40 130.0)">shrinkage from green</text>
+<line x1="80" y1="60" x2="260" y2="220" class="o"/>
+<line x1="260" y1="219" x2="452" y2="219" class="o"/>
+<line x1="260" y1="220" x2="260" y2="70" class="dash"/>
+<text x="260" y="62" text-anchor="middle">fiber saturation point ≈ 28–30%</text>
+<text x="86" y="168" text-anchor="start" class="s">bound water leaves:</text>
+<text x="86" y="183" text-anchor="start" class="s">wood shrinks and</text>
+<text x="86" y="198" text-anchor="start" class="s">gains strength</text>
+<text x="356" y="200" text-anchor="middle" class="s">free water leaves:</text>
+<text x="356" y="214" text-anchor="middle" class="s">no change</text>
+<line x1="80" y1="220" x2="80" y2="225" class="thin"/>
+<text x="80" y="240" text-anchor="middle" class="s">0</text>
+<line x1="140" y1="220" x2="140" y2="225" class="thin"/>
+<text x="140" y="240" text-anchor="middle" class="s">10</text>
+<line x1="200" y1="220" x2="200" y2="225" class="thin"/>
+<text x="200" y="240" text-anchor="middle" class="s">20</text>
+<line x1="260" y1="220" x2="260" y2="225" class="thin"/>
+<text x="260" y="240" text-anchor="middle" class="s">30</text>
+<line x1="320" y1="220" x2="320" y2="225" class="thin"/>
+<text x="320" y="240" text-anchor="middle" class="s">40</text>
+<line x1="380" y1="220" x2="380" y2="225" class="thin"/>
+<text x="380" y="240" text-anchor="middle" class="s">50</text>
+<line x1="440" y1="220" x2="440" y2="225" class="thin"/>
+<text x="440" y="240" text-anchor="middle" class="s">60</text>
+<text x="74" y="64" text-anchor="end" class="s">max</text>
+</svg>
