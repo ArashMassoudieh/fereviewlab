@@ -319,3 +319,13 @@ a.subject-title { text-decoration: none; }
 .lesson-body details.check[open] { padding-bottom: 6px; }
 .lesson-body .checkq { margin-bottom: 4px; }
 .lesson-body .watch { background: var(--warn-soft); border-left: 4px solid var(--warn); border-radius: 4px; padding: 8px 14px; margin: 14px 0; }
+
+/* Class report (staff) */
+.report-filters { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: end; margin: 16px 0 20px; }
+.report-filters label { display: flex; flex-direction: column; gap: 4px; font-size: .9em; color: var(--muted); }
+.report-questions .report-detail td { border-top: none; padding-top: 0; }
+.report-detail details summary { cursor: pointer; color: var(--accent); font-size: .9em; }
+.report-detail details > .content { margin: 10px 0; }
+.report-detail img.figure { max-width: 420px; display: block; margin: 8px 0; }
+.report-detail table.breakdown { margin: 8px 0 12px; }
+.report-questions td.nowrap { white-space: nowrap; }

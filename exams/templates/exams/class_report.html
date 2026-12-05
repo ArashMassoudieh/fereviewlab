@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+{% load content static %}
+{% block title %}Class report · {{ site.site_name }}{% endblock %}
+{% block extra_head %}{% include "katex.html" %}{% endblock %}
+{% block content %}
+  <h1>Class report</h1>
+  <p class="muted">How students did on each question, from submitted quizzes only. Staff accounts are left out, so trying a quiz yourself doesn't change the numbers.</p>
+
+  <form method="get" class="report-filters">
+    <label>Subject
+      <select name="subject">
+        <option value="">All subjects</option>
+        {% for code, name in subjects %}<option value="{{ code }}" {% if code == subject %}selected{% endif %}>{{ name }}</option>{% endfor %}
+      </select>
+    </label>
+    <label>Submitted since
+      <input type="date" name="since" value="{{ since|date:'Y-m-d' }}">
+    </label>
+    <label>Answered by at least
+      <input type="number" name="min_seen" min="1" value="{{ min_seen }}" style="width: 5em"> students
+    </label>
+    <label>Sort by
+      <select name="sort">
+        {% for key, name in sorts %}<option value="{{ key }}" {% if key == sort %}selected{% endif %}>{{ name }}</option>{% endfor %}
+      </select>
+    </label>
+    <button class="btn" type="submit">Show</button>
+  </form>
+
+  {% if not rows %}
+    <p class="muted">No submitted answers match these filters yet.</p>
+  {% else %}
+    <p><strong>{{ students }}</strong> student{{ students|pluralize }} · <strong>{{ attempts }}</strong> quiz{{ attempts|pluralize:"zes" }} · <strong>{{ rows|length }}</strong> question{{ rows|length|pluralize }}</p>
+
+    <h2>By subtopic</h2>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>Subject</th><th>Subtopic</th><th>Answers</th><th>Correct</th></tr></thead>
+        <tbody>
+          {% for s in skills %}
+            <tr>
+              <td>{{ s.subject }}</td><td>{{ s.skill }}</td><td>{{ s.seen }}</td>
+              <td><span class="pill {% if s.percent >= 70 %}good{% elif s.percent < 50 %}bad{% else %}skip{% endif %}">{{ s.percent }}%</span></td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <h2>By question</h2>
+    <p class="muted">Each wrong choice stands for a specific mistake; the most-picked one shows the misconception to address. Open a question to see how often each choice was picked.</p>
+    <div class="table-wrap">
+      <table class="data report-questions">
+        <thead><tr><th>Question</th><th>Subtopic</th><th>Answered</th><th>Correct</th><th>Most common wrong answer</th></tr></thead>
+        <tbody>
+          {% for r in rows %}
+            <tr>
+              <td class="nowrap"><a href="{% url 'admin:questions_question_change' r.question.pk %}">{{ r.question.external_id }}</a></td>
+              <td>{{ r.question.skill }}</td>
+              <td>{{ r.seen }}</td>
+              <td><span class="pill {% if r.percent >= 70 %}good{% elif r.percent < 50 %}bad{% else %}skip{% endif %}">{{ r.percent }}%</span></td>
+              <td>
+                {% with w=r.top_wrong %}
+                  {% if w %}<strong>{{ w.choice.label }}</strong> ({{ w.percent }}%): {{ w.choice.rationale|default:"" }}{% else %}<span class="muted">None</span>{% endif %}
+                {% endwith %}
+              </td>
+            </tr>
+            <tr class="report-detail">
+              <td colspan="5">
+                <details>
+                  <summary>Question and answer breakdown</summary>
+                  <div class="content">{{ r.question.stem|content }}</div>
+                  {% if r.question.figure %}<img class="figure" src="{% static 'figures/'|add:r.question.figure %}" alt="Figure for {{ r.question.external_id }}">{% endif %}
+                  <table class="data breakdown">
+                    {% for c in r.choices %}
+                      <tr>
+                        <td><strong>{{ c.choice.label }}</strong>{% if c.choice.is_correct %} ✓{% endif %}</td>
+                        <td class="content">{{ c.choice.text|inline_content }}</td>
+                        <td>{{ c.count }} ({{ c.percent }}%)</td>
+                        <td class="muted">{{ c.choice.rationale }}</td>
+                      </tr>
+                    {% endfor %}
+                    {% if r.blank %}<tr><td>—</td><td>Left blank</td><td>{{ r.blank }}</td><td></td></tr>{% endif %}
+                  </table>
+                </details>
+              </td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% endif %}
+{% endblock %}
