@@ -109,7 +109,7 @@ def test_import_rejects_bad_difficulty_score(bad):
         import_questions([entry])
 
 
-@pytest.mark.parametrize("domain, filename", [("FLM", "flm_batch1.json"), ("WRE", "wre_batch1.json")])
+@pytest.mark.parametrize("domain, filename", [("FLM", "flm_batch1.json"), ("WRE", "wre_batch1.json"), ("MTH", "mth_batch1.json")])
 @pytest.mark.django_db
 def test_subject_bank_matches_the_fe_taxonomy(domain, filename):
     """Each subject's 25 questions are four-choice MCQs with one right answer, covering every

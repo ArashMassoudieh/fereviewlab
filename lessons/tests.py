@@ -156,7 +156,7 @@ def test_every_subject_module_is_consistent():
         header = json.loads(text.split("---")[1])
         assert header["domain"] in DOMAINS, path.name
         modules[header["domain"]].append((header, text))
-    assert {"FLM", "WRE"} <= set(modules)
+    assert {"MTH", "FLM", "WRE"} <= set(modules)
     for domain, parts in modules.items():
         headers = [h for h, _ in parts]
         assert sorted(h["part"] for h in headers) == list(range(1, len(parts) + 1)), domain

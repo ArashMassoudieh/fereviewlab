@@ -1,0 +1,935 @@
+{
+  "questions": [
+    {
+      "id": "MTH-0001",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Analytic geometry",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A line passes through the point (2, 3) and is perpendicular to the line \\(3x + 4y = 12\\). Its y-intercept is most nearly:",
+      "explanation": "**Slope of the given line:** \\(4y = -3x + 12\\), so \\(m_1 = -3/4\\).\n\n**Perpendicular slope:** the negative reciprocal, \\(m_2 = -1/m_1 = 4/3\\) (check: \\(m_1 m_2 = -1\\)).\n\n**Intercept:** \\(y = mx + b\\) through (2, 3): \\(3 = \\tfrac{4}{3}(2) + b\\), so \\(b = 3 - \\tfrac{8}{3} = \\tfrac{1}{3} = 0.333\\).\n\nThe line is \\(y = \\tfrac{4}{3}x + \\tfrac{1}{3}\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.333",
+          "correct": true,
+          "rationale": "The given slope is −3/4, so the perpendicular slope is 4/3; b = 3 − (4/3)(2) = 1/3."
+        },
+        {
+          "label": "B",
+          "text": "1.50",
+          "correct": false,
+          "rationale": "This uses +3/4, changing the sign but not taking the reciprocal."
+        },
+        {
+          "label": "C",
+          "text": "4.50",
+          "correct": false,
+          "rationale": "This uses the given line's slope (−3/4), which gives a parallel line."
+        },
+        {
+          "label": "D",
+          "text": "5.67",
+          "correct": false,
+          "rationale": "This uses −4/3. The perpendicular slope is the negative reciprocal of −3/4, which is +4/3."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0002",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Analytic geometry",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The radius of the circle \\(x^2 + y^2 - 6x + 8y - 11 = 0\\) is most nearly:",
+      "explanation": "**Complete the square** in x and y:\n\n\\[(x^2 - 6x + 9) + (y^2 + 8y + 16) = 11 + 9 + 16\\]\n\n\\[(x - 3)^2 + (y + 4)^2 = 36\\]\n\nThis is \\((x - h)^2 + (y - k)^2 = r^2\\) with center (3, −4) and \\(r = \\sqrt{36} = 6\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "3.32",
+          "correct": false,
+          "rationale": "This takes the square root of the constant (11) without completing the square."
+        },
+        {
+          "label": "B",
+          "text": "5.00",
+          "correct": false,
+          "rationale": "This adds the completing-the-square terms but leaves out the constant 11."
+        },
+        {
+          "label": "C",
+          "text": "6.00",
+          "correct": true,
+          "rationale": "Completing the square: (x − 3)² + (y + 4)² = 11 + 9 + 16 = 36, so r = 6."
+        },
+        {
+          "label": "D",
+          "text": "36.00",
+          "correct": false,
+          "rationale": "This is r², not r."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0003",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Analytic geometry",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "In the triangle shown, two sides measure 120 m and 85 m, and the angle between them is 64°. The length of the third side is most nearly:",
+      "explanation": "Two sides and the included angle are known, so use the **law of cosines**:\n\n\\[c^2 = a^2 + b^2 - 2ab\\cos C = 120^2 + 85^2 - 2(120)(85)\\cos 64°\\]\n\n\\[c^2 = 14{,}400 + 7{,}225 - 8{,}943 = 12,682\\]\n\n\\[c = 112.6\\ \\text{m}\\]\n\nCheck the calculator is in **degree** mode. For two angles and a side, use the law of sines instead.",
+      "figure": "mth/mth-triangle.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "113 m",
+          "correct": true,
+          "rationale": "c² = 120² + 85² − 2(120)(85) cos 64° = 12,682, so c = 113 m."
+        },
+        {
+          "label": "B",
+          "text": "117 m",
+          "correct": false,
+          "rationale": "This evaluates cos 64 with the calculator in radian mode."
+        },
+        {
+          "label": "C",
+          "text": "147 m",
+          "correct": false,
+          "rationale": "This uses the Pythagorean theorem, which applies only to a 90° angle."
+        },
+        {
+          "label": "D",
+          "text": "175 m",
+          "correct": false,
+          "rationale": "This adds the 2ab cos C term instead of subtracting it."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0004",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Analytic geometry",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A conical stockpile of gravel is 30 m in diameter at the base and 8 m high. Its volume is most nearly:",
+      "explanation": "**Cone:** \\(V = \\dfrac{\\pi r^2 h}{3}\\), with \\(r = 30/2 = 15\\ \\text{m}\\):\n\n\\[V = \\frac{\\pi(15)^2(8)}{3} = 1,885\\ \\text{m}^3\\]\n\nThe Handbook's mensuration tables list the cone, sphere, and other solids.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1,880 m³",
+          "correct": true,
+          "rationale": "V = πr²h/3 = π(15)²(8)/3 = 1,885 m³."
+        },
+        {
+          "label": "B",
+          "text": "2,830 m³",
+          "correct": false,
+          "rationale": "This uses ½ instead of ⅓."
+        },
+        {
+          "label": "C",
+          "text": "5,650 m³",
+          "correct": false,
+          "rationale": "This is the volume of a cylinder; a cone is one-third of it."
+        },
+        {
+          "label": "D",
+          "text": "7,540 m³",
+          "correct": false,
+          "rationale": "This uses the diameter (30 m) in place of the radius."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0005",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Analytic geometry",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A concentration decays as \\(C = C_0 e^{-0.2t}\\), with t in hours. The time for C to fall to 25% of \\(C_0\\) is most nearly:",
+      "explanation": "Divide by \\(C_0\\) and take the **natural log** of both sides:\n\n\\[e^{-0.2t} = 0.25 \\quad\\Rightarrow\\quad -0.2t = \\ln 0.25 = -1.386\\]\n\n\\[t = \\frac{1.386}{0.2} = 6.93\\ \\text{h}\\]\n\nSince 25% is two half-lives, a check: the half-life is \\(\\ln 2/0.2 = 3.47\\) h, and \\(2 \\times 3.47 = 6.93\\) h.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "3.01 h",
+          "correct": false,
+          "rationale": "This uses log₁₀ instead of the natural log."
+        },
+        {
+          "label": "B",
+          "text": "3.75 h",
+          "correct": false,
+          "rationale": "This treats the decay as linear: 75% lost at 0.2 per hour."
+        },
+        {
+          "label": "C",
+          "text": "6.93 h",
+          "correct": true,
+          "rationale": "e^(−0.2t) = 0.25, so t = −ln 0.25/0.2 = ln 4/0.2 = 6.93 h."
+        },
+        {
+          "label": "D",
+          "text": "20.0 h",
+          "correct": false,
+          "rationale": "This divides 1 by the product of the rate and the fraction, which has no basis."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0006",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Analytic geometry",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The equation \\(4x^2 - 9y^2 + 16x + 18y - 29 = 0\\) represents:",
+      "explanation": "For the general conic \\(Ax^2 + Bxy + Cy^2 + Dx + Ey + F = 0\\), the **discriminant** \\(B^2 - 4AC\\) identifies the curve:\n\n| \\(B^2 - 4AC\\) | Curve |\n|---|---|\n| \\(< 0\\) | ellipse (circle if \\(A = C\\) and \\(B = 0\\)) |\n| \\(= 0\\) | parabola |\n| \\(> 0\\) | hyperbola |\n\nHere \\(A = 4\\), \\(B = 0\\), \\(C = -9\\): \\(B^2 - 4AC = 144 > 0\\), a **hyperbola**. Completing the square gives \\(4(x + 2)^2 - 9(y - 1)^2 = 36\\), centered at (−2, 1).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "A circle",
+          "correct": false,
+          "rationale": "A circle needs equal coefficients with the same sign on x² and y²."
+        },
+        {
+          "label": "B",
+          "text": "An ellipse",
+          "correct": false,
+          "rationale": "An ellipse has x² and y² coefficients of the same sign (but different values)."
+        },
+        {
+          "label": "C",
+          "text": "A parabola",
+          "correct": false,
+          "rationale": "A parabola has only one squared term (B² − 4AC = 0)."
+        },
+        {
+          "label": "D",
+          "text": "A hyperbola",
+          "correct": true,
+          "rationale": "The x² and y² coefficients have opposite signs, so B² − 4AC = 0 − 4(4)(−9) = 144 > 0."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0007",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Single-variable calculus",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "For \\(y = 3x^2 \\ln x\\), the slope dy/dx at x = 3 is most nearly:",
+      "explanation": "With \\(u = 3x^2\\) and \\(v = \\ln x\\), the **product rule** gives\n\n\\[\\frac{dy}{dx} = u'v + uv' = 6x\\ln x + 3x^2\\cdot\\frac{1}{x} = 6x\\ln x + 3x\\]\n\n\\[\\left.\\frac{dy}{dx}\\right|_{x=3} = 18\\ln 3 + 9 = 28.8\\]\n\nCalculator check: the TI-36X Pro and Casio fx-991 both have a numerical d/dx function.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "6.00",
+          "correct": false,
+          "rationale": "This multiplies the two derivatives (6x)(1/x). The product rule is u′v + uv′."
+        },
+        {
+          "label": "B",
+          "text": "9.00",
+          "correct": false,
+          "rationale": "This keeps only the second product-rule term, 3x²(1/x) = 3x."
+        },
+        {
+          "label": "C",
+          "text": "19.8",
+          "correct": false,
+          "rationale": "This keeps only the first product-rule term, 6x ln x."
+        },
+        {
+          "label": "D",
+          "text": "28.8",
+          "correct": true,
+          "rationale": "Product rule: y′ = 6x ln x + 3x² (1/x) = 18 ln 3 + 9 = 28.8."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0008",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Single-variable calculus",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "An open-top box is made from a 60 cm × 60 cm sheet by cutting equal squares of side x from each corner and folding up the sides, as shown. The value of x that gives the largest volume is most nearly:",
+      "explanation": "**Volume:** base \\((60 - 2x)^2\\), height \\(x\\):\n\n\\[V = x(60 - 2x)^2\\]\n\n**Set the derivative to zero:**\n\n\\[\\frac{dV}{dx} = (60 - 2x)^2 - 4x(60 - 2x) = (60 - 2x)(60 - 6x) = 0\\]\n\nSo \\(x = 30\\) (no box) or \\(x = 10\\ \\text{cm}\\). The second derivative is negative at \\(x = 10\\), confirming a maximum: \\(V = 10(40)^2 = 16{,}000\\ \\text{cm}^3\\).",
+      "figure": "mth/mth-box.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "10.0 cm",
+          "correct": true,
+          "rationale": "V = x(60 − 2x)²; dV/dx = (60 − 2x)(60 − 6x) = 0 gives x = 10 cm (x = 30 gives zero volume)."
+        },
+        {
+          "label": "B",
+          "text": "15.0 cm",
+          "correct": false,
+          "rationale": "This guesses one-quarter of the side. The optimum comes from setting dV/dx = 0."
+        },
+        {
+          "label": "C",
+          "text": "20.0 cm",
+          "correct": false,
+          "rationale": "This guesses one-third of the side, which leaves a 20-cm base."
+        },
+        {
+          "label": "D",
+          "text": "30.0 cm",
+          "correct": false,
+          "rationale": "This is the other root of dV/dx = 0, where the base shrinks to nothing and V = 0 (a minimum)."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0009",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Single-variable calculus",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The limit of \\(\\dfrac{1 - \\cos 3x}{x^2}\\) as x → 0 is:",
+      "explanation": "Direct substitution gives 0/0, so apply **L'Hôpital's rule** (differentiate top and bottom separately):\n\n\\[\\lim_{x\\to 0}\\frac{1 - \\cos 3x}{x^2} = \\lim_{x\\to 0}\\frac{3\\sin 3x}{2x}\\]\n\nStill 0/0, so apply it again:\n\n\\[= \\lim_{x\\to 0}\\frac{9\\cos 3x}{2} = \\frac{9}{2} = 4.5\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.0",
+          "correct": false,
+          "rationale": "This substitutes x = 0 into the numerator only (1 − cos 0 = 0) and stops, but the limit is 0/0."
+        },
+        {
+          "label": "B",
+          "text": "1.5",
+          "correct": false,
+          "rationale": "This drops the chain-rule factor of 3 in the second differentiation."
+        },
+        {
+          "label": "C",
+          "text": "3.0",
+          "correct": false,
+          "rationale": "This stops after one differentiation and treats sin 3x/x as 1 instead of 3."
+        },
+        {
+          "label": "D",
+          "text": "4.5",
+          "correct": true,
+          "rationale": "L'Hôpital twice: 3 sin 3x/(2x), then 9 cos 3x/2 → 9/2."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0010",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Single-variable calculus",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The area enclosed between the curves \\(y = 2x\\) and \\(y = x^2\\), shaded in the figure, is most nearly:",
+      "explanation": "**Intersections:** \\(2x = x^2\\) gives \\(x = 0\\) and \\(x = 2\\). Between them the line is on top (at x = 1, 2 > 1).\n\n\\[A = \\int_0^2 (2x - x^2)\\,dx = \\left[x^2 - \\frac{x^3}{3}\\right]_0^2 = 4 - \\frac{8}{3} = 1.33\\]\n\nAlways integrate (top curve − bottom curve).",
+      "figure": "mth/mth-area-between.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.33",
+          "correct": true,
+          "rationale": "The curves meet at x = 0 and 2; A = ∫₀² (2x − x²) dx = 4 − 8/3 = 1.33."
+        },
+        {
+          "label": "B",
+          "text": "2.67",
+          "correct": false,
+          "rationale": "This is the area under y = x² alone, not the area between the curves."
+        },
+        {
+          "label": "C",
+          "text": "4.00",
+          "correct": false,
+          "rationale": "This is the area under y = 2x alone."
+        },
+        {
+          "label": "D",
+          "text": "6.67",
+          "correct": false,
+          "rationale": "This adds the two areas instead of subtracting them."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0011",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Single-variable calculus",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The x-coordinate of the centroid of the area under \\(y = x^2\\) from x = 0 to x = 2 is most nearly:",
+      "explanation": "\\[A = \\int_0^2 x^2\\,dx = \\frac{8}{3} \\qquad \\int_0^2 x\\cdot x^2\\,dx = \\frac{x^4}{4}\\Big|_0^2 = 4\\]\n\n\\[\\bar x = \\frac{\\int x\\,dA}{A} = \\frac{4}{8/3} = 1.50\\]\n\nThis is the \"spandrel\" in the Handbook's centroid table: for \\(y = kx^n\\), \\(\\bar x = \\frac{n+1}{n+2}b = \\frac{3}{4}(2) = 1.5\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.00",
+          "correct": false,
+          "rationale": "This is the midpoint of the interval. The area is concentrated toward x = 2, where the curve is tall."
+        },
+        {
+          "label": "B",
+          "text": "1.20",
+          "correct": false,
+          "rationale": "This is the y-coordinate of the centroid, ȳ = ½∫y² dx / A = 1.2."
+        },
+        {
+          "label": "C",
+          "text": "1.33",
+          "correct": false,
+          "rationale": "This uses the centroid of a triangle (2/3 of the base), but the region is not a triangle."
+        },
+        {
+          "label": "D",
+          "text": "1.50",
+          "correct": true,
+          "rationale": "x̄ = ∫x·x² dx / ∫x² dx = 4/(8/3) = 1.50."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0012",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Single-variable calculus",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Soundings across a stream at 5-m intervals give the depths shown (0, 1.2, 2.0, 2.4, 1.8, 1.0, and 0 m). Using Simpson's 1/3 rule, the cross-sectional area is most nearly:",
+      "explanation": "Simpson's 1/3 rule needs an **even number of intervals** (here 6) and weights 1, 4, 2, 4, 2, 4, 1:\n\n\\[A = \\frac{h}{3}\\left[y_0 + 4y_1 + 2y_2 + 4y_3 + 2y_4 + 4y_5 + y_6\\right]\\]\n\n\\[A = \\frac{5}{3}\\left[0 + 4.8 + 4.0 + 9.6 + 3.6 + 4.0 + 0\\right] = \\frac{5}{3}(26.0) = 43.3\\ \\text{m}^2\\]\n\nThe trapezoidal rule gives 42.0 m²; Simpson's is more accurate for a smooth, curved bed.",
+      "figure": "mth/mth-simpson.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "14.0 m²",
+          "correct": false,
+          "rationale": "This uses h/3 without the 1-4-2-4-…-1 weights."
+        },
+        {
+          "label": "B",
+          "text": "42.0 m²",
+          "correct": false,
+          "rationale": "This is the trapezoidal rule, not Simpson's rule."
+        },
+        {
+          "label": "C",
+          "text": "43.3 m²",
+          "correct": true,
+          "rationale": "A = (5/3)[0 + 4(1.2) + 2(2.0) + 4(2.4) + 2(1.8) + 4(1.0) + 0] = (5/3)(26.0) = 43.3 m²."
+        },
+        {
+          "label": "D",
+          "text": "130 m²",
+          "correct": false,
+          "rationale": "This applies the weights but forgets to divide by 3."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0013",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Single-variable calculus",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A contaminant decays according to \\(dC/dt = -kC\\). The concentration falls from 100 mg/L to 40 mg/L in 5 h. The concentration after 8 h is most nearly:",
+      "explanation": "Separating variables, \\(dC/C = -k\\,dt\\), so \\(C = C_0 e^{-kt}\\).\n\n**Rate constant** from the 5-h data:\n\n\\[k = \\frac{\\ln(C_0/C)}{t} = \\frac{\\ln(100/40)}{5} = 0.1833\\ \\text{h}^{-1}\\]\n\n**At 8 h:**\n\n\\[C = 100\\,e^{-0.1833(8)} = 23.1\\ \\text{mg/L}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "9.23 mg/L",
+          "correct": false,
+          "rationale": "This applies 8 h of decay starting from 40 mg/L instead of from 100 mg/L."
+        },
+        {
+          "label": "B",
+          "text": "23.1 mg/L",
+          "correct": true,
+          "rationale": "k = ln(100/40)/5 = 0.183 h⁻¹; C = 100e^(−0.183 × 8) = 23.1 mg/L."
+        },
+        {
+          "label": "C",
+          "text": "38.3 mg/L",
+          "correct": false,
+          "rationale": "This takes k as the fraction lost per hour (0.6/5 = 0.12) instead of using logs."
+        },
+        {
+          "label": "D",
+          "text": "52.9 mg/L",
+          "correct": false,
+          "rationale": "This uses log₁₀ instead of the natural log to find k."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0014",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Vector operations",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The angle between the vectors \\(\\mathbf{A} = 3\\mathbf{i} - 2\\mathbf{j} + 6\\mathbf{k}\\) and \\(\\mathbf{B} = 2\\mathbf{i} + 4\\mathbf{j} - 4\\mathbf{k}\\) is most nearly:",
+      "explanation": "\\[\\mathbf{A}\\cdot\\mathbf{B} = 3(2) + (-2)(4) + 6(-4) = -26\\]\n\n\\[|\\mathbf{A}| = \\sqrt{9 + 4 + 36} = 7 \\qquad |\\mathbf{B}| = \\sqrt{4 + 16 + 16} = 6\\]\n\n\\[\\cos\\theta = \\frac{\\mathbf{A}\\cdot\\mathbf{B}}{|\\mathbf{A}||\\mathbf{B}|} = \\frac{-26}{42} = -0.619 \\quad\\Rightarrow\\quad \\theta = 128.2°\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "38.2 °",
+          "correct": false,
+          "rationale": "This uses the inverse sine of |A·B|/(|A||B|). The dot product gives the cosine."
+        },
+        {
+          "label": "B",
+          "text": "51.8 °",
+          "correct": false,
+          "rationale": "This drops the minus sign on A·B. A negative dot product means an obtuse angle."
+        },
+        {
+          "label": "C",
+          "text": "90.8 °",
+          "correct": false,
+          "rationale": "This divides by the squared magnitudes (49 × 36) instead of the magnitudes."
+        },
+        {
+          "label": "D",
+          "text": "128 °",
+          "correct": true,
+          "rationale": "A·B = 6 − 8 − 24 = −26; |A| = 7, |B| = 6; θ = cos⁻¹(−26/42) = 128°."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0015",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Vector operations",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A force \\(\\mathbf{F} = 200\\mathbf{i} - 150\\mathbf{j} + 100\\mathbf{k}\\) N acts at the point (2, 3, 0) m. The magnitude of its moment about the origin is most nearly:",
+      "explanation": "\\[\\mathbf{M} = \\mathbf{r}\\times\\mathbf{F} = \\begin{vmatrix}\\mathbf{i} & \\mathbf{j} & \\mathbf{k}\\\\ 2 & 3 & 0\\\\ 200 & -150 & 100\\end{vmatrix}\\]\n\n\\[= \\mathbf{i}[3(100) - 0] - \\mathbf{j}[2(100) - 0] + \\mathbf{k}[2(-150) - 3(200)] = 300\\mathbf{i} - 200\\mathbf{j} - 900\\mathbf{k}\\ \\text{N·m}\\]\n\n\\[|\\mathbf{M}| = \\sqrt{300^2 + 200^2 + 900^2} = 970\\ \\text{N·m}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "50.0 N·m",
+          "correct": false,
+          "rationale": "This is |r · F|, the dot product, not the cross product."
+        },
+        {
+          "label": "B",
+          "text": "361 N·m",
+          "correct": false,
+          "rationale": "This leaves out the k-component of the moment (−900)."
+        },
+        {
+          "label": "C",
+          "text": "469 N·m",
+          "correct": false,
+          "rationale": "This adds instead of subtracts in the k-component: 2(−150) + 3(200) = 300."
+        },
+        {
+          "label": "D",
+          "text": "970 N·m",
+          "correct": true,
+          "rationale": "M = r × F = 300i − 200j − 900k N·m; |M| = √940,000 = 970 N·m."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0016",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Vector operations",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The scalar projection (component) of \\(\\mathbf{A} = 4\\mathbf{i} + 3\\mathbf{j}\\) in the direction of \\(\\mathbf{B} = \\mathbf{i} + \\mathbf{j}\\) is most nearly:",
+      "explanation": "The component of A along B uses the **unit vector** in B's direction:\n\n\\[\\text{comp}_{\\mathbf{B}}\\mathbf{A} = \\mathbf{A}\\cdot\\frac{\\mathbf{B}}{|\\mathbf{B}|} = \\frac{4(1) + 3(1)}{\\sqrt{2}} = \\frac{7}{\\sqrt{2}} = 4.95\\]\n\nThe vector projection is \\((7/2)(\\mathbf{i} + \\mathbf{j})\\), whose length is also 4.95.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "3.50",
+          "correct": false,
+          "rationale": "This divides by |B|² = 2, which gives the coefficient of the vector projection, not its length."
+        },
+        {
+          "label": "B",
+          "text": "4.95",
+          "correct": true,
+          "rationale": "comp = A·B/|B| = 7/√2 = 4.95."
+        },
+        {
+          "label": "C",
+          "text": "7.00",
+          "correct": false,
+          "rationale": "This is A·B without dividing by |B|; B is not a unit vector."
+        },
+        {
+          "label": "D",
+          "text": "9.90",
+          "correct": false,
+          "rationale": "This multiplies A·B by |B| instead of dividing by it."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0017",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Vector operations",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The determinant of the coefficient matrix of the system \\(x + 2y - z = 3\\), \\(2x - y + 3z = 6\\), \\(3x + y + z = 8\\) is:",
+      "explanation": "Expand along the first row, with alternating signs \\(+, -, +\\):\n\n\\[\\begin{vmatrix}1 & 2 & -1\\\\ 2 & -1 & 3\\\\ 3 & 1 & 1\\end{vmatrix} = 1\\begin{vmatrix}-1 & 3\\\\ 1 & 1\\end{vmatrix} - 2\\begin{vmatrix}2 & 3\\\\ 3 & 1\\end{vmatrix} + (-1)\\begin{vmatrix}2 & -1\\\\ 3 & 1\\end{vmatrix}\\]\n\n\\[= 1(-4) - 2(-7) - 1(5) = 5\\]\n\nThe determinant is not zero, so the system has a unique solution: by Cramer's rule, x = 2, y = 1, z = 1.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "−23",
+          "correct": false,
+          "rationale": "This uses + for every cofactor. The signs alternate +, −, + along the first row."
+        },
+        {
+          "label": "B",
+          "text": "−1",
+          "correct": false,
+          "rationale": "This multiplies only the main diagonal, which works only for triangular matrices."
+        },
+        {
+          "label": "C",
+          "text": "5",
+          "correct": true,
+          "rationale": "1(−1 − 3) − 2(2 − 9) + (−1)(2 + 3) = −4 + 14 − 5 = 5."
+        },
+        {
+          "label": "D",
+          "text": "10",
+          "correct": false,
+          "rationale": "This leaves out the third cofactor term."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0018",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Statistics",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Five concrete cylinders break at 31, 28, 34, 30, and 27 MPa. The sample standard deviation is most nearly:",
+      "explanation": "**Mean:** \\(\\bar x = 150/5 = 30\\ \\text{MPa}\\). Deviations: 1, −2, 4, 0, −3.\n\n\\[\\sum (x_i - \\bar x)^2 = 1 + 4 + 16 + 0 + 9 = 30\\]\n\n**Sample** standard deviation (divide by \\(n - 1\\)):\n\n\\[s = \\sqrt{\\frac{30}{5 - 1}} = 2.74\\ \\text{MPa}\\]\n\nOn a calculator's statistics mode, use \\(s_x\\) (sample), not \\(\\sigma_x\\) (population).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "2.45 MPa",
+          "correct": false,
+          "rationale": "This divides by n (the population formula) instead of n − 1 for a sample."
+        },
+        {
+          "label": "B",
+          "text": "2.74 MPa",
+          "correct": true,
+          "rationale": "Mean = 30; Σ(x − x̄)² = 30; s = √(30/4) = 2.74 MPa."
+        },
+        {
+          "label": "C",
+          "text": "6.00 MPa",
+          "correct": false,
+          "rationale": "This is the population variance (30/5), not a standard deviation."
+        },
+        {
+          "label": "D",
+          "text": "7.50 MPa",
+          "correct": false,
+          "rationale": "This is the sample variance (30/4); take its square root."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0019",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Statistics",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The compressive strength of a concrete mix is normally distributed with a mean of 35 MPa and a standard deviation of 4 MPa. The probability that a cylinder tests below 30 MPa (shaded) is most nearly:",
+      "explanation": "**Standardize:**\n\n\\[z = \\frac{x - \\mu}{\\sigma} = \\frac{30 - 35}{4} = -1.25\\]\n\nFrom the unit normal table, \\(F(1.25) = 0.8944\\), so by symmetry\n\n\\[P(X < 30) = P(Z < -1.25) = 1 - 0.8944 = 0.1056\\]\n\nAbout 1 cylinder in 9 would test below 30 MPa.",
+      "figure": "mth/mth-normal.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.106",
+          "correct": true,
+          "rationale": "z = (30 − 35)/4 = −1.25; P(Z < −1.25) = 0.106."
+        },
+        {
+          "label": "B",
+          "text": "0.377",
+          "correct": false,
+          "rationale": "This divides by the variance (16) instead of the standard deviation in the z-score."
+        },
+        {
+          "label": "C",
+          "text": "0.394",
+          "correct": false,
+          "rationale": "This is the table area between the mean and z = 1.25, not the tail area."
+        },
+        {
+          "label": "D",
+          "text": "0.894",
+          "correct": false,
+          "rationale": "This is the probability of testing above 30 MPa."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0020",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Statistics",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Ten percent of the precast units from a plant have a defect. If 8 units are selected at random, the probability that exactly one is defective is most nearly:",
+      "explanation": "**Binomial distribution** with \\(n = 8\\), \\(p = 0.10\\):\n\n\\[P(X = x) = \\binom{n}{x}p^x(1 - p)^{n - x}\\]\n\n\\[P(X = 1) = \\binom{8}{1}(0.10)^1(0.90)^7 = 8(0.10)(0.4783) = 0.383\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.048",
+          "correct": false,
+          "rationale": "This leaves out the 8 ways to choose which unit is defective, C(8,1)."
+        },
+        {
+          "label": "B",
+          "text": "0.383",
+          "correct": true,
+          "rationale": "P(1) = C(8,1)(0.1)(0.9)⁷ = 8(0.1)(0.478) = 0.383."
+        },
+        {
+          "label": "C",
+          "text": "0.430",
+          "correct": false,
+          "rationale": "This is the probability that none is defective."
+        },
+        {
+          "label": "D",
+          "text": "0.570",
+          "correct": false,
+          "rationale": "This is the probability of at least one defective unit."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0021",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Statistics",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Sixteen soil samples have a mean moisture content of 42.0% with a sample standard deviation of 3.2%. The upper limit of the two-sided 95% confidence interval for the true mean is most nearly:",
+      "explanation": "σ is unknown and the sample is small, so use **Student's t** with \\(n - 1 = 15\\) degrees of freedom. For 95% two-sided, \\(t_{0.025,15} = 2.131\\).\n\n\\[\\bar x \\pm t\\frac{s}{\\sqrt n} = 42.0 \\pm 2.131\\frac{3.2}{\\sqrt{16}} = 42.0 \\pm 1.70\\]\n\nUpper limit: **43.70%**. (The interval is 40.30% to 43.70%.)",
+      "choices": [
+        {
+          "label": "A",
+          "text": "42.43 %",
+          "correct": false,
+          "rationale": "This divides by n instead of √n."
+        },
+        {
+          "label": "B",
+          "text": "43.57 %",
+          "correct": false,
+          "rationale": "This uses z = 1.96. With σ unknown and n = 16, use Student's t with 15 degrees of freedom."
+        },
+        {
+          "label": "C",
+          "text": "43.70 %",
+          "correct": true,
+          "rationale": "t(0.025, 15 dof) = 2.131; 42.0 + 2.131(3.2/√16) = 43.70%."
+        },
+        {
+          "label": "D",
+          "text": "48.82 %",
+          "correct": false,
+          "rationale": "This leaves out the √n; the interval is built from the standard error s/√n."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0022",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Statistics",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Settlement readings y (mm) at times x (months) are (1, 2.1), (2, 3.9), (3, 6.2), (4, 7.8), and (5, 10.0), as plotted. The slope of the least-squares line, in mm per month, is most nearly:",
+      "explanation": "**Means:** \\(\\bar x = 3\\), \\(\\bar y = 30.0/5 = 6.0\\).\n\n\\[S_{xy} = \\sum(x_i - \\bar x)(y_i - \\bar y) = (-2)(-3.9) + (-1)(-2.1) + 0 + (1)(1.8) + (2)(4.0) = 19.7\\]\n\n\\[S_{xx} = \\sum(x_i - \\bar x)^2 = 4 + 1 + 0 + 1 + 4 = 10\\]\n\n\\[b = \\frac{S_{xy}}{S_{xx}} = 1.97\\ \\text{mm/month} \\qquad a = \\bar y - b\\bar x = 0.09\\]\n\nThe correlation coefficient is \\(r = S_{xy}/\\sqrt{S_{xx}S_{yy}} = 0.999\\): a very strong linear fit. Most FE calculators do this in their regression mode.",
+      "figure": "mth/mth-scatter.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.506",
+          "correct": false,
+          "rationale": "This divides by Syy instead of Sxx, which regresses x on y."
+        },
+        {
+          "label": "B",
+          "text": "0.999",
+          "correct": false,
+          "rationale": "This is the correlation coefficient r, not the slope."
+        },
+        {
+          "label": "C",
+          "text": "1.97",
+          "correct": true,
+          "rationale": "x̄ = 3, ȳ = 6.0; Sxy = 19.7, Sxx = 10; b = 19.7/10 = 1.97."
+        },
+        {
+          "label": "D",
+          "text": "3.94",
+          "correct": false,
+          "rationale": "This divides Sxy by n instead of by Sxx."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0023",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Statistics",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A committee of 5 engineers is to be chosen from 12. The number of different committees possible is:",
+      "explanation": "A committee is an unordered group, so count **combinations**:\n\n\\[\\binom{12}{5} = \\frac{12!}{5!\\,7!} = \\frac{12 \\cdot 11 \\cdot 10 \\cdot 9 \\cdot 8}{5 \\cdot 4 \\cdot 3 \\cdot 2 \\cdot 1} = 792\\]\n\nIf the five roles were different (chair, secretary, …), order would matter: \\(P(12, 5) = 95{,}040\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "60",
+          "correct": false,
+          "rationale": "This multiplies 12 by 5, which counts nothing meaningful here."
+        },
+        {
+          "label": "B",
+          "text": "792",
+          "correct": true,
+          "rationale": "Order doesn't matter: C(12, 5) = 12!/(5! 7!) = 792."
+        },
+        {
+          "label": "C",
+          "text": "95,040",
+          "correct": false,
+          "rationale": "This is the number of permutations, which treats the order of selection as distinct."
+        },
+        {
+          "label": "D",
+          "text": "248,832",
+          "correct": false,
+          "rationale": "This allows the same person to be chosen more than once."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0024",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Statistics",
+      "difficulty_score": 7,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "Two percent of field welds are defective. An ultrasonic test flags 95% of defective welds and also (falsely) flags 4% of good welds. If a weld is flagged, the probability that it is actually defective is most nearly:",
+      "explanation": "**Bayes' theorem:**\n\n\\[P(D\\mid +) = \\frac{P(+\\mid D)\\,P(D)}{P(+\\mid D)P(D) + P(+\\mid G)P(G)}\\]\n\n\\[= \\frac{0.95(0.02)}{0.95(0.02) + 0.04(0.98)} = \\frac{0.0190}{0.0582} = 0.326\\]\n\nBecause good welds vastly outnumber bad ones, about two-thirds of flagged welds are actually fine.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.0582",
+          "correct": false,
+          "rationale": "This is the total probability that a weld is flagged."
+        },
+        {
+          "label": "B",
+          "text": "0.326",
+          "correct": true,
+          "rationale": "P(D | flag) = (0.02 × 0.95)/(0.02 × 0.95 + 0.98 × 0.04) = 0.019/0.0582 = 0.326."
+        },
+        {
+          "label": "C",
+          "text": "0.950",
+          "correct": false,
+          "rationale": "This is P(flag | defective), the reverse of what's asked."
+        },
+        {
+          "label": "D",
+          "text": "0.960",
+          "correct": false,
+          "rationale": "This compares the two flag rates (0.95/0.99) and ignores that only 2% of welds are defective."
+        }
+      ]
+    },
+    {
+      "id": "MTH-0025",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Statistics",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "An intersection averages 3 reportable crashes per year, and crashes follow a Poisson distribution. The probability of at most one crash next year is most nearly:",
+      "explanation": "**Poisson distribution** with mean \\(\\lambda = 3\\):\n\n\\[P(X = x) = \\frac{\\lambda^x e^{-\\lambda}}{x!}\\]\n\n\\[P(X \\le 1) = e^{-3}\\left(\\frac{3^0}{0!} + \\frac{3^1}{1!}\\right) = 0.0498(1 + 3) = 0.199\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.149",
+          "correct": false,
+          "rationale": "This is P(1) only."
+        },
+        {
+          "label": "B",
+          "text": "0.199",
+          "correct": true,
+          "rationale": "P(0) + P(1) = e⁻³(1 + 3) = 0.199."
+        },
+        {
+          "label": "C",
+          "text": "0.801",
+          "correct": false,
+          "rationale": "This is the probability of two or more crashes, the complement of what's asked."
+        },
+        {
+          "label": "D",
+          "text": "0.950",
+          "correct": false,
+          "rationale": "This is the probability of at least one crash."
+        }
+      ]
+    }
+  ]
+}

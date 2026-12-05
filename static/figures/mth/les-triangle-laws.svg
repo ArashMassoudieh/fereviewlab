@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" width="440" height="240">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="440" height="240" fill="#fff"/>
+<polygon points="60,200 380,200 250,50" class="o" style="fill:#f4f7fb"/>
+<text x="48" y="212" text-anchor="end">A</text>
+<text x="392" y="212" text-anchor="start">B</text>
+<text x="250" y="40" text-anchor="middle">C</text>
+<text x="325" y="122" text-anchor="start" class="i">a</text>
+<text x="145" y="118" text-anchor="end" class="i">b</text>
+<path d="M90,200 A30,30 0 0,0 84,183" class="thin" style="fill:none"/>
+<path d="M352,200 A28,28 0 0,1 362,180" class="thin" style="fill:none"/>
+<text x="220" y="218" text-anchor="middle" class="i">c</text>
+<text x="220" y="236" text-anchor="middle" class="s">Side a is opposite angle A, and so on.</text>
+</svg>

@@ -36,6 +36,12 @@ SKILLS["FLM"] = [
     "Energy, impulse, and momentum of fluids",
     "Flow measurement",
 ]
+SKILLS["MTH"] = [
+    "Analytic geometry",
+    "Single-variable calculus",
+    "Vector operations",
+    "Statistics",
+]
 SKILLS["WRE"] = [
     "Basic hydrology",
     "Basic hydraulics",
