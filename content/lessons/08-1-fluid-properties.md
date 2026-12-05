@@ -84,13 +84,13 @@ For a thin film between a fixed surface and a plate moving at speed \(U\), the p
 | Dynamic (absolute) viscosity | \(\mu\) | Pa·s = N·s/m² | poise: 1 P = 0.1 Pa·s; USCS lbf·s/ft² |
 | Kinematic viscosity | \(\nu = \mu / \rho\) | m²/s | stokes: 1 St = 10⁻⁴ m²/s; USCS ft²/s |
 
-Water at 20°C: \(\mu \approx 1.0 \times 10^{-3}\ \text{Pa·s}\) and \(\nu \approx 1.0 \times 10^{-6}\ \text{m}^2/\text{s}\).
+Water at 20°C: \(\mu \approx 1.0 \times 10^{-3}\ \text{Pa}\cdot\text{s}\) and \(\nu \approx 1.0 \times 10^{-6}\ \text{m}^2/\text{s}\).
 
 **Temperature matters, in opposite ways.** A liquid's viscosity *decreases* as it warms (warm honey flows easily). A gas's viscosity *increases* as it warms.
 
 **Non-Newtonian fluids** don't follow \(\tau = \mu\,dv/dy\). A *Bingham plastic* (thick sludge, drilling mud, toothpaste) does not flow until the shear stress exceeds a yield stress. Treatment-plant sludges behave this way.
 
-> **Example 1.2 (USCS).** A plate with an area of 2 ft² slides at 3 ft/s over a 0.02-in. oil film with \(\mu = 0.002\ \text{lbf·s/ft}^2\). Find the force.
+> **Example 1.2 (USCS).** A plate with an area of 2 ft² slides at 3 ft/s over a 0.02-in. oil film with \(\mu = 0.002\ \text{lbf}\cdot\text{s/ft}^2\). Find the force.
 >
 > Convert the gap: \(h = 0.02/12 = 0.001667\ \text{ft}\).
 >
@@ -101,7 +101,7 @@ Water at 20°C: \(\mu \approx 1.0 \times 10^{-3}\ \text{Pa·s}\) and \(\nu \appr
 <details class="check" markdown="1">
 <summary>Show answer</summary>
 
-\(\mu = 1.5(0.1) = 0.15\ \text{Pa·s}\). Then \(\nu = \mu/\rho = 0.15/900 = 1.67 \times 10^{-4}\ \text{m}^2/\text{s} = 1.67\ \text{St}\).
+\(\mu = 1.5(0.1) = 0.15\ \text{Pa}\cdot\text{s}\). Then \(\nu = \mu/\rho = 0.15/900 = 1.67 \times 10^{-4}\ \text{m}^2/\text{s} = 1.67\ \text{St}\).
 </details>
 
 ## 1.4 Surface tension and capillarity
@@ -156,7 +156,7 @@ For air and other gases, density depends on pressure and temperature:
 
 \[p = \rho R T\]
 
-Here \(p\) and \(T\) are **absolute**, and \(R = 287\ \text{J/(kg·K)}\) for air (1,716 ft·lbf/(slug·°R)).
+Here \(p\) and \(T\) are **absolute**, and \(R = 287\ \text{J/(kg}\cdot\text{K)}\) for air (1,716 ft·lbf/(slug·°R)).
 
 > **Example 1.5.** Find the density of air at 20°C and standard atmospheric pressure.
 >

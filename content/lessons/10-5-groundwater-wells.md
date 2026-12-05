@@ -132,7 +132,7 @@ Convert T: \(500/86{,}400 = 5.79 \times 10^{-3}\ \text{m}^2/\text{s}\). Then
 \(s_w = \dfrac{Q\ln(R/r_w)}{2\pi T} = \dfrac{0.02\,\ln(100/0.15)}{2\pi(5.79 \times 10^{-3})} = 3.58\ \text{m}\).
 </details>
 
-**Unsteady flow.** Before steady state, drawdown grows with time. The **Theis** equation (with the well function \(W(u)\)) and its straight-line simplification, **Cooper–Jacob**, describe this. They are used to find T and S from pumping tests. On the FE, know that they exist and what they're used for. If a problem needs one, the Handbook gives it.
+**Unsteady flow.** Before steady state, drawdown grows with time. The **Theis** equation (with the well function \(W(u)\)) and its straight-line simplification, **Cooper–Jacob**, describe this. They are used to find T and S from pumping tests. On the FE, know that they exist and what they're used for. Neither is in the handbook (10.6), so a problem that needs one would give the equation.
 
 ## 5.5 Flow nets and seepage under dams
 

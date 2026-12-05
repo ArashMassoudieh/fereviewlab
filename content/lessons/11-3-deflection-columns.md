@@ -13,7 +13,7 @@ Part 2 found the forces in determinate structures. This part asks how far they m
 
 ## 3.1 Beam deflections from the Handbook table
 
-The *FE Reference Handbook* has a table of simply supported and cantilever beams with deflection, slope and moment formulas. On the exam, almost every beam deflection question is one of these cases, or the sum of two of them.
+The *FE Reference Handbook* has a table of simply supported and cantilever beams with deflection, slope and moment formulas. It's in the Mechanics of Materials chapter, not the Civil chapter. On the exam, almost every beam deflection question is one of these cases, or the sum of two of them.
 
 | Case | Maximum deflection | Where |
 |---|---|---|
@@ -58,7 +58,7 @@ Deflection limits protect finishes and keep floors from feeling bouncy. They are
 
 ## 3.2 The unit load method (virtual work)
 
-The unit load method finds the deflection at **one point in one direction** in any determinate truss, beam or frame. It is in the Handbook as the principle of virtual work.
+The unit load method finds the deflection at **one point in one direction** in any determinate truss, beam or frame. It is in the handbook under Civil Engineering › Structural Analysis, as Truss Deflection by Unit Load Method and Frame Deflection by Unit Load Method.
 
 1. Find the member forces (or moments) under the **real** loads: \(N\) or \(M\).
 2. Remove the real loads. Apply a **unit load** (1 kip or 1 kN) at the point, in the direction of the deflection you want, and find the forces under it: \(n\) or \(m\).

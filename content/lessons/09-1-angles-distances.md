@@ -22,7 +22,7 @@ This module has **five parts**, followed by a 25-question quiz:
 <div class="watch" markdown="1">
 **How to study**
 
-1. **Open the *FE Reference Handbook*** to the Civil Engineering chapter's surveying section (bearings, latitudes and departures, areas, earthwork formulas, tape corrections and leveling). Find each formula as you read; on the exam you look it up rather than recall it.
+1. **Open the *FE Reference Handbook*** to the Civil Engineering chapter's surveying pages: Latitudes and Departures (a sign diagram), Earthwork formulas and Area formulas. The laws of sines and cosines are under Trigonometry in the Mathematics chapter. Find each of these as you read. The handbook doesn't give bearings and azimuths, tape corrections or leveling, so know those relations.
 2. **Sketch every problem.** A ten-second sketch of north, the line and its angle prevents most sign and quadrant mistakes.
 3. **Set your calculator to degrees** and learn its degrees–minutes–seconds key. Converting by hand wastes time and invites slips.
 4. **Try each Check yourself problem** before opening the answer.

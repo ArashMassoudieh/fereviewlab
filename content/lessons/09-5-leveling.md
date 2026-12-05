@@ -9,7 +9,7 @@
  "quiz": {"name": "Surveying quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on surveying, about 3 minutes each"}}
 ---
-Leveling finds **differences in elevation**. It's the most frequently tested surveying skill on the FE because the arithmetic is quick and the traps are predictable. Expect a set of rod readings to reduce, a misclosure to distribute, a curvature-and-refraction correction, or an elevation along a grade. The *FE Reference Handbook* gives the curvature-and-refraction formula and the stadia relations. The rest is bookkeeping with two equations.
+Leveling finds **differences in elevation**. It's the most frequently tested surveying skill on the FE because the arithmetic is quick and the traps are predictable. Expect a set of rod readings to reduce, a misclosure to distribute, a curvature-and-refraction correction, or an elevation along a grade. The *FE Reference Handbook* (10.6) doesn't give the leveling equations, the curvature-and-refraction formula or the stadia relations, so know them. Most of it is bookkeeping with two equations.
 
 ## 5.1 Differential leveling
 
@@ -72,7 +72,7 @@ A horizontal line of sight leaves the level surface because the Earth curves awa
 
 \[h_{cr} = 0.0206\,F^2 \text{ ft} \quad (F \text{ in thousands of feet}) \qquad h_{cr} = 0.0675\,K^2 \text{ m} \quad (K \text{ in km})\]
 
-The Handbook may use a different letter for the sight distance; check the units it states. In miles, the same relation is \(0.574M^2\) ft.
+This is not in the handbook; know it, and watch the units of the sight distance. In miles, the same relation is \(0.574M^2\) ft.
 
 ![An instrument on the left sends a horizontal line of sight to the right. The level surface curves down away from it. The refracted line of sight bends down slightly between them. The curvature c is the gap between the horizontal line and the level surface.](/static/figures/surv/les-level-curvature.svg)
 
@@ -128,7 +128,7 @@ It's positive uphill in the direction of stationing. An elevation along a grade 
 
 ## 5.7 Stadia
 
-Stadia is an older method that reads a rod intercept s between the two stadia hairs of a telescope. It is still in the Handbook. With the stadia constant K = 100 and a vertical angle α:
+Stadia is an older method that reads a rod intercept s between the two stadia hairs of a telescope. It is not in the handbook, so know the relations. With the stadia constant K = 100 and a vertical angle α:
 
 \[H = K s\cos^2\alpha \qquad V = K s\sin\alpha\cos\alpha = \tfrac{1}{2}K s\sin 2\alpha\]
 
@@ -178,7 +178,9 @@ The distance is 1,145 − 820 = 325 ft. Elevation \(= 104.36 - 0.018(325) = 98.5
 * Trigonometric: \(V = S\cos z\); elev = elev + \(h_i\) + V − \(h_t\).
 * Grade = rise/run × 100%; a station is 100 ft.
 
-## Module summary: what to find in the Handbook
+## Module summary: key relations
+
+The *FE Reference Handbook* covers only part of this module. Its Civil Engineering chapter gives Latitudes and Departures (signs), Earthwork formulas (average end area, prismoidal, pyramid or cone, the mass haul diagram, and a note on shrinkage) and Area formulas (area by coordinates, trapezoidal rule, Simpson's 1/3 rule). The laws of sines and cosines are under Mathematics › Trigonometry. Know the rest of the table.
 
 | Part | Topic | Key relations |
 |---|---|---|

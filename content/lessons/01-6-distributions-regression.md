@@ -188,11 +188,11 @@ A strong **negative** linear relationship: y tends to decrease as x increases. \
 | Triangles | Law of sines \(a/\sin A = b/\sin B\); law of cosines \(c^2 = a^2 + b^2 - 2ab\cos C\) |
 | Derivatives | Product, quotient, and chain rules; maximum or minimum where \(f'(x) = 0\) |
 | Limits | L'Hôpital: \(\lim f/g = \lim f'/g'\) for \(0/0\) or \(\infty/\infty\) |
-| Integrals | Area \(\int_a^b f\,dx\); centroid \(\bar x = \int x\,dA/A\); volume of revolution \(\int \pi y^2\,dx\) |
+| Integrals | Area \(\int_a^b f\,dx\); centroid \(\bar x = \int x\,dA/A\); volume of revolution \(\int \pi y^2\,dx\) (not in the handbook; know it) |
 | Numerical integration | Trapezoidal rule; Simpson's rule (even number of intervals) |
 | First-order ODE | \(dy/dt = ky \Rightarrow y = y_0e^{kt}\) |
 | Vectors | \(\mathbf A \cdot \mathbf B = |\mathbf A||\mathbf B|\cos\theta\); \(\mathbf A \times \mathbf B\) by determinant; \(\mathbf M = \mathbf r \times \mathbf F\) |
-| Matrices | 2 × 2 inverse; Cramer's rule \(x_i = |\mathbf A_i|/|\mathbf A|\) |
+| Matrices | 2 × 2 inverse; Cramer's rule \(x_i = |\mathbf A_i|/|\mathbf A|\) (not in the handbook; know it) |
 | Descriptive statistics | \(\bar x\), \(s = \sqrt{\sum (x_i - \bar x)^2/(n - 1)}\), \(CV = s/\bar x\) |
 | Counting | \(P(n, r) = n!/(n - r)!\), \(C(n, r) = n!/[r!(n - r)!]\) |
 | Distributions | Binomial \(\binom{n}{x}p^x(1 - p)^{n - x}\); Poisson \(\lambda^x e^{-\lambda}/x!\); normal \(z = (x - \mu)/\sigma\) |
@@ -205,7 +205,7 @@ A strong **negative** linear relationship: y tends to decrease as x increases. \
 2. **Plug the answer choices in.** For roots, solutions of equations, and many calculus questions, substituting the four choices is often faster than solving.
 3. **Check the mode.** Trigonometry in degrees versus radians causes many wrong answers. Calculus with trig functions needs radians.
 4. **Sample or population?** Decide before you press the standard-deviation key.
-5. **Use the Handbook tables.** Search the PDF for "unit normal" and "Student's t" and practice reading them, including the left-tail versus right-tail columns.
+5. **Use the Handbook tables.** Search the PDF for "unit normal" and "Student's t" and practice reading them, including the left-tail versus right-tail columns. (The Unit Normal Distribution table labels the variable \(x\), not \(z\): its columns are \(f(x)\), \(F(x)\), \(R(x)\), \(2R(x)\) and \(W(x)\).)
 6. **Pace yourself at about 3 minutes per question.** Math questions are often quicker than average. Bank the time for longer problems in other subjects.
 
 You've finished the module. **Take the 25-question quiz**: it takes 75 minutes, about the pace of the real exam. Afterward you'll see a full solution for every question, including the mistake behind each wrong choice.

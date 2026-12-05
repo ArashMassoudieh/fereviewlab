@@ -115,7 +115,11 @@ A Venturi meter narrows the pipe to a throat and measures the pressure drop betw
 >
 > \(V_2 = 0.98\sqrt{2(32.2)(10.5)/0.9375} = 26.3\ \text{ft/s}\), and \(Q = [\pi(0.5)^2/4](26.3) = 5.17\ \text{cfs}\).
 
-**Orifice meters** (a thin plate with a hole, clamped in the pipe) use the same equation with a much lower coefficient, about 0.6, and lose much more energy. Use them when cost matters more than head loss.
+**Orifice meters** (a thin plate with a hole, clamped in the pipe) lose much more energy; use them when cost matters more than head loss. The Handbook (Fluid Flow Measurement › Orifices) writes them without the area-ratio denominator:
+
+\[Q = CA_0\sqrt{2g\left(\frac{p_1}{\gamma} + z_1 - \frac{p_2}{\gamma} - z_2\right)} \qquad\text{or, horizontal,}\qquad Q = CA_0\sqrt{\frac{2(p_1 - p_2)}{\rho}}\]
+
+Here the meter coefficient \(C = C_vC_c/\sqrt{1 - C_c^2(A_0/A_1)^2}\) already includes the approach-velocity effect, so don't also divide by \(\sqrt{1 - (A_0/A_1)^2}\). For a sharp-edged orifice the Handbook lists \(C = 0.61\).
 
 ## 6.6 Orifices and draining tanks
 
@@ -123,11 +127,15 @@ For flow from a tank through a small orifice under head \(h\):
 
 \[Q = C_d A_0\sqrt{2gh} \qquad C_d = C_c\,C_v\]
 
+The Handbook (Orifice Discharging Freely into Atmosphere) writes \(C\) for \(C_d\), with \(h\) measured to the centroid of the opening.
+
 The jet contracts just past a sharp edge (the *vena contracta*, \(C_c \approx 0.62\)) and loses a little speed to friction (\(C_v \approx 0.98\)), so a sharp-edged orifice has \(C_d \approx 0.61\). A short tube (nozzle) has \(C_d \approx 0.8\)–0.98.
 
 **Time to drain** a tank of constant cross-sectional area \(A_T\) from head \(h_1\) to \(h_2\):
 
 \[t = \frac{2A_T\left(\sqrt{h_1} - \sqrt{h_2}\right)}{C_d A_0\sqrt{2g}}\]
+
+The Handbook's version of this formula has no coefficient (it is the ideal case, \(C_d = 1\)). When a problem gives \(C_d\), divide by it as above.
 
 > **Example 6.5.** A 2-m-diameter tank drains through a 50-mm orifice with \(C_d = 0.62\). How long does the level take to fall from 4 m to 1 m above the orifice?
 >
@@ -152,7 +160,7 @@ Weirs and flumes measure flow in *open channels*. They're covered with hydraulic
 | Topic | Equation |
 |---|---|
 | Properties | \(\gamma = \rho g\), \(SG = \rho/\rho_w\), \(\nu = \mu/\rho\), \(\tau = \mu\,dv/dy\) |
-| Capillarity | \(h = 4\sigma\cos\theta/(\gamma d)\) |
+| Capillarity | \(h = 4\sigma\cos\theta/(\gamma d)\) (the Handbook writes the contact angle as \(\beta\)) |
 | Hydrostatics | \(p = p_0 + \gamma h\). Manometers: down adds, up subtracts |
 | Plane surfaces | \(F = \gamma h_c A\), \(y_{cp} = y_c + I_c/(y_c A)\) |
 | Curved surfaces | \(F_H\) on the vertical projection, \(F_V\) = weight of fluid above |
@@ -163,7 +171,7 @@ Weirs and flumes measure flow in *open channels*. They're covered with hydraulic
 | Friction | \(h_f = f(L/D)(V^2/2g)\), \(Re = VD/\nu\), laminar \(f = 64/Re\) |
 | Minor losses | \(h_m = KV^2/2g\) |
 | Momentum | \(\sum F = \rho Q(V_{out} - V_{in})\) |
-| Measurement | Pitot \(V = \sqrt{2\Delta p/\rho}\). Orifice \(Q = C_dA\sqrt{2gh}\). Venturi (above) |
+| Measurement | Pitot \(V = \sqrt{2\Delta p/\rho}\). Tank orifice \(Q = CA_0\sqrt{2gh}\). Orifice meter \(Q = CA_0\sqrt{2\Delta p/\rho}\). Venturi (above) |
 
 ## Exam strategy for Fluid Mechanics
 

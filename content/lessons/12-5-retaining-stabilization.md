@@ -78,7 +78,7 @@ The active pressure is negative (tension) near the top, down to the **tension cr
 
 Soil cannot pull on a wall, so ignore the tension zone, and expect the crack to fill with water in a storm.
 
-**Coulomb's theory** adds friction between the wall and the soil (angle δ, often taken as \(\tfrac23\phi'\)), a sloping back face and a sloping backfill. Its \(K_a\) is a little smaller than Rankine's for a rough wall, and the resultant acts at angle δ from the normal to the wall. On the FE exam, use the Coulomb expression from the Handbook only when the problem gives δ or a sloping wall; otherwise use Rankine.
+**Coulomb's theory** adds friction between the wall and the soil (angle δ, often taken as \(\tfrac23\phi'\)), a sloping back face and a sloping backfill. Its \(K_a\) is a little smaller than Rankine's for a rough wall, and the resultant acts at angle δ from the normal to the wall. The Handbook has no Coulomb coefficient, only Rankine's \(K_A\) and \(K_P\) and the at-rest \(K_0\). On the FE exam, use Rankine unless the problem gives δ or a sloping wall and supplies the Coulomb \(K_a\).
 
 ## 5.4 Retaining wall stability
 
@@ -87,7 +87,7 @@ A cantilever or gravity wall is checked as a rigid block for three failures:
 ![Cantilever retaining wall: weights of the stem, base and soil over the heel, the active force at H/3, and the trapezoidal bearing pressure under the base](/static/figures/geo/les-wall-cantilever.svg)
 
 - **Overturning** about the toe: \(FS_{OT} = \dfrac{\Sigma M_R}{\Sigma M_O} \ge 2.0\) (1.5 for some codes). Resisting moments come from the weights (stem, base, soil over the heel); the overturning moment comes from the lateral force.
-- **Sliding** along the base: \(FS_{sl} = \dfrac{\mu\Sigma V + P_p}{P_a} \ge 1.5\), with \(\mu = \tan\delta\) (δ is often \(\tfrac23\phi'\) of the foundation soil). Passive resistance at the toe is often ignored or reduced.
+- **Sliding** along the base: \(FS_{sl} = \dfrac{\mu\Sigma V + P_p}{P_a} \ge 1.5\), with \(\mu = \tan\delta\) (δ is often \(\tfrac23\phi'\) of the foundation soil). Passive resistance at the toe is often ignored or reduced. The Handbook writes it as \(FS_{sliding} = \dfrac{(\Sigma V)\tan\delta + BC_a + P_p}{P_a\cos\alpha}\), with \(\delta = k_1\phi_2\) and \(C_a = k_2C_2\) (\(k_1\), \(k_2\) given, from ½ to ⅔) for the foundation soil; with \(c = 0\) and a horizontal \(P_a\) it is the same check.
 - **Bearing** under the base: locate the resultant, then find the eccentricity e from the center of the base.
 
 \[\bar{x} = \frac{\Sigma M_R - \Sigma M_O}{\Sigma V}, \qquad e = \frac{B}{2} - \bar{x}, \qquad q_{max,\,min} = \frac{\Sigma V}{B}\left(1 \pm \frac{6e}{B}\right)\]

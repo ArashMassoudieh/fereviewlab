@@ -165,17 +165,19 @@ A **weir** is an obstruction that water flows over. Upstream of it, the head \(H
 
 \[Q = C(L - 0.1nH)H^{3/2}\]
 
-\(C = 3.33\) in USCS (ft, cfs) and 1.84 in SI (m, m³/s). \(n\) is the number of **end contractions**: 2 if the crest is narrower than the channel on both sides, 0 for a suppressed weir that spans the full width.
+\(C = 3.33\) in USCS (ft, cfs) and 1.84 in SI (m, m³/s). \(n\) is the number of **end contractions**: 2 if the crest is narrower than the channel on both sides, 0 for a suppressed weir that spans the full width. The *FE Reference Handbook*'s Weir Formulas give the two cases separately: suppressed \(Q = CLH^{3/2}\) and contracted \(Q = C(L - 0.2H)H^{3/2}\), which is this formula with n = 2.
 
 **90° V-notch (triangular) weir**, accurate for small flows:
 
 \[Q = 2.5H^{5/2}\ \text{(USCS)} \qquad Q = 1.4H^{5/2}\ \text{(SI)}\]
 
+The handbook writes \(Q = CH^{5/2}\) with C = 2.54 (USCS) or 1.40 (SI). Use 2.54 on the exam; it gives about 2% more flow than 2.5.
+
 > **Example 2.6 (USCS).** A sharp-crested rectangular weir with a 6-ft crest and two end contractions operates under 1.2 ft of head. Find the flow. What would a 90° V-notch pass at 0.8 ft of head?
 >
 > Rectangular: \(Q = 3.33(6 - 0.1 \times 2 \times 1.2)(1.2)^{1.5} = 3.33(5.76)(1.315) = 25.2\ \text{cfs}\).
 >
-> V-notch: \(Q = 2.5(0.8)^{2.5} = 1.43\ \text{cfs}\).
+> V-notch: \(Q = 2.54(0.8)^{2.5} = 1.45\ \text{cfs}\).
 
 **Broad-crested weirs** (such as a road embankment overtopped by a flood) use \(Q = CLH^{3/2}\) with a smaller coefficient. A **Parshall flume** is a shaped channel contraction that forces critical flow. It measures flow from a single upstream head reading, with little head loss, and it passes sediment, which is why wastewater plants use it.
 
@@ -194,4 +196,4 @@ A **weir** is an obstruction that water flows over. Upstream of it, the head \(H
 * \(E = y + V^2/2g\). Rectangle: \(y_c = (q^2/g)^{1/3}\), \(E_{min} = 1.5y_c\).
 * \(Fr = V/\sqrt{gD}\): less than 1 subcritical, greater than 1 supercritical.
 * Jump: \(y_2/y_1 = \tfrac{1}{2}(\sqrt{1 + 8Fr_1^2} - 1)\), loss \((y_2 - y_1)^3/(4y_1y_2)\).
-* Weirs: rectangular \(Q = C(L - 0.1nH)H^{3/2}\) (3.33 or 1.84). 90° V-notch \(Q = 2.5H^{5/2}\) or \(1.4H^{5/2}\).
+* Weirs: rectangular \(Q = C(L - 0.1nH)H^{3/2}\) (3.33 or 1.84). 90° V-notch \(Q = 2.54H^{5/2}\) (handbook; 2.5 in many texts) or \(1.40H^{5/2}\).

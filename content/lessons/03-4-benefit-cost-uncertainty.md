@@ -112,14 +112,14 @@ Estimates of interest rates, lives, and benefits are uncertain. **Sensitivity an
 |---|---|
 | Single payment | \(F = P(1 + i)^n\), \((P/F) = (1 + i)^{-n}\) |
 | Uniform series | \((P/A) = \dfrac{(1 + i)^n - 1}{i(1 + i)^n}\), \((A/P) = 1/(P/A)\), \((F/A) = \dfrac{(1 + i)^n - 1}{i}\) |
-| Effective rate | \(i_e = (1 + r/m)^m - 1\); continuous: \(e^r - 1\) |
+| Effective rate | \(i_e = (1 + r/m)^m - 1\) (Non-Annual Compounding); continuous: \(e^r - 1\) (not in the handbook; know it) |
 | Comparing alternatives | PW, AW (EUAC), or FW at the MARR; unequal lives → AW |
 | Capitalized cost | \(P = A/i\) for a perpetual series |
 | Rate of return | i at which PW = 0; mutually exclusive → incremental ROR ≥ MARR |
-| Breakeven | \(Q = F/(p - v)\), or equal total costs |
+| Breakeven | \(Q = F/(p - v)\) (not in the handbook, which describes breakeven analysis only in words; know it), or equal total costs |
 | Depreciation | SL: \(D = (C - S)/n\). MACRS: \(D_j = C r_j\), salvage ignored |
-| Inflation | \(1 + i_f = (1 + i)(1 + f)\) |
-| Benefit-cost | \(B/C = (B - D)/C \ge 1\); mutually exclusive → incremental \(\Delta B/\Delta C\) |
+| Inflation | \(1 + i_f = (1 + i)(1 + f)\); the handbook writes the same thing as \(d = i + f + (i \times f)\) |
+| Benefit-cost | \(B/C = (B - D)/C \ge 1\); mutually exclusive → incremental \(\Delta B/\Delta C\). The handbook gives only \(B - C \ge 0\) or \(B/C \ge 1\); subtracting disbenefits \(D\) from benefits is the usual convention (know it) |
 | Expected value | \(E = \sum p_i X_i\) |
 
 ## Exam strategy for Engineering Economics

@@ -9,7 +9,7 @@
  "quiz": {"name": "Geotechnical Engineering quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on geotechnical engineering, about 3 minutes each"}}
 ---
-Foundation questions on the FE exam are mostly one calculation: the ultimate bearing capacity of a footing, the allowable load after a factor of safety, or the capacity of a single pile. The *FE Reference Handbook* gives the bearing capacity equation, its factor table and the pile relations in its geotechnical section. The work is choosing the right terms: the right unit weight, the right width and the right factor of safety.
+Foundation questions on the FE exam are mostly one calculation: the ultimate bearing capacity of a footing, the allowable load after a factor of safety, or the capacity of a single pile. The *FE Reference Handbook* gives the strip-footing bearing capacity equation in its geotechnical section, but no table of bearing capacity factors (the problem gives them) and no pile relations (know them). The work is choosing the right terms: the right unit weight, the right width and the right factor of safety.
 
 ## 6.1 The bearing capacity equation
 
@@ -19,7 +19,9 @@ A footing fails by pushing a wedge of soil down and shoving soil sideways and up
 
 ![Footing of width B at depth Df: the soil wedge under the base and the shear zones that push soil up beside it](/static/figures/geo/les-fdn-footing.svg)
 
-The factors depend only on φ. These values, from the common Meyerhof–Vesic expressions, match the usual Handbook table; always read the table in the Handbook on the exam:
+The Handbook writes the equation as \(q_{ULT} = cN_c + \gamma' D_fN_q + \tfrac12\gamma' BN_\gamma\), with γ′ in both soil terms: read it as the effective unit weight, the total γ above the water table and \(\gamma - \gamma_w\) below it (Section 6.2).
+
+The factors depend only on φ. These values come from the common Meyerhof–Vesic expressions. The Handbook only defines \(N_c\), \(N_q\) and \(N_\gamma\) and has no table, so an exam problem gives the factors; use the values given:
 
 | φ | \(N_c\) | \(N_q\) | \(N_\gamma\) |
 |---|---|---|---|
@@ -35,9 +37,9 @@ The factors depend only on φ. These values, from the common Meyerhof–Vesic ex
 | 38° | 61.35 | 48.93 | 78.02 |
 | 40° | 75.31 | 64.20 | 109.41 |
 
-The factors grow fast with φ, so read the table carefully. A few degrees changes the answer by 30% or more.
+The factors grow fast with φ, so read the given values carefully. A few degrees changes the answer by 30% or more.
 
-**Footing shape.** The equation above is for a long strip (wall) footing. For square and circular footings the common (Terzaghi) coefficients are:
+**Footing shape.** The equation above is for a long strip (wall) footing. For square and circular footings the common (Terzaghi) coefficients are (not in the handbook; know them):
 
 | Footing | Equation |
 |---|---|
@@ -89,7 +91,7 @@ For a square or circular footing, multiply the cohesion term by about 1.2 to 1.3
 
 \[q_{all} = \frac{6{,}513}{3} = 2{,}171\ \text{psf (gross)}, \qquad q_{all,\,net} = \frac{6{,}513 - 345}{3} = 2{,}056\ \text{psf}\]
 
-With Terzaghi's 5.7, \(q_{ult}\) would be 7,185 psf. Use whichever factor the Handbook or the problem gives.
+With Terzaghi's 5.7, \(q_{ult}\) would be 7,185 psf. The Handbook gives no factor values, so use the factor the problem gives.
 
 ## 6.4 Eccentric loads
 
@@ -208,6 +210,8 @@ In sand, end bearing is often the larger part. Field tests show that \(\sigma'_v
 
 ## Module summary: what to find in the Handbook
 
+Not everything below is in the Handbook. Know these without it: the Proctor test, SPT and CPT corrections, the 2:1 and Boussinesq stress increase, infinite slopes, the bearing capacity factor values (the problem gives them), shape factors, the water table cases, \(B' = B - 2e\) and pile capacity.
+
 | Part | Topic | Key relations |
 |---|---|---|
 | 1 | Phase relations and classification | \(e\), \(n\), \(w\), \(S\), \(G_s\) and \(Se = wG_s\); unit weights; USCS and AASHTO from gradation and Atterberg limits |
@@ -223,7 +227,7 @@ In sand, end bearing is often the larger part. Field tests show that \(\sigma'_v
 2. **Find the effective stress first.** Earth pressure, consolidation, shear strength and bearing capacity all use \(\sigma'\), not \(\sigma\). Mark the water table before you start.
 3. **Use \(\gamma'\) below the water table** in every term it reaches, and add water pressure separately on walls.
 4. **Short term or long term?** Saturated clay loaded quickly is undrained (φ = 0, \(c = s_u\)); sands and long-term clay use drained \(c'\) and \(\phi'\).
-5. **Read factor tables carefully.** Bearing capacity factors grow fast with φ; one row off changes the answer by a third.
+5. **Read the bearing capacity factors carefully.** The Handbook has no factor table, so the problem gives them; they grow fast with φ, and one row off changes the answer by a third.
 6. **Check the shape and the width.** Strip, square or circular coefficients; B′ for eccentric loads; diameter for circles.
 7. **Know which side of the wall moves.** Active behind a wall that yields, passive in front of the toe, at rest for walls that can't move.
 8. **Keep units straight.** pcf times ft gives psf; divide by 1,000 for kips.

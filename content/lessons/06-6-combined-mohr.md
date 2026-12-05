@@ -145,7 +145,7 @@ The factor of safety is \(S_y/\sigma'\) (von Mises) or \(S_y/(2\tau_{max})\) (Tr
 | Part | Topic | Key relations |
 |---|---|---|
 | 1 | Stress, strain and axial loading | \(\sigma = P/A\), \(\varepsilon = \delta/L\), \(\sigma = E\varepsilon\), \(\delta = PL/AE\), \(\delta_T = \alpha L\Delta T\), \(\nu\) |
-| 2 | Torsion | \(\tau = Tr/J\), \(\phi = TL/GJ\), \(J = \pi d^4/32\), \(P = T\omega\) |
+| 2 | Torsion | \(\tau = Tr/J\), \(\phi = TL/GJ\), \(J = \pi d^4/32\), \(P = T\omega\) (only under Electrical › AC Machines; know it) |
 | 3 | Shear and moment diagrams | \(dV/dx = -w\), \(dM/dx = V\); \(M_{max}\) where \(V = 0\) |
 | 4 | Bending and shear stresses in beams | \(\sigma = Mc/I = M/S\), \(\tau = VQ/Ib\), \(1.5V/A\), \(4V/3A\), \(S_{req} = M/\sigma_{allow}\) |
 | 5 | Beam deflection and columns | \(PL^3/48EI\), \(5wL^4/384EI\), \(PL^3/3EI\), \(wL^4/8EI\); \(P_{cr} = \pi^2EI/(KL)^2\) |

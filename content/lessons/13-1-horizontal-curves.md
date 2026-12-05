@@ -87,7 +87,9 @@ For small angles the force balance reduces to the Handbook equation:
 
 \[e + f = \frac{V^2}{15R} \qquad (V \text{ in mph, } R \text{ in ft})\]
 
-\[e + f = \frac{V^2}{127R} \qquad (V \text{ in km/h, } R \text{ in m})\]
+\[e + f = \frac{V^2}{127R} \qquad (V \text{ in km/h, } R \text{ in m; not in the handbook})\]
+
+Here e is a decimal. The Handbook writes the same relation as \(R = \dfrac{V^2}{15(0.01e + f)}\) with e in **percent**, so 8% superelevation goes in as e = 8 there and as 0.08 here.
 
 The minimum radius for a design speed uses the maximum superelevation and the maximum design side friction factor:
 
@@ -135,7 +137,7 @@ Normally about two-thirds of the runoff is on the tangent and one-third on the c
 
 \[L_s = \frac{3.15V^3}{RC}\]
 
-where C is the rate of increase of centripetal acceleration, 1–3 ft/s³. At 60 mph, R = 1,200 ft and C = 2, \(L_s = 3.15(60)^3/[1{,}200(2)] = 284\) ft.
+where C is the rate of increase of centripetal acceleration, 1–3 ft/s³ (the Handbook says to use 1 ft/s³ unless a problem states otherwise). At 60 mph, R = 1,200 ft and C = 2, \(L_s = 3.15(60)^3/[1{,}200(2)] = 284\) ft.
 
 ## 1.6 Horizontal sightline offset
 

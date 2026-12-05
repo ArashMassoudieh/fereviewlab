@@ -36,11 +36,11 @@ The Model Rules group an engineer's duties by **who they are owed to**. Knowing 
 
 | Obligation to | Core duties (paraphrased) |
 |---|---|
-| **Society** | Hold paramount the public's safety, health, and welfare. Work only within your competence. Make objective, truthful public statements. Seal only work you prepared or directly supervised. Report violations of the rules to the board. |
-| **Employers and clients** | Disclose conflicts of interest. Keep client information confidential unless law or public safety requires otherwise. Accept pay from only one party for the same project unless all agree. Don't offer or accept gifts or bribes to get work. |
-| **Other licensees** | Don't make false or malicious statements about another engineer's reputation or work. If you believe another engineer's work has an error that may affect public safety, make a reasonable effort to tell that engineer. Give credit for others' work. Don't misrepresent your qualifications. |
+| **The public** (A) | Hold paramount the public's safety, health, and welfare. Seal only documents that meet accepted standards and protect the public. Notify the employer or client (and other authorities as appropriate) when overruled on a safety matter. Make objective, truthful public statements. Report violations of the rules to the board. |
+| **Employers and clients** (B) | Work only within your competence. Seal only work in your field that was prepared under your responsible charge. Disclose conflicts of interest. Keep client information confidential unless law or rules require otherwise. Accept pay from only one party for the same project unless all agree in writing. Don't solicit or accept gratuities from contractors. |
+| **Other licensees** (C) | Don't misrepresent your qualifications. Don't offer or accept commissions, gifts, or political contributions to secure work. Don't injure another licensee's reputation maliciously or falsely, or criticize their work indiscriminately. If you believe another engineer's work has an error that may affect public safety, make a reasonable effort to tell that engineer. |
 
-When duties conflict, the order is **society, then employer/client, then other licensees, then yourself**.
+The Handbook prints these as Model Rules 240.15 A, B and C (Ethics and Professional Practice chapter). The rules don't rank the groups, but A.1 makes public safety the "first and foremost" responsibility, so the usual order when duties conflict is **society, then employer/client, then other licensees, then yourself**.
 
 ## 1.2 Obligations to society
 

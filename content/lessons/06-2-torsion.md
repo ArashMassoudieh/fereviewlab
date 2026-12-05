@@ -8,7 +8,7 @@
  "quiz": {"name": "Mechanics of Materials quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on mechanics of materials, about 3 minutes each"}}
 ---
-A **torque** \(T\) twists a shaft about its axis. On the FE, torsion questions ask for the maximum shear stress, the angle of twist, the torque from a given power and speed, or the smallest diameter that keeps the stress within an allowable value. All the formulas are in the Handbook's torsion section.
+A **torque** \(T\) twists a shaft about its axis. On the FE, torsion questions ask for the maximum shear stress, the angle of twist, the torque from a given power and speed, or the smallest diameter that keeps the stress within an allowable value. The stress and twist formulas are in the Handbook's Mechanics of Materials chapter (Torsion, Torsional Strain, and For Hollow, Thin-Walled Shafts), and \(J\) for a circle is in the Statics area-property tables. The power relation \(P = T\omega\) is not in the Mechanics of Materials chapter (it appears only under Electrical › AC Machines), and the horsepower forms are not in the Handbook at all, so know them.
 
 ## 2.1 Shear stress in circular shafts
 

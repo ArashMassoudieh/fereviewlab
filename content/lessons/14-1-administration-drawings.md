@@ -27,7 +27,7 @@ This module has **four parts**, followed by a 20-question quiz:
 <div class="watch" markdown="1">
 **How to study**
 
-1. **Open the *FE Reference Handbook*** to its construction section as you read: earned value, scheduling, productivity and the formwork, earthwork and safety relations. The administration topics are not in the Handbook, so learn the vocabulary here.
+1. **Open the *FE Reference Handbook*** to its construction section as you read: CPM scheduling and earned value, with the earthwork and area formulas just before it and the injury incidence rate in the Safety chapter. Productivity, formwork pressure, equipment and the administration topics are not in the Handbook, so learn them here.
 2. **Learn who holds which contract.** Most delivery-method and bond questions reduce to drawing the contract lines between owner, designer, contractor and surety.
 3. **Read every scale twice.** Engineering and architectural scales are easy to confuse, and the drawing scale is often different for each view.
 4. **Try each Check yourself problem** before opening the answer.

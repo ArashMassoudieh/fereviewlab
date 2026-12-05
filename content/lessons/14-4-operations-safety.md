@@ -181,6 +181,8 @@ At 8 ft (≥ 5 ft) a protective system is required; sloping in Type C soil must 
 
 ## Module summary: what to find in the Handbook
 
+The Handbook's construction section has CPM scheduling (ES, EF, LS, LF, float) and earned value (variances, CPI, SPI and forecasting, where \(EAC = ACWP + (BAC - BCWP)/CPI\), the same as BAC/CPI); the earthwork formulas come just before it, the incidence rate is in the Safety chapter and cost indexes are in the Chemical Engineering chapter. The rest below is not in the Handbook: delivery methods, contracts and bonds, scales, free float, PERT, crashing, resource leveling, takeoff units and rebar weights, markups, TCPI, retainage, swell and load factors, equipment production and rimpull, form pressure, trench rules and erosion control.
+
 | Part | Topic | Key relations |
 |---|---|---|
 | 1 | Project administration and drawings | delivery methods (DBB, DB, CM at risk), contract types (lump sum, unit price, cost-plus), bonds, liquidated damages = days late × rate, change orders; engineering and architectural scales, line types |

@@ -111,7 +111,7 @@ The mix design and quality control of hot-mix asphalt rest on its volumes. Some 
 - \(G_{sb}\): bulk specific gravity of the combined aggregate; \(G_b\): specific gravity of the binder.
 - \(P_b\): binder content, percent by **total mix** mass; \(P_s = 100 - P_b\).
 
-**The volumetric relations** (as in the Handbook):
+**The volumetric relations** (not in the Handbook; know them):
 
 \[VTM = 100\,\frac{G_{mm} - G_{mb}}{G_{mm}} \qquad VMA = 100 - \frac{G_{mb}\,P_s}{G_{sb}} \qquad VFA = 100\,\frac{VMA - VTM}{VMA}\]
 

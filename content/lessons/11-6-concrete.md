@@ -9,7 +9,7 @@
  "quiz": {"name": "Structural Engineering quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on structural engineering, about 3 minutes each"}}
 ---
-Concrete questions on the FE are almost always one of four things: the moment strength of a singly reinforced beam, the steel needed for a given moment, a shear or stirrup-spacing check, or the axial strength of a short column. The *FE Reference Handbook* gives the ACI 318 equations, the β₁ rule, the φ factors and the minimum-steel limits. Keep units straight: f′c and fy in **psi** inside square roots, and strengths usually reported in kips and kip-ft.
+Concrete questions on the FE are almost always one of four things: the moment strength of a singly reinforced beam, the steel needed for a given moment, a shear or stirrup-spacing check, or the axial strength of a short column. The *FE Reference Handbook* gives the ACI 318 equations, the β₁ rule and the φ factors. It doesn't give the minimum-steel limit, so know that one. Keep units straight: f′c and fy in **psi** inside square roots, and strengths usually reported in kips and kip-ft.
 
 ## 6.1 Strength design, load factors and φ
 
@@ -55,7 +55,7 @@ So \(\beta_1\) = 0.80 at 5,000 psi, 0.75 at 6,000 psi and 0.65 at 8,000 psi or m
 
 \[M_n = 2.37(60)\left(20 - \frac{3.49}{2}\right) = 2{,}596\ \text{kip-in} = 216\ \text{kip-ft}, \qquad \phi M_n = 195\ \text{kip-ft}\]
 
-**Minimum steel.** A beam needs at least
+**Minimum steel** (not in the handbook; know it). A beam needs at least
 
 \[A_{s,min} = \max\left(\frac{3\sqrt{f'_c}}{f_y},\ \frac{200}{f_y}\right)b_wd\]
 
@@ -190,9 +190,9 @@ For a #8 bar with \(f'_c\) = 4,000 psi: \(60{,}000/(20\sqrt{4{,}000}) = 47.4\,d_
 |---|---|---|
 | 1 | Loads | load combinations (1.2D + 1.6L, 1.4D); tributary areas; load paths from slab to beam to girder to column |
 | 2 | Determinacy and analysis | determinacy and stability counts; reactions, shear and moment; truss member forces |
-| 3 | Deflections and columns | Handbook beam deflection tables; superposition; Euler buckling \(P_{cr} = \pi^2EI/(KL)^2\) with K values |
+| 3 | Deflections and columns | Handbook beam deflection tables (Mechanics of Materials chapter); unit load method; superposition; Euler buckling \(P_{cr} = \pi^2EI/(KL)^2\) with K values |
 | 4 | Indeterminate structures | propped cantilever and fixed-end moments; superposition and compatibility |
-| 5 | Steel | \(0.90F_yA_g\), \(0.75F_uA_e\); \(0.90F_yZ_x\) and the Lb zones; \(F_{cr}\) and \(\phi_cP_n\); bolts and welds; H1-1 |
+| 5 | Steel | \(0.90F_yA_g\), \(0.75F_uA_e\); \(0.90F_yZ_x\) and the Lb zones; \(F_{cr}\) and \(\phi_cP_n\); bolts and welds (not in the handbook; know them); H1-1 |
 | 6 | Reinforced concrete | Whitney block, \(M_n = A_sf_y(d - a/2)\), β₁ and φ; \(V_c\), \(V_s\) and spacing; \(0.80\phi P_o\) |
 
 ## Exam strategy for Structural Engineering

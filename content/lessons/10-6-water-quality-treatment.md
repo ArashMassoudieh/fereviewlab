@@ -35,13 +35,15 @@ BOD is the oxygen that microorganisms use to decompose the organic matter in wat
 
 The rate constant rises with temperature:
 
-\[k_T = k_{20}\,\theta^{\,T - 20} \qquad \theta \approx 1.047\]
+\[k_T = k_{20}\,\theta^{\,T - 20}\]
+
+The *FE Reference Handbook* (Environmental Engineering › Fate and Transport › Microbial Kinetics, Temperature Corrections) gives \(\theta = 1.135\) for BOD between 4°C and 20°C and \(\theta = 1.056\) between 21°C and 30°C. Many textbooks use a single \(\theta \approx 1.047\). If a problem states θ, use the value given.
 
 > **Example 6.2.** A wastewater has \(BOD_5 = 200\) mg/L with k = 0.23/day at 20°C. Find the ultimate BOD and the rate constant at 15°C.
 >
 > \(L_0 = \dfrac{200}{1 - e^{-0.23(5)}} = \dfrac{200}{0.683} = 293\ \text{mg/L}\).
 >
-> \(k_{15} = 0.23(1.047)^{-5} = 0.183/\text{day}\). Colder water, slower decay.
+> With the handbook's θ for 4–20°C: \(k_{15} = 0.23(1.135)^{-5} = 0.122/\text{day}\). Colder water, slower decay. (With θ = 1.047 you'd get 0.183/day.)
 
 <div class="watch" markdown="1">
 **Watch out:** some references give \(k\) as a **base-10** constant (\(BOD_t = L_0(1 - 10^{-Kt})\)), with \(k = 2.303K\). If a problem's numbers look odd, check which base it uses.
@@ -184,22 +186,24 @@ The SRT, not the HRT, controls the biology: a longer sludge age means more compl
 
 ## Module summary: the equations to find in the Handbook
 
+Rows marked "(not in the handbook; know it)" aren't in the *FE Reference Handbook* 10.6.
+
 | Topic | Equation |
 |---|---|
-| Rational Method | \(Q = CiA\) (USCS: cfs from in./hr and acres). SI: \(Q = CiA/360\) |
+| Rational Method | \(Q = CiA\) (USCS: cfs from in./hr and acres; the handbook gives only this form). SI: \(Q = CiA/360\) (not in the handbook; know it) |
 | SCS runoff | \(Q = (P - 0.2S)^2/(P + 0.8S)\), \(S = 1000/CN - 10\) (in.) |
 | Manning | \(V = (k/n)R^{2/3}S^{1/2}\), \(k = 1.0\) SI or 1.49 USCS. \(R = A/P\) |
 | Specific energy, critical flow | \(E = y + V^2/2g\), \(Fr = V/\sqrt{gD}\), rectangular \(y_c = (q^2/g)^{1/3}\) |
 | Hydraulic jump | \(y_2/y_1 = \tfrac12\left(-1 + \sqrt{1 + 8Fr_1^2}\right)\) |
-| Weirs and spillways | \(Q = CLH^{3/2}\) |
+| Weirs and spillways | \(Q = CLH^{3/2}\); the handbook's Weir Formulas give C = 3.33 USCS or 1.84 SI (rectangular) and \(Q = CH^{5/2}\) with C = 2.54 or 1.40 (90° V-notch) |
 | Pumps | \(P = \gamma Q h/\eta\). Operating point = pump curve ∩ system curve |
-| Storm sewers | \(Q_{full} = (k/n)D^{8/3}S^{1/2}\), \(k = 0.312\) SI or 0.463 USCS |
-| Flood risk | \(R = 1 - (1 - 1/T)^n\) |
+| Storm sewers | \(Q_{full} = (k/n)D^{8/3}S^{1/2}\), \(k = 0.312\) SI or 0.463 USCS (Manning's equation with \(R = D/4\); the handbook gives only Manning) |
+| Flood risk | \(R = 1 - (1 - 1/T)^n\) (not in the handbook; know it) |
 | Darcy | \(Q = KiA\), \(v_s = Ki/n_e\), \(T = Kb\) |
 | Wells (Thiem) | confined \(Q = 2\pi T(h_2 - h_1)/\ln(r_2/r_1)\); unconfined \(Q = \pi K(h_2^2 - h_1^2)/\ln(r_2/r_1)\) |
-| Flow nets | \(q = KH N_f/N_d\) |
-| Mixing | \(C = \sum QC/\sum Q\) |
-| BOD | \(BOD_t = L_0(1 - e^{-kt})\), \(k_T = k_{20}(1.047)^{T-20}\) |
+| Flow nets | \(q = KH N_f/N_d\) (not in the handbook; know it) |
+| Mixing | \(C = \sum QC/\sum Q\) (not in the handbook; know it) |
+| BOD | \(BOD_t = L_0(1 - e^{-kt})\), \(k_T = k_{20}\theta^{T-20}\), θ = 1.135 (4–20°C) or 1.056 (21–30°C) |
 | Oxygen sag | \(t_c\) and \(D_c\) (Streeter–Phelps, above) |
 | Treatment | \(G = \sqrt{P/\mu V}\), \(v_0 = Q/A\), Stokes' law, \(\theta = V/Q\), \(F/M = QS_0/VX\) |
 

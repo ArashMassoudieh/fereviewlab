@@ -164,7 +164,7 @@ For a direct central impact, momentum gives one equation. The **coefficient of r
 |---|---|---|
 | 1 | Particle kinematics | \(v = v_0 + at\), \(s = v_0t + \tfrac12at^2\), \(v^2 = v_0^2 + 2as\); projectiles; \(a_n = v^2/\rho\) |
 | 2 | Rigid-body kinematics and mass moments of inertia | \(v = r\omega\), \(a_t = r\alpha\), \(a_n = r\omega^2\); \(I = I_G + md^2\); \(I = mk^2\) |
-| 3 | Force and acceleration | \(\sum F = ma\); \(\sum M_O = I_O\alpha\); \(\tan\theta = v^2/gr\); rolling \(a_G = r\alpha\) |
+| 3 | Force and acceleration | \(\sum F = ma\); \(\sum M_O = I_O\alpha\); \(\tan\theta = v^2/gr\) and rolling \(a_G = r\alpha\) (neither is in the handbook; know them) |
 | 4 | Work–energy and impulse–momentum | \(T_1 + \sum U = T_2\); \(P = Fv\); \(mv_1 + \int F\,dt = mv_2\); \(e\) |
 
 ## Exam strategy for Dynamics

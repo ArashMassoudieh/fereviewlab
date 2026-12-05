@@ -21,7 +21,7 @@ This module has **four parts**, followed by a 20-question quiz:
 <div class="watch" markdown="1">
 **How to study**
 
-1. **Open the *FE Reference Handbook*** to its Civil Engineering chapter (concrete, asphalt and aggregate relations) and its Materials Science chapter (stress–strain, hardness, impact, fatigue). Find each relation as you read; on the exam you will look it up, not recall it.
+1. **Open the *FE Reference Handbook*** to its Materials Science chapter (stress–strain, hardness, the Charpy impact test, and a chart of concrete strength against water-cement ratio) and the reinforced concrete part of its Civil Engineering chapter (\(E_c\) and the ACI design equations). The Handbook has **no** mix-design, aggregate or asphalt relations, so learn those in this module; find the rest as you read.
 2. **Keep track of the moisture state.** Most mix-design mistakes come from mixing oven-dry, SSD and wet weights. Decide which state each number is in before you use it.
 3. **Try each Check yourself problem** before opening the answer.
 </div>
@@ -93,7 +93,7 @@ Type III cement and accelerators shift the curve up at early ages; fly ash and s
 
 \[E_c = 57{,}000\sqrt{f'_c}\ \text{psi} \qquad\text{or}\qquad E_c = 4{,}700\sqrt{f'_c}\ \text{MPa}\]
 
-with \(f'_c\) in psi or MPa inside the root. For other unit weights, \(E_c = 33\,w_c^{1.5}\sqrt{f'_c}\) psi, with \(w_c\) in lb/ft³.
+with \(f'_c\) in psi or MPa inside the root. For other unit weights, \(E_c = 33\,w_c^{1.5}\sqrt{f'_c}\) psi, with \(w_c\) in lb/ft³. That general form is the only one in the Handbook (Civil Engineering › Design of Reinforced Concrete Components, Definitions); with \(w_c = 145\) lb/ft³ it gives about \(57{,}600\sqrt{f'_c}\), within 1% of the 57,000 form, which is not in the Handbook.
 
 Concrete is weak in tension, about **10% of its compressive strength**. Two tests measure it:
 

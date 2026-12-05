@@ -104,7 +104,7 @@ times small correction factors for borehole diameter, sampler and rod length whe
 
 \[(N_1)_{60} = C_N N_{60}, \qquad C_N = \sqrt{\frac{p_a}{\sigma'_v}} \le 2\]
 
-> **Example 2.6.** N = 18 with a hammer of 75% energy ratio at a depth where \(\sigma'_v = 80\) kPa: \(N_{60} = 18(75/60) = 22.5\), \(C_N = \sqrt{100/80} = 1.12\), and \((N_1)_{60} = 25\). Use the correction your Handbook gives if it differs.
+> **Example 2.6.** N = 18 with a hammer of 75% energy ratio at a depth where \(\sigma'_v = 80\) kPa: \(N_{60} = 18(75/60) = 22.5\), \(C_N = \sqrt{100/80} = 1.12\), and \((N_1)_{60} = 25\). The SPT corrections are not in the Handbook (know them), so use any factors the problem gives.
 
 N-values correlate with relative density and friction angle in sands and, roughly, with consistency in clays (N < 2 very soft, N > 30 hard).
 

@@ -8,7 +8,7 @@
  "quiz": {"name": "Surveying quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on surveying, about 3 minutes each"}}
 ---
-Parts 1–3 worked in a local frame: bearings, distances, traverse areas and earthwork volumes. This part ties that work to the Earth. FE questions on coordinate systems are short. You might be asked to find a distance and bearing from two coordinates, convert degrees-minutes-seconds, find a height from a GNSS reading, or turn a measured ground distance into a state plane grid distance. The plane-coordinate relations are in the surveying pages of the Civil chapter of the *FE Reference Handbook*. The geodetic ideas are mostly concepts you should recognize.
+Parts 1–3 worked in a local frame: bearings, distances, traverse areas and earthwork volumes. This part ties that work to the Earth. FE questions on coordinate systems are short. You might be asked to find a distance and bearing from two coordinates, convert degrees-minutes-seconds, find a height from a GNSS reading, or turn a measured ground distance into a state plane grid distance. The *FE Reference Handbook*'s surveying pages in the Civil chapter give only the signs of latitudes and departures and the area by coordinates. Know the other plane-coordinate relations (\(\Delta N = L\cos\text{Az}\), \(\Delta E = L\sin\text{Az}\), the inverse). The geodetic ideas are mostly concepts you should recognize.
 
 ## 4.1 Plane rectangular coordinates
 

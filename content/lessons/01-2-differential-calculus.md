@@ -96,7 +96,7 @@ Most FE optimization problems follow one recipe: write the quantity to optimize,
 <details class="check" markdown="1">
 <summary>Show answer</summary>
 
-\(dM/dx = 12 - 3x = 0\) at \(x = 4\ \text{m}\). \(M(4) = 48 - 24 = 24\ \text{kN·m}\). (\(dM/dx\) is the shear, so maximum moment occurs where the shear is zero.)
+\(dM/dx = 12 - 3x = 0\) at \(x = 4\ \text{m}\). \(M(4) = 48 - 24 = 24\ \text{kN}\cdot\text{m}\). (\(dM/dx\) is the shear, so maximum moment occurs where the shear is zero.)
 </details>
 
 ## 2.4 Related rates

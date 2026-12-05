@@ -9,7 +9,7 @@
  "quiz": {"name": "Surveying quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on surveying, about 3 minutes each"}}
 ---
-Roads, channels and site grading all need **earthwork quantities**: how many cubic yards to cut, how many to fill, and how far to haul them. The FE exam asks for cross-section areas, volumes between sections, borrow-pit volumes and soil-volume conversions, and occasionally for a reading of a mass diagram. The *FE Reference Handbook* gives the average end area and prismoidal formulas; the rest is the area work of Part 2 applied to a cross section.
+Roads, channels and site grading all need **earthwork quantities**: how many cubic yards to cut, how many to fill, and how far to haul them. The FE exam asks for cross-section areas, volumes between sections, borrow-pit volumes and soil-volume conversions, and occasionally for a reading of a mass diagram. The *FE Reference Handbook*'s Earthwork formulas give the average end area, prismoidal and pyramid (cone) formulas and a mass haul diagram. Borrow-pit volumes and swell factors aren't there, so know them. Most of the rest is the area work of Part 2 applied to a cross section.
 
 **Units:** volumes come out in ft³ when areas are in ft² and lengths in ft. Divide by **27** to get cubic yards. A **station** is 100 ft, so station 12+50 is 1,250 ft from the start.
 

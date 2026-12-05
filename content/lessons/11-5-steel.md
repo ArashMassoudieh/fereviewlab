@@ -9,7 +9,7 @@
  "quiz": {"name": "Structural Engineering quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on structural engineering, about 3 minutes each"}}
 ---
-FE steel questions are short checks of one limit state: the tensile strength of a plate, the moment strength of a W shape, the axial strength of a column, or the number of bolts or the length of weld for a load. The *FE Reference Handbook* reproduces the AISC 360 equations you need, plus selection tables for beams (by \(Z_x\)) and columns (available strength against effective length). Most problems are solved by **finding the right equation or table row**, not by deriving anything.
+FE steel questions are short checks of one limit state: the tensile strength of a plate, the moment strength of a W shape, the axial strength of a column, or the number of bolts or the length of weld for a load. The *FE Reference Handbook* reproduces the AISC 360 equations you need, plus selection tables for beams (by \(Z_x\)) and columns (available strength against effective length). It doesn't give bolt or weld strengths, so know those (Section 5.5). Most problems are solved by **finding the right equation or table row**, not by deriving anything.
 
 ## 5.1 LRFD, ASD and the materials
 
@@ -135,7 +135,7 @@ The limit \(4.71\sqrt{E/F_y}\) is 113 for \(F_y\) = 50 ksi and 134 for \(F_y\) =
 
 \[\phi_cP_n = 0.90(38.6)(19.1) = 663\ \text{kips}\]
 
-The Handbook's column table gives the same value directly: enter at KL = 15 ft under W12×65.
+The handbook's column table (AISC Table 4–1) stops at W12×58, so W12×65 isn't in it. Its AISC Table 4-14 gives \(\phi_cF_{cr}\) against KL/r instead: at KL/r = 60, \(\phi_cF_{cr} = 34.6\) ksi, and \(34.6(19.1) = 661\) kips, the same answer within rounding.
 
 **Example 5.5.** A W8×31 A992 column (A = 9.13 in², \(r_y\) = 2.02 in) is 20 ft long, pinned at both ends.
 
@@ -144,6 +144,8 @@ The Handbook's column table gives the same value directly: enter at KL = 15 ft u
 \[\phi_cP_n = 0.90(17.8)(9.13) = 146\ \text{kips}\]
 
 ## 5.5 Bolted and welded connections
+
+None of the bolt and weld strengths in this section are in the handbook (10.6); know them.
 
 ### Bolts in shear
 

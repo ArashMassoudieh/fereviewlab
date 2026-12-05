@@ -8,7 +8,7 @@
  "quiz": {"name": "Geotechnical Engineering quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on geotechnical engineering, about 3 minutes each"}}
 ---
-Consolidation and differential settlement is one of the most reliable FE topics: a settlement calculation, a time-rate calculation, or both. Every one follows the same recipe. Find the effective stress at the middle of the clay layer (Part 2), add the stress increase from the new load, and plug into the *FE Reference Handbook*'s settlement equation that matches the clay's stress history. The Handbook's geotechnical section has all the equations here, and the table of \(T_v\) against degree of consolidation.
+Consolidation and differential settlement is one of the most reliable FE topics: a settlement calculation, a time-rate calculation, or both. Every one follows the same recipe. Find the effective stress at the middle of the clay layer (Part 2), add the stress increase from the new load, and plug into the *FE Reference Handbook*'s settlement equation that matches the clay's stress history. The Handbook's geotechnical section has the consolidation settlement equations and the table of \(T_v\) against degree of consolidation; the stress increase (2:1 or Boussinesq), elastic settlement and secondary compression are not in the handbook, so know them.
 
 ## 3.1 Stress increase below a footing
 
@@ -36,7 +36,7 @@ Boussinesq's elastic solution gives the stress under a point load \(Q\). Directl
 
 \[\Delta\sigma = \frac{3Q}{2\pi z^2} \quad (r = 0)\]
 
-For a 500 kN point load, 4 m down: \(\Delta\sigma = 3(500)/[2\pi(16)] = 14.9\) kPa. For footings, the Handbook gives charts of **stress bulbs** (influence factors) under square and strip footings, from Boussinesq. Read \(\Delta\sigma/q\) at the depth in footing widths, \(z/B\). The bulb for \(0.1q\) reaches about \(2B\) below a square footing and about \(4B\) below a strip footing, which is why a strip footing stresses deeper soil.
+For a 500 kN point load, 4 m down: \(\Delta\sigma = 3(500)/[2\pi(16)] = 14.9\) kPa. For footings, textbooks give charts of **stress bulbs** (influence factors) under square and strip footings, from Boussinesq; the Handbook has no such chart, so an exam problem gives the chart or the factor. Read \(\Delta\sigma/q\) at the depth in footing widths, \(z/B\). The bulb for \(0.1q\) reaches about \(2B\) below a square footing and about \(4B\) below a strip footing, which is why a strip footing stresses deeper soil.
 
 ## 3.2 Immediate (elastic) settlement
 
@@ -59,7 +59,7 @@ A consolidation (oedometer) test plots the void ratio against the effective stre
 | Term | Meaning |
 |---|---|
 | \(C_c\), compression index | slope of the virgin line, \(-\Delta e/\Delta\log\sigma'\) |
-| \(C_r\) (or \(C_s\)), recompression (swell) index | slope of the flat branch, typically \(C_c/5\) to \(C_c/10\) |
+| \(C_r\) (or \(C_s\)), recompression (swell) index | slope of the flat branch, typically \(C_c/5\) to \(C_c/10\); the Handbook's correlation is \(C_R = C_C/6\) |
 | \(\sigma'_p\), preconsolidation pressure | the largest effective stress the clay has ever carried |
 | \(OCR = \sigma'_p/\sigma'_0\) | overconsolidation ratio |
 
@@ -183,7 +183,7 @@ Single drainage: \(H_{dr} = 5\) m, \(t_{90} = 0.848(5)^2/1.5 = 14.1\) yr. Double
 
 ## Key points of Part 3
 
-* 2:1 method: \(\Delta\sigma = Q/[(B + z)(L + z)]\), with \(z\) from the footing base; for a strip, \(Q'/(B + z)\). Boussinesq and the Handbook's stress bulbs give more exact values.
+* 2:1 method: \(\Delta\sigma = Q/[(B + z)(L + z)]\), with \(z\) from the footing base; for a strip, \(Q'/(B + z)\). Boussinesq and stress-bulb charts give more exact values (none of these is in the handbook).
 * Elastic settlement \(S_i = qB(1 - \nu^2)I_w/E_s\) governs in sands; clays settle mainly by consolidation.
 * Compare \(\sigma'_f = \sigma'_0 + \Delta\sigma\) with \(\sigma'_p\) first, then choose the NC, OC or OC-crossing equation. Use \(C_c\) on the virgin line and \(C_r\) below \(\sigma'_p\).
 * \(C_c \approx 0.009(LL - 10)\); \(OCR = \sigma'_p/\sigma'_0\).

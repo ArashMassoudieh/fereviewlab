@@ -57,7 +57,9 @@ The *FE Reference Handbook* (Statics chapter) tabulates area, centroid, and mome
 | Triangle | \(bh/2\) | \(h/3\) from base | \(bh^3/36\) | \(bh^3/12\) |
 | Circle | \(\pi a^2\) | center | \(\pi a^4/4\) | — |
 | Semicircle | \(\pi a^2/2\) | \(4a/(3\pi)\) from diameter | \(0.1098a^4\) | \(\pi a^4/8\) (about diameter) |
-| Quarter circle | \(\pi a^2/4\) | \(4a/(3\pi)\) from each edge | \(0.0549a^4\) | \(\pi a^4/16\) (about an edge) |
+| Quarter circle* | \(\pi a^2/4\) | \(4a/(3\pi)\) from each edge | \(0.0549a^4\) | \(\pi a^4/16\) (about an edge) |
+
+\*The Handbook has no quarter-circle entry; take half the semicircle values (or use its circular-sector entry). The semicircle's centroidal value appears there as \(I_{x_c} = a^4(9\pi^2 - 64)/(72\pi) = 0.1098a^4\).
 
 <div class="watch" markdown="1">
 **Watch out:** read the axis labels on every Handbook entry. The table gives some moments of inertia about the centroid and some about a base or edge. Using \(bh^3/12\) for a triangle as if it were centroidal is a very common error; for a triangle, \(bh^3/12\) is about the **base** and \(bh^3/36\) is centroidal.

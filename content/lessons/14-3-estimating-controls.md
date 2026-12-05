@@ -36,7 +36,7 @@ Take off each item in the unit it is bought and paid in. The conversions to know
 | Earthwork | yd³ (bank, loose or compacted) | see Part 4 for swell and shrinkage |
 | Paving, drywall, roofing | ft², yd² or "squares" | 1 roofing square = 100 ft² |
 
-Rebar unit weights (ASTM A615) are in the *FE Reference Handbook*: #3 = 0.376, #4 = 0.668, #5 = 1.043, #6 = 1.502 lb/ft. A quick check: weight ≈ 2.67 × (bar number/8)² lb/ft.
+Rebar unit weights (ASTM A615) are not in the *FE Reference Handbook*, so know them or take them from the problem: #3 = 0.376, #4 = 0.668, #5 = 1.043, #6 = 1.502 lb/ft. A quick check: weight ≈ 2.67 × (bar number/8)² lb/ft.
 
 > **Example 3.1: footings.** A building has 180 ft of continuous footing, 2 ft wide and 1 ft deep, plus 8 column footings, each 5 ft × 5 ft × 1.5 ft deep. Find the concrete to order with 3% waste and the formwork contact area (side forms only).
 >

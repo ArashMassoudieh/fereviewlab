@@ -88,7 +88,7 @@ with \(P_T\) the truck fraction as a decimal. The demand flow rate in passenger 
 
 \[v_p = \frac{V}{PHF \times N \times f_{HV}}\]
 
-with N the number of lanes in one direction. (Older HCM editions also divide by a driver-population factor \(f_p\); use whatever your Handbook shows.)
+with N the number of lanes in one direction. (Older HCM editions also divide by a driver-population factor \(f_p\); the Handbook's form, from the 6th edition HCM, has none, so leave it out unless a problem gives it.)
 
 ## 3.6 Level of service on freeways and multilane highways
 
@@ -96,7 +96,7 @@ Level of service (LOS) A to F describes operating quality. On **basic freeway se
 
 \[D = \frac{v_p}{S}\]
 
-where S is the average passenger-car speed. Below a breakpoint flow S equals the free-flow speed; above it, S drops (the Handbook gives the speed–flow curves).
+where S is the average passenger-car speed. Below a breakpoint flow S equals the free-flow speed; above it, S drops (the Handbook gives the speed–flow equations and their parameters, not a chart of the curves).
 
 | LOS | Freeway density (pc/mi/ln) | Multilane density (pc/mi/ln) |
 |---|---|---|

@@ -65,14 +65,14 @@ A material with more than about **5% elongation** is called ductile; brittle mat
 
 ## 3.2 Typical properties of metals
 
-Use the Handbook's table of typical material properties rather than memorized values. Some values that come up often:
+Use the Handbook's table of typical material properties (Mechanics of Materials › Material Properties, Table 1 - Typical Material Properties) rather than memorized values. Some values that come up often:
 
 | Material | E (ksi) | E (GPa) | Poisson's ratio | α (10⁻⁶/°F) | α (10⁻⁶/°C) |
 |---|---|---|---|---|---|
 | Steel | 29,000 | 200 | 0.30 | 6.5 | 11.7 |
 | Aluminum | 10,000 | 69 | 0.33 | 13.1 | 23.6 |
 | Cast iron | 14,500 | 100 | 0.21 | 6.7 | 12.1 |
-| Copper | 17,000 | 117 | 0.33 | 9.3 | 16.6 |
+| Copper | 17,000 | 117 | 0.36 | 9.3 | 16.6 |
 | Wood (fir) | 1,600 | 11 | 0.33 | 1.7 | 3.0 |
 
 Steel's thermal coefficient is close to concrete's (about 5.5–6.5 × 10⁻⁶/°F), which is one reason reinforced concrete works. Aluminum moves twice as much as steel for the same temperature change and is a third as stiff.
@@ -100,7 +100,7 @@ Steel's thermal coefficient is close to concrete's (about 5.5–6.5 × 10⁻⁶/
 ![S–N curves on a log scale from 10 to the 3 to 10 to the 8 cycles: the steel curve falls and then levels off at about 10 to the 6 cycles at the endurance limit, while the dashed aluminum curve keeps falling.](/static/figures/matl/les-metal-sn.svg)
 
 - **Steel has an endurance limit** \(S_e\): below it, life is effectively infinite. The curve flattens at about 10⁶–10⁷ cycles.
-- For a polished steel test specimen, the Handbook estimates \(S'_e \approx 0.5\,S_u\) (for \(S_u \le 1{,}400\) MPa, about 200 ksi). Real parts get lower values after surface, size and other modifying factors.
+- For a polished steel test specimen, the Handbook estimates \(S'_e \approx 0.5\,S_u\) (for \(S_u \le 1{,}400\) MPa, about 200 ksi; above that, \(S'_e = 700\) MPa). Look for it in the Mechanical Engineering chapter (Endurance Limit for Steels), not in Materials Science. Real parts get lower values after surface, size and other modifying factors.
 - **Aluminum and most nonferrous metals have no endurance limit**, so designers quote a fatigue strength at a stated number of cycles (often 5 × 10⁸).
 
 > **Example 3.5: endurance limit.** A polished steel specimen has \(S_u = 80\) ksi. It is cycled at a fully reversed stress of ±30 ksi. Will it fail by fatigue?

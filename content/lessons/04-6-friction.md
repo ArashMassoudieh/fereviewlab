@@ -152,9 +152,9 @@ Sliding: \(0.5(600) = 300\) lb. Tipping: \(P(4) = 600(1.5)\), so \(P = 225\) lb.
 | 1 | Forces, moments, resultants | Components; \(M = Fd\); \(\mathbf{M} = \mathbf{r} \times \mathbf{F}\); resultant of a distributed load = its area, at its centroid |
 | 2 | Equilibrium of rigid bodies | \(\sum F_x = \sum F_y = \sum M = 0\); a reaction for every restrained motion |
 | 3 | Trusses | Method of joints and method of sections; zero-force members |
-| 4 | Frames, machines, cables | Two-force members first; equal and opposite pin forces; cable H is constant |
+| 4 | Frames, machines, cables | Two-force members first; equal and opposite pin forces; cable H is constant (the handbook has the two-force body but no frame or cable formulas; know these) |
 | 5 | Centroids and inertia | \(\bar{y} = \sum A\bar{y}/\sum A\); \(I = \bar{I} + Ad^2\); \(J = I_x + I_y\); \(k = \sqrt{I/A}\) |
-| 6 | Static friction | \(F \le \mu_s N\); \(\tan\theta \le \mu_s\); tipping \(Ph = Wb/2\); \(T_2 = T_1 e^{\mu\beta}\) |
+| 6 | Static friction | \(F \le \mu_s N\); \(\tan\theta \le \mu_s\); tipping \(Ph = Wb/2\) (not in the handbook; know it); \(T_2 = T_1 e^{\mu\beta}\), which the handbook writes \(F_1 = F_2 e^{\mu\theta}\) with \(F_1\) the force in the direction of impending motion |
 
 ## Exam strategy for Statics
 

@@ -216,7 +216,9 @@ The **bending beam rheometer (BBR)** on **PAV-aged** binder: creep stiffness \(S
 * Penetration (softer = higher), viscosity at 60°C and 135°C, flash point for safety. DSR for rutting and fatigue, BBR for thermal cracking.
 * Wood MC by oven-drying at 103°C on the oven-dry basis. Ultrasonic pulse velocity \(v = L/t\); above 4.5 km/s is excellent.
 
-## Module summary: what to find in the Handbook
+## Module summary: the key relations
+
+Only some of these are in the Handbook: the w/c–strength chart, \(E_c = 33\,w_c^{1.5}\sqrt{f'_c}\), the 0.2% offset and % elongation, \(\sigma^2/2E\) (Elastic Strain Energy), \(S_u \approx 500\) BHN, the Charpy test, and \(S_e \approx 0.5S_u\) (in the Mechanical Engineering chapter). The rest (mix design, aggregate and asphalt relations, wood, and the test formulas and ACI acceptance rules) are not, so know them.
 
 | Part | Topic | Key relations |
 |---|---|---|
@@ -227,7 +229,7 @@ The **bending beam rheometer (BBR)** on **PAV-aged** binder: creep stiffness \(S
 
 ## Exam strategy for Materials
 
-1. **Search the Handbook first.** The concrete, asphalt-volumetric, stress–strain, hardness and fatigue relations are all there. Know their locations before exam day.
+1. **Know what the Handbook has.** The stress–strain, hardness, impact and fatigue relations and the w/c–strength chart are there; the concrete mix-design, aggregate and asphalt-volumetric relations are not, so memorize those. Know the locations before exam day.
 2. **Name the moisture state** of every aggregate weight (oven-dry, SSD, wet) and remember that MC and absorption are percents of the **oven-dry** mass, for both aggregate and wood.
 3. **Watch the units in mix design.** Volume = weight ÷ (SG × 62.4) in lb and ft³; a cubic yard is 27 ft³.
 4. **Use original dimensions** for engineering stress and strain. Unload parallel to the elastic line to find permanent set.

@@ -95,7 +95,7 @@ Efficiency always works against you: a pump needs *more* power than it gives the
 
 > **Example 4.3 (USCS).** A pump delivers 2 cfs against a total head of 120 ft at 75% efficiency. Find the input power in hp.
 >
-> \(P = \gamma Q h_p/\eta = 62.4(2)(120)/0.75 = 19{,}970\ \text{ft·lbf/s}\), and \(19{,}970/550 = 36.3\ \text{hp}\).
+> \(P = \gamma Q h_p/\eta = 62.4(2)(120)/0.75 = 19{,}970\ \text{ft}\cdot\text{lbf/s}\), and \(19{,}970/550 = 36.3\ \text{hp}\).
 
 > **Example 4.4.** A turbine takes 10 m³/s under a net head of 50 m at 90% efficiency. Find the output.
 >

@@ -84,9 +84,9 @@ The most important civil application is the **moment of a force** about a point:
 
 > **Example 4.3.** A force \(\mathbf F = 2\mathbf i - 3\mathbf j + 4\mathbf k\) kN acts at point P, located at \(\mathbf r = 3\mathbf i + \mathbf j\) m from O. Find the moment about O.
 >
-> \[\mathbf M_O = \begin{vmatrix} \mathbf i & \mathbf j & \mathbf k \\ 3 & 1 & 0 \\ 2 & -3 & 4 \end{vmatrix} = (4 - 0)\mathbf i - (12 - 0)\mathbf j + (-9 - 2)\mathbf k = 4\mathbf i - 12\mathbf j - 11\mathbf k\ \text{kN·m}\]
+> \[\mathbf M_O = \begin{vmatrix} \mathbf i & \mathbf j & \mathbf k \\ 3 & 1 & 0 \\ 2 & -3 & 4 \end{vmatrix} = (4 - 0)\mathbf i - (12 - 0)\mathbf j + (-9 - 2)\mathbf k = 4\mathbf i - 12\mathbf j - 11\mathbf k\ \text{kN}\cdot\text{m}\]
 >
-> Its magnitude is \(\sqrt{16 + 144 + 121} = 16.8\ \text{kN·m}\).
+> Its magnitude is \(\sqrt{16 + 144 + 121} = 16.8\ \text{kN}\cdot\text{m}\).
 
 <div class="watch" markdown="1">
 **Watch out:** the middle (\(\mathbf j\)) term of the determinant carries a **minus sign**. Forgetting it is the most common cross-product slip, and the wrong answer will usually be among the choices. Order matters too: \(\mathbf F \times \mathbf r\) gives the moment with every sign flipped.

@@ -7,7 +7,7 @@
  "quiz": {"name": "Geotechnical Engineering quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on geotechnical engineering, about 3 minutes each"}}
 ---
-Soil fails in shear. The strength parameters \(c\) and \(\phi\) feed bearing capacity (Part 6), earth pressure (Part 5) and slope stability (this part). FE questions here are short: read strength parameters from test results, decide which test or which strength (drained or undrained) applies, or compute a factor of safety for a simple slope. The *FE Reference Handbook*'s geotechnical section has the Mohr–Coulomb relations, the triaxial geometry, and the slope equations.
+Soil fails in shear. The strength parameters \(c\) and \(\phi\) feed bearing capacity (Part 6), earth pressure (Part 5) and slope stability (this part). FE questions here are short: read strength parameters from test results, decide which test or which strength (drained or undrained) applies, or compute a factor of safety for a simple slope. The *FE Reference Handbook*'s geotechnical section has the Mohr–Coulomb relations, the Mohr circle at failure, and one slope equation, for a planar slip surface (Section 4.6). Infinite slopes, the φ = 0 circle and the method of slices are not in the handbook, so know them.
 
 ## 4.1 Mohr–Coulomb strength
 
@@ -92,7 +92,7 @@ computed along a trial slip surface; the lowest FS over all trial surfaces is th
 
 ## 4.4 Infinite slopes
 
-When the slip surface is shallow and parallel to a long slope, the slope can be analyzed as a block on an incline:
+When the slip surface is shallow and parallel to a long slope, the slope can be analyzed as a block on an incline (not in the handbook; know it):
 
 ![A long slope at angle beta with a slip plane parallel to the surface at vertical depth H. A slice of soil between the surface and the slip plane has weight W acting down. Arrows inside the soil show seepage parallel to the slope.](/static/figures/geo/les-shear-infinite.svg)
 
@@ -140,7 +140,7 @@ where \(L\) is the arc length, \(R\) the radius, \(W\) the weight of the sliding
 
 \[FS = \frac{cL + W\cos\theta\tan\phi}{W\sin\theta}\]
 
-It suits steep slopes and rock joints.
+It suits steep slopes and rock joints. This is the Handbook's slope equation, written there as \(FS = T_{FF}/T_{MOB}\) with \(T_{FF} = cL_S + W_M\cos\alpha_S\tan\phi\) and \(T_{MOB} = W_M\sin\alpha_S\).
 
 The **method of slices** handles soil with both \(c'\) and \(\phi'\) on a circular surface. The sliding mass is cut into vertical slices; slice \(i\) has weight \(W_i\), base length \(\Delta l_i\) and base angle \(\alpha_i\). The **ordinary (Fellenius) method** ignores the forces between slices:
 

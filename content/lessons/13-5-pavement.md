@@ -12,7 +12,7 @@ This is Part 5 of the six-part Transportation Engineering module. Pavement quest
 - a structural-number calculation for a flexible pavement
 - a conceptual question on layers, distresses or rehabilitation
 
-The *FE Reference Handbook*'s transportation section gives the structural number equation, the layer coefficients and the ESAL relations.
+The *FE Reference Handbook*'s transportation section gives the structural number equation and a table of load equivalency factors for single and tandem axles. It has no layer coefficient values (the problem gives them) and no ESAL or growth formulas (know them).
 
 ## 5.1 Flexible and rigid pavements
 
@@ -36,11 +36,11 @@ A pavement spreads a wheel load so the subgrade can carry it. The two types do i
 
 Pavements are designed for the number of **18-kip equivalent single-axle loads (ESALs)** over the design life. Every axle in the traffic stream is converted to a number of 18-kip single-axle passes that would do the same damage.
 
-**Load equivalency factor (LEF).** The damage of one pass of an axle relative to one pass of the 18-kip single axle. It depends on the axle load, the axle type (single, tandem, tridem) and, slightly, the pavement structure, so take LEFs from the Handbook tables. As a rule of thumb, damage grows with about the **fourth power** of the load:
+**Load equivalency factor (LEF).** The damage of one pass of an axle relative to one pass of the 18-kip single axle. It depends on the axle load, the axle type (single, tandem, tridem) and, slightly, the pavement structure, so take LEFs from the Handbook table (for example, 0.189 for a 12-kip single axle and 0.857 for a 32-kip tandem). As a rule of thumb, damage grows with about the **fourth power** of the load:
 
 \[LEF \approx \left(\frac{P}{P_{std}}\right)^4\]
 
-**Example 5.1.** A 20-kip single axle does \((20/18)^4 = 1.52\) times the damage of the standard axle. A 30-kip single axle does \((30/18)^4 = 7.72\) times. A load 11% heavier does 52% more damage, and one 67% heavier does nearly eight times as much. That is why truck weight limits matter so much for pavements, and why passenger cars (LEF around 0.0002) are ignored.
+**Example 5.1.** A 20-kip single axle does \((20/18)^4 = 1.52\) times the damage of the standard axle. A 30-kip single axle does \((30/18)^4 = 7.72\) times. (The Handbook's table gives 1.51 and 6.97 for these axles; use the table when you have it.) A load 11% heavier does 52% more damage, and one 67% heavier does nearly eight times as much. That is why truck weight limits matter so much for pavements, and why passenger cars (LEF around 0.0002) are ignored.
 
 The standard for a **tandem** axle is heavier: a 33 to 34 kip tandem does about the same damage as an 18-kip single, because its load is spread over two closely spaced axles.
 

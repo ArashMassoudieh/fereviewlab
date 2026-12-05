@@ -33,7 +33,7 @@ This module has **six parts**, followed by a 25-question quiz:
 <div class="watch" markdown="1">
 **How to study**
 
-1. **Open the *FE Reference Handbook*** to the Civil Engineering chapter's structural section as you read: load combinations, beam formulas, deflection tables, and the steel and concrete design pages. On the exam you look formulas up rather than recall them.
+1. **Open the *FE Reference Handbook*** to the Civil Engineering chapter's structural section as you read: load combinations, structural analysis (determinacy, unit load deflections, fixed-end moments), and the steel and concrete design pages. The beam deflection tables are in the Mechanics of Materials chapter. On the exam you look formulas up rather than recall them.
 2. **Know which factors go with which method.** LRFD uses factored loads and φ times the nominal strength; ASD uses service loads and the nominal strength divided by Ω. Mixing them is the most common design mistake.
 3. **Draw the load path before you calculate.** Most load questions turn on picking the right tributary width or area.
 4. **Try each Check yourself problem** before opening the answer.
@@ -71,7 +71,7 @@ The basic **LRFD combinations** of ASCE 7 are:
 6. \(0.9D + 1.0W\)
 7. \(0.9D + 1.0E\)
 
-The basic **ASD combinations** are D; D + L; D + (Lr or S or R); D + 0.75L + 0.75(Lr or S or R); D + (0.6W or 0.7E); and 0.6D + 0.6W for uplift. Editions of ASCE 7 differ in small details (for example, the snow term in combination 5), so use the set printed in your Handbook.
+The basic **ASD combinations** are D; D + L; D + (Lr or S or R); D + 0.75L + 0.75(Lr or S or R); D + (0.6W or 0.7E); and 0.6D + 0.6W for uplift. The handbook (ASCE 7-16) also lists D + 0.75L + 0.75(0.6W) + 0.75(Lr or S or R), D + 0.75L + 0.75(0.7E) + 0.75S, and 0.6D + 0.7E. Editions of ASCE 7 differ in small details (for example, the snow term in combination 5), so use the set printed in your Handbook.
 
 Compute **every** combination that applies and design for the largest. With wind or earthquake, also check the 0.9D (or 0.6D) combinations for uplift and overturning, where dead load helps.
 

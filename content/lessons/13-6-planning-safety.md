@@ -212,6 +212,8 @@ The site is worse than average, but not by as much as the raw count suggests. Us
 
 ## Module summary: what to find in the Handbook
 
+Not everything below is in the Handbook. Know these without it: space-mean speed, Webster's cycle, the MUTCD, the ESAL growth factor, \(M_R \approx 1{,}500\,CBR\), distresses, trip generation, CMFs and Empirical Bayes. The Handbook writes the curve equation as \(R = V^2/[15(0.01e + f)]\) with e in percent.
+
 | Part | Topic | Key relations |
 |---|---|---|
 | 1 | Horizontal curves and superelevation | \(T = R\tan(\Delta/2)\), \(L = \pi R\Delta/180^\circ\), PT = PC + L; \(R = V^2/[15(e + f)]\) |
