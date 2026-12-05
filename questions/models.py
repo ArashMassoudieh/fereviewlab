@@ -75,6 +75,13 @@ SKILLS["MATL"] = [
     "Test methods and specifications",
     "Physical and mechanical properties",
 ]
+SKILLS["SURV"] = [
+    "Angles, distances, and trigonometry",
+    "Area computations",
+    "Earthwork and volume computations",
+    "Coordinate systems",
+    "Leveling",
+]
 SKILLS["WRE"] = [
     "Basic hydrology",
     "Basic hydraulics",

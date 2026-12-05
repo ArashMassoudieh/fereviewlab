@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 0 460 220" width="460" height="220">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="-20" width="460" height="220" fill="#fff"/>
+<line x1="60" y1="170" x2="380" y2="170" class="dash"/>
+<line x1="60" y1="170" x2="380" y2="70" class="o"/>
+<line x1="380" y1="70" x2="380" y2="170" class="dash"/>
+<circle cx="60" cy="170" r="4" class="o" style="fill:#111"/>
+<circle cx="380" cy="70" r="4" class="o" style="fill:#111"/>
+<line x1="60" y1="170" x2="60" y2="40" class="thin"/>
+<text x="60" y="32" text-anchor="middle">zenith</text>
+<path d="M 60 120 A 50 50 0 0 1 108 155" class="thin"/>
+<text x="54" y="112" text-anchor="end" class="s">z = 84°30′</text>
+<text x="236" y="104" text-anchor="end">S = 425.60 ft</text>
+<text x="220" y="190" text-anchor="middle">horizontal distance H = ?</text>
+<text x="66" y="186" text-anchor="start">A</text>
+<text x="388" y="66" text-anchor="start">B</text>
+</svg>

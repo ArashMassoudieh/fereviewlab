@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290" width="480" height="290">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="480" height="290" fill="#fff"/>
+<path d="M 20 90 C 120 60 200 120 280 80 C 350 46 420 70 460 60" class="o" style="fill:none"/>
+<path d="M 20 190 C 140 170 300 210 460 176" class="dash" style="fill:none"/>
+<path d="M 20 230 Q 240 210 460 230" class="o" style="fill:none"/>
+<text x="462" y="56" text-anchor="end" class="s">terrain</text>
+<text x="462" y="170" text-anchor="end" class="s">geoid (≈ mean sea level)</text>
+<text x="462" y="250" text-anchor="end" class="s">ellipsoid (GRS 80 / WGS 84)</text>
+<circle cx="240" cy="102" r="3.5" fill="#111"/>
+<line x1="160" y1="104" x2="160" y2="190" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="152" y="152.0" text-anchor="end">H</text>
+<line x1="240" y1="104" x2="240" y2="220" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="248" y="167.0" text-anchor="start">h</text>
+<line x1="320" y1="194" x2="320" y2="218" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="328" y="211.0" text-anchor="start">N</text>
+<line x1="150" y1="104" x2="250" y2="104" class="thin"/>
+<line x1="150" y1="190" x2="330" y2="190" class="thin"/>
+<line x1="230" y1="220" x2="330" y2="220" class="thin"/>
+<text x="240" y="278" text-anchor="middle" class="s">H = h − N   (here N is drawn positive; in the conterminous U.S. N is negative)</text>
+</svg>

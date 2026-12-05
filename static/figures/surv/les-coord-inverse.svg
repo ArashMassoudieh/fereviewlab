@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 320" width="440" height="320">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="440" height="320" fill="#fff"/>
+<line x1="60" y1="290" x2="60" y2="30" stroke="#111" stroke-width="1.3" marker-end="url(#a)"/>
+<line x1="60" y1="290" x2="410" y2="290" stroke="#111" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="60" y="22" text-anchor="middle">N</text>
+<text x="420" y="294" text-anchor="start">E</text>
+<line x1="120" y1="250" x2="120" y2="70" class="dash"/>
+<line x1="120" y1="250" x2="300" y2="250" class="thin"/>
+<line x1="300" y1="250" x2="300" y2="108" class="thin"/>
+<line x1="120" y1="250" x2="300" y2="108" class="o"/>
+<circle cx="120" cy="250" r="3.5" fill="#111"/>
+<circle cx="300" cy="108" r="3.5" fill="#111"/>
+<text x="112" y="268" text-anchor="start" class="s">A (N<tspan baseline-shift='sub' font-size='10'>A</tspan>, E<tspan baseline-shift='sub' font-size='10'>A</tspan>)</text>
+<text x="308" y="102" text-anchor="start" class="s">B (N<tspan baseline-shift='sub' font-size='10'>B</tspan>, E<tspan baseline-shift='sub' font-size='10'>B</tspan>)</text>
+<text x="210.0" y="268" text-anchor="middle" class="s">ΔE = E<tspan baseline-shift='sub' font-size='10'>B</tspan> − E<tspan baseline-shift='sub' font-size='10'>A</tspan></text>
+<text x="308" y="183.0" text-anchor="start" class="s">ΔN = N<tspan baseline-shift='sub' font-size='10'>B</tspan> − N<tspan baseline-shift='sub' font-size='10'>A</tspan></text>
+<text x="232" y="192" text-anchor="start" class="i">L</text>
+<path d="M 120 190 A 60 60 0 0 1 167.1 212.8" class="thin" style="fill:none"/>
+<text x="112" y="206" text-anchor="end" class="s">bearing or</text>
+<text x="112" y="220" text-anchor="end" class="s">azimuth</text>
+<text x="114" y="80" text-anchor="end" class="s">north</text>
+</svg>

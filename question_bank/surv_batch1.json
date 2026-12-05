@@ -1,0 +1,932 @@
+{
+  "questions": [
+    {
+      "id": "SURV-0001",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Angles, distances, and trigonometry",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A line has a bearing of N 35°20′ W. Its azimuth, measured clockwise from north, is:",
+      "explanation": "Azimuths run clockwise from north, 0° to 360°. Convert a bearing by its quadrant:\n\n| Quadrant | Azimuth |\n|---|---|\n| NE | bearing |\n| SE | 180° − bearing |\n| SW | 180° + bearing |\n| NW | 360° − bearing |\n\nN 35°20′ W is in the NW quadrant: 360° − 35°20′ = **324°40′**.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "35°20′",
+          "correct": false,
+          "rationale": "This drops the W; an azimuth of 35°20′ is N 35°20′ E."
+        },
+        {
+          "label": "B",
+          "text": "144°40′",
+          "correct": false,
+          "rationale": "This is 180° − 35°20′, the azimuth of a line bearing S 35°20′ E."
+        },
+        {
+          "label": "C",
+          "text": "215°20′",
+          "correct": false,
+          "rationale": "This is 180° + 35°20′, the azimuth of a line bearing S 35°20′ W."
+        },
+        {
+          "label": "D",
+          "text": "324°40′",
+          "correct": true,
+          "rationale": "In the NW quadrant, azimuth = 360° − bearing angle = 360° − 35°20′ = 324°40′."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0002",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Angles, distances, and trigonometry",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A total station at A measures a slope distance of 425.60 ft and a zenith angle of 84°30′ to B, as shown. The horizontal distance AB is most nearly:",
+      "explanation": "The zenith angle is measured from straight up, so the horizontal leg is opposite it:\n\n\\[H = S\\sin z = 425.60 \\sin 84.5^\\circ = 423.64\\ \\text{ft}, \\qquad V = S\\cos z = 40.79\\ \\text{ft}\\]\n\nWith a **vertical angle** α (measured from horizontal), use \\(H = S\\cos\\alpha\\) instead; here α = 90° − z = 5°30′.",
+      "figure": "surv/surv-slope.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "40.79 ft",
+          "correct": false,
+          "rationale": "This is S cos z, the vertical difference, not the horizontal distance."
+        },
+        {
+          "label": "B",
+          "text": "384.81 ft",
+          "correct": false,
+          "rationale": "This subtracts the vertical difference from the slope distance; the sides form a right triangle."
+        },
+        {
+          "label": "C",
+          "text": "423.64 ft",
+          "correct": true,
+          "rationale": "H = S sin z = 425.60 sin 84°30′ = 423.64 ft."
+        },
+        {
+          "label": "D",
+          "text": "427.57 ft",
+          "correct": false,
+          "rationale": "This divides by sin z; the horizontal leg is shorter than the slope distance."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0003",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Angles, distances, and trigonometry",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A distance is measured as 856.42 ft with a steel tape standardized at 68°F. The air temperature during the measurement was 38°F. Using a coefficient of thermal expansion of 6.45 × 10⁻⁶ /°F, the corrected distance is most nearly:",
+      "explanation": "\\[C_t = \\alpha L (T - T_0) = 6.45 \\times 10^{-6}(856.42)(38 - 68) = -0.166\\ \\text{ft}\\]\n\n\\[L = 856.42 -0.166 = 856.25\\ \\text{ft}\\]\n\nA cold tape shrinks, so each \"100 ft\" is really less than 100 ft and the measured distance is too long: the correction is negative.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "856.12 ft",
+          "correct": false,
+          "rationale": "This uses the metric coefficient, 11.6 × 10⁻⁶ per °C, with a Fahrenheit temperature change."
+        },
+        {
+          "label": "B",
+          "text": "856.25 ft",
+          "correct": true,
+          "rationale": "C_t = 6.45 × 10⁻⁶(38 − 68)(856.42) = -0.166 ft; corrected = 856.25 ft."
+        },
+        {
+          "label": "C",
+          "text": "856.59 ft",
+          "correct": false,
+          "rationale": "This adds the correction's size; a cold tape is shorter, so it reads long and the correction is negative."
+        },
+        {
+          "label": "D",
+          "text": "856.63 ft",
+          "correct": false,
+          "rationale": "This uses the field temperature, 38°F, in place of the change from 68°F."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0004",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Angles, distances, and trigonometry",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The interior angles of a closed six-sided traverse are measured, and they add up to 720°01′30″. If the error is distributed equally, the correction to each angle is:",
+      "explanation": "\\[\\Sigma\\ \\text{interior angles} = (n - 2)180^\\circ = (6 - 2)180^\\circ = 720^\\circ\\]\n\nThe measured sum is 1′30″ = 90″ too large, so each of the 6 angles is reduced by 90″/6 = **15″**.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "−90″",
+          "correct": false,
+          "rationale": "This is the total error, applied to one angle; it is shared among all six."
+        },
+        {
+          "label": "B",
+          "text": "−22.5″",
+          "correct": false,
+          "rationale": "This divides by n − 2 = 4; the error is shared among all n = 6 angles."
+        },
+        {
+          "label": "C",
+          "text": "−18″",
+          "correct": false,
+          "rationale": "This divides by n − 1 = 5; every one of the six angles is corrected."
+        },
+        {
+          "label": "D",
+          "text": "−15″",
+          "correct": true,
+          "rationale": "The sum should be (6 − 2)180° = 720°; the error is +1′30″ = +90″, so each angle gets −90″/6 = −15″."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0005",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Angles, distances, and trigonometry",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Points A and B are on opposite sides of a pond. From a point C, the distances CA = 320 m and CB = 410 m are measured, and the angle ACB is 62°00′. The distance AB is most nearly:",
+      "explanation": "\\[AB = \\sqrt{a^2 + b^2 - 2ab\\cos C} = \\sqrt{320^2 + 410^2 - 2(320)(410)\\cos 62^\\circ} = 383.8\\ \\text{m}\\]\n\nUse the law of cosines when you know two sides and the included angle; use the law of sines when you know an angle and its opposite side.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "383.8 m",
+          "correct": true,
+          "rationale": "AB² = 320² + 410² − 2(320)(410) cos 62° gives AB = 383.8 m."
+        },
+        {
+          "label": "B",
+          "text": "520.1 m",
+          "correct": false,
+          "rationale": "This uses the Pythagorean theorem; the angle at C is 62°, not 90°."
+        },
+        {
+          "label": "C",
+          "text": "627.4 m",
+          "correct": false,
+          "rationale": "This adds the 2ab cos C term; the law of cosines subtracts it."
+        },
+        {
+          "label": "D",
+          "text": "147,310.7 m",
+          "correct": false,
+          "rationale": "This is AB², without the square root."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0006",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Area computations",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A parcel has corners with these coordinates in feet (easting, northing): 1 (0, 0), 2 (400, 50), 3 (350, 300) and 4 (50, 250). Its area is most nearly:",
+      "explanation": "Cross-multiply around the polygon (E × next N − next E × N):\n\n\\[2A = \\left|\\sum (E_i N_{i+1} - E_{i+1} N_i)\\right| = |0 + 400(300) - 350(50) + 350(250) - 50(300) + 0| = 175{,}000\\ \\text{ft}^2\\]\n\n\\[A = 87{,}500\\ \\text{ft}^2 = \\frac{87{,}500}{43{,}560} = 2.01\\ \\text{acres}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "2.01 acres",
+          "correct": true,
+          "rationale": "Twice the area = 175,000 ft², so A = 87,500 ft² = 2.01 acres."
+        },
+        {
+          "label": "B",
+          "text": "4.02 acres",
+          "correct": false,
+          "rationale": "This leaves out the ½; the cross-multiplication sum is twice the area."
+        },
+        {
+          "label": "C",
+          "text": "8.75 acres",
+          "correct": false,
+          "rationale": "This divides by 10,000, which converts m² to hectares, not ft² to acres."
+        },
+        {
+          "label": "D",
+          "text": "18.08 acres",
+          "correct": false,
+          "rationale": "This divides by 4,840, the square yards in an acre; the area is in square feet."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0007",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Area computations",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Offsets from a straight survey line to an irregular boundary are measured every 20 ft: 12, 18, 23, 19, 15 and 10 ft. By the trapezoidal rule, the area between the line and the boundary is most nearly:",
+      "explanation": "\\[A = h\\left(\\frac{h_1 + h_n}{2} + h_2 + \\cdots + h_{n-1}\\right) = 20\\left(\\frac{12 + 10}{2} + 18 + 23 + 19 + 15\\right) = 1{,}720\\ \\text{ft}^2\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "970 ft²",
+          "correct": false,
+          "rationale": "This halves every offset; only the two end offsets are halved."
+        },
+        {
+          "label": "B",
+          "text": "1,620 ft²",
+          "correct": false,
+          "rationale": "This multiplies the average offset by the length, which overweights the ends."
+        },
+        {
+          "label": "C",
+          "text": "1,720 ft²",
+          "correct": true,
+          "rationale": "A = 20[(12 + 10)/2 + 18 + 23 + 19 + 15] = 1,720 ft²."
+        },
+        {
+          "label": "D",
+          "text": "1,940 ft²",
+          "correct": false,
+          "rationale": "This gives the end offsets full weight; the trapezoidal rule uses half of each end offset."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0008",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Area computations",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Offsets to a curved boundary are taken every 25 ft: 10, 20, 26, 14 and 8 ft. Using Simpson's 1/3 rule, the area is most nearly:",
+      "explanation": "Simpson's rule needs an even number of intervals (here 4). Weights run 1, 4, 2, 4, 1:\n\n\\[A = \\frac{h}{3}\\left[h_1 + 4(h_2 + h_4) + 2h_3 + h_5\\right] = \\frac{25}{3}\\left[10 + 4(34) + 2(26) + 8\\right] = 1{,}717\\ \\text{ft}^2\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "858 ft²",
+          "correct": false,
+          "rationale": "This uses h/6, from the prismoidal formula, in place of h/3."
+        },
+        {
+          "label": "B",
+          "text": "1,580 ft²",
+          "correct": false,
+          "rationale": "This swaps the weights; the even-numbered offsets get 4, the odd interior ones get 2."
+        },
+        {
+          "label": "C",
+          "text": "1,720 ft²",
+          "correct": true,
+          "rationale": "A = (25/3)[10 + 4(20 + 14) + 2(26) + 8] = 1,717 ft²."
+        },
+        {
+          "label": "D",
+          "text": "5,150 ft²",
+          "correct": false,
+          "rationale": "This leaves out the 1/3 in h/3."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0009",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Area computations",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A three-sided closed traverse has these balanced latitudes and departures (ft): AB, lat +300, dep +200; BC, lat −100, dep +250; CA, lat −200, dep −450. Using the double meridian distance (DMD) method, the enclosed area is most nearly:",
+      "explanation": "DMD of the first line = its departure; each next DMD = previous DMD + previous departure + this departure.\n\n| Line | Lat | Dep | DMD | DMD × Lat |\n|---|---|---|---|---|\n| AB | +300 | +200 | 200 | +60,000 |\n| BC | -100 | +250 | 650 | -65,000 |\n| CA | -200 | -450 | 450 | -90,000 |\n\n\\[A = \\frac{|\\Sigma\\, DMD \\times Lat|}{2} = \\frac{95{,}000}{2} = 47{,}500\\ \\text{ft}^2\\]\n\nCheck: the last DMD (450) equals the last departure with its sign changed.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "47,500 ft²",
+          "correct": true,
+          "rationale": "DMDs are 200, 650, 450; Σ DMD × lat = -95,000; A = 47,500 ft²."
+        },
+        {
+          "label": "B",
+          "text": "62,500 ft²",
+          "correct": false,
+          "rationale": "This uses each line's departure as its DMD, without accumulating."
+        },
+        {
+          "label": "C",
+          "text": "95,000 ft²",
+          "correct": false,
+          "rationale": "This is the double area; divide Σ(DMD × lat) by 2."
+        },
+        {
+          "label": "D",
+          "text": "108,000 ft²",
+          "correct": false,
+          "rationale": "This adds the double areas without their signs."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0010",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Area computations",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A triangular lot has two sides of 250 ft and 310 ft with an included angle of 72°00′. Its area is most nearly:",
+      "explanation": "\\[A = \\tfrac12 ab\\sin C = \\tfrac12(250)(310)\\sin 72^\\circ = 36{,}853\\ \\text{ft}^2 = 0.846\\ \\text{acre}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "12,000 ft²",
+          "correct": false,
+          "rationale": "This uses cos 72°; the area formula uses the sine of the included angle."
+        },
+        {
+          "label": "B",
+          "text": "36,900 ft²",
+          "correct": true,
+          "rationale": "A = ½(250)(310) sin 72° = 36,853 ft²."
+        },
+        {
+          "label": "C",
+          "text": "38,800 ft²",
+          "correct": false,
+          "rationale": "This is ½ab, which applies only when the angle is 90°."
+        },
+        {
+          "label": "D",
+          "text": "73,700 ft²",
+          "correct": false,
+          "rationale": "This leaves out the ½; ab sin C is the area of a parallelogram."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0011",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Earthwork and volume computations",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Cross sections 100 ft apart along a roadway have cut areas of 210 ft² and 330 ft². By the average end area method, the volume of cut between them is:",
+      "explanation": "\\[V = \\frac{A_1 + A_2}{2} L = \\frac{210 + 330}{2}(100) = 27{,}000\\ \\text{ft}^3 = \\frac{27{,}000}{27} = 1{,}000\\ \\text{yd}^3\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1,000 yd³",
+          "correct": true,
+          "rationale": "V = (210 + 330)/2 × 100 = 27,000 ft³ = 1,000 yd³."
+        },
+        {
+          "label": "B",
+          "text": "2,000 yd³",
+          "correct": false,
+          "rationale": "This adds the end areas without averaging them."
+        },
+        {
+          "label": "C",
+          "text": "3,000 yd³",
+          "correct": false,
+          "rationale": "This divides by 9, which converts ft² to yd²; a cubic yard is 27 ft³."
+        },
+        {
+          "label": "D",
+          "text": "27,000 yd³",
+          "correct": false,
+          "rationale": "This is the volume in cubic feet, not cubic yards."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0012",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Earthwork and volume computations",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "For the same two sections (210 ft² and 330 ft², 100 ft apart), the area at the midpoint section is 265 ft². By the prismoidal formula, the volume is most nearly:",
+      "explanation": "\\[V = \\frac{L}{6}(A_1 + 4A_m + A_2) = \\frac{100}{6}\\left[210 + 4(265) + 330\\right] = 26{,}667\\ \\text{ft}^3 = 988\\ \\text{yd}^3\\]\n\n\\(A_m\\) is the area of the actual middle section, not the average of the end areas. The average end area method usually gives a slightly larger volume.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "497 yd³",
+          "correct": false,
+          "rationale": "This gives the middle area a weight of 1; the prismoidal formula weights it by 4."
+        },
+        {
+          "label": "B",
+          "text": "988 yd³",
+          "correct": true,
+          "rationale": "V = (100/6)[210 + 4(265) + 330]/27 = 988 yd³."
+        },
+        {
+          "label": "C",
+          "text": "1,000 yd³",
+          "correct": false,
+          "rationale": "This is the average end area volume; it ignores the middle section."
+        },
+        {
+          "label": "D",
+          "text": "1,980 yd³",
+          "correct": false,
+          "rationale": "This uses L/3 in place of L/6."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0013",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Earthwork and volume computations",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "An embankment needs 12,000 yd³ of compacted fill. The borrow material shrinks 15% from its bank (in-place) volume when compacted, and swells 25% when loosened. The bank volume that must be excavated is most nearly:",
+      "explanation": "Shrinkage is measured from the bank volume: compacted = bank × (1 − 0.15).\n\n\\[V_{bank} = \\frac{V_{compacted}}{1 - \\text{shrinkage}} = \\frac{12{,}000}{0.85} = 14{,}118\\ \\text{yd}^3\\]\n\nThe trucks carry the loose volume, \\(14{,}118(1.25) = 17{,}647\\) yd³.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "10,200 yd³",
+          "correct": false,
+          "rationale": "This multiplies by 0.85; more bank soil is needed than compacted volume, so divide."
+        },
+        {
+          "label": "B",
+          "text": "13,800 yd³",
+          "correct": false,
+          "rationale": "This multiplies by 1.15; a 15% shrinkage means compacted = 0.85 × bank."
+        },
+        {
+          "label": "C",
+          "text": "14,100 yd³",
+          "correct": true,
+          "rationale": "Bank = 12,000/(1 − 0.15) = 14,118 yd³."
+        },
+        {
+          "label": "D",
+          "text": "17,600 yd³",
+          "correct": false,
+          "rationale": "This is the loose volume to haul, 25% more than the bank volume."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0014",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Earthwork and volume computations",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A borrow pit is laid out as two 20 ft × 20 ft squares, as shown. The depths of cut (ft) are marked at the grid corners. By the unit-area (borrow-pit) method, the volume of excavation is most nearly:",
+      "explanation": "Each square's volume is its area times the average of its four corner cuts. Adding the squares counts each corner once per square that uses it (n):\n\n\\[V = \\frac{A}{4}\\Sigma n h = \\frac{400}{4}\\left[1(4.0 + 3.0 + 5.0 + 2.0) + 2(6.0 + 4.0)\\right] = 100(34) = 3{,}400\\ \\text{ft}^3 = 126\\ \\text{yd}^3\\]",
+      "figure": "surv/surv-borrow.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "88.9 yd³",
+          "correct": false,
+          "rationale": "This counts the two shared corners once; each corner is counted once for every square that uses it."
+        },
+        {
+          "label": "B",
+          "text": "119 yd³",
+          "correct": false,
+          "rationale": "This multiplies the plain average depth by the area, which underweights the shared corners."
+        },
+        {
+          "label": "C",
+          "text": "126 yd³",
+          "correct": true,
+          "rationale": "V = (400/4)[(4 + 3 + 5 + 2) + 2(6 + 4)]/27 = 126 yd³."
+        },
+        {
+          "label": "D",
+          "text": "504 yd³",
+          "correct": false,
+          "rationale": "This leaves out the 1/4; each square's volume is its area times the average of its four corners."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0015",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Earthwork and volume computations",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "On a mass diagram (cumulative earthwork volume plotted against station), a segment where the curve rises from left to right indicates:",
+      "explanation": "The mass diagram plots cumulative (cut − fill) volume, with fill already adjusted for shrinkage.\n\n- **Rising curve:** cut section; **falling curve:** fill section.\n- **Maximum or minimum:** a change from cut to fill or back.\n- **Balance line:** a horizontal line; between two crossings, cut equals fill, and the area between the curve and the line is the haul in station-yards.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Embankment (fill) exceeds excavation",
+          "correct": false,
+          "rationale": "Fill makes the cumulative volume drop, so the curve falls."
+        },
+        {
+          "label": "B",
+          "text": "The earthwork balances, with no haul",
+          "correct": false,
+          "rationale": "Balance points are where a horizontal balance line crosses the curve."
+        },
+        {
+          "label": "C",
+          "text": "Overhaul is required",
+          "correct": false,
+          "rationale": "Overhaul depends on haul distances beyond the free-haul limit, not on the slope of the curve."
+        },
+        {
+          "label": "D",
+          "text": "Excavation (cut) exceeds embankment",
+          "correct": true,
+          "rationale": "Cut adds to the cumulative volume, so the curve rises."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0016",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Coordinate systems",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Point A has coordinates N 1,000.00 ft, E 2,000.00 ft, and point B has N 1,400.00 ft, E 1,700.00 ft. The azimuth (from north) of line AB is most nearly:",
+      "explanation": "\\[\\Delta N = 1{,}400 - 1{,}000 = +400, \\qquad \\Delta E = 1{,}700 - 2{,}000 = -300\\]\n\n\\[\\text{bearing angle} = \\tan^{-1}\\left|\\frac{\\Delta E}{\\Delta N}\\right| = \\tan^{-1}\\frac{300}{400} = 36.87^\\circ\\]\n\nNorth and west: bearing N 36°52′ W, azimuth = 360° − 36°52′ = **323°08′**. The distance is \\(\\sqrt{400^2 + 300^2} = 500.00\\) ft.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "36°52′",
+          "correct": false,
+          "rationale": "This is the bearing angle; with ΔE negative the line points northwest, so the azimuth is 360° minus it."
+        },
+        {
+          "label": "B",
+          "text": "143°08′",
+          "correct": false,
+          "rationale": "This places the line in the SE quadrant; ΔN is positive and ΔE negative, so it is NW."
+        },
+        {
+          "label": "C",
+          "text": "306°52′",
+          "correct": false,
+          "rationale": "This takes tan⁻¹(ΔN/ΔE); the bearing angle from north is tan⁻¹(ΔE/ΔN)."
+        },
+        {
+          "label": "D",
+          "text": "323°08′",
+          "correct": true,
+          "rationale": "ΔN = +400, ΔE = −300; bearing = N tan⁻¹(300/400) W = N 36°52′ W; azimuth = 360° − 36°52′ = 323°08′."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0017",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Coordinate systems",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A ground distance of 2,500.00 ft is measured at an average elevation of 1,500 ft. The state plane grid scale factor for the line is 0.99996; use an earth radius of 20,906,000 ft. The grid distance is most nearly:",
+      "explanation": "\\[EF = \\frac{R}{R + h} = \\frac{20{,}906{,}000}{20{,}907{,}500} = 0.9999283\\]\n\n\\[CF = EF \\times k = 0.9999283(0.99996) = 0.9998883\\]\n\n\\[\\text{grid} = \\text{ground} \\times CF = 2{,}500.00(0.9998883) = 2499.72\\ \\text{ft}\\]\n\nTo go from grid back to ground, divide by CF.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "2,499.72 ft",
+          "correct": true,
+          "rationale": "Elevation factor = R/(R + h) = 0.9999283; combined factor = 0.9998883; grid = 2499.72 ft."
+        },
+        {
+          "label": "B",
+          "text": "2,499.82 ft",
+          "correct": false,
+          "rationale": "This applies only the elevation factor and leaves out the grid scale factor."
+        },
+        {
+          "label": "C",
+          "text": "2,499.90 ft",
+          "correct": false,
+          "rationale": "This applies only the grid scale factor; the elevation (sea-level) factor also reduces the distance."
+        },
+        {
+          "label": "D",
+          "text": "2,500.28 ft",
+          "correct": false,
+          "rationale": "This divides by the combined factor; going from ground to grid, multiply."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0018",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Coordinate systems",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Taking one degree of latitude as 111.3 km, the length of one degree of longitude at latitude 40° N is most nearly:",
+      "explanation": "Parallels of latitude are circles of radius \\(R\\cos\\phi\\), so\n\n\\[\\text{1° of longitude} \\approx 111.3\\cos\\phi = 111.3\\cos 40^\\circ = 85.3\\ \\text{km}\\]\n\nA degree of latitude stays about 111 km (69 mi) everywhere.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "71.5 km",
+          "correct": false,
+          "rationale": "This uses sin 40°; the length shrinks as cos φ, reaching zero at the poles."
+        },
+        {
+          "label": "B",
+          "text": "85.3 km",
+          "correct": true,
+          "rationale": "Meridians converge: 111.3 cos 40° = 85.3 km."
+        },
+        {
+          "label": "C",
+          "text": "111.3 km",
+          "correct": false,
+          "rationale": "This is a degree of latitude; degrees of longitude shrink toward the poles."
+        },
+        {
+          "label": "D",
+          "text": "145.3 km",
+          "correct": false,
+          "rationale": "This divides by cos 40°; a degree of longitude is shorter away from the equator, not longer."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0019",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Coordinate systems",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A GNSS receiver gives an ellipsoid height of 152.40 m at a point where the geoid height (geoid undulation) is −32.10 m. The orthometric height (elevation above the geoid) is most nearly:",
+      "explanation": "\\[H = h - N = 152.40 - (-32.10) = 184.50\\ \\text{m}\\]\n\nh is measured from the ellipsoid (GPS), H from the geoid (mean sea level, NAVD 88), and N is the geoid's height above the ellipsoid. In the conterminous US the geoid lies below the ellipsoid, so N is negative and H is larger than h.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "32.10 m",
+          "correct": false,
+          "rationale": "This is the size of the geoid height, the separation between the geoid and the ellipsoid."
+        },
+        {
+          "label": "B",
+          "text": "120.30 m",
+          "correct": false,
+          "rationale": "This adds N; the orthometric height is H = h − N, and N is negative here."
+        },
+        {
+          "label": "C",
+          "text": "152.40 m",
+          "correct": false,
+          "rationale": "This is the ellipsoid height; elevations are measured from the geoid."
+        },
+        {
+          "label": "D",
+          "text": "184.50 m",
+          "correct": true,
+          "rationale": "H = h − N = 152.40 − (−32.10) = 184.50 m."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0020",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Coordinate systems",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A state plane coordinate zone that is long in the east–west direction, such as Tennessee's, uses which map projection?",
+      "explanation": "State plane zones are kept small enough that the grid scale factor stays within about 1 part in 10,000.\n\n- **Lambert conformal conic:** zones long east–west (Tennessee, Pennsylvania).\n- **Transverse Mercator:** zones long north–south (Vermont, Illinois).\n- **Oblique Mercator:** one skewed zone, the Alaska panhandle.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Transverse Mercator",
+          "correct": false,
+          "rationale": "Transverse Mercator is used for zones that are long north–south."
+        },
+        {
+          "label": "B",
+          "text": "Universal Transverse Mercator (UTM)",
+          "correct": false,
+          "rationale": "UTM is a worldwide system of 6°-wide zones, not a state plane projection."
+        },
+        {
+          "label": "C",
+          "text": "Polyconic",
+          "correct": false,
+          "rationale": "Polyconic was used for old topographic quadrangles, not state plane zones."
+        },
+        {
+          "label": "D",
+          "text": "Lambert conformal conic",
+          "correct": true,
+          "rationale": "A cone touching along parallels keeps scale error small along an east–west zone."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0021",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Leveling",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A level run starts at a benchmark with elevation 352.18 ft, as shown. Readings: BS 5.42 on the BM, FS 3.17 on TP1, BS 2.86 on TP1 and FS 8.04 on point B. The elevation of B is most nearly:",
+      "explanation": "HI = elevation + BS; elevation = HI − FS.\n\n| Point | BS | HI | FS | Elevation |\n|---|---|---|---|---|\n| BM | 5.42 | 357.60 | | 352.18 |\n| TP1 | 2.86 | 357.29 | 3.17 | 354.43 |\n| B | | | 8.04 | 349.25 |\n\nCheck: ΣBS − ΣFS = 8.28 − 11.21 = −2.93 = 349.25 − 352.18.",
+      "figure": "surv/surv-level.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "349.25 ft",
+          "correct": true,
+          "rationale": "Elev B = 352.18 + 5.42 − 3.17 + 2.86 − 8.04 = 349.25 ft."
+        },
+        {
+          "label": "B",
+          "text": "355.11 ft",
+          "correct": false,
+          "rationale": "This swaps the signs: a backsight is added and a foresight is subtracted."
+        },
+        {
+          "label": "C",
+          "text": "357.60 ft",
+          "correct": false,
+          "rationale": "This is the height of instrument at the first setup, not the elevation of B."
+        },
+        {
+          "label": "D",
+          "text": "371.67 ft",
+          "correct": false,
+          "rationale": "This adds every reading; foresights are subtracted."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0022",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Leveling",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Using the FE Reference Handbook's combined correction for earth curvature and atmospheric refraction, the correction for a sight 3,000 ft long is most nearly:",
+      "explanation": "\\[h_{cr} = 0.0206 M^2 = 0.0206(3.0)^2 = 0.185\\ \\text{ft} \\qquad (M \\text{ in thousands of feet})\\]\n\nIn SI, \\(h_{cr} = 0.0675K^2\\) m with K in kilometers. Balancing backsight and foresight distances cancels this error in differential leveling.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.0618 ft",
+          "correct": false,
+          "rationale": "This leaves out the square; the correction grows with the square of the distance."
+        },
+        {
+          "label": "B",
+          "text": "0.185 ft",
+          "correct": true,
+          "rationale": "h_cr = 0.0206M² with M in thousands of feet: 0.0206(3.0)² = 0.185 ft."
+        },
+        {
+          "label": "C",
+          "text": "0.215 ft",
+          "correct": false,
+          "rationale": "This is curvature alone (0.0239M²); refraction bends the sight back down and reduces it."
+        },
+        {
+          "label": "D",
+          "text": "18.5 ft",
+          "correct": false,
+          "rationale": "This uses the distance in hundreds of feet; M is in thousands of feet."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0023",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Leveling",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The elevation of a road centerline at station 12+00 is 245.30 ft, and the grade is −2.40%. The centerline elevation at station 15+50 is most nearly:",
+      "explanation": "Station 15+50 is 1,550 ft and 12+00 is 1,200 ft from the start, so they are 350 ft apart.\n\n\\[\\text{elev} = 245.30 + (-0.024)(350) = 245.30 - 8.40 = 236.90\\ \\text{ft}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "208.10 ft",
+          "correct": false,
+          "rationale": "This measures 1,550 ft from station 0+00; the distance is from 12+00 to 15+50."
+        },
+        {
+          "label": "B",
+          "text": "236.90 ft",
+          "correct": true,
+          "rationale": "The stations are 350 ft apart: 245.30 − 0.024(350) = 236.90 ft."
+        },
+        {
+          "label": "C",
+          "text": "244.46 ft",
+          "correct": false,
+          "rationale": "This uses 0.0024 for 2.40%; 2.40% is 0.024 ft per ft."
+        },
+        {
+          "label": "D",
+          "text": "253.70 ft",
+          "correct": false,
+          "rationale": "This climbs 8.40 ft; a −2.40% grade falls in the direction of increasing stations."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0024",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Leveling",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A level loop 4.0 km long closes on its starting benchmark with an error of +0.024 m (the computed elevation is too high). A point 1.5 km along the loop has an unadjusted elevation of 125.437 m. Distributing the error in proportion to distance, its adjusted elevation is most nearly:",
+      "explanation": "The error builds up along the loop, so the correction at a point is proportional to the distance from the start:\n\n\\[C = -e\\,\\frac{d}{L} = -0.024\\left(\\frac{1.5}{4.0}\\right) = -0.009\\ \\text{m}\\]\n\n\\[\\text{adjusted} = 125.437 - 0.009 = 125.428\\ \\text{m}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "125.413 m",
+          "correct": false,
+          "rationale": "This applies the whole error at this point; only 1.5/4.0 of it has built up by here."
+        },
+        {
+          "label": "B",
+          "text": "125.422 m",
+          "correct": false,
+          "rationale": "This uses the remaining distance, 2.5 km, in place of the distance traveled."
+        },
+        {
+          "label": "C",
+          "text": "125.428 m",
+          "correct": true,
+          "rationale": "Correction = −0.024(1.5/4.0) = −0.009 m; adjusted = 125.428 m."
+        },
+        {
+          "label": "D",
+          "text": "125.446 m",
+          "correct": false,
+          "rationale": "This adds the correction; the computed elevations are too high, so subtract."
+        }
+      ]
+    },
+    {
+      "id": "SURV-0025",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Leveling",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Ground elevations are 512.40 ft at station 3+00 and 498.80 ft at station 7+50. The average grade between them is most nearly:",
+      "explanation": "\\[G = \\frac{\\Delta\\text{elev}}{\\Delta\\text{station}} \\times 100 = \\frac{498.80 - 512.40}{750 - 300} \\times 100 = \\frac{-13.60}{450} \\times 100 = -3.02\\%\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "−3.02%",
+          "correct": true,
+          "rationale": "Grade = (498.80 − 512.40)/450 × 100 = -3.02%."
+        },
+        {
+          "label": "B",
+          "text": "−1.81%",
+          "correct": false,
+          "rationale": "This divides by 750 ft, the station of the second point; the run is 750 − 300 = 450 ft."
+        },
+        {
+          "label": "C",
+          "text": "−0.0302%",
+          "correct": false,
+          "rationale": "This leaves the grade as a decimal (ft per ft) and labels it a percent."
+        },
+        {
+          "label": "D",
+          "text": "3.02%",
+          "correct": false,
+          "rationale": "This reverses the sign; the ground falls as the stations increase."
+        }
+      ]
+    }
+  ]
+}

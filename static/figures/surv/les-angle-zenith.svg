@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" width="560" height="340">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="560" height="340" fill="#fff"/>
+<path d="M 20 300 L 90 296 L 300 280 L 470 264 L 540 260 L 540 330 L 20 330 Z" class="o" style="fill:#efe6d2"/>
+<line x1="90" y1="296" x2="90" y2="250" class="o"/>
+<rect x="78" y="232" width="24" height="18" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<circle cx="90.0" cy="250.0" r="3.5" style="fill:#111;stroke:none"/>
+<line x1="470" y1="264" x2="470" y2="70" class="o"/>
+<rect x="465" y="70" width="10" height="194" fill="#fff" class="o" style="fill:#fff"/>
+<circle cx="470.0" cy="110.0" r="3.5" style="fill:#111;stroke:none"/>
+<line x1="90.0" y1="250.0" x2="470.0" y2="110.0" stroke="#2f6db5" stroke-width="2"/>
+<line x1="90.0" y1="250.0" x2="470.0" y2="250.0" stroke="#555" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="470.0" y1="250.0" x2="470.0" y2="110.0" stroke="#555" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="90" y1="250" x2="90" y2="130" class="dash"/>
+<path d="M 90.0 190.0 A 60 60 0 0 1 146.3 229.3" style="fill:none;stroke:#b8432f;stroke-width:1.6"/>
+<text x="96" y="180" class="s" style="fill:#b8432f">zenith angle z</text>
+<text x="270.0" y="168.0" text-anchor="middle" style="fill:#2f6db5">slope distance S</text>
+<text x="280.0" y="244" text-anchor="middle" class="s">H = S sin z</text>
+<text x="462" y="210.0" text-anchor="end" class="s">V = S cos z</text>
+<text x="76" y="246" text-anchor="end" class="s">HI</text>
+<text x="482" y="114" text-anchor="start" class="s">rod reading r</text>
+<text x="60" y="320" text-anchor="middle" class="s">A</text>
+<text x="500" y="290" text-anchor="middle" class="s">B</text>
+</svg>
