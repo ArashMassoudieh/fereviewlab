@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 275" width="440" height="275">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="440" height="275" fill="#fff"/>
+<polygon points="30,70 130,70 130,220 30,220" class="o" style="fill:#e4e4e4"/>
+<rect x="30" y="220" width="380" height="8" style="fill:url(#hatch);stroke:none"/>
+<line x1="30" y1="220" x2="410" y2="220" class="o"/>
+<circle cx="130" cy="62" r="7" class="o" style="fill:#fff"/>
+<line x1="140" y1="62" x2="200" y2="62" stroke="#111" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="172" y="52" text-anchor="middle">15 m/s</text>
+<path d="M 130 62 Q 250 62 330 218" class="dash" style="fill:none"/>
+<line x1="100" y1="70" x2="100" y2="220" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="92" y="150.0" text-anchor="end">20 m</text>
+<line x1="130" y1="244" x2="330" y2="244" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="230.0" y="262" text-anchor="middle">x = ?</text>
+</svg>

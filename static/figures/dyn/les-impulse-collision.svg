@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 270" width="520" height="270">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="520" height="270" fill="#fff"/>
+<text x="20" y="30" text-anchor="start">Before</text>
+<line x1="20" y1="102" x2="500" y2="102" class="thin"/>
+<rect x="60" y="50" width="110" height="34" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<circle cx="74" cy="90" r="8" class="o" style="fill:#fff"/>
+<circle cx="156" cy="90" r="8" class="o" style="fill:#fff"/>
+<text x="115.0" y="72" text-anchor="middle" class="s">A: 2,000 kg</text>
+<line x1="178" y1="66" x2="238" y2="66" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="208" y="58" text-anchor="middle">15 m/s</text>
+<rect x="330" y="50" width="90" height="34" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<circle cx="344" cy="90" r="8" class="o" style="fill:#fff"/>
+<circle cx="406" cy="90" r="8" class="o" style="fill:#fff"/>
+<text x="375.0" y="72" text-anchor="middle" class="s">B: 1,000 kg</text>
+<text x="375" y="40" text-anchor="middle" class="s">at rest</text>
+<text x="20" y="150" text-anchor="start">After (they stick together)</text>
+<line x1="20" y1="222" x2="500" y2="222" class="thin"/>
+<rect x="200" y="170" width="110" height="34" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<circle cx="214" cy="210" r="8" class="o" style="fill:#fff"/>
+<circle cx="296" cy="210" r="8" class="o" style="fill:#fff"/>
+<text x="255.0" y="192" text-anchor="middle" class="s">A</text>
+<rect x="310" y="170" width="90" height="34" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<circle cx="324" cy="210" r="8" class="o" style="fill:#fff"/>
+<circle cx="386" cy="210" r="8" class="o" style="fill:#fff"/>
+<text x="355.0" y="192" text-anchor="middle" class="s">B</text>
+<line x1="410" y1="186" x2="470" y2="186" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="440" y="178" text-anchor="middle">v′ = ?</text>
+</svg>

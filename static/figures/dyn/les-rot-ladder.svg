@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 280" width="520" height="280">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="520" height="280" fill="#fff"/>
+<rect x="108" y="30" width="12" height="200" style="fill:url(#hatch);stroke:none"/>
+<line x1="120" y1="30" x2="120" y2="230" class="o"/>
+<rect x="108" y="230" width="380" height="8" style="fill:url(#hatch);stroke:none"/>
+<line x1="108" y1="230" x2="480" y2="230" class="o"/>
+<line x1="240" y1="230" x2="120" y2="70" class="o"/>
+<circle cx="240" cy="230" r="4" class="o" style="fill:#fff"/>
+<circle cx="120" cy="70" r="4" class="o" style="fill:#fff"/>
+<text x="248" y="222" text-anchor="start">A</text>
+<text x="102" y="74" text-anchor="end">B</text>
+<line x1="240" y1="230" x2="310" y2="230" stroke="#111" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="314" y="224" text-anchor="start" class="s">v_A = 2 m/s</text>
+<line x1="120" y1="70" x2="120" y2="122" stroke="#111" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="128" y="138" text-anchor="start" class="s">v_B</text>
+<line x1="240" y1="230" x2="240" y2="60" class="dash"/>
+<line x1="120" y1="70" x2="250" y2="70" class="dash"/>
+<circle cx="240" cy="70" r="5" class="o" style="fill:#111"/>
+<text x="250" y="64" text-anchor="start">IC</text>
+<text x="250" y="150.0" text-anchor="start" class="s">4 m</text>
+<text x="180.0" y="62" text-anchor="middle" class="s">3 m</text>
+<text x="300" y="70" text-anchor="start" class="s">IC: where the perpendiculars</text>
+<text x="300" y="86" text-anchor="start" class="s">to v_A and v_B meet</text>
+</svg>

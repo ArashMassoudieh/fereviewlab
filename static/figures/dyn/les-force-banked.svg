@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="480" height="300" fill="#fff"/>
+<polygon points="70,250 388.75552267539257,250 388.75552267539257,164.58971511616815" class="o" style="fill:#f3f3f3"/>
+<rect x="70" y="250" width="318.75552267539257" height="8" style="fill:url(#hatch);stroke:none"/>
+<polygon points="185.9110991546882,218.9417145876975 272.84442352070437,195.64800052847062 261.45638553619347,153.1472641717516 174.5230611701773,176.4409782309785" class="o" style="fill:#e4e4e4"/>
+<circle cx="223.68374234544083" cy="186.04448937972455" r="3.5" fill="#111"/>
+<line x1="223.68374234544083" y1="186.04448937972455" x2="223.68374234544083" y2="238.04448937972455" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="231.68374234544083" y="236.04448937972455" text-anchor="start">W = mg</text>
+<line x1="223.68374234544083" y1="186.04448937972455" x2="199.09593306070136" y2="94.28153588226306" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="193.09593306070136" y="90.28153588226306" text-anchor="end">N</text>
+<line x1="278.6837423454408" y1="68.04448937972455" x2="168.68374234544083" y2="68.04448937972455" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="223.68374234544083" y="58.04448937972455" text-anchor="middle" class="s">aₙ = v²/ρ, toward the center of the curve</text>
+<text x="140" y="242" text-anchor="start" class="i">θ</text>
+<text x="382.75552267539257" y="238" text-anchor="end" class="s">outside of curve</text>
+</svg>

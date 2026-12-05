@@ -111,7 +111,7 @@ def test_import_rejects_bad_difficulty_score(bad):
 
 @pytest.mark.parametrize("domain, filename, count", [
     ("FLM", "flm_batch1.json", 25), ("WRE", "wre_batch1.json", 25), ("MTH", "mth_batch1.json", 25), ("ETH", "eth_batch1.json", 20),
-    ("ECON", "econ_batch1.json", 20), ("STAT", "stat_batch1.json", 25),
+    ("ECON", "econ_batch1.json", 20), ("STAT", "stat_batch1.json", 25), ("DYN", "dyn_batch1.json", 20),
 ])
 @pytest.mark.django_db
 def test_subject_bank_matches_the_fe_taxonomy(domain, filename, count):

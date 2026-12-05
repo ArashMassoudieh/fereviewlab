@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="420" height="260" fill="#fff"/>
+<polygon points="50,220 335.78838324886476,220 335.78838324886476,55.00000000000003" class="o" style="fill:#fff"/>
+<rect x="50" y="220" width="285.78838324886476" height="8" style="fill:url(#hatch);stroke:none"/>
+<polygon points="192.89419162443238,137.5 248.31981746663647,105.5 228.31981746663647,70.85898384862244 172.89419162443238,102.85898384862244" class="o" style="fill:#e4e4e4"/>
+<line x1="156.23393758658798" y1="94.00257738807143" x2="104.27241335952166" y2="124.00257738807143" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="95.61215932167728" y="125.00257738807142" text-anchor="end">a = ?</text>
+<text x="112" y="212" text-anchor="start">30°</text>
+<text x="285.78838324886476" y="190" text-anchor="end">μk = 0.2</text>
+</svg>

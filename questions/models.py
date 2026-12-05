@@ -63,6 +63,7 @@ SKILLS["STAT"] = [
     "Area moments of inertia",
     "Static friction",
 ]
+SKILLS["DYN"] = ["Kinematics", "Mass moments of inertia", "Force acceleration"]
 SKILLS["WRE"] = [
     "Basic hydrology",
     "Basic hydraulics",

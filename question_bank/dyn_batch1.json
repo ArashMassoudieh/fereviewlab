@@ -1,0 +1,751 @@
+{
+  "questions": [
+    {
+      "id": "DYN-0001",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Kinematics",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A car traveling at 15 m/s accelerates uniformly at 2 m/s² for 100 m. Its speed at the end of the 100 m is most nearly:",
+      "explanation": "No time is given, so use the equation without \\(t\\):\n\n\\[v^2 = v_0^2 + 2as = 15^2 + 2(2)(100) = 625 \\quad\\Rightarrow\\quad v = 25.0\\ \\text{m/s}\\]\n\nThe time is \\((25 - 15)/2 = 5\\) s, and the check \\(s = \\tfrac12(15 + 25)(5) = 100\\) m works.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "20.0 m/s",
+          "correct": false,
+          "rationale": "This leaves out the initial speed, as if the car started from rest."
+        },
+        {
+          "label": "B",
+          "text": "20.6 m/s",
+          "correct": false,
+          "rationale": "This uses v² = v₀² + as; the equation has 2as."
+        },
+        {
+          "label": "C",
+          "text": "25.0 m/s",
+          "correct": true,
+          "rationale": "v² = v₀² + 2as = 225 + 400 = 625, v = 25.0 m/s."
+        },
+        {
+          "label": "D",
+          "text": "28.3 m/s",
+          "correct": false,
+          "rationale": "This finds the time as s/v₀, which assumes the speed stayed at 15 m/s."
+        }
+      ]
+    },
+    {
+      "id": "DYN-0002",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Kinematics",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A driver traveling at 60 mi/hr sees a hazard, reacts in 1.5 s, and then brakes at a constant 15 ft/s². The total distance traveled from seeing the hazard to stopping is most nearly:",
+      "explanation": "Convert first: \\(60\\ \\text{mi/hr} = 60(5{,}280)/3{,}600 = 88\\) ft/s.\n\n\\[d = v t_r + \\frac{v^2}{2a} = 88(1.5) + \\frac{88^2}{2(15)} = 132 + 258 = 390\\ \\text{ft}\\]\n\nThis is the stopping sight distance formula used in highway design.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "132 ft",
+          "correct": false,
+          "rationale": "This is only the distance covered during the reaction time."
+        },
+        {
+          "label": "B",
+          "text": "210 ft",
+          "correct": false,
+          "rationale": "This uses 60 without converting mi/hr to ft/s (60 mi/hr = 88 ft/s)."
+        },
+        {
+          "label": "C",
+          "text": "258 ft",
+          "correct": false,
+          "rationale": "This is only the braking distance; the car keeps moving at 88 ft/s during the 1.5 s reaction time."
+        },
+        {
+          "label": "D",
+          "text": "390 ft",
+          "correct": true,
+          "rationale": "v = 88 ft/s. Reaction: 88(1.5) = 132 ft; braking: 88²/(2·15) = 258 ft; total 390 ft."
+        }
+      ]
+    },
+    {
+      "id": "DYN-0003",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Kinematics",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A particle starts from rest at x = 0 and has acceleration a = 6t + 2 (m/s², with t in seconds). Its position at t = 3 s is most nearly:",
+      "explanation": "The acceleration varies, so integrate (both start at zero):\n\n\\[v = \\int_0^t (6t + 2)\\,dt = 3t^2 + 2t, \\qquad x = \\int_0^t v\\,dt = t^3 + t^2\\]\n\n\\[x(3) = 27 + 9 = 36\\ \\text{m}\\]\n\nThe constant-acceleration equations don't apply when \\(a\\) depends on \\(t\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "36 m",
+          "correct": true,
+          "rationale": "v = 3t² + 2t, x = t³ + t²; at 3 s, x = 27 + 9 = 36 m."
+        },
+        {
+          "label": "B",
+          "text": "49.5 m",
+          "correct": false,
+          "rationale": "This uses ½at² with the average acceleration, 11 m/s²; ½at² holds only when the acceleration is constant."
+        },
+        {
+          "label": "C",
+          "text": "90 m",
+          "correct": false,
+          "rationale": "This uses ½at² with the acceleration at 3 s; the acceleration isn't constant."
+        },
+        {
+          "label": "D",
+          "text": "99 m",
+          "correct": false,
+          "rationale": "This multiplies the final velocity (33 m/s) by the time, as if it moved at that speed throughout."
+        }
+      ]
+    },
+    {
+      "id": "DYN-0004",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Kinematics",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A ball is thrown horizontally at 15 m/s from the top of a 20 m cliff, as shown. Neglecting air resistance, it lands a horizontal distance from the base of most nearly:",
+      "explanation": "Horizontal and vertical motions are independent. The vertical motion starts at zero velocity:\n\n\\[h = \\tfrac12 g t^2 \\quad\\Rightarrow\\quad t = \\sqrt{\\frac{2(20)}{9.81}} = 2.019\\ \\text{s}\\]\n\nThe horizontal velocity stays at 15 m/s:\n\n\\[x = 15(2.019) = 30.3\\ \\text{m}\\]",
+      "figure": "dyn/dyn-cliff.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "21.4 m",
+          "correct": false,
+          "rationale": "This uses t = √(h/g); from h = ½gt², t = √(2h/g)."
+        },
+        {
+          "label": "B",
+          "text": "22.9 m",
+          "correct": false,
+          "rationale": "This takes the time as v/g, which has nothing to do with the fall height."
+        },
+        {
+          "label": "C",
+          "text": "30.3 m",
+          "correct": true,
+          "rationale": "t = √(2h/g) = √(40/9.81) = 2.02 s; x = 15(2.02) = 30.3 m."
+        },
+        {
+          "label": "D",
+          "text": "60.6 m",
+          "correct": false,
+          "rationale": "This doubles the flight time, as if the ball rose and fell; launched horizontally, it only falls."
+        }
+      ]
+    },
+    {
+      "id": "DYN-0005",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Kinematics",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A projectile is launched from level ground at 30 m/s and 40° above the horizontal. Neglecting air resistance, its range is most nearly:",
+      "explanation": "For launch and landing at the same height:\n\n\\[R = \\frac{v_0^2 \\sin 2\\theta}{g} = \\frac{30^2 \\sin 80^\\circ}{9.81} = 90.3\\ \\text{m}\\]\n\nCheck with components: flight time \\(2(30\\sin 40^\\circ)/9.81 = 3.931\\) s, times \\(30\\cos 40^\\circ = 22.98\\) m/s gives the same 90.3 m.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "45.2 m",
+          "correct": false,
+          "rationale": "This is the horizontal distance to the peak, half the range."
+        },
+        {
+          "label": "B",
+          "text": "59.0 m",
+          "correct": false,
+          "rationale": "This uses sin θ instead of sin 2θ."
+        },
+        {
+          "label": "C",
+          "text": "90.3 m",
+          "correct": true,
+          "rationale": "R = v²sin 2θ/g = 900 sin 80°/9.81 = 90.3 m."
+        },
+        {
+          "label": "D",
+          "text": "91.7 m",
+          "correct": false,
+          "rationale": "This is the maximum range (at 45°), not the range at 40°."
+        }
+      ]
+    },
+    {
+      "id": "DYN-0006",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Kinematics",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A car travels around a curve of 80 m radius at 72 km/h while braking, which reduces its speed at 3 m/s². The magnitude of its total acceleration at that instant is most nearly:",
+      "explanation": "Convert the speed: \\(72\\ \\text{km/h} = 20\\) m/s.\n\n\\[a_n = \\frac{v^2}{\\rho} = \\frac{20^2}{80} = 5.0\\ \\text{m/s}^2 \\ (\\text{toward the center}), \\qquad a_t = 3\\ \\text{m/s}^2 \\ (\\text{backward})\\]\n\n\\[a = \\sqrt{a_n^2 + a_t^2} = \\sqrt{25 + 9} = 5.83\\ \\text{m/s}^2\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "3.00 m/s²",
+          "correct": false,
+          "rationale": "This is only the tangential (braking) component."
+        },
+        {
+          "label": "B",
+          "text": "4.00 m/s²",
+          "correct": false,
+          "rationale": "This subtracts the squares; the components are perpendicular, so their squares add."
+        },
+        {
+          "label": "C",
+          "text": "5.00 m/s²",
+          "correct": false,
+          "rationale": "This is only the normal (centripetal) component; braking adds a tangential component."
+        },
+        {
+          "label": "D",
+          "text": "5.83 m/s²",
+          "correct": true,
+          "rationale": "a_n = v²/ρ = 20²/80 = 5.0 m/s², a_t = 3 m/s², a = √(5² + 3²) = 5.83 m/s²."
+        }
+      ]
+    },
+    {
+      "id": "DYN-0007",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Kinematics",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A flywheel turning at 1,800 rpm decelerates uniformly and stops in 30 s. The number of revolutions it makes while stopping is most nearly:",
+      "explanation": "With constant angular deceleration, the average speed is half the starting speed:\n\n\\[\\omega_0 = \\frac{1{,}800}{60} = 30\\ \\text{rev/s}, \\qquad \\theta = \\frac{\\omega_0 + \\omega}{2}\\,t = \\frac{30 + 0}{2}(30) = 450\\ \\text{rev}\\]\n\nIn radians, \\(\\omega_0 = 188.5\\) rad/s, \\(\\alpha = -6.28\\) rad/s², and \\(\\theta = 2{,}827\\) rad \\(= 450\\) rev.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "450 rev",
+          "correct": true,
+          "rationale": "θ = ½(ω₀ + 0)t = ½(30 rev/s)(30 s) = 450 rev."
+        },
+        {
+          "label": "B",
+          "text": "900 rev",
+          "correct": false,
+          "rationale": "This uses the starting speed for the whole 30 s; with uniform deceleration the average speed is half of it."
+        },
+        {
+          "label": "C",
+          "text": "2,830 rev",
+          "correct": false,
+          "rationale": "This is the angle in radians (2,827 rad), not revolutions."
+        },
+        {
+          "label": "D",
+          "text": "27,000 rev",
+          "correct": false,
+          "rationale": "This treats 1,800 rpm as 1,800 rev per second."
+        }
+      ]
+    },
+    {
+      "id": "DYN-0008",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Kinematics",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The wheel shown (radius 0.4 m) rolls without slipping; its center moves at 12 m/s to the right. The speed of point P, at the front end of the horizontal diameter, is most nearly:",
+      "explanation": "Rolling without slipping: \\(\\omega = v/r = 12/0.4 = 30\\) rad/s, and the contact point is the instantaneous center of zero velocity.\n\nP is at distance \\(\\sqrt{0.4^2 + 0.4^2} = 0.566\\) m from the contact point:\n\n\\[v_P = \\omega\\,r_{P/IC} = 30(0.566) = 17.0\\ \\text{m/s}\\]\n\nEquivalently, \\(v_P = v_{center} + \\omega \\times r\\): 12 m/s forward plus 12 m/s downward, magnitude \\(12\\sqrt 2\\). The top moves at 24 m/s; the contact point is momentarily at rest.",
+      "figure": "dyn/dyn-wheel.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "12.0 m/s",
+          "correct": false,
+          "rationale": "This is the speed of the center; P also has a velocity from the rotation."
+        },
+        {
+          "label": "B",
+          "text": "17.0 m/s",
+          "correct": true,
+          "rationale": "P is r√2 from the contact point (the instant center), so v = ω(r√2) = 30(0.566) = 17.0 m/s."
+        },
+        {
+          "label": "C",
+          "text": "24.0 m/s",
+          "correct": false,
+          "rationale": "This is the speed of the top of the wheel, which is 2r from the contact point."
+        },
+        {
+          "label": "D",
+          "text": "30.0 m/s",
+          "correct": false,
+          "rationale": "This is the angular velocity, 30 rad/s, not a speed."
+        }
+      ]
+    },
+    {
+      "id": "DYN-0009",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Mass moments of inertia",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A slender rod 2 m long has a mass of 6 kg. Its mass moment of inertia about an axis through one end, perpendicular to the rod, is:",
+      "explanation": "From the Handbook table for a slender rod:\n\n\\[I_{end} = \\frac{mL^2}{3} = \\frac{6(2)^2}{3} = 8\\ \\text{kg-m}^2\\]\n\nCheck with the parallel-axis theorem: \\(I_c + m d^2 = \\frac{6(4)}{12} + 6(1)^2 = 2 + 6 = 8\\). ✓",
+      "choices": [
+        {
+          "label": "A",
+          "text": "2 kg·m²",
+          "correct": false,
+          "rationale": "This is the value about the rod's center, mL²/12."
+        },
+        {
+          "label": "B",
+          "text": "8 kg·m²",
+          "correct": true,
+          "rationale": "I_end = mL²/3 = 6(4)/3 = 8 kg·m²."
+        },
+        {
+          "label": "C",
+          "text": "12 kg·m²",
+          "correct": false,
+          "rationale": "This uses mL²/2, the formula for a disk, not a rod."
+        },
+        {
+          "label": "D",
+          "text": "24 kg·m²",
+          "correct": false,
+          "rationale": "This treats all the mass as if it were at the far end."
+        }
+      ]
+    },
+    {
+      "id": "DYN-0010",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Mass moments of inertia",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A uniform disk of mass 10 kg and radius 0.3 m swings about an axis through a point on its rim, perpendicular to the disk. Its mass moment of inertia about that axis is most nearly:",
+      "explanation": "For a disk about its central axis (perpendicular to the face), \\(I_c = \\tfrac12 mr^2 = 0.45\\) kg-m². The parallel axis is \\(d = r = 0.3\\) m away:\n\n\\[I = I_c + md^2 = 0.45 + 10(0.3)^2 = 0.45 + 0.90 = 1.35\\ \\text{kg-m}^2\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.450 kg·m²",
+          "correct": false,
+          "rationale": "This is the centroidal value; the axis is at the rim, so the parallel-axis term is needed."
+        },
+        {
+          "label": "B",
+          "text": "0.900 kg·m²",
+          "correct": false,
+          "rationale": "This is only the parallel-axis term, md²."
+        },
+        {
+          "label": "C",
+          "text": "1.125 kg·m²",
+          "correct": false,
+          "rationale": "This uses ¼mr², the disk's value about a diameter; the axis here is perpendicular to the disk."
+        },
+        {
+          "label": "D",
+          "text": "1.350 kg·m²",
+          "correct": true,
+          "rationale": "I = ½mr² + mr² = 0.45 + 0.90 = 1.35 kg·m²."
+        }
+      ]
+    },
+    {
+      "id": "DYN-0011",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Mass moments of inertia",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A machine part has a mass of 30 kg and a mass moment of inertia of 12 kg·m² about its axis of rotation. Its radius of gyration about that axis is most nearly:",
+      "explanation": "\\[k = \\sqrt{\\frac{I}{m}} = \\sqrt{\\frac{12}{30}} = 0.632\\ \\text{m}\\]\n\nThe radius of gyration is the distance at which all the mass could be concentrated to give the same moment of inertia: \\(I = mk^2\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.632 m",
+          "correct": true,
+          "rationale": "k = √(I/m) = √(12/30) = 0.632 m."
+        },
+        {
+          "label": "B",
+          "text": "1.58 m",
+          "correct": false,
+          "rationale": "This inverts the ratio, √(m/I)."
+        },
+        {
+          "label": "C",
+          "text": "2.5 m",
+          "correct": false,
+          "rationale": "This uses m/I, which is inverted and missing the square root."
+        },
+        {
+          "label": "D",
+          "text": "3.46 m",
+          "correct": false,
+          "rationale": "This takes √I and leaves out the mass."
+        }
+      ]
+    },
+    {
+      "id": "DYN-0012",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Mass moments of inertia",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 3 kg slender rod, 1.2 m long, has a 2 kg solid sphere of radius 0.1 m attached to its end, as shown. The assembly's mass moment of inertia about the pin at O is most nearly:",
+      "explanation": "Add the parts, each about O:\n\n* Rod about its end: \\(\\frac{mL^2}{3} = \\frac{3(1.2)^2}{3} = 1.44\\) kg-m²\n* Sphere: centroidal \\(\\tfrac25 mr^2 = 0.008\\) kg-m², plus \\(md^2\\) with \\(d = 1.2 + 0.1 = 1.3\\) m: \\(2(1.3)^2 = 3.38\\) kg-m²\n\n\\[I_O = 1.44 + 0.008 + 3.38 = 4.83\\ \\text{kg-m}^2\\]\n\nThe sphere's own centroidal term is tiny; its distance from O dominates.",
+      "figure": "dyn/dyn-rod-sphere.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "3.39 kg·m²",
+          "correct": false,
+          "rationale": "This includes only the sphere."
+        },
+        {
+          "label": "B",
+          "text": "3.75 kg·m²",
+          "correct": false,
+          "rationale": "This uses the rod's centroidal value, mL²/12; the rod rotates about its end."
+        },
+        {
+          "label": "C",
+          "text": "4.32 kg·m²",
+          "correct": false,
+          "rationale": "This treats the sphere as a point mass at the end of the rod; its center is 1.3 m from O."
+        },
+        {
+          "label": "D",
+          "text": "4.83 kg·m²",
+          "correct": true,
+          "rationale": "Rod: 3(1.2)²/3 = 1.44; sphere: (2/5)(2)(0.1)² + 2(1.3)² = 3.388; total 4.83 kg·m²."
+        }
+      ]
+    },
+    {
+      "id": "DYN-0013",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Force acceleration",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A 20 kg crate is pulled across a level floor by a 100 N horizontal force. The coefficient of kinetic friction is 0.25. The crate's acceleration is most nearly:",
+      "explanation": "\\[N = mg = 20(9.81) = 196.2\\ \\text{N}, \\qquad F_f = \\mu_k N = 0.25(196.2) = 49.05\\ \\text{N}\\]\n\n\\[\\Sigma F_x = ma:\\quad 100 - 49.05 = 20a \\quad\\Rightarrow\\quad a = 2.55\\ \\text{m/s}^2\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "2.55 m/s²",
+          "correct": true,
+          "rationale": "a = (P − μmg)/m = (100 − 0.25·196.2)/20 = 2.55 m/s²."
+        },
+        {
+          "label": "B",
+          "text": "4.75 m/s²",
+          "correct": false,
+          "rationale": "This multiplies μ by the mass (20 kg) instead of the weight (196.2 N)."
+        },
+        {
+          "label": "C",
+          "text": "5.00 m/s²",
+          "correct": false,
+          "rationale": "This leaves out friction."
+        },
+        {
+          "label": "D",
+          "text": "7.45 m/s²",
+          "correct": false,
+          "rationale": "This adds the friction force; friction opposes the motion."
+        }
+      ]
+    },
+    {
+      "id": "DYN-0014",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Force acceleration",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 12 kg block on a frictionless table is connected by a light cord over a frictionless pulley to a hanging 8 kg mass, as shown. The tension in the cord is most nearly:",
+      "explanation": "Both masses have the same acceleration. Write \\(\\Sigma F = ma\\) for each:\n\n* Block: \\(T = 12a\\)\n* Hanging mass: \\(8(9.81) - T = 8a\\)\n\nAdding: \\(78.48 = 20a\\), so \\(a = 3.924\\) m/s², and\n\n\\[T = 12(3.924) = 47.1\\ \\text{N}\\]\n\nThe tension is less than the hanging weight (78.5 N), which is why the mass accelerates downward.",
+      "figure": "dyn/dyn-table-pulley.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "31.4 N",
+          "correct": false,
+          "rationale": "This multiplies the acceleration by the hanging mass; the cord accelerates the 12 kg block, so T = 12a (or T = 8g − 8a)."
+        },
+        {
+          "label": "B",
+          "text": "47.1 N",
+          "correct": true,
+          "rationale": "a = 8g/20 = 3.92 m/s²; T = 12a = 47.1 N."
+        },
+        {
+          "label": "C",
+          "text": "78.5 N",
+          "correct": false,
+          "rationale": "This is the hanging mass's weight; if the cord tension equaled the weight, the mass wouldn't accelerate."
+        },
+        {
+          "label": "D",
+          "text": "117.7 N",
+          "correct": false,
+          "rationale": "This is the weight of the block on the table."
+        }
+      ]
+    },
+    {
+      "id": "DYN-0015",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Force acceleration",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A block slides down a 30° incline, as shown. The coefficient of kinetic friction is 0.2. The block's acceleration down the incline is most nearly:",
+      "explanation": "Along the slope (down positive): gravity component \\(mg\\sin\\theta\\), friction \\(\\mu_k mg\\cos\\theta\\) up the slope.\n\n\\[ma = mg\\sin 30^\\circ - \\mu_k mg\\cos 30^\\circ \\quad\\Rightarrow\\quad a = 9.81(0.5 - 0.2 \\times 0.866) = 3.21\\ \\text{m/s}^2\\]\n\nThe mass cancels, so it isn't needed.",
+      "figure": "dyn/dyn-incline.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "3.21 m/s²",
+          "correct": true,
+          "rationale": "a = g(sin 30° − μk cos 30°) = 9.81(0.5 − 0.173) = 3.21 m/s²."
+        },
+        {
+          "label": "B",
+          "text": "3.92 m/s²",
+          "correct": false,
+          "rationale": "This uses sin θ in the friction term; the normal force is mg cos θ."
+        },
+        {
+          "label": "C",
+          "text": "4.90 m/s²",
+          "correct": false,
+          "rationale": "This leaves out friction."
+        },
+        {
+          "label": "D",
+          "text": "6.60 m/s²",
+          "correct": false,
+          "rationale": "This adds friction; for a block sliding down, friction acts up the slope."
+        }
+      ]
+    },
+    {
+      "id": "DYN-0016",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Force acceleration",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A 70 kg person stands on a scale in an elevator that is accelerating downward at 2 m/s². The scale reads most nearly:",
+      "explanation": "Take up as positive; the acceleration is \\(-2\\) m/s².\n\n\\[N - mg = m(-2) \\quad\\Rightarrow\\quad N = 70(9.81 - 2) = 547\\ \\text{N}\\]\n\nAccelerating downward, the person feels lighter. In free fall (\\(a = g\\)) the scale would read zero.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "140 N",
+          "correct": false,
+          "rationale": "This is ma alone; the scale must still support most of the weight."
+        },
+        {
+          "label": "B",
+          "text": "547 N",
+          "correct": true,
+          "rationale": "N = m(g − a) = 70(9.81 − 2) = 547 N."
+        },
+        {
+          "label": "C",
+          "text": "687 N",
+          "correct": false,
+          "rationale": "This is the person's weight, the reading when the elevator isn't accelerating."
+        },
+        {
+          "label": "D",
+          "text": "827 N",
+          "correct": false,
+          "rationale": "This is the reading for an upward acceleration."
+        }
+      ]
+    },
+    {
+      "id": "DYN-0017",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Force acceleration",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A car rounds an unbanked curve of 50 m radius. The coefficient of static friction between the tires and the road is 0.6. The maximum speed without skidding is most nearly:",
+      "explanation": "Friction supplies the centripetal force. At the limit:\n\n\\[\\mu_s mg = \\frac{mv^2}{r} \\quad\\Rightarrow\\quad v = \\sqrt{\\mu_s g r} = \\sqrt{0.6(9.81)(50)} = 17.2\\ \\text{m/s}\\ (62\\ \\text{km/h})\\]\n\nThe mass cancels. On a banked curve, the normal force also contributes to the centripetal force.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "5.48 m/s",
+          "correct": false,
+          "rationale": "This leaves g out of √(μgr)."
+        },
+        {
+          "label": "B",
+          "text": "17.2 m/s",
+          "correct": true,
+          "rationale": "μmg = mv²/r, v = √(μgr) = √(0.6·9.81·50) = 17.2 m/s."
+        },
+        {
+          "label": "C",
+          "text": "22.1 m/s",
+          "correct": false,
+          "rationale": "This leaves μ out of √(μgr)."
+        },
+        {
+          "label": "D",
+          "text": "61.8 m/s",
+          "correct": false,
+          "rationale": "This is the speed in km/h, labeled as m/s."
+        }
+      ]
+    },
+    {
+      "id": "DYN-0018",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Force acceleration",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A rope wrapped around a 20 kg solid disk of radius 0.25 m, free to turn on a frictionless axle, is pulled with a constant 40 N force, as shown. The disk's angular acceleration is most nearly:",
+      "explanation": "Fixed-axis rotation: \\(\\Sigma M_O = I_O\\alpha\\).\n\n\\[I = \\tfrac12 mr^2 = \\tfrac12(20)(0.25)^2 = 0.625\\ \\text{kg-m}^2, \\qquad M = 40(0.25) = 10\\ \\text{N-m}\\]\n\n\\[\\alpha = \\frac{10}{0.625} = 16\\ \\text{rad/s}^2\\]\n\nThe rope's acceleration is \\(r\\alpha = 4\\) m/s².",
+      "figure": "dyn/dyn-disk-rope.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "2.0 rad/s²",
+          "correct": false,
+          "rationale": "This is F/m, a linear acceleration, not an angular one."
+        },
+        {
+          "label": "B",
+          "text": "8.0 rad/s²",
+          "correct": false,
+          "rationale": "This uses I = mr², the value for a thin ring; a solid disk has I = ½mr²."
+        },
+        {
+          "label": "C",
+          "text": "16.0 rad/s²",
+          "correct": true,
+          "rationale": "ΣM = Iα: 40(0.25) = ½(20)(0.25)²α, α = 10/0.625 = 16 rad/s²."
+        },
+        {
+          "label": "D",
+          "text": "64.0 rad/s²",
+          "correct": false,
+          "rationale": "This divides the force by I, leaving out the 0.25 m moment arm."
+        }
+      ]
+    },
+    {
+      "id": "DYN-0019",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Force acceleration",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 4 kg block starts from rest 5 m above the bottom of a frictionless ramp, slides down, and runs into a spring with k = 2,000 N/m, as shown. The maximum compression of the spring is most nearly:",
+      "explanation": "No friction, so mechanical energy is conserved from the start to maximum compression (both at rest):\n\n\\[mgh = \\tfrac12 k x^2 \\quad\\Rightarrow\\quad x = \\sqrt{\\frac{2mgh}{k}} = \\sqrt{\\frac{2(196.2)}{2{,}000}} = 0.443\\ \\text{m}\\]\n\nEnergy methods skip the acceleration entirely, which makes them the fastest route on the exam when speed or distance is asked.",
+      "figure": "dyn/dyn-ramp-spring.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.0196 m",
+          "correct": false,
+          "rationale": "This is mg/k, the static deflection under the block's weight."
+        },
+        {
+          "label": "B",
+          "text": "0.0981 m",
+          "correct": false,
+          "rationale": "This sets mgh = kx, which isn't an energy balance."
+        },
+        {
+          "label": "C",
+          "text": "0.313 m",
+          "correct": false,
+          "rationale": "This leaves out the ½ in the spring energy ½kx²."
+        },
+        {
+          "label": "D",
+          "text": "0.443 m",
+          "correct": true,
+          "rationale": "mgh = ½kx²: 4(9.81)(5) = 196.2 J = ½(2,000)x², x = 0.443 m."
+        }
+      ]
+    },
+    {
+      "id": "DYN-0020",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Force acceleration",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 2 kg ball moving at 6 m/s strikes a stationary 3 kg ball head-on. The coefficient of restitution is 0.5. The speed of the 3 kg ball just after impact is most nearly:",
+      "explanation": "Two equations, two unknowns:\n\n* **Momentum:** \\(2(6) + 0 = 2v_1' + 3v_2'\\)\n* **Restitution:** \\(e = \\frac{v_2' - v_1'}{u_1 - u_2} \\Rightarrow v_2' - v_1' = 0.5(6) = 3\\)\n\nSubstituting \\(v_2' = v_1' + 3\\): \\(12 = 5v_1' + 9\\), so \\(v_1' = 0.6\\) m/s and\n\n\\[v_2' = 3.6\\ \\text{m/s}\\]\n\nLimits: e = 0 gives a common speed of 2.4 m/s; e = 1 (elastic) gives \\(v_2' = 4.8\\) m/s.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.6 m/s",
+          "correct": false,
+          "rationale": "This is the 2 kg ball's speed after impact."
+        },
+        {
+          "label": "B",
+          "text": "2.4 m/s",
+          "correct": false,
+          "rationale": "This is the common speed for a perfectly plastic impact (e = 0)."
+        },
+        {
+          "label": "C",
+          "text": "3.6 m/s",
+          "correct": true,
+          "rationale": "Momentum: 2v₁′ + 3v₂′ = 12; restitution: v₂′ − v₁′ = 0.5(6) = 3. So v₁′ = 0.6 m/s and v₂′ = 3.6 m/s."
+        },
+        {
+          "label": "D",
+          "text": "4.0 m/s",
+          "correct": false,
+          "rationale": "This assumes the 2 kg ball stops dead, which conserves momentum but ignores the coefficient of restitution."
+        }
+      ]
+    }
+  ]
+}
