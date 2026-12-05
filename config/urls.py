@@ -6,10 +6,12 @@ from django.views.generic import TemplateView
 
 from accounts.views import BrandedPasswordResetView, signup
 from exams.views import home
+from lessons.views import study_plan
 
 urlpatterns = [
     path("", home, name="home"),
     path("about/", TemplateView.as_view(template_name="about.html"), name="about"),
+    path("study-plan/", study_plan, name="study_plan"),
     path("subjects/", include("lessons.urls")),
     path("tests/", include("exams.urls")),
     path("accounts/signup/", signup, name="signup"),

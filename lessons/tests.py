@@ -185,3 +185,21 @@ def test_video_frames_send_the_origin_youtube_requires(client, lesson):
     page = client.get(lesson.get_absolute_url()).content.decode()
     assert 'src="https://www.youtube-nocookie.com/embed/XLJxeNvjyhI"' in page
     assert 'referrerpolicy="strict-origin-when-cross-origin"' in page
+
+
+def test_study_plan_places_every_lesson_once():
+    import re
+    from .study_plan import AREAS, all_slugs
+    files = (ROOT / "content" / "lessons").glob("*.md")
+    have = {re.search(r'"slug": "([^"]+)"', f.read_text(encoding="utf-8")).group(1) for f in files}
+    slugs = all_slugs()
+    assert len(slugs) == len(set(slugs))
+    assert set(slugs) == have
+    assert len(AREAS) == 14
+
+
+def test_study_plan_page_is_public_and_links_lessons(client, lesson):
+    page = client.get(reverse("study_plan")).content.decode()
+    assert "Study in this order" in page and "Skim or skip" in page
+    assert lesson.get_absolute_url() in page
+    assert reverse("study_plan") in client.get(reverse("lessons:index")).content.decode()

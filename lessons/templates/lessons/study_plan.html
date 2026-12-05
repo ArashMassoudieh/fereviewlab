@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}Study plan · {{ site.site_name }}{% endblock %}
+
+{% block content %}
+  <article class="plan">
+    <h1>Short on time? A study plan</h1>
+    <p class="lead">You don't need every subject to pass. Study in the order below: the areas with the most questions and the fastest payoff come first, and the ones that cost the most time for the fewest points come last.</p>
+
+    <h2>Where the questions are</h2>
+    <p class="muted small">The FE Civil exam has 110 questions. Counts are from the NCEES exam specification.</p>
+    <div class="table-wrap">
+      <table class="data plan-areas">
+        <thead><tr><th>Subject</th><th>Questions</th><th>Priority</th><th>Why</th></tr></thead>
+        <tbody>
+          {% for a in areas %}
+            <tr>
+              <td><a href="{% url 'lessons:detail' a.slug %}">{{ a.name }}</a></td>
+              <td class="nowrap">{{ a.questions }}<span class="q-unit"> questions</span></td>
+              <td class="nowrap"><span class="priority priority-{{ a.priority|slugify }}">{{ a.priority }}</span></td>
+              <td class="small why">{{ a.why }}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Study in this order</h2>
+    {% for s in steps %}
+      <section class="plan-step">
+        <h3><span class="step-num">{{ s.n }}</span> {{ s.title }}{% if s.hours %} <span class="muted small">· about {{ s.hours }} h of reading</span>{% endif %}</h3>
+        <p>{{ s.why }}</p>
+        <ul class="plan-lessons">
+          {% for l in s.items %}<li><a href="{{ l.get_absolute_url }}">{{ l.title }}</a> <span class="muted small">{{ l.get_domain_display }}</span></li>{% endfor %}
+        </ul>
+      </section>
+    {% endfor %}
+
+    <h2>Skim or skip</h2>
+    <p>These give the fewest points per hour. Skim them if you have time left, or skip them and guess on the exam: a wrong answer costs nothing.</p>
+    <ul class="plan-skim">
+      {% for g in skim %}
+        <li><strong>{{ g.name }}.</strong> {{ g.note }}
+          <span class="small">{% for l in g.items %}<a href="{{ l.get_absolute_url }}">{{ l.title }}</a>{% if not forloop.last %} · {% endif %}{% endfor %}</span>
+        </li>
+      {% endfor %}
+    </ul>
+
+    <h2>Exam-day habits</h2>
+    <ul>
+      <li><strong>Know where things are in the FE Reference Handbook.</strong> Most lost points come from hunting for a formula, not from misunderstanding it. Open the handbook panel on every practice quiz and look things up there.</li>
+      <li><strong>Memorize what the handbook leaves out.</strong> The lessons mark these "not in the handbook; know it." Learn the ones in the subjects you study.</li>
+      <li><strong>Keep moving.</strong> You have about 3 minutes per question (5 hours 20 minutes for 110). If a question takes more than 4 minutes, flag it and come back.</li>
+      <li><strong>Take full timed practice exams.</strong> Do <a href="{% url 'exams:dashboard' %}">Practice exams 1 and 2</a> under exam time in the last week or two. They build pacing and show your weak spots better than rereading.</li>
+    </ul>
+    <p class="muted small">NCEES doesn't publish a pass mark; a commonly cited estimate is 50–60% correct. Being solid in the high-priority subjects and guessing on the rest is a realistic way to pass.</p>
+  </article>
+{% endblock %}

@@ -12,6 +12,7 @@
         <a class="btn btn-lg" href="{% url 'signup' %}">Create a free account</a>
         <a class="btn btn-lg secondary" href="{% url 'lessons:index' %}">Browse subjects</a>
       </div>
+      <p class="small"><a href="{% url 'study_plan' %}">Short on time? See the study plan</a></p>
       {% if site.authors %}<p class="muted small byline">Created by {{ site.credit }}. <a href="{% url 'about' %}">About the site</a></p>{% endif %}
     </div>
 

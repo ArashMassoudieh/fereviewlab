@@ -4,6 +4,7 @@
 {% block content %}
   <h1>FE Civil subjects</h1>
   <p class="muted">Each subject is a short series of lessons with worked examples and self-checks, followed by a graded quiz with full solutions. New subjects are added as they're written.</p>
+  <p class="plan-callout">Short on time? The <a href="{% url 'study_plan' %}">study plan</a> shows which lessons to study first and which to skim.</p>
 
   <div class="subject-list">
     {% for s in subjects %}

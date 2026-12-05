@@ -48,6 +48,27 @@ def index(request):
     return render(request, "lessons/index.html", {"subjects": subjects(request.user)})
 
 
+def study_plan(request):
+    """What to study first when time is short, linked to the lessons."""
+    from . import study_plan as plan
+
+    lessons = Lesson.objects.all() if request.user.is_staff else Lesson.objects.filter(is_published=True)
+    by_slug = {l.slug: l for l in lessons.filter(slug__in=plan.all_slugs())}
+
+    def pick(slugs):
+        return [by_slug[s] for s in slugs if s in by_slug]
+
+    steps = []
+    for n, step in enumerate(plan.STEPS, 1):
+        items = pick(step["lessons"])
+        minutes = sum(l.reading_minutes for l in items)
+        steps.append({**step, "n": n, "items": items, "hours": round(minutes / 60 + 0.01, 1) if minutes else 0})
+    areas = [{"name": DOMAINS[code], "slug": slugify(DOMAINS[code]), "questions": q, "priority": p, "why": why}
+             for code, q, p, why in plan.AREAS]
+    skim = [{"name": name, "note": note, "items": pick(slugs)} for name, note, slugs in plan.SKIM]
+    return render(request, "lessons/study_plan.html", {"areas": areas, "steps": steps, "skim": skim})
+
+
 def detail(request, slug):
     lessons = Lesson.objects.select_related("quiz")
     if not request.user.is_staff:
