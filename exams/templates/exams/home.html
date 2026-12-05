@@ -111,7 +111,7 @@
     {% for t in templates %}
       <div class="card test-card">
         <h3>{{ t.name }}</h3>
-        {% if t.question_set %}<p class="muted">{{ t.description }}</p>{% endif %}
+        {% if t.description %}<p class="muted">{{ t.description }}</p>{% endif %}
         <span class="muted">{{ t.num_questions }} questions · {{ t.time_limit_minutes }} minutes</span>
         <form method="post" action="{% url 'exams:start' t.pk %}">
           {% csrf_token %}
