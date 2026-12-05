@@ -45,7 +45,7 @@
       "difficulty_score": 3,
       "difficulty": "E",
       "answer_type": "MCQ",
-      "stem": "An oil has a specific gravity of 0.90 and an absolute (dynamic) viscosity of \\(0.29\\ \\text{Pa·s}\\). Its kinematic viscosity, in m²/s, is most nearly:",
+      "stem": "An oil has a specific gravity of 0.90 and an absolute (dynamic) viscosity of \\(0.29\\ \\text{Pa}\\cdot\\text{s}\\). Its kinematic viscosity, in m²/s, is most nearly:",
       "choices": [
         {
           "label": "A",
@@ -72,7 +72,7 @@
           "rationale": "This multiplies μ by ρ; kinematic viscosity divides μ by ρ."
         }
       ],
-      "explanation": "Kinematic viscosity is dynamic viscosity divided by density:\n\n\\[\\nu = \\frac{\\mu}{\\rho} = \\frac{0.29\\ \\text{Pa·s}}{0.90(1000\\ \\text{kg/m}^3)} = \\(3.22 \\times 10^{-4}\\)\\ \\text{m}^2/\\text{s}\\]\n\nUnits check: Pa·s = N·s/m² = kg/(m·s), so (kg/(m·s)) / (kg/m³) = m²/s."
+      "explanation": "Kinematic viscosity is dynamic viscosity divided by density:\n\n\\[\\nu = \\frac{\\mu}{\\rho} = \\frac{0.29\\ \\text{Pa}\\cdot\\text{s}}{0.90(1000\\ \\text{kg/m}^3)} = 3.22 \\times 10^{-4}\\ \\text{m}^2/\\text{s}\\]\n\nUnits check: Pa·s = N·s/m² = kg/(m·s), so (kg/(m·s)) / (kg/m³) = m²/s."
     },
     {
       "id": "FLM-0003",

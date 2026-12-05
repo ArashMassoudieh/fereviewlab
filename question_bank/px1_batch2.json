@@ -770,7 +770,7 @@
       "difficulty": "E",
       "answer_type": "MCQ",
       "stem": "A signalized intersection had 27 reported crashes in 3 years. The total entering volume (all approaches) averages 18,500 veh/day. Its crash rate per million entering vehicles is most nearly:",
-      "explanation": "For an intersection, exposure is the number of vehicles entering:\n\n\\[R_{MEV} = \\frac{N(10^6)}{365\\,T\\,V} = \\frac{27(10^6)}{365(3)(18{,}500)} = 1.33\\ \\text{crashes per million entering vehicles}\\]\n\nSegments use vehicle-miles instead: \\(R = N(10^8)/(365\\,T\\,V\\,L)\\) per 100 million vehicle-miles.",
+      "explanation": "For an intersection, exposure is the number of vehicles entering:\n\n\\[R_{MEV} = \\frac{N(10^6)}{365\\,T\\,V} = \\frac{27(10^6)}{365(3)(18{,}500)} = 1.33\\ \\text{crashes per million entering vehicles}\\]\n\nSegments use vehicle-miles instead: \\(R = N(10^6)/(365\\,T\\,V\\,L)\\) per million vehicle-miles, as in the FE Reference Handbook.",
       "choices": [
         {
           "label": "A",
@@ -788,7 +788,7 @@
           "label": "C",
           "text": "133",
           "correct": false,
-          "rationale": "This uses 10⁸, the factor for segment rates per 100 million vehicle-miles."
+          "rationale": "This uses 10⁸, the factor for rates per 100 million vehicle-miles; an intersection rate is per million entering vehicles."
         },
         {
           "label": "D",

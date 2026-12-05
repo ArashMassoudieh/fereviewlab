@@ -469,7 +469,7 @@ Check: ΣBS − ΣFS = 8.28 − 11.21 = −2.93 = {elevB:.2f} − 352.18.""",
 # 22. Curvature and refraction
 M22 = 4.0
 q(22, LEVEL, 3,
-  "Using the FE Reference Handbook's combined correction for earth curvature and atmospheric refraction, the correction for a sight 4,000 ft long is most nearly:",
+  "The combined correction for earth curvature and atmospheric refraction for a sight 4,000 ft long is most nearly:",
   (0.0206 * M22 ** 2, f"h_cr = 0.0206M² with M in thousands of feet: 0.0206(4.0)² = {0.0206 * M22 ** 2:.3f} ft."),
   [(0.0206 * M22, "This leaves out the square; the correction grows with the square of the distance."),
    (0.0239 * M22 ** 2, "This is curvature alone (0.0239M²); refraction bends the sight back down and reduces it."),

@@ -848,32 +848,32 @@
       "difficulty_score": 5,
       "difficulty": "M",
       "answer_type": "MCQ",
-      "stem": "An orifice meter with a 150 mm diameter opening is installed in a 300 mm water pipe. The orifice coefficient is 0.62, and the measured pressure difference across the orifice is 30 kPa. The flow rate is most nearly:",
-      "explanation": "\\[\\beta = \\frac{150}{300} = 0.5, \\qquad A_0 = \\frac{\\pi(0.150)^2}{4} = 0.01767\\ \\text{m}^2\\]\n\n\\[Q = C A_0 \\sqrt{\\frac{2\\Delta p/\\rho}{1 - \\beta^4}} = 0.62(0.01767)\\sqrt{\\frac{2(30{,}000)/1{,}000}{1 - 0.0625}} = 0.62(0.01767)(8.00) = 0.0877\\ \\text{m}^3/\\text{s}\\]",
+      "stem": "An orifice meter with a 150 mm diameter opening is installed in a 300 mm water pipe. The orifice coefficient C is 0.62, and the measured pressure difference across the orifice is 30 kPa. Using the FE Reference Handbook's orifice meter equation, the flow rate is most nearly:",
+      "explanation": "The FE Reference Handbook writes the orifice meter as \\(Q = C A_0 \\sqrt{2\\Delta p/\\rho}\\), where the orifice coefficient \\(C\\) already includes the approach-velocity (area ratio) effect. So no separate \\(1/\\sqrt{1 - \\beta^4}\\) factor is applied.\n\n\\[A_0 = \\frac{\\pi(0.150)^2}{4} = 0.01767\\ \\text{m}^2\\]\n\n\\[Q = C A_0 \\sqrt{\\frac{2\\Delta p}{\\rho}} = 0.62(0.01767)\\sqrt{\\frac{2(30{,}000)}{1{,}000}} = 0.62(0.01767)(7.746) = 0.0849\\ \\text{m}^3/\\text{s}\\]",
       "choices": [
         {
           "label": "A",
-          "text": "0.0620 m³/s",
+          "text": "0.0600 m³/s",
           "correct": false,
           "rationale": "This leaves the 2 out of √(2Δp/ρ)."
         },
         {
           "label": "B",
-          "text": "0.0877 m³/s",
+          "text": "0.0849 m³/s",
           "correct": true,
-          "rationale": "β = 0.5, 1 − β⁴ = 0.9375; Q = 0.62(0.01767)√(2(30,000)/[1,000(0.9375)]) = 0.62(0.01767)(8.00) = 0.0877 m³/s."
+          "rationale": "Q = CA₀√(2Δp/ρ) = 0.62(0.01767)√(2(30,000)/1,000) = 0.62(0.01767)(7.746) = 0.0849 m³/s."
         },
         {
           "label": "C",
-          "text": "0.141 m³/s",
+          "text": "0.0877 m³/s",
           "correct": false,
-          "rationale": "This leaves out the orifice coefficient, giving the ideal flow."
+          "rationale": "This divides by 1 − β⁴ as well. The handbook's orifice coefficient C already includes the approach-velocity effect, so that correction is applied twice."
         },
         {
           "label": "D",
-          "text": "0.351 m³/s",
+          "text": "0.137 m³/s",
           "correct": false,
-          "rationale": "This uses the pipe area instead of the orifice area."
+          "rationale": "This leaves out the orifice coefficient, giving the ideal flow."
         }
       ]
     },

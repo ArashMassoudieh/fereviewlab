@@ -200,13 +200,13 @@ phi8 = T8 * L8 / (G8 * J8)
 J8s = math.pi / 32 * do8 ** 4
 q(8, "MOM", "Deformations", 5,
   "A hollow steel shaft (G = 80 GPa) with an outside diameter of 80 mm and an inside diameter of 60 mm is 1.5 m long. It carries a torque of 3 kN·m. The angle of twist is most nearly:",
-  (math.degrees(phi8), f"J = (π/32)(0.080⁴ − 0.060⁴) = {J8:.3e} m⁴; φ = TL/(GJ) = {phi8:.4f} rad = {math.degrees(phi8):.2f}°."),
+  (math.degrees(phi8), f"J = (π/32)(0.080⁴ − 0.060⁴) = {J8 * 1e6:.3f} × 10⁻⁶ m⁴; φ = TL/(GJ) = {phi8:.4f} rad = {math.degrees(phi8):.2f}°."),
   [(math.degrees(T8 * L8 / (G8 * J8s)), "This uses J of a solid 80 mm shaft; removing the core lowers J and increases the twist."),
    (phi8, "This is the angle in radians; convert to degrees by multiplying by 180/π."),
    (math.degrees(T8 * L8 / (G8 * math.pi / 2 * (do8 ** 4 - di8 ** 4))), "This puts diameters into J = (π/2)(r_o⁴ − r_i⁴), which needs radii; J comes out 16 times too large.")],
-  f"""\\[J = \\frac{{\\pi}}{{32}}(d_o^4 - d_i^4) = \\frac{{\\pi}}{{32}}(0.080^4 - 0.060^4) = {J8:.3e}\\ \\text{{m}}^4\\]
+  f"""\\[J = \\frac{{\\pi}}{{32}}(d_o^4 - d_i^4) = \\frac{{\\pi}}{{32}}(0.080^4 - 0.060^4) = {J8 * 1e6:.3f} \\times 10^{{-6}}\\ \\text{{m}}^4\\]
 
-\\[\\phi = \\frac{{TL}}{{GJ}} = \\frac{{3{{,}}000(1.5)}}{{80 \\times 10^9({J8:.3e})}} = {phi8:.4f}\\ \\text{{rad}} = {math.degrees(phi8):.2f}°\\]
+\\[\\phi = \\frac{{TL}}{{GJ}} = \\frac{{3{{,}}000(1.5)}}{{80 \\times 10^9({J8 * 1e6:.3f} \\times 10^{{-6}})}} = {phi8:.4f}\\ \\text{{rad}} = {math.degrees(phi8):.2f}°\\]
 
 Keep the units consistent (N, m, Pa); the formula gives radians, so convert to degrees at the end.""",
   fmt=lambda x: f"{x:.3g}°")

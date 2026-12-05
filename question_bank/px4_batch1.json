@@ -276,7 +276,7 @@
       "difficulty": "M",
       "answer_type": "MCQ",
       "stem": "A hollow steel shaft (G = 80 GPa) with an outside diameter of 80 mm and an inside diameter of 60 mm is 1.5 m long. It carries a torque of 3 kN·m. The angle of twist is most nearly:",
-      "explanation": "\\[J = \\frac{\\pi}{32}(d_o^4 - d_i^4) = \\frac{\\pi}{32}(0.080^4 - 0.060^4) = 2.749e-06\\ \\text{m}^4\\]\n\n\\[\\phi = \\frac{TL}{GJ} = \\frac{3{,}000(1.5)}{80 \\times 10^9(2.749e-06)} = 0.0205\\ \\text{rad} = 1.17°\\]\n\nKeep the units consistent (N, m, Pa); the formula gives radians, so convert to degrees at the end.",
+      "explanation": "\\[J = \\frac{\\pi}{32}(d_o^4 - d_i^4) = \\frac{\\pi}{32}(0.080^4 - 0.060^4) = 2.749 \\times 10^{-6}\\ \\text{m}^4\\]\n\n\\[\\phi = \\frac{TL}{GJ} = \\frac{3{,}000(1.5)}{80 \\times 10^9(2.749 \\times 10^{-6})} = 0.0205\\ \\text{rad} = 1.17°\\]\n\nKeep the units consistent (N, m, Pa); the formula gives radians, so convert to degrees at the end.",
       "choices": [
         {
           "label": "A",
@@ -300,7 +300,7 @@
           "label": "D",
           "text": "1.17°",
           "correct": true,
-          "rationale": "J = (π/32)(0.080⁴ − 0.060⁴) = 2.749e-06 m⁴; φ = TL/(GJ) = 0.0205 rad = 1.17°."
+          "rationale": "J = (π/32)(0.080⁴ − 0.060⁴) = 2.749 × 10⁻⁶ m⁴; φ = TL/(GJ) = 0.0205 rad = 1.17°."
         }
       ]
     },

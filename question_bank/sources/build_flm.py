@@ -119,14 +119,14 @@ SG is dimensionless. SG < 1, so the oil floats on water.""")
 mu, sg2 = 0.29, 0.90
 nu = mu / (sg2 * RHO_W)
 q(2, "Fluid properties", 3,
-  "An oil has a specific gravity of 0.90 and an absolute (dynamic) viscosity of \\(0.29\\ \\text{Pa·s}\\). Its kinematic viscosity, in m²/s, is most nearly:",
+  "An oil has a specific gravity of 0.90 and an absolute (dynamic) viscosity of \\(0.29\\ \\text{Pa}\\cdot\\text{s}\\). Its kinematic viscosity, in m²/s, is most nearly:",
   (nu, "ν = μ/ρ = 0.29/900."),
   [(mu * sg2 * RHO_W, "This multiplies μ by ρ; kinematic viscosity divides μ by ρ."),
    (mu / RHO_W, "This uses the density of water (1000 kg/m³) instead of the oil's 900 kg/m³."),
    (mu / sg2, "This divides by SG instead of by the density in kg/m³.")],
   f"""Kinematic viscosity is dynamic viscosity divided by density:
 
-\\[\\nu = \\frac{{\\mu}}{{\\rho}} = \\frac{{0.29\\ \\text{{Pa·s}}}}{{0.90(1000\\ \\text{{kg/m}}^3)}} = {sci(nu)}\\ \\text{{m}}^2/\\text{{s}}\\]
+\\[\\nu = \\frac{{\\mu}}{{\\rho}} = \\frac{{0.29\\ \\text{{Pa}}\\cdot\\text{{s}}}}{{0.90(1000\\ \\text{{kg/m}}^3)}} = {sci(nu)[2:-2]}\\ \\text{{m}}^2/\\text{{s}}\\]
 
 Units check: Pa·s = N·s/m² = kg/(m·s), so (kg/(m·s)) / (kg/m³) = m²/s.""",
   fmt=sci)

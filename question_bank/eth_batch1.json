@@ -82,32 +82,32 @@
       "difficulty_score": 4,
       "difficulty": "M",
       "answer_type": "MCQ",
-      "stem": "A client asks Maya, a PE, to review and comment on the design another engineer is still preparing for the same project. The client does not want the other engineer to know. Maya may proceed:",
-      "explanation": "Licensees owe obligations to **other licensees**: no false or malicious statements about them, and no reviewing another licensee's work for the same client **without that licensee's knowledge**, unless their connection with the work has ended.\n\nSo Maya can do the review, but the other engineer must be informed first.",
+      "stem": "While designing an addition to a building, Maya, a PE, reviews the original structural drawings sealed by another engineer and finds an error that may make part of the existing roof unsafe. Under the NCEES Model Rules, Maya should:",
+      "explanation": "Licensees owe obligations to **other licensees**. They may not injure another licensee's reputation maliciously or falsely, or criticize their work indiscriminately. But when a licensee believes another's work contains a material error that may affect public health, safety or welfare, the Model Rules require a **reasonable effort to inform that licensee** (unless that's legally prohibited).\n\nSo Maya should tell the other engineer. If the danger is real and isn't addressed, her duty to the public comes first, and she would notify the client and, as appropriate, the authorities.",
       "choices": [
         {
           "label": "A",
-          "text": "Never; engineers may not review each other's work.",
+          "text": "Say nothing about the other engineer's work, since criticizing another licensee is prohibited.",
           "correct": false,
-          "rationale": "Peer review is allowed. What's required is that the other licensee know about it."
+          "rationale": "The rule bars malicious or indiscriminate criticism. A specific error that may affect public safety must be raised."
         },
         {
           "label": "B",
-          "text": "Confidentially, because the client is paying for the review.",
+          "text": "Tell the client the other engineer is incompetent and should not be hired again.",
           "correct": false,
-          "rationale": "Client confidentiality doesn't override the rule; a secret review of a colleague's active work is exactly what it prohibits."
+          "rationale": "That injures the other licensee's reputation, which the Model Rules prohibit; the issue is the error, not the person."
         },
         {
           "label": "C",
-          "text": "Only if she charges more than the original engineer.",
+          "text": "Correct the original drawings herself and reissue them under the other engineer's seal.",
           "correct": false,
-          "rationale": "Fees have nothing to do with it."
+          "rationale": "A licensee may seal only work done under their own responsible charge; she can't alter and reissue another engineer's sealed work."
         },
         {
           "label": "D",
-          "text": "Only after the other engineer is notified, or after that engineer's involvement in the project has ended.",
+          "text": "Make a reasonable effort to inform the other engineer of the error.",
           "correct": true,
-          "rationale": "The Model Rules permit reviewing another licensee's work for the same client only with that licensee's knowledge or once their connection with the work has ended."
+          "rationale": "The Model Rules require a reasonable effort to inform another licensee whose work is believed to contain an error that may affect public health, safety or welfare."
         }
       ]
     },

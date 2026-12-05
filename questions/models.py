@@ -184,6 +184,11 @@ class Question(models.Model):
         help_text="Diagram under static/figures/, e.g. flm/FLM-0003.svg. Shown above the question.",
     )
     explanation = models.TextField(help_text="Shown to students after grading.")
+    handbook_ref = models.CharField(
+        max_length=255, blank=True,
+        help_text="Where the needed formula or table is in the FE Reference Handbook, as Chapter › Section › Subsection. "
+                  "Two places are separated by '; '. Set from question_bank/handbook/refs.json on import.",
+    )
 
     # For SPR questions: every accepted answer as a string, e.g. ["3/4", ".75"].
     # Numeric answers are compared by value, so "0.75" also matches "3/4".

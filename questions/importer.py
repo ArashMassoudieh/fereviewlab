@@ -1,6 +1,7 @@
 """Bulk import of questions from JSON files (see question_bank/README.md)."""
 
 import json
+from pathlib import Path
 
 from django.core.exceptions import ValidationError
 from django.db import transaction
@@ -73,6 +74,7 @@ def import_questions(entries, status=Question.Status.DRAFT):
                 "figure": entry.get("figure", ""),
                 "stem": entry["stem"],
                 "explanation": entry["explanation"],
+                "handbook_ref": entry.get("handbook", ""),
                 "accepted_answers": entry.get("accepted_answers", []),
             },
         )
@@ -104,3 +106,24 @@ def load_file(path):
     with open(path, encoding="utf-8") as f:
         data = json.load(f)
     return data["questions"] if isinstance(data, dict) else data
+
+
+HANDBOOK_REFS = Path(__file__).resolve().parent.parent / "question_bank" / "handbook" / "refs.json"
+
+
+def handbook_refs(path=HANDBOOK_REFS):
+    """{question id: handbook section path}, kept apart from the generated banks so they can be rebuilt freely."""
+    if not Path(path).exists():
+        return {}
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)["refs"]
+
+
+# Stored for a question whose topic the handbook doesn't cover, so students know not to look for it.
+NOT_IN_HANDBOOK = "-"
+
+
+def with_handbook_refs(entries, refs=None):
+    refs = handbook_refs() if refs is None else refs
+    return [{**e, "handbook": refs[e["id"]] or NOT_IN_HANDBOOK} if e.get("id") in refs and "handbook" not in e else e
+            for e in entries]

@@ -294,7 +294,7 @@ q(8, "Pumps", 3,
 
 **Brake (input) power:**
 
-\\[P = \\frac{{\\gamma Q H}}{{\\eta}} = \\frac{{62.4({cfs8:.3f})(150)}}{{0.78}} = {62.4 * cfs8 * H8 / eta8:,.0f}\\ \\text{{ft·lbf/s}}\\]
+\\[P = \\frac{{\\gamma Q H}}{{\\eta}} = \\frac{{62.4({cfs8:.3f})(150)}}{{0.78}} = {62.4 * cfs8 * H8 / eta8:,.0f}\\ \\text{{ft}}\\cdot\\text{{lbf/s}}\\]
 
 \\[\\frac{{{62.4 * cfs8 * H8 / eta8:,.0f}}}{{550}} = {bhp8:.1f}\\ \\text{{hp}}\\]
 
@@ -464,7 +464,9 @@ q(14, "Flood control", 4,
 
 \\[Q = CLH^{{3/2}} \\quad\\Rightarrow\\quad H = \\left(\\frac{{Q}}{{CL}}\\right)^{{2/3}} = \\left(\\frac{{100}}{{2.2(25)}}\\right)^{{2/3}} = ({Q14 / (C14 * L14):.3f})^{{2/3}} = {H14:.2f}\\ \\text{{m}}\\]
 
-The dam's crest must sit above the spillway crest by this head plus freeboard for waves.""",
+The dam's crest must sit above the spillway crest by this head plus freeboard for waves.
+
+The FE Reference Handbook lists C = 1.84 (SI) for a sharp-crested rectangular weir. An overflow spillway is shaped to pass more flow, so its C is higher. When a problem gives C, use the value given.""",
   unit="m")
 
 # =====================================================================
@@ -582,9 +584,9 @@ q(18, "Groundwater", 7,
 
 The head difference between the observation wells equals the difference in drawdowns: \\(h_2 - h_1 = s_1 - s_2 = 3.2 - 1.8 = 1.4\\ \\text{{m}}\\).
 
-\\[K = \\frac{{Q\\ln(r_2/r_1)}}{{2\\pi b(h_2 - h_1)}} = \\frac{{0.030\\ln(60/15)}}{{2\\pi(20)(1.4)}} = {sci(K18)}\\ \\text{{m/s}}\\]
+\\[K = \\frac{{Q\\ln(r_2/r_1)}}{{2\\pi b(h_2 - h_1)}} = \\frac{{0.030\\ln(60/15)}}{{2\\pi(20)(1.4)}} = {sci(K18)[2:-2]}\\ \\text{{m/s}}\\]
 
-The transmissivity is \\(T = Kb = {sci(K18 * b18)}\\ \\text{{m}}^2/\\text{{s}}\\), typical of a clean sand aquifer.""",
+The transmissivity is \\(T = Kb = {sci(K18 * b18)[2:-2]}\\ \\text{{m}}^2/\\text{{s}}\\), typical of a clean sand aquifer.""",
   unit="m/s", figure="wre-confined-well.svg", fmt=sci)
 
 # 19. Unconfined aquifer, Thiem equation for Q
@@ -650,7 +652,9 @@ q(21, "Water quality", 6,
 
 \\[BOD_t = L_0\\left(1 - e^{{-kt}}\\right) = 250\\left(1 - e^{{-{kT:.4f}(5)}}\\right) = {bod21:.0f}\\ \\text{{mg/L}}\\]
 
-At 20°C the same sample would exert 171 mg/L in 5 days.""",
+At 20°C the same sample would exert 171 mg/L in 5 days.
+
+The FE Reference Handbook's table gives θ = 1.135 for the BOD rate between 4°C and 20°C (1.056 from 20°C to 30°C). Many texts use 1.047. When a problem states θ, as this one does, use the value given.""",
   unit="mg/L")
 
 # 22. Total hardness as CaCO3

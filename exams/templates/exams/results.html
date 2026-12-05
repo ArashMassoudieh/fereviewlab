@@ -101,7 +101,10 @@
           <p>Your answer: <strong>{{ item.response|default:"(none)" }}</strong></p>
           <p>Correct answer{{ q.accepted_answers|length|pluralize }}: <strong>{{ q.accepted_answers|join:", " }}</strong></p>
         {% endif %}
-        <div class="explanation content"><p><strong>Explanation</strong></p>{{ q.explanation|content }}</div>
+        <div class="explanation content"><p><strong>Explanation</strong></p>{{ q.explanation|content }}
+          {% if q.handbook_ref == "-" %}<p class="handbook-ref"><strong>In the FE Reference Handbook:</strong> not covered. Know this one, or expect the problem to give you what you need.</p>
+          {% elif q.handbook_ref %}<p class="handbook-ref"><strong>In the FE Reference Handbook:</strong> {% for place in q.handbook_ref|handbook_places %}<span class="hb-path">{{ place }}</span>{% if not forloop.last %}; {% endif %}{% endfor %}</p>{% endif %}
+        </div>
         <div class="report" data-position="{{ item.position }}">
           {% if item.position in reported %}
             <p class="muted report-done">✓ You reported a problem with this question. Thanks!</p>

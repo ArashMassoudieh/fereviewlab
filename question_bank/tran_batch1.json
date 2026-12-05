@@ -269,30 +269,30 @@
       "difficulty_score": 3,
       "difficulty": "E",
       "answer_type": "MCQ",
-      "stem": "The design lane of a highway carries 400 trucks per day, all of one type: a 12-kip single axle (load equivalency factor 0.19) and two 32-kip tandem axles (0.89 each). With no traffic growth, the total 18-kip ESALs over a 20-year design life are most nearly:",
-      "explanation": "\\[TF = 0.19 + 2(0.89) = 1.97\\ \\text{ESAL per truck}\\]\n\n\\[ESAL = (400\\ \\text{trucks/day})(1.97)(365)(20) = 5{,}752{,}400\\]\n\nWith growth, multiply the first-year ESALs by the growth factor \\([(1 + g)^n - 1]/g\\) in place of n.",
+      "stem": "The design lane of a highway carries 400 trucks per day, all of one type: a 12-kip single axle (load equivalency factor 0.189) and two 32-kip tandem axles (0.857 each, from the FE Reference Handbook's table). With no traffic growth, the total 18-kip ESALs over a 20-year design life are most nearly:",
+      "explanation": "\\[TF = 0.189 + 2(0.857) = 1.903\\ \\text{ESAL per truck}\\]\n\n\\[ESAL = (400\\ \\text{trucks/day})(1.903)(365)(20) = 5{,}556{,}760\\]\n\nWith growth, multiply the first-year ESALs by the growth factor \\([(1 + g)^n - 1]/g\\) in place of n.",
       "choices": [
         {
           "label": "A",
-          "text": "15,800",
+          "text": "15,200",
           "correct": false,
           "rationale": "This leaves out the 365 days per year."
         },
         {
           "label": "B",
-          "text": "3.15 × 10⁶",
+          "text": "3.05 × 10⁶",
           "correct": false,
           "rationale": "This counts one tandem axle; the truck has two."
         },
         {
           "label": "C",
-          "text": "5.75 × 10⁶",
+          "text": "5.56 × 10⁶",
           "correct": true,
-          "rationale": "Truck factor = 0.19 + 2(0.89) = 1.97; ESAL = 400(1.97)(365)(20) = 5.75 × 10⁶."
+          "rationale": "Truck factor = 0.189 + 2(0.857) = 1.903; ESAL = 400(1.903)(365)(20) = 5.56 × 10⁶."
         },
         {
           "label": "D",
-          "text": "1.15 × 10⁷",
+          "text": "1.11 × 10⁷",
           "correct": false,
           "rationale": "This doubles for two directions; the 400 trucks are already in the design lane."
         }
@@ -861,32 +861,32 @@
       "difficulty_score": 3,
       "difficulty": "E",
       "answer_type": "MCQ",
-      "stem": "A 4.2 mi highway segment with an ADT of 18,000 vehicles had 36 crashes in 5 years. The crash rate per 100 million vehicle-miles traveled is most nearly:",
-      "explanation": "\\[R = \\frac{N(10^8)}{(ADT)(365)(Y)(L)} = \\frac{36(10^8)}{18{,}000(365)(5)(4.2)} = 26.1\\ \\text{crashes per 100 million VMT}\\]\n\nFor an intersection, use the entering vehicles and no length: \\(R = N(10^6)/[(ADT)(365)(Y)]\\) per million entering vehicles.",
+      "stem": "A 4.2 mi highway segment with an ADT of 18,000 vehicles had 36 crashes in 5 years. The crash rate per million vehicle-miles traveled is most nearly:",
+      "explanation": "The FE Reference Handbook gives the segment crash rate per million vehicle-miles:\n\n\\[R_{MVM} = \\frac{A(10^6)}{VMT}, \\qquad VMT = (ADT)(365)(Y)(L) = 18{,}000(365)(5)(4.2) = 137{,}970{,}000\\]\n\n\\[R_{MVM} = \\frac{36(10^6)}{137{,}970{,}000} = 0.261\\ \\text{crashes per million VMT}\\]\n\nFor an intersection, use the entering vehicles and no length: \\(R = A(10^6)/[(ADT)(365)(Y)]\\) per million entering vehicles.",
       "choices": [
         {
           "label": "A",
-          "text": "0.261",
+          "text": "2.61 × 10⁻⁷",
           "correct": false,
-          "rationale": "This is the rate per million VMT; the question asks per 100 million."
+          "rationale": "This is crashes per vehicle-mile; multiply by 10⁶ for the rate per million VMT."
         },
         {
           "label": "B",
-          "text": "26.1",
+          "text": "0.261",
           "correct": true,
-          "rationale": "R = 36(10⁸)/[18,000(365)(5)(4.2)] = 26.1 crashes per 100 million VMT."
+          "rationale": "VMT = 18,000(365)(5)(4.2) = 137,970,000; R = 36(10⁶)/VMT = 0.261 crashes per million VMT."
         },
         {
           "label": "C",
-          "text": "110",
+          "text": "1.10",
           "correct": false,
           "rationale": "This leaves out the segment length; a segment rate is per vehicle-mile."
         },
         {
           "label": "D",
-          "text": "9,520",
+          "text": "26.1",
           "correct": false,
-          "rationale": "This leaves out the 365 days per year."
+          "rationale": "This is the rate per 100 million VMT, a unit some agencies report; the question (and the FE Reference Handbook) uses per million VMT."
         }
       ]
     },

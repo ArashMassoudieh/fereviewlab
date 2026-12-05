@@ -120,9 +120,9 @@ A typical FE problem gives two routes with time-volume functions. Set the two ti
 
 Raw crash counts favor quiet roads. Rates normalize by exposure:
 
-**Segments**, in crashes per 100 million vehicle-miles traveled (VMT):
+**Segments**, in crashes per million vehicle-miles traveled (VMT), the form in the FE Reference Handbook:
 
-\[R = \frac{N(10^8)}{(ADT)(365)(Y)(L)}\]
+\[R = \frac{N(10^6)}{(ADT)(365)(Y)(L)}\]
 
 **Intersections**, in crashes per million entering vehicles (MEV), with the ADT being the total entering volume from all approaches:
 
@@ -132,7 +132,7 @@ Here N is the crashes in Y years, and L is the segment length in miles.
 
 **Example 6.4.** A 2.8 mi segment with an ADT of 24,000 had 22 crashes in 3 years:
 
-\[R = \frac{22(10^8)}{24{,}000(365)(3)(2.8)} = 29.9\ \text{crashes per 100 million VMT}\]
+\[R = \frac{22(10^6)}{24{,}000(365)(3)(2.8)} = 0.299\ \text{crashes per million VMT}\]
 
 An intersection with 32,000 entering vehicles per day had 15 crashes in 4 years:
 
@@ -206,7 +206,7 @@ The site is worse than average, but not by as much as the raw count suggests. Us
 - **Logit model:** \(P(m) = e^{U_m}/\sum e^{U_k}\). Only utility differences matter.
 - **User equilibrium:** equal travel times on all used routes.
 - **Crash rates:**
-  - segments: \(N(10^8)/[(ADT)(365)(Y)(L)]\) per 100 million VMT
+  - segments: \(N(10^6)/[(ADT)(365)(Y)(L)]\) per million VMT
   - intersections: \(N(10^6)/[(ADT)(365)(Y)]\) per million entering vehicles
 - **Countermeasures:** CMFs multiply, and CRF = 1 − CMF. Empirical Bayes corrects for regression to the mean: \(N = wN_p + (1 - w)N_o\).
 
@@ -219,7 +219,7 @@ The site is worse than average, but not by as much as the raw count suggests. Us
 | 3 | Traffic flow and capacity | \(q = vk\); Greenshields, \(q_{max} = v_fk_j/4\); PHF; space-mean speed; \(v_p = V/(PHF\cdot N\cdot f_{HV})\), density and LOS |
 | 4 | Intersections and traffic control | yellow \(t + v/(2a + 2Gg)\); all-red \((W + L)/v\); Webster \(C_0 = (1.5L + 5)/(1 - Y)\); MUTCD colors and warrants |
 | 5 | Pavement design | ESALs from LEFs, \((P/18)^4\); growth factor; \(SN = a_1D_1 + a_2D_2m_2 + a_3D_3m_3\); \(M_R \approx 1{,}500\,CBR\); distresses |
-| 6 | Planning and safety | trip generation; gravity model; logit; crash rates per 100 million VMT and per MEV; CMFs multiply; Empirical Bayes |
+| 6 | Planning and safety | trip generation; gravity model; logit; crash rates per million VMT and per MEV; CMFs multiply; Empirical Bayes |
 
 ## Exam strategy for Transportation Engineering
 
@@ -230,6 +230,6 @@ The site is worse than average, but not by as much as the raw count suggests. Us
 5. **Adjust volumes before capacity work.** Divide by the PHF, the number of lanes and \(f_{HV}\) to get \(v_p\), then compute density and read the LOS.
 6. **Count everything in ESALs.** Every axle, 365 days, the design life (or growth factor), and the directional and lane factors, but only once each.
 7. **Multiply, don't add,** for friction factors in the gravity model and for CMFs.
-8. **Read the units of a crash rate:** per 100 million VMT for segments, per million entering vehicles for intersections.
+8. **Read the units of a crash rate:** per million VMT for segments (some agencies report per 100 million), per million entering vehicles for intersections.
 
 You've finished the Transportation Engineering review. Test yourself with the **25-question, 75-minute quiz**: about 3 minutes per question, as on the exam, with a worked solution for every question.

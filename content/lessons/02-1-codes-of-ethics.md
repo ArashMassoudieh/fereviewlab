@@ -38,7 +38,7 @@ The Model Rules group an engineer's duties by **who they are owed to**. Knowing 
 |---|---|
 | **Society** | Hold paramount the public's safety, health, and welfare. Work only within your competence. Make objective, truthful public statements. Seal only work you prepared or directly supervised. Report violations of the rules to the board. |
 | **Employers and clients** | Disclose conflicts of interest. Keep client information confidential unless law or public safety requires otherwise. Accept pay from only one party for the same project unless all agree. Don't offer or accept gifts or bribes to get work. |
-| **Other licensees** | Don't make false or malicious statements about another engineer's reputation or work. Don't review another engineer's work for the same client without telling that engineer. Give credit for others' work. Don't misrepresent your qualifications. |
+| **Other licensees** | Don't make false or malicious statements about another engineer's reputation or work. If you believe another engineer's work has an error that may affect public safety, make a reasonable effort to tell that engineer. Give credit for others' work. Don't misrepresent your qualifications. |
 
 When duties conflict, the order is **society, then employer/client, then other licensees, then yourself**.
 
@@ -83,7 +83,7 @@ When duties conflict, the order is **society, then employer/client, then other l
 ## 1.4 Obligations to other licensees
 
 * Don't damage another engineer's reputation with false or malicious statements. Honest, factual criticism, such as a peer review that finds an error, is acceptable.
-* If you're asked to **review another engineer's work** for the same client, notify that engineer (unless their engagement has ended).
+* If you find a **material error in another engineer's work** that may affect public safety, make a reasonable effort to inform that engineer.
 * Give **credit** to the engineers who did the work. Don't claim others' designs.
 * **Compete fairly.** Seeking work on the basis of qualifications is expected. Don't falsify your credentials or exaggerate your role on past projects.
 

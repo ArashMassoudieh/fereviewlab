@@ -231,18 +231,18 @@ text_q(7, GEOM, 2,
 # Pavement system design
 # =====================================================================
 
-N8, LEFs, LEFt, yrs = 400, 0.19, 0.89, 20
+N8, LEFs, LEFt, yrs = 400, 0.189, 0.857, 20
 TF8 = LEFs + 2 * LEFt
 ESAL8 = N8 * TF8 * 365 * yrs
 q(8, PAVE, 3,
-  "The design lane of a highway carries 400 trucks per day, all of one type: a 12-kip single axle (load equivalency factor 0.19) and two 32-kip tandem axles (0.89 each). With no traffic growth, the total 18-kip ESALs over a 20-year design life are most nearly:",
-  (ESAL8, f"Truck factor = 0.19 + 2(0.89) = {TF8:.2f}; ESAL = 400({TF8:.2f})(365)(20) = {sci(ESAL8)}."),
+  "The design lane of a highway carries 400 trucks per day, all of one type: a 12-kip single axle (load equivalency factor 0.189) and two 32-kip tandem axles (0.857 each, from the FE Reference Handbook's table). With no traffic growth, the total 18-kip ESALs over a 20-year design life are most nearly:",
+  (ESAL8, f"Truck factor = 0.189 + 2(0.857) = {TF8:.3f}; ESAL = 400({TF8:.3f})(365)(20) = {sci(ESAL8)}."),
   [(N8 * (LEFs + LEFt) * 365 * yrs, "This counts one tandem axle; the truck has two."),
    (2 * ESAL8, "This doubles for two directions; the 400 trucks are already in the design lane."),
    (N8 * TF8 * yrs, "This leaves out the 365 days per year.")],
-  f"""\\[TF = 0.19 + 2(0.89) = {TF8:.2f}\\ \\text{{ESAL per truck}}\\]
+  f"""\\[TF = 0.189 + 2(0.857) = {TF8:.3f}\\ \\text{{ESAL per truck}}\\]
 
-\\[ESAL = (400\\ \\text{{trucks/day}})({TF8:.2f})(365)(20) = {ESAL8:,.0f}\\]
+\\[ESAL = (400\\ \\text{{trucks/day}})({TF8:.3f})(365)(20) = {ESAL8:,.0f}\\]
 
 With growth, multiply the first-year ESALs by the growth factor \\([(1 + g)^n - 1]/g\\) in place of n.""",
   fmt=sci)
@@ -473,16 +473,21 @@ Only the difference in utilities matters: \\(P(\\text{{bus}}) = 1/(1 + e^{{U_a -
   fmt=lambda x: f"{x:.3f}")
 
 N24, ADT24, Y24, L24 = 36, 18000, 5, 4.2
-R24 = N24 * 1e8 / (ADT24 * 365 * Y24 * L24)
+VMT24 = ADT24 * 365 * Y24 * L24
+R24 = N24 * 1e6 / VMT24
 q(24, PLAN, 3,
-  "A 4.2 mi highway segment with an ADT of 18,000 vehicles had 36 crashes in 5 years. The crash rate per 100 million vehicle-miles traveled is most nearly:",
-  (R24, f"R = 36(10⁸)/[18,000(365)(5)(4.2)] = {R24:.1f} crashes per 100 million VMT."),
-  [(N24 * 1e8 / (ADT24 * 365 * Y24), "This leaves out the segment length; a segment rate is per vehicle-mile."),
-   (N24 * 1e6 / (ADT24 * 365 * Y24 * L24), "This is the rate per million VMT; the question asks per 100 million."),
-   (N24 * 1e8 / (ADT24 * Y24 * L24), "This leaves out the 365 days per year.")],
-  f"""\\[R = \\frac{{N(10^8)}}{{(ADT)(365)(Y)(L)}} = \\frac{{36(10^8)}}{{18{{,}}000(365)(5)(4.2)}} = {R24:.1f}\\ \\text{{crashes per 100 million VMT}}\\]
+  "A 4.2 mi highway segment with an ADT of 18,000 vehicles had 36 crashes in 5 years. The crash rate per million vehicle-miles traveled is most nearly:",
+  (R24, f"VMT = 18,000(365)(5)(4.2) = {VMT24:,.0f}; R = 36(10⁶)/VMT = {R24:.3f} crashes per million VMT."),
+  [(N24 / VMT24, "This is crashes per vehicle-mile; multiply by 10⁶ for the rate per million VMT."),
+   (N24 * 1e6 / (ADT24 * 365 * Y24), "This leaves out the segment length; a segment rate is per vehicle-mile."),
+   (N24 * 1e8 / VMT24, "This is the rate per 100 million VMT, a unit some agencies report; the question (and the FE Reference Handbook) uses per million VMT.")],
+  f"""The FE Reference Handbook gives the segment crash rate per million vehicle-miles:
 
-For an intersection, use the entering vehicles and no length: \\(R = N(10^6)/[(ADT)(365)(Y)]\\) per million entering vehicles.""",
+\\[R_{{MVM}} = \\frac{{A(10^6)}}{{VMT}}, \\qquad VMT = (ADT)(365)(Y)(L) = 18{{,}}000(365)(5)(4.2) = {VMT24:,.0f}\\]
+
+\\[R_{{MVM}} = \\frac{{36(10^6)}}{{{VMT24:,.0f}}} = {R24:.3f}\\ \\text{{crashes per million VMT}}\\]
+
+For an intersection, use the entering vehicles and no length: \\(R = A(10^6)/[(ADT)(365)(Y)]\\) per million entering vehicles.""",
   fmt=sci)
 
 N25, cmf1, cmf2 = 30, 0.80, 0.90

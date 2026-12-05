@@ -598,16 +598,18 @@ Bernoulli between 1 and 2 (multiply each head by γ to work in kPa; \\(\\rho = 1
 C23, Dp, Do, dp23 = 0.62, 0.300, 0.150, 30_000
 beta = Do / Dp
 A0 = math.pi * Do**2 / 4
-Q23 = C23 * A0 * math.sqrt(2 * dp23 / 1000 / (1 - beta**4))
+Q23 = C23 * A0 * math.sqrt(2 * dp23 / 1000)     # FE Handbook form: C already includes the approach velocity
 q(23, "FLM", "Flow measurement", 5,
-  "An orifice meter with a 150 mm diameter opening is installed in a 300 mm water pipe. The orifice coefficient is 0.62, and the measured pressure difference across the orifice is 30 kPa. The flow rate is most nearly:",
-  (Q23, f"β = 0.5, 1 − β⁴ = 0.9375; Q = 0.62(0.01767)√(2(30,000)/[1,000(0.9375)]) = 0.62(0.01767)(8.00) = {Q23:.4f} m³/s."),
-  [(C23 * A0 * math.sqrt(dp23 / 1000 / (1 - beta**4)), "This leaves the 2 out of √(2Δp/ρ)."),
-   (A0 * math.sqrt(2 * dp23 / 1000 / (1 - beta**4)), "This leaves out the orifice coefficient, giving the ideal flow."),
-   (C23 * math.pi * Dp**2 / 4 * math.sqrt(2 * dp23 / 1000 / (1 - beta**4)), "This uses the pipe area instead of the orifice area.")],
-  f"""\\[\\beta = \\frac{{150}}{{300}} = 0.5, \\qquad A_0 = \\frac{{\\pi(0.150)^2}}{{4}} = 0.01767\\ \\text{{m}}^2\\]
+  "An orifice meter with a 150 mm diameter opening is installed in a 300 mm water pipe. The orifice coefficient C is 0.62, and the measured pressure difference across the orifice is 30 kPa. Using the FE Reference Handbook's orifice meter equation, the flow rate is most nearly:",
+  (Q23, f"Q = CA₀√(2Δp/ρ) = 0.62(0.01767)√(2(30,000)/1,000) = 0.62(0.01767)(7.746) = {Q23:.4f} m³/s."),
+  [(C23 * A0 * math.sqrt(2 * dp23 / 1000 / (1 - beta**4)), "This divides by 1 − β⁴ as well. The handbook's orifice coefficient C already includes the approach-velocity effect, so that correction is applied twice."),
+   (C23 * A0 * math.sqrt(dp23 / 1000), "This leaves the 2 out of √(2Δp/ρ)."),
+   (A0 * math.sqrt(2 * dp23 / 1000), "This leaves out the orifice coefficient, giving the ideal flow.")],
+  rf"""The FE Reference Handbook writes the orifice meter as \(Q = C A_0 \sqrt{{2\Delta p/\rho}}\), where the orifice coefficient \(C\) already includes the approach-velocity (area ratio) effect. So no separate \(1/\sqrt{{1 - \beta^4}}\) factor is applied.
 
-\\[Q = C A_0 \\sqrt{{\\frac{{2\\Delta p/\\rho}}{{1 - \\beta^4}}}} = 0.62(0.01767)\\sqrt{{\\frac{{2(30{{,}}000)/1{{,}}000}}{{1 - 0.0625}}}} = 0.62(0.01767)(8.00) = {Q23:.4f}\\ \\text{{m}}^3/\\text{{s}}\\]""",
+\[A_0 = \frac{{\pi(0.150)^2}}{{4}} = 0.01767\ \text{{m}}^2\]
+
+\[Q = C A_0 \sqrt{{\frac{{2\Delta p}}{{\rho}}}} = 0.62(0.01767)\sqrt{{\frac{{2(30{{,}}000)}}{{1{{,}}000}}}} = 0.62(0.01767)(7.746) = {Q23:.4f}\ \text{{m}}^3/\text{{s}}\]""",
   unit="m³/s")
 
 # =====================================================================

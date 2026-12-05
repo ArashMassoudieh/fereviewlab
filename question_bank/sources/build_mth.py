@@ -312,7 +312,7 @@ q(11, "Single-variable calculus", 6,
 
 \\[\\bar x = \\frac{{\\int x\\,dA}}{{A}} = \\frac{{4}}{{8/3}} = {xbar11:.2f}\\]
 
-This is the "spandrel" in the Handbook's centroid table: for \\(y = kx^n\\), \\(\\bar x = \\frac{{n+1}}{{n+2}}b = \\frac{{3}}{{4}}(2) = 1.5\\).""",
+This is the "nth degree parabola" in the Handbook's centroid table (Statics chapter): for \\(y = kx^n\\), \\(\\bar x = \\frac{{n+1}}{{n+2}}b = \\frac{{3}}{{4}}(2) = 1.5\\).""",
   fmt=lambda x: f"{x:.2f}")
 
 # 12. Simpson's rule for a channel cross-section
@@ -405,9 +405,9 @@ q(15, "Vector operations", 6,
    (math.sqrt(M15[0] ** 2 + M15[1] ** 2 + (r15[0] * F15[1] + r15[1] * F15[0]) ** 2), "This adds instead of subtracts in the k-component: 2(−150) + 3(200) = 300.")],
   f"""\\[\\mathbf{{M}} = \\mathbf{{r}}\\times\\mathbf{{F}} = \\begin{{vmatrix}}\\mathbf{{i}} & \\mathbf{{j}} & \\mathbf{{k}}\\\\ 2 & 3 & 0\\\\ 200 & -150 & 100\\end{{vmatrix}}\\]
 
-\\[= \\mathbf{{i}}[3(100) - 0] - \\mathbf{{j}}[2(100) - 0] + \\mathbf{{k}}[2(-150) - 3(200)] = 300\\mathbf{{i}} - 200\\mathbf{{j}} - 900\\mathbf{{k}}\\ \\text{{N·m}}\\]
+\\[= \\mathbf{{i}}[3(100) - 0] - \\mathbf{{j}}[2(100) - 0] + \\mathbf{{k}}[2(-150) - 3(200)] = 300\\mathbf{{i}} - 200\\mathbf{{j}} - 900\\mathbf{{k}}\\ \\text{{N}}\\cdot\\text{{m}}\\]
 
-\\[|\\mathbf{{M}}| = \\sqrt{{300^2 + 200^2 + 900^2}} = {magM:.0f}\\ \\text{{N·m}}\\]""",
+\\[|\\mathbf{{M}}| = \\sqrt{{300^2 + 200^2 + 900^2}} = {magM:.0f}\\ \\text{{N}}\\cdot\\text{{m}}\\]""",
   unit="N·m")
 
 # 16. Scalar projection

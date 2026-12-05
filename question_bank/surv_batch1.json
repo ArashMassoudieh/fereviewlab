@@ -788,7 +788,7 @@
       "difficulty_score": 3,
       "difficulty": "E",
       "answer_type": "MCQ",
-      "stem": "Using the FE Reference Handbook's combined correction for earth curvature and atmospheric refraction, the correction for a sight 4,000 ft long is most nearly:",
+      "stem": "The combined correction for earth curvature and atmospheric refraction for a sight 4,000 ft long is most nearly:",
       "explanation": "\\[h_{cr} = 0.0206 M^2 = 0.0206(4.0)^2 = 0.330\\ \\text{ft} \\qquad (M \\text{ in thousands of feet})\\]\n\nIn SI, \\(h_{cr} = 0.0675K^2\\) m with K in kilometers. Balancing backsight and foresight distances cancels this error in differential leveling.",
       "choices": [
         {

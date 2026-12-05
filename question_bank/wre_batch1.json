@@ -271,7 +271,7 @@
       "difficulty": "E",
       "answer_type": "MCQ",
       "stem": "A pump delivers 1,500 gpm of water against a total dynamic head of 150 ft. The pump efficiency is 78%. The brake horsepower required is most nearly:",
-      "explanation": "**Flow in cfs:** \\(Q = 1500/448.8 = 3.342\\ \\text{ft}^3/\\text{s}\\) (1 cfs = 448.8 gpm).\n\n**Brake (input) power:**\n\n\\[P = \\frac{\\gamma Q H}{\\eta} = \\frac{62.4(3.342)(150)}{0.78} = 40,107\\ \\text{ft·lbf/s}\\]\n\n\\[\\frac{40,107}{550} = 72.9\\ \\text{hp}\\]\n\nHandy shortcut: \\(\\text{hp} = Q_{gpm} H_{ft}/(3960\\,\\eta)\\) for water.",
+      "explanation": "**Flow in cfs:** \\(Q = 1500/448.8 = 3.342\\ \\text{ft}^3/\\text{s}\\) (1 cfs = 448.8 gpm).\n\n**Brake (input) power:**\n\n\\[P = \\frac{\\gamma Q H}{\\eta} = \\frac{62.4(3.342)(150)}{0.78} = 40,107\\ \\text{ft}\\cdot\\text{lbf/s}\\]\n\n\\[\\frac{40,107}{550} = 72.9\\ \\text{hp}\\]\n\nHandy shortcut: \\(\\text{hp} = Q_{gpm} H_{ft}/(3960\\,\\eta)\\) for water.",
       "choices": [
         {
           "label": "A",
@@ -497,7 +497,7 @@
       "difficulty": "M",
       "answer_type": "MCQ",
       "stem": "An overflow spillway with a crest length of 25 m and a discharge coefficient C = 2.2 (SI, for \\(Q = CLH^{3/2}\\)) must pass the 100-year flood of 100 m³/s. The head on the crest is most nearly:",
-      "explanation": "Solve the weir equation for the head:\n\n\\[Q = CLH^{3/2} \\quad\\Rightarrow\\quad H = \\left(\\frac{Q}{CL}\\right)^{2/3} = \\left(\\frac{100}{2.2(25)}\\right)^{2/3} = (1.818)^{2/3} = 1.49\\ \\text{m}\\]\n\nThe dam's crest must sit above the spillway crest by this head plus freeboard for waves.",
+      "explanation": "Solve the weir equation for the head:\n\n\\[Q = CLH^{3/2} \\quad\\Rightarrow\\quad H = \\left(\\frac{Q}{CL}\\right)^{2/3} = \\left(\\frac{100}{2.2(25)}\\right)^{2/3} = (1.818)^{2/3} = 1.49\\ \\text{m}\\]\n\nThe dam's crest must sit above the spillway crest by this head plus freeboard for waves.\n\nThe FE Reference Handbook lists C = 1.84 (SI) for a sharp-crested rectangular weir. An overflow spillway is shaped to pass more flow, so its C is higher. When a problem gives C, use the value given.",
       "choices": [
         {
           "label": "A",
@@ -646,7 +646,7 @@
       "difficulty": "H",
       "answer_type": "MCQ",
       "stem": "A well fully penetrating a confined aquifer 20 m thick is pumped at 0.030 m³/s. At steady state, observation wells 15 m and 60 m from the pumped well show drawdowns of 3.2 m and 1.8 m, as shown. The hydraulic conductivity of the aquifer is most nearly:",
-      "explanation": "**Thiem equation (confined aquifer, steady state):**\n\n\\[Q = \\frac{2\\pi K b\\,(h_2 - h_1)}{\\ln(r_2/r_1)}\\]\n\nThe head difference between the observation wells equals the difference in drawdowns: \\(h_2 - h_1 = s_1 - s_2 = 3.2 - 1.8 = 1.4\\ \\text{m}\\).\n\n\\[K = \\frac{Q\\ln(r_2/r_1)}{2\\pi b(h_2 - h_1)} = \\frac{0.030\\ln(60/15)}{2\\pi(20)(1.4)} = \\(2.36 \\times 10^{-4}\\)\\ \\text{m/s}\\]\n\nThe transmissivity is \\(T = Kb = \\(4.73 \\times 10^{-3}\\)\\ \\text{m}^2/\\text{s}\\), typical of a clean sand aquifer.",
+      "explanation": "**Thiem equation (confined aquifer, steady state):**\n\n\\[Q = \\frac{2\\pi K b\\,(h_2 - h_1)}{\\ln(r_2/r_1)}\\]\n\nThe head difference between the observation wells equals the difference in drawdowns: \\(h_2 - h_1 = s_1 - s_2 = 3.2 - 1.8 = 1.4\\ \\text{m}\\).\n\n\\[K = \\frac{Q\\ln(r_2/r_1)}{2\\pi b(h_2 - h_1)} = \\frac{0.030\\ln(60/15)}{2\\pi(20)(1.4)} = 2.36 \\times 10^{-4}\\ \\text{m/s}\\]\n\nThe transmissivity is \\(T = Kb = 4.73 \\times 10^{-3}\\ \\text{m}^2/\\text{s}\\), typical of a clean sand aquifer.",
       "figure": "wre/wre-confined-well.svg",
       "choices": [
         {
@@ -759,7 +759,7 @@
       "difficulty": "M",
       "answer_type": "MCQ",
       "stem": "A wastewater has an ultimate BOD of 250 mg/L and a BOD rate constant (base e) of 0.23 per day at 20°C. Using θ = 1.047, the 5-day BOD exerted at 15°C is most nearly:",
-      "explanation": "**Temperature correction** (rates slow down in colder water):\n\n\\[k_T = k_{20}\\,\\theta^{T - 20} = 0.23(1.047)^{15 - 20} = 0.1828\\ \\text{day}^{-1}\\]\n\n**First-order BOD exertion:**\n\n\\[BOD_t = L_0\\left(1 - e^{-kt}\\right) = 250\\left(1 - e^{-0.1828(5)}\\right) = 150\\ \\text{mg/L}\\]\n\nAt 20°C the same sample would exert 171 mg/L in 5 days.",
+      "explanation": "**Temperature correction** (rates slow down in colder water):\n\n\\[k_T = k_{20}\\,\\theta^{T - 20} = 0.23(1.047)^{15 - 20} = 0.1828\\ \\text{day}^{-1}\\]\n\n**First-order BOD exertion:**\n\n\\[BOD_t = L_0\\left(1 - e^{-kt}\\right) = 250\\left(1 - e^{-0.1828(5)}\\right) = 150\\ \\text{mg/L}\\]\n\nAt 20°C the same sample would exert 171 mg/L in 5 days.\n\nThe FE Reference Handbook's table gives θ = 1.135 for the BOD rate between 4°C and 20°C (1.056 from 20°C to 30°C). Many texts use 1.047. When a problem states θ, as this one does, use the value given.",
       "choices": [
         {
           "label": "A",

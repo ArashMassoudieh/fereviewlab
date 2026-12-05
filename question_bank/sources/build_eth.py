@@ -62,18 +62,18 @@ text_q(2, "Codes of ethics", 2,
 Raj reviews this contractor's submittals, so he must decline. (Small courtesies such as a working lunch may be allowed by employer policy; $1,500 tickets are not a courtesy.)""")
 
 text_q(3, "Codes of ethics", 4,
-  "A client asks Maya, a PE, to review and comment on the design another engineer is still preparing for the same project. The client does not want the other engineer to know. Maya may proceed:",
-  [("Never; engineers may not review each other's work.", False,
-    "Peer review is allowed. What's required is that the other licensee know about it."),
-   ("Confidentially, because the client is paying for the review.", False,
-    "Client confidentiality doesn't override the rule; a secret review of a colleague's active work is exactly what it prohibits."),
-   ("Only if she charges more than the original engineer.", False,
-    "Fees have nothing to do with it."),
-   ("Only after the other engineer is notified, or after that engineer's involvement in the project has ended.", True,
-    "The Model Rules permit reviewing another licensee's work for the same client only with that licensee's knowledge or once their connection with the work has ended.")],
-  """Licensees owe obligations to **other licensees**: no false or malicious statements about them, and no reviewing another licensee's work for the same client **without that licensee's knowledge**, unless their connection with the work has ended.
+  "While designing an addition to a building, Maya, a PE, reviews the original structural drawings sealed by another engineer and finds an error that may make part of the existing roof unsafe. Under the NCEES Model Rules, Maya should:",
+  [("Say nothing about the other engineer's work, since criticizing another licensee is prohibited.", False,
+    "The rule bars malicious or indiscriminate criticism. A specific error that may affect public safety must be raised."),
+   ("Tell the client the other engineer is incompetent and should not be hired again.", False,
+    "That injures the other licensee's reputation, which the Model Rules prohibit; the issue is the error, not the person."),
+   ("Correct the original drawings herself and reissue them under the other engineer's seal.", False,
+    "A licensee may seal only work done under their own responsible charge; she can't alter and reissue another engineer's sealed work."),
+   ("Make a reasonable effort to inform the other engineer of the error.", True,
+    "The Model Rules require a reasonable effort to inform another licensee whose work is believed to contain an error that may affect public health, safety or welfare.")],
+  """Licensees owe obligations to **other licensees**. They may not injure another licensee's reputation maliciously or falsely, or criticize their work indiscriminately. But when a licensee believes another's work contains a material error that may affect public health, safety or welfare, the Model Rules require a **reasonable effort to inform that licensee** (unless that's legally prohibited).
 
-So Maya can do the review, but the other engineer must be informed first.""")
+So Maya should tell the other engineer. If the danger is real and isn't addressed, her duty to the public comes first, and she would notify the client and, as appropriate, the authorities.""")
 
 text_q(4, "Codes of ethics", 3,
   "Luis, a PE, is selecting pipe for a county water project. He owns a significant amount of stock in one of the pipe manufacturers. What should he do?",

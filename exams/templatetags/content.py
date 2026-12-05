@@ -47,3 +47,9 @@ def inline_content(text):
 @register.filter
 def get_item(mapping, key):
     return mapping.get(key) if mapping else None
+
+
+@register.filter
+def handbook_places(ref):
+    """'A › B; C › D' -> ['A › B', 'C › D']."""
+    return [p.strip() for p in (ref or "").split(";") if p.strip()]

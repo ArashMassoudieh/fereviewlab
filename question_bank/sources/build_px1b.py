@@ -422,12 +422,12 @@ q(46, "TRAN", "Transportation planning", 2,
   (R46, f"R = 27(10⁶)/[365(3)(18,500)] = {R46:.2f} crashes per MEV."),
   [(N46 * 1e6 / (Y46 * V46), "This leaves out the 365 days per year, so it treats the daily volume as the yearly volume."),
    (N46 * 1e6 / (365 * V46), "This leaves out the 3 years in the exposure."),
-   (N46 * 1e8 / (365 * Y46 * V46), "This uses 10⁸, the factor for segment rates per 100 million vehicle-miles.")],
+   (N46 * 1e8 / (365 * Y46 * V46), "This uses 10⁸, the factor for rates per 100 million vehicle-miles; an intersection rate is per million entering vehicles.")],
   f"""For an intersection, exposure is the number of vehicles entering:
 
 \\[R_{{MEV}} = \\frac{{N(10^6)}}{{365\\,T\\,V}} = \\frac{{27(10^6)}}{{365(3)(18,500)}} = {R46:.2f}\\ \\text{{crashes per million entering vehicles}}\\]
 
-Segments use vehicle-miles instead: \\(R = N(10^8)/(365\\,T\\,V\\,L)\\) per 100 million vehicle-miles.""",
+Segments use vehicle-miles instead: \\(R = N(10^6)/(365\\,T\\,V\\,L)\\) per million vehicle-miles, as in the FE Reference Handbook.""",
   fmt=sig)
 
 # =====================================================================

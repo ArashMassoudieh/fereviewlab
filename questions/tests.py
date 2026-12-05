@@ -178,3 +178,28 @@ def test_practice_exam_bank(qset, files, count):
             assert (settings.BASE_DIR / "static" / "figures" / e["figure"]).exists(), e["id"]
     letters = Counter(next(c["label"] for c in e["choices"] if c["correct"]) for e in entries)
     assert max(letters.values()) - min(letters.values()) <= 2
+
+
+def test_handbook_refs_are_merged_on_import(db, tmp_path):
+    """A question's handbook section comes from the separate refs file, so the generated banks can be rebuilt."""
+    import json
+
+    from .importer import with_handbook_refs
+    entries = flm_entries()[:2]
+    refs = tmp_path / "refs.json"
+    refs.write_text(json.dumps({"refs": {entries[0]["id"]: "Fluid Mechanics › Fluid Statics", entries[1]["id"]: ""}}),
+                    encoding="utf-8")
+    from .importer import handbook_refs
+    import_questions(with_handbook_refs(entries, handbook_refs(refs)))
+    got = dict(Question.objects.values_list("external_id", "handbook_ref"))
+    assert got == {entries[0]["id"]: "Fluid Mechanics › Fluid Statics", entries[1]["id"]: "-"}
+
+
+def test_every_question_has_a_handbook_ref():
+    """Once the refs file exists, every bank question is mapped to a handbook section."""
+    from .importer import HANDBOOK_REFS, handbook_refs
+    if not HANDBOOK_REFS.exists():
+        pytest.skip("no handbook refs yet")
+    refs = handbook_refs()
+    ids = {e["id"] for f in BANK.glob("*.json") for e in load_file(f)}
+    assert ids <= set(refs), sorted(ids - set(refs))[:10]
