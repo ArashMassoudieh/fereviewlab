@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" width="500" height="300">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="500" height="300" fill="#fff"/>
+<line x1="30" y1="250" x2="470" y2="250" class="o"/>
+<rect x="30" y="250" width="440" height="8" style="fill:url(#hatch);stroke:none"/>
+<rect x="311" y="40" width="12" height="156.60403212206884" style="fill:url(#hatch);stroke:none"/>
+<line x1="311" y1="40" x2="311" y2="196.60403212206884" class="o"/>
+<polygon points="210,198.97133405122236 310,216.60403212206884 310,70 210,70" class="o" style="fill:#e4e4e4"/>
+<polygon points="90,250 420,250 420,236 90,177.81209636620656" class="o" style="fill:#f2e2b0"/>
+<text x="260.0" y="120" text-anchor="middle" class="s">block</text>
+<line x1="260.0" y1="10" x2="260.0" y2="66" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="268.0" y="30" text-anchor="start" class="i">W</text>
+<line x1="20" y1="228" x2="86" y2="228" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="16" y="232" text-anchor="end" class="i">P</text>
+<text x="334" y="60" text-anchor="start" class="s">guide</text>
+<text x="140" y="238" text-anchor="middle" class="s">wedge</text>
+<path d="M310,236 L420,236" class="dash" style="fill:none"/>
+<text x="370" y="248" text-anchor="middle" class="s">10°</text>
+</svg>

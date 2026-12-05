@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 0 510 310" width="510" height="310">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="-10" width="510" height="310" fill="#fff"/>
+<polygon points="90,250 222,250 156.0,52" class="o" style="fill:#e4e4e4"/>
+<line x1="60" y1="250" x2="282" y2="250" class="dash"/>
+<text x="286" y="254" text-anchor="start" class="s">base axis</text>
+<line x1="60" y1="184.0" x2="282" y2="184.0" class="dash"/>
+<text x="286" y="188.0" text-anchor="start" class="s">centroidal axis, I = bh³/36</text>
+<line x1="60" y1="52" x2="282" y2="52" class="dash"/>
+<text x="286" y="56" text-anchor="start" class="s">axis through apex</text>
+<circle cx="156.0" cy="184.0" r="3.5" fill="#111"/>
+<line x1="76" y1="184.0" x2="76" y2="250" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="68" y="222.0" text-anchor="end">h/3 = 3 in</text>
+<line x1="76" y1="52" x2="76" y2="184.0" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="68" y="123.0" text-anchor="end">2h/3 = 6 in</text>
+<text x="286" y="270" text-anchor="start" class="s">I = bh³/12</text>
+<line x1="90" y1="276" x2="222" y2="276" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="156.0" y="294" text-anchor="middle">b = 6 in</text>
+</svg>

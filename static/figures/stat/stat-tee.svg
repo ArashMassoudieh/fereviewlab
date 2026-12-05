@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270" width="400" height="270">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="400" height="270" fill="#fff"/>
+<rect x="184.0" y="70" width="32" height="160" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<rect x="136.0" y="38" width="128" height="32" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<line x1="136.0" y1="22" x2="264.0" y2="22" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="200.0" y="15" text-anchor="middle">8 in</text>
+<line x1="184.0" y1="252" x2="216.0" y2="252" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="200.0" y="270" text-anchor="middle">2 in</text>
+<line x1="286.0" y1="38" x2="286.0" y2="70" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="294.0" y="59.0" text-anchor="start">2 in</text>
+<line x1="144.0" y1="70" x2="144.0" y2="230" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="136.0" y="155.0" text-anchor="end">10 in</text>
+</svg>

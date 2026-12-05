@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 290" width="450" height="290">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="450" height="290" fill="#fff"/>
+<rect x="30" y="230" width="60" height="10" style="fill:url(#hatch);stroke:none"/>
+<line x1="30" y1="230" x2="90" y2="230" class="o"/>
+<polygon points="52,230 68,230 68,78 300,78 300,62 52,62" class="o" style="fill:#e4e4e4"/>
+<circle cx="60" cy="226" r="3" class="o" style="fill:#111"/>
+<text x="46" y="222" text-anchor="end">O</text>
+<line x1="239.37822173508928" y1="35.00000000000001" x2="300" y2="70" stroke="#111" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="222" y="30" text-anchor="end">500 lb</text>
+<line x1="300" y1="70" x2="362" y2="70" class="dash"/>
+<line x1="300" y1="70" x2="351.9615242270663" y2="100.0" class="dash"/>
+<text x="364" y="92" text-anchor="start">30°</text>
+<line x1="60" y1="262" x2="300" y2="262" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="180.0" y="280" text-anchor="middle">6 ft</text>
+<line x1="400" y1="70" x2="400" y2="230" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="408" y="155.0" text-anchor="start">4 ft</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" width="480" height="340">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="480" height="340" fill="#fff"/>
+<line x1="70" y1="250" x2="226" y2="42" stroke="#e4e4e4" stroke-width="12" stroke-linecap="round"/>
+<line x1="382" y1="250" x2="226" y2="42" stroke="#e4e4e4" stroke-width="12" stroke-linecap="round"/>
+<line x1="70" y1="250" x2="226" y2="42" class="o"/>
+<line x1="382" y1="250" x2="226" y2="42" class="o"/>
+<polygon points="70,250 58,268 82,268" class="o" style="fill:#fff"/>
+<line x1="50" y1="268" x2="90" y2="268" class="o"/>
+<rect x="50" y="268" width="40" height="8" style="fill:url(#hatch);stroke:none"/>
+<circle cx="70" cy="250" r="4.5" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<polygon points="382,250 370,268 394,268" class="o" style="fill:#fff"/>
+<line x1="362" y1="268" x2="402" y2="268" class="o"/>
+<rect x="362" y="268" width="40" height="8" style="fill:url(#hatch);stroke:none"/>
+<circle cx="382" cy="250" r="4.5" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<circle cx="226" cy="42" r="4.5" fill="#fff" stroke="#111" stroke-width="1.5"/>
+<circle cx="148.0" cy="146" r="3.5" fill="#111"/>
+<line x1="148.0" y1="76" x2="148.0" y2="140" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="140.0" y="94" text-anchor="end">900 lb</text>
+<text x="54" y="254" text-anchor="end">A</text>
+<text x="398" y="254" text-anchor="start">B</text>
+<text x="226" y="30" text-anchor="middle">C</text>
+<text x="158.0" y="158" text-anchor="start">D</text>
+<line x1="70" y1="280" x2="70" y2="304" class="dim"/>
+<line x1="226" y1="280" x2="226" y2="304" class="dim"/>
+<line x1="382" y1="280" x2="382" y2="304" class="dim"/>
+<line x1="70" y1="298" x2="226" y2="298" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="148.0" y="316" text-anchor="middle">3 ft</text>
+<line x1="226" y1="298" x2="382" y2="298" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="304.0" y="316" text-anchor="middle">3 ft</text>
+<line x1="234" y1="42" x2="438" y2="42" class="dim"/>
+<line x1="408" y1="250" x2="438" y2="250" class="dim"/>
+<line x1="432" y1="42" x2="432" y2="250" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="440" y="151.0" text-anchor="start">4 ft</text>
+</svg>

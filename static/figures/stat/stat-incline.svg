@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 270" width="420" height="270">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="420" height="270" fill="#fff"/>
+<polygon points="50,230 340.01849185172796,230 340.01849185172796,94.76215624297618" class="o" style="fill:#fff"/>
+<rect x="50" y="230" width="290.01849185172796" height="8" style="fill:url(#hatch);stroke:none"/>
+<polygon points="209.5101705184504,155.6191859336369 272.9517156110159,126.03590761178795 253.51127557094372,84.34574940810205 190.06973047837823,113.92902772995102" class="o" style="fill:#e4e4e4"/>
+<text x="231.51072304469704" y="124.98246767086948" text-anchor="middle">50 kg</text>
+<line x1="127.28532753548231" y1="168.58356777104993" x2="197.977334924341" y2="135.61934335527536" stroke="#111" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="121.8474808132624" y="165.11927734149413" text-anchor="end" class="i">P</text>
+<text x="110" y="222" text-anchor="start">25°</text>
+<text x="280.01849185172796" y="190" text-anchor="end">μs = 0.35</text>
+</svg>

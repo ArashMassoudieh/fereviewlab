@@ -54,6 +54,15 @@ SKILLS["ECON"] = [
     "Analyses",
     "Uncertainty",
 ]
+SKILLS["STAT"] = [
+    "Resultants of force systems",
+    "Equivalent force systems",
+    "Equilibrium of rigid bodies",
+    "Frames and trusses",
+    "Centroid of area",
+    "Area moments of inertia",
+    "Static friction",
+]
 SKILLS["WRE"] = [
     "Basic hydrology",
     "Basic hydraulics",

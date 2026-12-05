@@ -12,7 +12,7 @@ from .services import AttemptError, finalize, start_skill_practice
 @pytest.fixture
 def bank(db):
     """The Fluid Mechanics bank (skills of 4, 5, 8 and 8 questions) plus 12 Statics questions."""
-    entries = flm_entries() + other_domain_entries("STAT", "Statics", 12, "STAT")
+    entries = flm_entries() + other_domain_entries("STAT", "Static friction", 12, "STAT")
     import_questions(entries, status=Question.Status.APPROVED)
 
 

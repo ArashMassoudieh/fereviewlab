@@ -71,7 +71,7 @@ def test_last_part_offers_the_quiz(client, lesson, bank, student):
 
 def test_lesson_quiz_uses_only_its_subject(lesson, bank, student):
     # Questions from another subject must never appear in the Fluid Mechanics quiz.
-    import_questions(other_domain_entries("STAT", "Statics", 30, "STAT"), status=Question.Status.APPROVED)
+    import_questions(other_domain_entries("STAT", "Static friction", 30, "STAT"), status=Question.Status.APPROVED)
     attempt = start_attempt(student, lesson.quiz)
     domains = set(attempt.items.values_list("question__domain", flat=True))
     assert domains == {"FLM"} and attempt.items.count() == 25
@@ -156,7 +156,7 @@ def test_every_subject_module_is_consistent():
         header = json.loads(text.split("---")[1])
         assert header["domain"] in DOMAINS, path.name
         modules[header["domain"]].append((header, text))
-    assert {"MTH", "ETH", "ECON", "FLM", "WRE"} <= set(modules)
+    assert {"MTH", "ETH", "ECON", "STAT", "FLM", "WRE"} <= set(modules)
     # Minutes of reading: about two hours for heavily tested subjects, about one hour for Ethics, in between for Economics.
     expected = {"ETH": (50, 80), "ECON": (70, 100)}
     for domain, parts in modules.items():

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" width="400" height="210">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="400" height="210" fill="#fff"/>
+<circle cx="50" cy="150" r="14" class="o" style="fill:#fff"/>
+<circle cx="50" cy="150" r="3" class="o" style="fill:#111"/>
+<text x="48" y="184" text-anchor="middle">O</text>
+<line x1="50" y1="150" x2="300" y2="120" class="o"/>
+<line x1="54" y1="158" x2="302" y2="128" class="thin"/>
+<line x1="300" y1="120" x2="349.64384192434613" y2="114.04273896907847" class="dash"/>
+<line x1="338.381219873792" y1="195.84116270864808" x2="300" y2="120" stroke="#111" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="328.381219873792" y="187.84116270864808" text-anchor="end">60 lb</text>
+<text x="330" y="150" text-anchor="start">70°</text>
+<text x="175.0" y="165.0" text-anchor="middle">15 in</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" width="500" height="300">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="500" height="300" fill="#fff"/>
+<polygon points="50,260 412.52311481465995,260 412.52311481465995,90.95269530372022" class="o" style="fill:#fff"/>
+<rect x="50" y="260" width="362.52311481465995" height="8" style="fill:url(#hatch);stroke:none"/>
+<polygon points="222.19847953696348,179.7025302692671 294.70310249989546,145.89306933001114 272.7269528893791,98.76506440410535 200.22232992644712,132.5745253433613" class="o" style="fill:#e4e4e4"/>
+<circle cx="247.4627162131713" cy="139.23379733668622" r="3.5" fill="#111"/>
+<line x1="247.4627162131713" y1="139.23379733668622" x2="247.4627162131713" y2="219.23379733668622" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="255.4627162131713" y="215.23379733668622" text-anchor="start" class="i">W</text>
+<line x1="258.45079101842947" y1="162.7977997996391" x2="228.86751269658052" y2="99.35625470707362" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="217.4865666026549" y="92.10579241078041" text-anchor="end" class="i">N</text>
+<line x1="298.3283336480421" y1="144.20259628304834" x2="349.08156972209446" y2="120.53597362556917" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="354.51941644431434" y="134.00026405512497" text-anchor="start" class="i">F</text>
+<line x1="138.7057817687733" y1="189.94798874557014" x2="207.58517358355869" y2="157.829000853277" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="131.45531947248008" y="187.32893483949573" text-anchor="end" class="i">P</text>
+<path d="M110,260 A60,60 0 0,0 104.37846722219899,234.64290429555803" class="thin" style="fill:none"/>
+<text x="120" y="250" text-anchor="start" class="s">25°</text>
+</svg>

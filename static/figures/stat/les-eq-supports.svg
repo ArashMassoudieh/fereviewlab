@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 230" width="660" height="230">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="660" height="230" fill="#fff"/>
+<text x="110" y="24" text-anchor="middle">Roller</text>
+<rect x="30" y="90" width="160" height="14" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<polygon points="110,104 98,118 122,118" class="o" style="fill:#fff"/>
+<circle cx="104" cy="122" r="4" class="thin" style="fill:#fff"/>
+<circle cx="116" cy="122" r="4" class="thin" style="fill:#fff"/>
+<line x1="92" y1="126" x2="128" y2="126" class="o"/>
+<rect x="92" y="126" width="36" height="7" style="fill:url(#hatch);stroke:none"/>
+<line x1="110" y1="200" x2="110" y2="152" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="118" y="196" text-anchor="start" class="i">R</text>
+<text x="110" y="222" text-anchor="middle" class="s">1 unknown (⊥ to surface)</text>
+<text x="330" y="24" text-anchor="middle">Pin (hinge)</text>
+<rect x="250" y="90" width="160" height="14" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<polygon points="330,104 318,122 342,122" class="o" style="fill:#fff"/>
+<line x1="312" y1="122" x2="348" y2="122" class="o"/>
+<rect x="312" y="122" width="36" height="7" style="fill:url(#hatch);stroke:none"/>
+<line x1="330" y1="200" x2="330" y2="152" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="338" y="196" text-anchor="start" class="i">A<tspan font-size='10' dy='3'>y</tspan></text>
+<line x1="270" y1="140" x2="312" y2="140" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="266" y="145" text-anchor="end" class="i">A<tspan font-size='10' dy='3'>x</tspan></text>
+<text x="330" y="222" text-anchor="middle" class="s">2 unknowns</text>
+<text x="550" y="24" text-anchor="middle">Fixed</text>
+<rect x="470" y="60" width="16" height="90" style="fill:url(#hatch);stroke:none"/>
+<line x1="486" y1="60" x2="486" y2="150" class="o"/>
+<rect x="486" y="90" width="140" height="14" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<line x1="500" y1="190" x2="500" y2="106" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="508" y="186" text-anchor="start" class="i">A<tspan font-size='10' dy='3'>y</tspan></text>
+<line x1="600" y1="135" x2="516" y2="135" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="604" y="140" text-anchor="start" class="i">A<tspan font-size='10' dy='3'>x</tspan></text>
+<path d="M499.0,119.5 A26,26 0 0,0 499.0,74.5" fill="none" stroke="#111" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="522" y="72" text-anchor="start" class="i">M<tspan font-size='10' dy='3'>A</tspan></text>
+<text x="550" y="222" text-anchor="middle" class="s">3 unknowns</text>
+</svg>

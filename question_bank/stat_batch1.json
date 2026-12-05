@@ -1,0 +1,946 @@
+{
+  "questions": [
+    {
+      "id": "STAT-0001",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Resultants of force systems",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Two forces act at a point as shown: F₁ = 300 N along the x axis and F₂ = 500 N at 60° above it. The magnitude of their resultant is most nearly:",
+      "explanation": "Add components:\n\n\\[R_x = 300 + 500\\cos 60^\\circ = 550\\ \\text{N}, \\qquad R_y = 500\\sin 60^\\circ = 433.0\\ \\text{N}\\]\n\n\\[R = \\sqrt{550^2 + 433.0^2} = 700\\ \\text{N}\\]\n\nEquivalently, the law of cosines with the 120° angle *opposite* R in the force triangle: \\(R^2 = 300^2 + 500^2 - 2(300)(500)\\cos 120^\\circ\\).",
+      "figure": "stat/stat-two-forces.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "583 N",
+          "correct": false,
+          "rationale": "This combines the forces as if they were perpendicular."
+        },
+        {
+          "label": "B",
+          "text": "700 N",
+          "correct": true,
+          "rationale": "Rx = 300 + 500 cos 60° = 550 N, Ry = 500 sin 60° = 433 N, R = √(550² + 433²) = 700 N."
+        },
+        {
+          "label": "C",
+          "text": "800 N",
+          "correct": false,
+          "rationale": "This adds the magnitudes as if the forces were collinear."
+        },
+        {
+          "label": "D",
+          "text": "983 N",
+          "correct": false,
+          "rationale": "This adds the components instead of combining them with the Pythagorean theorem."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0002",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Resultants of force systems",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Three forces act at a point: 200 lb in the +x direction, 150 lb in the +y direction, and 100 lb directed down and to the left at 45° below the −x axis. The angle of the resultant, measured counterclockwise from the +x axis, is most nearly:",
+      "explanation": "The 100 lb force has components \\((-70.7, -70.7)\\) lb.\n\n\\[R_x = 200 - 70.7 = 129.3\\ \\text{lb}, \\qquad R_y = 150 - 70.7 = 79.3\\ \\text{lb}\\]\n\n\\[\\theta = \\tan^{-1}\\frac{R_y}{R_x} = \\tan^{-1}\\frac{79.3}{129.3} = 31.5^\\circ\\]\n\nBoth components are positive, so the resultant is in the first quadrant (152 lb).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "31.5°",
+          "correct": true,
+          "rationale": "Rx = 200 − 70.7 = 129.3 lb, Ry = 150 − 70.7 = 79.3 lb; θ = tan⁻¹(79.3/129.3) = 31.5°."
+        },
+        {
+          "label": "B",
+          "text": "36.9°",
+          "correct": false,
+          "rationale": "This leaves out the 100 lb force."
+        },
+        {
+          "label": "C",
+          "text": "39.2°",
+          "correct": false,
+          "rationale": "This adds the 100 lb force's components instead of subtracting them; it points down and left."
+        },
+        {
+          "label": "D",
+          "text": "58.5°",
+          "correct": false,
+          "rationale": "This inverts the ratio, tan⁻¹(Rx/Ry), which gives the angle from the y axis."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0003",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Resultants of force systems",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A 60 lb force is applied at the end of a 15 in wrench handle at 70° to the handle, as shown. The moment of the force about the bolt at O is most nearly:",
+      "explanation": "Only the component perpendicular to the handle creates a moment about O:\n\n\\[M_O = F\\,(d \\sin\\theta) = 60(15)\\sin 70^\\circ = 846\\ \\text{lb-in}\\ (70.5\\ \\text{lb-ft})\\]\n\n\\(d\\sin\\theta\\) is the perpendicular distance from O to the force's line of action.",
+      "figure": "stat/stat-wrench.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "70.5 lb·in",
+          "correct": false,
+          "rationale": "This is the moment in lb·ft, labeled with the wrong unit."
+        },
+        {
+          "label": "B",
+          "text": "308 lb·in",
+          "correct": false,
+          "rationale": "This uses cos 70°; the moment uses the component perpendicular to the handle, F sin 70°."
+        },
+        {
+          "label": "C",
+          "text": "846 lb·in",
+          "correct": true,
+          "rationale": "M = F·d·sin θ = 60(15) sin 70° = 846 lb·in."
+        },
+        {
+          "label": "D",
+          "text": "900 lb·in",
+          "correct": false,
+          "rationale": "This ignores the angle, as if the force were perpendicular to the handle."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0004",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Resultants of force systems",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A force F = 300j − 100k N acts at the point (2, 0, 1) m. The magnitude of its moment about the origin is most nearly:",
+      "explanation": "\\[\\mathbf M = \\mathbf r \\times \\mathbf F = \\begin{vmatrix} \\mathbf i & \\mathbf j & \\mathbf k \\\\ 2 & 0 & 1 \\\\ 0 & 300 & -100 \\end{vmatrix}\\]\n\n\\[\\mathbf M = [0(-100) - 1(300)]\\,\\mathbf i - [2(-100) - 1(0)]\\,\\mathbf j + [2(300) - 0]\\,\\mathbf k = -300\\mathbf i + 200\\mathbf j + 600\\mathbf k\\ \\text{N-m}\\]\n\n\\[|\\mathbf M| = \\sqrt{300^2 + 200^2 + 600^2} = 700\\ \\text{N-m}\\]\n\nWatch the minus sign on the j term.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "600 N·m",
+          "correct": false,
+          "rationale": "This is only the z component of the moment."
+        },
+        {
+          "label": "B",
+          "text": "700 N·m",
+          "correct": true,
+          "rationale": "M = r × F = (-300, 200, 600) N·m, |M| = 700 N·m."
+        },
+        {
+          "label": "C",
+          "text": "707 N·m",
+          "correct": false,
+          "rationale": "This multiplies |r| by |F|, which assumes r and F are perpendicular; they aren't."
+        },
+        {
+          "label": "D",
+          "text": "1,100 N·m",
+          "correct": false,
+          "rationale": "This adds the absolute values of the components instead of taking the vector magnitude."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0005",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Equivalent force systems",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The 500 lb force shown acts at 30° below the horizontal at a point 6 ft right of and 4 ft above O. When it is replaced by an equivalent force and couple at O, the magnitude of the couple is most nearly:",
+      "explanation": "Resolve the force: \\(F_x = 500\\cos 30^\\circ = 433\\) lb (to the right), \\(F_y = -500\\sin 30^\\circ = -250\\) lb (down).\n\n\\[M_O = xF_y - yF_x = 6(-250) - 4(433) = -1{,}500 - 1{,}732 = -3{,}232\\ \\text{lb-ft}\\]\n\nThe negative sign means clockwise. Check it physically: the downward component and the rightward component, both acting above and to the right of O, each turn the bracket clockwise, so their moments add. The equivalent system at O is the same 500 lb force plus a 3,232 lb·ft clockwise couple.",
+      "figure": "stat/stat-bracket.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "232 lb·ft",
+          "correct": false,
+          "rationale": "This gives the two component moments opposite signs; both turn the bracket clockwise about O."
+        },
+        {
+          "label": "B",
+          "text": "1,500 lb·ft",
+          "correct": false,
+          "rationale": "This includes only the vertical component's moment."
+        },
+        {
+          "label": "C",
+          "text": "3,230 lb·ft",
+          "correct": true,
+          "rationale": "M_O = x·Fy − y·Fx = 6(−250) − 4(433) = -3232 lb·ft, so 3,232 lb·ft clockwise."
+        },
+        {
+          "label": "D",
+          "text": "3,610 lb·ft",
+          "correct": false,
+          "rationale": "This multiplies the force by the straight-line distance to O, which isn't perpendicular to the force."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0006",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Equivalent force systems",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The beam shown carries a distributed load that increases linearly from 2 kN/m at A to 6 kN/m at B over 6 m. The resultant of the load acts at a distance from A of most nearly:",
+      "explanation": "Split the trapezoid into a rectangle and a triangle:\n\n| Part | Force (kN) | Location from A (m) |\n|---|---|---|\n| Rectangle, 2 kN/m × 6 m | 12 | 3 |\n| Triangle, (6 − 2)/2 × 6 | 12 | 4 (two-thirds of the way to the high end) |\n\n\\[\\bar x = \\frac{12(3) + 12(4)}{24} = 3.5\\ \\text{m}\\]\n\nThe resultant (24 kN) lies on the heavier side of center, as expected.",
+      "figure": "stat/stat-trapezoid.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "2.5 m",
+          "correct": false,
+          "rationale": "This puts the triangle's centroid at L/3 from A; it is at 2L/3 from A, nearer the large end."
+        },
+        {
+          "label": "B",
+          "text": "3.0 m",
+          "correct": false,
+          "rationale": "This is the midpoint, which would be right only for a uniform load."
+        },
+        {
+          "label": "C",
+          "text": "3.5 m",
+          "correct": true,
+          "rationale": "Rectangle 12 kN at 3 m plus triangle 12 kN at 4 m: x = (12·3 + 12·4)/24 = 3.5 m."
+        },
+        {
+          "label": "D",
+          "text": "4.0 m",
+          "correct": false,
+          "rationale": "This uses the triangle's centroid alone, ignoring the uniform 2 kN/m part."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0007",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Equivalent force systems",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "At point A on a horizontal beam, a 10 kip downward force acts together with a 30 kip·ft clockwise couple. The single force equivalent to this system is a 10 kip downward force located:",
+      "explanation": "The single force must have the same moment about A as the original system:\n\n\\[F d = M \\quad\\Rightarrow\\quad d = \\frac{30}{10} = 3\\ \\text{ft}\\]\n\n**Direction:** a downward force placed to the right of A turns the beam clockwise about A, matching the couple. So the force is 3 ft to the right.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "3 ft to the right of A",
+          "correct": true,
+          "rationale": "A downward force to the right of A produces a clockwise moment about A; d = M/F = 30/10 = 3 ft."
+        },
+        {
+          "label": "B",
+          "text": "3 ft to the left of A",
+          "correct": false,
+          "rationale": "A downward force to the left of A produces a counterclockwise moment about A, opposite to the given couple."
+        },
+        {
+          "label": "C",
+          "text": "0.33 ft to the right of A",
+          "correct": false,
+          "rationale": "This divides F by M; the offset is d = M/F."
+        },
+        {
+          "label": "D",
+          "text": "30 ft to the right of A",
+          "correct": false,
+          "rationale": "This multiplies instead of dividing: the moment arm is M/F, not M·F."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0008",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Equilibrium of rigid bodies",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The 12 ft simply supported beam shown carries a uniform load of 2 kips/ft over its full length and a 9 kip concentrated load 4 ft from A. The vertical reaction at A is most nearly:",
+      "explanation": "Replace the uniform load with its resultant, \\(2(12) = 24\\) kips at the midspan (6 ft).\n\n\\[\\Sigma M_A = 0:\\quad 12R_B - 9(4) - 24(6) = 0 \\quad\\Rightarrow\\quad R_B = 15\\ \\text{kips}\\]\n\n\\[\\Sigma F_y = 0:\\quad R_A = 9 + 24 - 15 = 18\\ \\text{kips}\\]\n\nCheck with \\(\\Sigma M_B\\): \\(12R_A = 9(8) + 24(6) = 216\\), so \\(R_A = 18\\) kips. ✓",
+      "figure": "stat/stat-beam-ss.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "6.0 kips",
+          "correct": false,
+          "rationale": "This includes only the 9 kip load and leaves out the uniform load."
+        },
+        {
+          "label": "B",
+          "text": "15.0 kips",
+          "correct": false,
+          "rationale": "This is the reaction at B."
+        },
+        {
+          "label": "C",
+          "text": "16.5 kips",
+          "correct": false,
+          "rationale": "This splits the total load equally, but the 9 kip load is closer to A."
+        },
+        {
+          "label": "D",
+          "text": "18.0 kips",
+          "correct": true,
+          "rationale": "ΣM_A = 0: 12R_B = 9(4) + 24(6), R_B = 15 kips; R_A = 33 − 15 = 18 kips."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0009",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Equilibrium of rigid bodies",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The 3 m cantilever shown carries a uniform load of 5 kN/m and a 10 kN load at its free end. The magnitude of the moment reaction at the fixed support A is most nearly:",
+      "explanation": "The uniform load's resultant is \\(5(3) = 15\\) kN acting at 1.5 m from the wall.\n\n\\[\\Sigma M_A = 0:\\quad M_A = 15(1.5) + 10(3) = 22.5 + 30 = 52.5\\ \\text{kN-m}\\]\n\nThe vertical reaction is \\(15 + 10 = 25\\) kN. A fixed support supplies a moment as well as forces.",
+      "figure": "stat/stat-cantilever.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "30.0 kN·m",
+          "correct": false,
+          "rationale": "This includes only the tip load."
+        },
+        {
+          "label": "B",
+          "text": "35.6 kN·m",
+          "correct": false,
+          "rationale": "This uses wL²/8, the midspan moment of a simply supported beam, for the uniform load."
+        },
+        {
+          "label": "C",
+          "text": "52.5 kN·m",
+          "correct": true,
+          "rationale": "M_A = 5(3)(1.5) + 10(3) = 22.5 + 30 = 52.5 kN·m."
+        },
+        {
+          "label": "D",
+          "text": "75.0 kN·m",
+          "correct": false,
+          "rationale": "This places the 15 kN resultant of the uniform load at the free end instead of at its centroid (1.5 m)."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0010",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Equilibrium of rigid bodies",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 200 lb sign hangs from two cables as shown. Cable 1 makes 30° with the horizontal ceiling and Cable 2 makes 45°. The tension in Cable 2 is most nearly:",
+      "explanation": "Free-body diagram of the joint where the cables meet:\n\n\\[\\Sigma F_x = 0:\\quad T_1\\cos 30^\\circ = T_2\\cos 45^\\circ \\quad\\Rightarrow\\quad T_1 = 0.8165\\,T_2\\]\n\n\\[\\Sigma F_y = 0:\\quad T_1\\sin 30^\\circ + T_2\\sin 45^\\circ = 200\\]\n\n\\[(0.8165)(0.5)T_2 + 0.7071\\,T_2 = 200 \\quad\\Rightarrow\\quad T_2 = 179\\ \\text{lb},\\ T_1 = 146\\ \\text{lb}\\]\n\nThe steeper cable carries more of the load. Lami's theorem, \\(T/\\sin(\\text{opposite angle})\\) equal for all three forces, gives the same result.",
+      "figure": "stat/stat-cables.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "146 lb",
+          "correct": false,
+          "rationale": "This is the tension in Cable 1."
+        },
+        {
+          "label": "B",
+          "text": "179 lb",
+          "correct": true,
+          "rationale": "ΣFx: T₁ cos 30° = T₂ cos 45°; ΣFy: T₁ sin 30° + T₂ sin 45° = 200. Solving: T₂ = 179 lb, T₁ = 146 lb."
+        },
+        {
+          "label": "C",
+          "text": "200 lb",
+          "correct": false,
+          "rationale": "This sets the cable tension equal to the weight; each cable carries only part of it, at an angle."
+        },
+        {
+          "label": "D",
+          "text": "283 lb",
+          "correct": false,
+          "rationale": "This gives all 200 lb to Cable 2, ignoring Cable 1."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0011",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Equilibrium of rigid bodies",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The beam shown is supported by a pin at A and a roller at B, 8 m apart, and overhangs 2 m past B. It carries 15 kN at midspan and 20 kN at the free end. The reaction at B is most nearly:",
+      "explanation": "\\[\\Sigma M_A = 0:\\quad 8R_B - 15(4) - 20(10) = 0 \\quad\\Rightarrow\\quad R_B = \\frac{260}{8} = 32.5\\ \\text{kN}\\]\n\n\\[\\Sigma F_y = 0:\\quad R_A = 35 - 32.5 = 2.5\\ \\text{kN}\\]\n\nThe overhang load acts like a lever about B, which reduces the reaction at A. With a larger overhang load, A could even be pulled downward.",
+      "figure": "stat/stat-overhang.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "17.5 kN",
+          "correct": false,
+          "rationale": "This splits the total load equally between the supports."
+        },
+        {
+          "label": "B",
+          "text": "26.0 kN",
+          "correct": false,
+          "rationale": "This uses the 10 m beam length as the lever arm of R_B; B is 8 m from A."
+        },
+        {
+          "label": "C",
+          "text": "27.5 kN",
+          "correct": false,
+          "rationale": "This gives B all of the overhang load plus half the midspan load; the overhang load also lifts A, putting more than 20 kN on B."
+        },
+        {
+          "label": "D",
+          "text": "32.5 kN",
+          "correct": true,
+          "rationale": "ΣM_A = 0: 8R_B = 15(4) + 20(10), R_B = 32.5 kN."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0012",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Frames and trusses",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The truss shown carries 12 kN at its apex C. The force in member AC is:",
+      "explanation": "By symmetry each reaction is 6 kN. Member AC rises 3 m over 4 m, so its length ratio is 3-4-5.\n\n**Joint A:**\n\n\\[\\Sigma F_y = 0:\\quad 6 + \\tfrac35 F_{AC} = 0 \\quad\\Rightarrow\\quad F_{AC} = -10\\ \\text{kN}\\]\n\n\\[\\Sigma F_x = 0:\\quad F_{AB} + \\tfrac45 F_{AC} = 0 \\quad\\Rightarrow\\quad F_{AB} = +8\\ \\text{kN}\\]\n\nAssuming tension positive, AC = −10 kN, i.e., **10 kN compression**, and AB = 8 kN tension.",
+      "figure": "stat/stat-truss-tri.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "10 kN (tension)",
+          "correct": false,
+          "rationale": "The magnitude is right, but AC pushes on joint A to balance the upward reaction; it is in compression. AB is the member in tension."
+        },
+        {
+          "label": "B",
+          "text": "10 kN (compression)",
+          "correct": true,
+          "rationale": "At joint A: 6 kN up from the reaction balances the vertical component of AC, (3/5)F = 6, so F = 10 kN, pushing on the joint (compression)."
+        },
+        {
+          "label": "C",
+          "text": "8 kN (tension)",
+          "correct": false,
+          "rationale": "This is the force in the bottom chord AB, the horizontal component of AC."
+        },
+        {
+          "label": "D",
+          "text": "6 kN (compression)",
+          "correct": false,
+          "rationale": "This is the reaction at A, the vertical component of AC. The member force is larger: 6/(3/5)."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0013",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Frames and trusses",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The Pratt truss shown has four 4 m panels, a depth of 3 m, and 10 kN loads at L1, L2, and L3. Using the section shown, the force in top-chord member U1U2 is most nearly:",
+      "explanation": "Reactions by symmetry: \\(R_{L0} = R_{L4} = 15\\) kN.\n\nCut through U1U2, U1L2 and L1L2 and keep the left part. The diagonal U1L2 and the bottom chord L1L2 both pass through **L2**, so take moments there:\n\n\\[\\Sigma M_{L2} = 0:\\quad 15(8) - 10(4) + F_{U1U2}(3) = 0 \\quad\\Rightarrow\\quad F_{U1U2} = -26.7\\ \\text{kN}\\]\n\nThe negative sign (with tension assumed) means **26.7 kN compression**: top chords of a simply supported truss are in compression, like the top of a beam.\n\nShortcut: chord force = bending moment at the opposite joint ÷ truss depth = 80/3.",
+      "figure": "stat/stat-truss-pratt.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "10.0 kN",
+          "correct": false,
+          "rationale": "This divides the 80 kN·m moment by 8 m; the top chord's lever arm about L2 is the 3 m depth."
+        },
+        {
+          "label": "B",
+          "text": "13.3 kN",
+          "correct": false,
+          "rationale": "This includes only the 10 kN load's moment and leaves out the reaction."
+        },
+        {
+          "label": "C",
+          "text": "20.0 kN",
+          "correct": false,
+          "rationale": "This takes moments about U1 (15 × 4/3), which gives the bottom-chord force in L1L2, not the top chord."
+        },
+        {
+          "label": "D",
+          "text": "26.7 kN",
+          "correct": true,
+          "rationale": "R = 15 kN. ΣM about L2 for the left part: 15(8) − 10(4) − F(3) = 0, F = 26.7 kN (compression)."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0014",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Frames and trusses",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "In a truss, a joint with no external load or support connects three members, two of which are collinear. The force in the third (non-collinear) member is:",
+      "explanation": "Take axes along and perpendicular to the two collinear members. Perpendicular to their line, the only force at the joint is the component of the third member, so\n\n\\[\\Sigma F_\\perp = 0:\\quad F_3 \\sin\\theta = 0 \\quad\\Rightarrow\\quad F_3 = 0\\]\n\nThe other zero-force rule: at an unloaded joint with only **two non-collinear** members, both are zero. Spotting zero-force members first saves time on the exam.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Zero",
+          "correct": true,
+          "rationale": "Summing forces perpendicular to the two collinear members leaves only the third member's force, so it must be zero."
+        },
+        {
+          "label": "B",
+          "text": "Equal to the force in each collinear member",
+          "correct": false,
+          "rationale": "The collinear members carry equal forces to each other, but the third member gets nothing."
+        },
+        {
+          "label": "C",
+          "text": "Half the force in the collinear members",
+          "correct": false,
+          "rationale": "No component of the collinear members acts perpendicular to their line, so nothing balances the third member."
+        },
+        {
+          "label": "D",
+          "text": "Impossible to find without the truss's loads",
+          "correct": false,
+          "rationale": "This joint rule holds for any loading, as long as the joint itself is unloaded."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0015",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Frames and trusses",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Bar ABC is pinned to the wall at A and supported by strut BD, which is pinned at both ends. A 600 lb load hangs at C. The force in strut BD is most nearly:",
+      "explanation": "Strut BD is pinned at both ends with no load between, so it is a **two-force member**: its force acts along the line DB, which rises 3 ft over 4 ft (a 3-4-5 triangle).\n\n\\[\\Sigma M_A = 0:\\quad \\tfrac35 F_{BD}(4) - 600(6) = 0 \\quad\\Rightarrow\\quad F_{BD} = 1{,}500\\ \\text{lb}\\]\n\nThe strut pushes up on the bar, so it is in compression. Its components are 900 lb vertical and 1,200 lb horizontal.",
+      "figure": "stat/stat-strut.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "900 lb",
+          "correct": false,
+          "rationale": "This is only the vertical component of the strut force."
+        },
+        {
+          "label": "B",
+          "text": "1,120 lb",
+          "correct": false,
+          "rationale": "This divides the vertical component by cos θ (4/5) instead of sin θ (3/5)."
+        },
+        {
+          "label": "C",
+          "text": "1,200 lb",
+          "correct": false,
+          "rationale": "This is the horizontal component of the strut force."
+        },
+        {
+          "label": "D",
+          "text": "1,500 lb",
+          "correct": true,
+          "rationale": "BD is a two-force member along its own 3-4-5 line. ΣM_A: (3/5)F(4) = 600(6), F = 1,500 lb (compression)."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0016",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Frames and trusses",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A pair of pliers has its pin 4 in from where the hand squeezes and 1 in from where the jaws grip. A 20 lb squeeze on each handle produces a gripping force at the jaws of:",
+      "explanation": "Take one half of the pliers as a free body and sum moments about the pin:\n\n\\[F_{\\text{jaw}}(1) = 20(4) \\quad\\Rightarrow\\quad F_{\\text{jaw}} = 80\\ \\text{lb}\\]\n\nThe pin carries the sum, \\(20 + 80 = 100\\) lb. A machine like this multiplies force by the ratio of the lever arms.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "5 lb",
+          "correct": false,
+          "rationale": "This inverts the lever ratio."
+        },
+        {
+          "label": "B",
+          "text": "20 lb",
+          "correct": false,
+          "rationale": "This assumes the jaws grip with the same force as the hand."
+        },
+        {
+          "label": "C",
+          "text": "80 lb",
+          "correct": true,
+          "rationale": "ΣM about the pin for one half: F(1) = 20(4), F = 80 lb."
+        },
+        {
+          "label": "D",
+          "text": "100 lb",
+          "correct": false,
+          "rationale": "This is the force on the pin (20 + 80), not the gripping force."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0017",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Centroid of area",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "For the T-section shown (an 8 in × 2 in flange on a 2 in × 10 in web), the distance from the bottom of the web to the centroid is most nearly:",
+      "explanation": "Measure from the bottom of the web:\n\n| Part | A (in²) | ȳ (in) | Aȳ (in³) |\n|---|---|---|---|\n| Web 2 × 10 | 20 | 5 | 100 |\n| Flange 8 × 2 | 16 | 11 | 176 |\n| Total | 36 | | 276 |\n\n\\[\\bar y = \\frac{\\Sigma A\\bar y}{\\Sigma A} = \\frac{276}{36} = 7.67\\ \\text{in}\\]",
+      "figure": "stat/stat-tee.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "4.33 in",
+          "correct": false,
+          "rationale": "This is the distance from the top of the flange."
+        },
+        {
+          "label": "B",
+          "text": "6.00 in",
+          "correct": false,
+          "rationale": "This is half the total depth; the section isn't symmetric about mid-depth."
+        },
+        {
+          "label": "C",
+          "text": "7.67 in",
+          "correct": true,
+          "rationale": "ȳ = [20(5) + 16(11)]/36 = 7.67 in."
+        },
+        {
+          "label": "D",
+          "text": "8.00 in",
+          "correct": false,
+          "rationale": "This averages the two centroids without weighting them by area."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0018",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Centroid of area",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 300 mm × 200 mm plate has a 100 mm diameter hole whose center is 225 mm from the left edge, as shown. The distance from the left edge to the centroid of the plate is most nearly:",
+      "explanation": "Treat the hole as a **negative area**:\n\n| Part | A (mm²) | x̄ (mm) | Ax̄ (mm³) |\n|---|---|---|---|\n| Rectangle | 60,000 | 150 | 9,000,000 |\n| Hole | −7,854 | 225 | −1,767,146 |\n| Net | 52,146 | | 7,232,854 |\n\n\\[\\bar x = \\frac{7{,}232{,}854}{52{,}146} = 138.7\\ \\text{mm}\\]\n\nRemoving material on the right shifts the centroid to the left of 150 mm.",
+      "figure": "stat/stat-plate-hole.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "120.5 mm",
+          "correct": false,
+          "rationale": "This subtracts the hole's first moment but divides by the full rectangle area instead of the net area."
+        },
+        {
+          "label": "B",
+          "text": "138.7 mm",
+          "correct": true,
+          "rationale": "x̄ = [60,000(150) − 7,854(225)]/(60,000 − 7,854) = 138.7 mm."
+        },
+        {
+          "label": "C",
+          "text": "150.0 mm",
+          "correct": false,
+          "rationale": "This ignores the hole."
+        },
+        {
+          "label": "D",
+          "text": "158.7 mm",
+          "correct": false,
+          "rationale": "This adds the hole as if it were extra material; a hole is a negative area."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0019",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Centroid of area",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The area shown is a 4 ft × 9 ft rectangle with a right triangle (6 ft base, 9 ft height) attached to its right side. The horizontal distance from the left edge to the centroid is most nearly:",
+      "explanation": "| Part | A (ft²) | x̄ (ft) | Ax̄ (ft³) |\n|---|---|---|---|\n| Rectangle 4 × 9 | 36 | 2 | 72 |\n| Triangle ½(6)(9) | 27 | 4 + 6/3 = 6 | 162 |\n| Total | 63 | | 234 |\n\n\\[\\bar x = \\frac{234}{63} = 3.71\\ \\text{ft}\\]\n\nA right triangle's centroid is one-third of the base from the right-angle side, where the area is concentrated.",
+      "figure": "stat/stat-rect-tri.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "3.71 ft",
+          "correct": true,
+          "rationale": "Rectangle 36 ft² at 2 ft; triangle 27 ft² at 4 + 6/3 = 6 ft; x̄ = (72 + 162)/63 = 3.71 ft."
+        },
+        {
+          "label": "B",
+          "text": "4.00 ft",
+          "correct": false,
+          "rationale": "This averages the two centroids (2 ft and 6 ft) without weighting them by area."
+        },
+        {
+          "label": "C",
+          "text": "4.40 ft",
+          "correct": false,
+          "rationale": "This uses bh = 54 ft² for the triangle; a triangle's area is bh/2."
+        },
+        {
+          "label": "D",
+          "text": "4.57 ft",
+          "correct": false,
+          "rationale": "This places the triangle's centroid 2b/3 from its vertical side; it is b/3 from the vertical (right-angle) side."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0020",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Area moments of inertia",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The moment of inertia of a 4 in wide × 12 in deep rectangle about its base (the 4 in side) is:",
+      "explanation": "About the base:\n\n\\[I_{base} = \\frac{bh^3}{3} = \\frac{4(12)^3}{3} = 2{,}304\\ \\text{in}^4\\]\n\nCheck with the parallel-axis theorem: \\(I_c + Ad^2 = \\frac{4(12)^3}{12} + 48(6)^2 = 576 + 1{,}728 = 2{,}304\\) in⁴. ✓",
+      "choices": [
+        {
+          "label": "A",
+          "text": "192 in⁴",
+          "correct": false,
+          "rationale": "This is bh³/36, the centroidal value for a triangle."
+        },
+        {
+          "label": "B",
+          "text": "256 in⁴",
+          "correct": false,
+          "rationale": "This swaps b and h: the depth perpendicular to the axis is the cubed term."
+        },
+        {
+          "label": "C",
+          "text": "576 in⁴",
+          "correct": false,
+          "rationale": "This is the centroidal moment of inertia, bh³/12, not the value about the base."
+        },
+        {
+          "label": "D",
+          "text": "2,304 in⁴",
+          "correct": true,
+          "rationale": "I_base = bh³/3 = 4(12)³/3 = 2,304 in⁴."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0021",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Area moments of inertia",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "For the T-section shown, the centroid is 7.67 in above the bottom of the web. The moment of inertia about the horizontal centroidal axis is most nearly:",
+      "explanation": "Use the parallel-axis theorem for each part, with \\(d\\) measured to the section centroid (\\(\\bar y = 7.67\\) in):\n\n| Part | \\(I_c\\) (in⁴) | A (in²) | d (in) | \\(Ad^2\\) (in⁴) |\n|---|---|---|---|---|\n| Web | 2(10)³/12 = 166.7 | 20 | 2.67 | 142.2 |\n| Flange | 8(2)³/12 = 5.3 | 16 | 3.33 | 177.8 |\n\n\\[I = \\Sigma (I_c + Ad^2) = 308.9 + 183.1 = 492\\ \\text{in}^4\\]\n\nThe Ad² terms make up most of the total; leaving them out is the most common mistake.",
+      "figure": "stat/stat-tee.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "172 in⁴",
+          "correct": false,
+          "rationale": "This adds the parts' own centroidal values and leaves out the Ad² terms."
+        },
+        {
+          "label": "B",
+          "text": "492 in⁴",
+          "correct": true,
+          "rationale": "Web: 166.7 + 20(2.67)² = 308.9; flange: 5.3 + 16(3.33)² = 183.1; total 492 in⁴."
+        },
+        {
+          "label": "C",
+          "text": "592 in⁴",
+          "correct": false,
+          "rationale": "This measures the parallel-axis distances from mid-depth (6 in) instead of from the section's centroid."
+        },
+        {
+          "label": "D",
+          "text": "2,610 in⁴",
+          "correct": false,
+          "rationale": "This is the moment of inertia about the bottom of the web, not the centroidal axis."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0022",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Area moments of inertia",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A rectangular section is 100 mm wide and 300 mm deep. Its radius of gyration about the horizontal centroidal (strong) axis is most nearly:",
+      "explanation": "\\[r = \\sqrt{\\frac{I}{A}} = \\sqrt{\\frac{bh^3/12}{bh}} = \\frac{h}{\\sqrt{12}} = \\frac{300}{\\sqrt{12}} = 86.6\\ \\text{mm}\\]\n\nFor the strong axis, \\(h\\) is the depth (300 mm). Column buckling is governed by the *smallest* r, here \\(100/\\sqrt{12} = 28.9\\) mm.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "28.9 mm",
+          "correct": false,
+          "rationale": "This is the radius of gyration about the weak (vertical) axis, b/√12."
+        },
+        {
+          "label": "B",
+          "text": "86.6 mm",
+          "correct": true,
+          "rationale": "r = √(I/A) = √[(bh³/12)/(bh)] = h/√12 = 300/√12 = 86.6 mm."
+        },
+        {
+          "label": "C",
+          "text": "150.0 mm",
+          "correct": false,
+          "rationale": "This is the distance from the centroid to the extreme fiber, c = h/2."
+        },
+        {
+          "label": "D",
+          "text": "173.2 mm",
+          "correct": false,
+          "rationale": "This is the radius of gyration about the base, h/√3."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0023",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Static friction",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 50 kg block rests on a 25° incline with μs = 0.35. The force P, parallel to the incline, needed to start the block moving up the incline is most nearly:",
+      "explanation": "When the block is about to move **up**, friction acts **down** the slope at its maximum value, \\(\\mu_s N\\).\n\n\\[N = W\\cos 25^\\circ = 490.5(0.9063) = 444.5\\ \\text{N}\\]\n\n\\[P = W\\sin 25^\\circ + \\mu_s N = 207.3 + 0.35(444.5) = 363\\ \\text{N}\\]\n\n\\(W = mg = 50(9.81) = 490.5\\) N. Since \\(\\tan 25^\\circ = 0.466 > 0.35\\), the block would slide down on its own without P.",
+      "figure": "stat/stat-incline.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "51.7 N",
+          "correct": false,
+          "rationale": "This is the force needed to keep the block from sliding down: friction then acts up the slope."
+        },
+        {
+          "label": "B",
+          "text": "172 N",
+          "correct": false,
+          "rationale": "This uses μW, as if the surface were level; the normal force on the incline is W cos θ, and gravity also acts down the slope."
+        },
+        {
+          "label": "C",
+          "text": "207 N",
+          "correct": false,
+          "rationale": "This is only the gravity component along the slope; friction must also be overcome."
+        },
+        {
+          "label": "D",
+          "text": "363 N",
+          "correct": true,
+          "rationale": "P = W(sin 25° + μs cos 25°) = 490.5(0.4226 + 0.3172) = 363 N."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0024",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Static friction",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 200 lb crate, 2 ft wide and 4 ft tall, sits on a floor with μs = 0.4. A horizontal force P is applied 3 ft above the floor, as shown. As P increases, the crate will first:",
+      "explanation": "Find the force for each failure mode and pick the smaller one.\n\n**Sliding:** \\(P = \\mu_s W = 0.4(200) = 80\\) lb.\n\n**Tipping** about the far bottom corner (the normal force moves to that corner):\n\n\\[P(3) = 200(1) \\quad\\Rightarrow\\quad P = 66.7\\ \\text{lb}\\]\n\n66.7 lb < 80 lb, so the crate **tips first**. Applying P lower (below 1/0.4 × 1 = 2.5 ft) would make it slide first.",
+      "figure": "stat/stat-tip.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Tip, at P = 66.7 lb",
+          "correct": true,
+          "rationale": "Tipping about the far corner needs P(3) = 200(1), P = 66.7 lb, less than the 80 lb needed to slide."
+        },
+        {
+          "label": "B",
+          "text": "Slide, at P = 80 lb",
+          "correct": false,
+          "rationale": "Sliding needs μsW = 80 lb, but the crate tips first at the lower force of 66.7 lb."
+        },
+        {
+          "label": "C",
+          "text": "Slide, at P = 66.7 lb",
+          "correct": false,
+          "rationale": "66.7 lb is the tipping force; sliding needs 80 lb."
+        },
+        {
+          "label": "D",
+          "text": "Tip, at P = 133 lb",
+          "correct": false,
+          "rationale": "This uses the full 2 ft width as the weight's lever arm; the weight acts at the center, 1 ft from the tipping corner."
+        }
+      ]
+    },
+    {
+      "id": "STAT-0025",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Static friction",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A rope wrapped 1.5 turns around a fixed post holds a 500 lb load. The coefficient of static friction between the rope and the post is 0.25. The smallest pull on the free end that keeps the load from slipping is most nearly:",
+      "explanation": "Belt friction: \\(T_2 = T_1 e^{\\mu\\beta}\\), with \\(T_2\\) the larger (load-side) tension and \\(\\beta\\) in **radians**.\n\n\\[\\beta = 1.5(2\\pi) = 9.425\\ \\text{rad}, \\qquad e^{\\mu\\beta} = e^{0.25(9.425)} = 10.55\\]\n\n\\[T_1 = \\frac{500}{10.55} = 47.4\\ \\text{lb}\\]\n\nEach extra turn multiplies the holding power by \\(e^{0.25 \\cdot 2\\pi} = 4.81\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "47.4 lb",
+          "correct": true,
+          "rationale": "β = 1.5(2π) = 9.42 rad; T₁ = 500/e^(0.25 × 9.42) = 500/10.55 = 47.4 lb."
+        },
+        {
+          "label": "B",
+          "text": "104 lb",
+          "correct": false,
+          "rationale": "This uses one full turn (2π) instead of 1.5 turns."
+        },
+        {
+          "label": "C",
+          "text": "228 lb",
+          "correct": false,
+          "rationale": "This uses half a turn (π) for the wrap angle."
+        },
+        {
+          "label": "D",
+          "text": "344 lb",
+          "correct": false,
+          "rationale": "This uses 1.5 as the angle in radians; 1.5 turns is 3π rad."
+        }
+      ]
+    }
+  ]
+}
