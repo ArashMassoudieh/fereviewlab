@@ -1,0 +1,764 @@
+{
+  "questions": [
+    {
+      "id": "PX4-0001",
+      "question_set": "PX4",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Vector operations",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The scalar projection (component) of \\(\\mathbf{A} = 6\\mathbf{i} - 2\\mathbf{j} + 3\\mathbf{k}\\) onto the direction of \\(\\mathbf{B} = 2\\mathbf{i} + \\mathbf{j} - 2\\mathbf{k}\\) is most nearly:",
+      "explanation": "The component of \\(\\mathbf A\\) along \\(\\mathbf B\\) is the dot product with the unit vector of \\(\\mathbf B\\):\n\n\\[\\mathbf A \\cdot \\mathbf B = 6(2) + (-2)(1) + 3(-2) = 12 - 2 - 6 = 4\\]\n\n\\[|\\mathbf B| = \\sqrt{2^2 + 1^2 + (-2)^2} = 3, \\qquad A_B = \\frac{\\mathbf A \\cdot \\mathbf B}{|\\mathbf B|} = \\frac{4}{3} = 1.33\\]\n\nThe vector projection would be \\((4/9)\\mathbf B\\), and dividing by \\(|\\mathbf A|\\) projects the other way.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.444",
+          "correct": false,
+          "rationale": "This is A·B/|B|², the multiplier on B in the vector projection, not the scalar component."
+        },
+        {
+          "label": "B",
+          "text": "0.571",
+          "correct": false,
+          "rationale": "This divides by |A| = 7; that gives the projection of B onto A."
+        },
+        {
+          "label": "C",
+          "text": "1.33",
+          "correct": true,
+          "rationale": "A·B = 12 − 2 − 6 = 4; |B| = √(4 + 1 + 4) = 3; component = 4/3 = 1.333."
+        },
+        {
+          "label": "D",
+          "text": "4",
+          "correct": false,
+          "rationale": "This is the dot product A·B itself; it still has to be divided by |B|."
+        }
+      ]
+    },
+    {
+      "id": "PX4-0002",
+      "question_set": "PX4",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Analytic geometry",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The circle \\(x^2 + y^2 + 10x - 4y + 20 = 0\\) has its center and radius at:",
+      "explanation": "Complete the square in x and in y:\n\n\\[(x^2 + 10x + 25) + (y^2 - 4y + 4) = -20 + 25 + 4\\]\n\n\\[(x + 5)^2 + (y - 2)^2 = 9\\]\n\nCompare with \\((x - h)^2 + (y - k)^2 = r^2\\): the center is \\((h, k) = (-5, 2)\\) and \\(r = \\sqrt 9 = 3\\).\n\nShortcut for \\(x^2 + y^2 + Dx + Ey + F = 0\\): center \\((-D/2, -E/2)\\), \\(r = \\sqrt{(D/2)^2 + (E/2)^2 - F} = \\sqrt{25 + 4 - 20} = 3\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Center (5, −2), radius 3",
+          "correct": false,
+          "rationale": "The signs are reversed: \\(x^2 + 10x\\) completes to \\((x + 5)^2\\), so h = −5."
+        },
+        {
+          "label": "B",
+          "text": "Center (−5, 2), radius 3",
+          "correct": true,
+          "rationale": "Completing the square gives \\((x + 5)^2 + (y - 2)^2 = 9\\)."
+        },
+        {
+          "label": "C",
+          "text": "Center (−5, 2), radius 9",
+          "correct": false,
+          "rationale": "9 is r²; the radius is its square root."
+        },
+        {
+          "label": "D",
+          "text": "Center (−10, 4), radius 9.80",
+          "correct": false,
+          "rationale": "This uses the linear coefficients without halving them."
+        }
+      ]
+    },
+    {
+      "id": "PX4-0003",
+      "question_set": "PX4",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Licensure",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A licensed engineer learns that a person with no engineering license is offering structural design services to the public and signing drawings as a \"P.E.\" Under the NCEES Model Rules, the engineer should:",
+      "explanation": "The NCEES Model Rules (and most state rules) require a licensee who has knowledge or reason to believe that **any person or firm** is violating the licensure law to report it to the board, and to cooperate with the board's investigation.\n\nPracticing engineering or using the title \"P.E.\" without a license is a violation of the state's licensure law, so the board, not the engineer, investigates and takes action. The reason is the same as for every rule on licensure: protecting the health, safety and welfare of the public.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Report the facts to the state licensing board",
+          "correct": true,
+          "rationale": "Licensees must report knowledge of unlicensed practice or misuse of the title to the board."
+        },
+        {
+          "label": "B",
+          "text": "Do nothing, since the person is not a licensee and the board has no authority over them",
+          "correct": false,
+          "rationale": "Boards do act against unlicensed practice (often with the state attorney general), and licensees are expected to report it."
+        },
+        {
+          "label": "C",
+          "text": "Confront the person privately and report only if the practice continues",
+          "correct": false,
+          "rationale": "The duty is to report to the board; private warnings do not protect the public who already rely on the drawings."
+        },
+        {
+          "label": "D",
+          "text": "Notify the person's clients directly that the drawings are invalid",
+          "correct": false,
+          "rationale": "Contacting clients is not the required step and can expose the engineer to claims; the board investigates and acts."
+        }
+      ]
+    },
+    {
+      "id": "PX4-0004",
+      "question_set": "PX4",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Time value of money",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A credit card charges a nominal 18% per year, compounded monthly. The effective annual interest rate is most nearly:",
+      "explanation": "\\[i_{eff} = \\left(1 + \\frac{r}{m}\\right)^m - 1 = \\left(1 + \\frac{0.18}{12}\\right)^{12} - 1 = (1.015)^{12} - 1 = 0.1956 = 19.56\\%\\]\n\nMore compounding periods give a higher effective rate: semiannual 18.81%, quarterly 19.25%, monthly 19.56%, and continuous \\(e^{0.18} - 1\\) = 19.72%.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "18.00%",
+          "correct": false,
+          "rationale": "This is the nominal rate; compounding raises the effective rate above it."
+        },
+        {
+          "label": "B",
+          "text": "18.81%",
+          "correct": false,
+          "rationale": "This compounds semiannually (9% twice), not monthly."
+        },
+        {
+          "label": "C",
+          "text": "19.25%",
+          "correct": false,
+          "rationale": "This compounds quarterly (4.5% four times), not monthly."
+        },
+        {
+          "label": "D",
+          "text": "19.56%",
+          "correct": true,
+          "rationale": "i = (1 + 0.18/12)¹² − 1 = (1.015)¹² − 1 = 19.56%."
+        }
+      ]
+    },
+    {
+      "id": "PX4-0005",
+      "question_set": "PX4",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Static friction",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 150 lb load hangs from a rope that passes over a fixed horizontal pipe, contacting half of its circumference (180°). The coefficient of static friction between the rope and the pipe is 0.30. The smallest pull on the other end of the rope that will start to raise the load is most nearly:",
+      "explanation": "For a rope or flat belt on a fixed drum, the belt friction equation is\n\n\\[\\frac{T_1}{T_2} = e^{\\mu\\beta} \\qquad (T_1 = \\text{tight side},\\ \\beta \\text{ in radians})\\]\n\nTo raise the load, the pull P overcomes friction, so it is the tight side and the load is the slack side:\n\n\\[P = We^{\\mu\\beta} = 150\\,e^{0.30\\pi} = 150(e^{0.942}) = 150(2.566) = 385\\ \\text{lb}\\]\n\nTo only hold the load, friction helps instead: \\(P = W/e^{\\mu\\beta} = 58.4\\) lb.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "58.4 lb",
+          "correct": false,
+          "rationale": "This is the smallest pull that holds the load from slipping down; to raise it, the pull is the larger tension."
+        },
+        {
+          "label": "B",
+          "text": "291 lb",
+          "correct": false,
+          "rationale": "This uses 1 + μβ in place of the exponential e^(μβ)."
+        },
+        {
+          "label": "C",
+          "text": "385 lb",
+          "correct": true,
+          "rationale": "Raising: the pull is the tight side. P = We^(μβ) = 150e^(0.30π) = 150(2.566) = 385 lb."
+        },
+        {
+          "label": "D",
+          "text": "988 lb",
+          "correct": false,
+          "rationale": "This uses a full turn, 2π, for the wrap angle; the rope covers only half the pipe, π."
+        }
+      ]
+    },
+    {
+      "id": "PX4-0006",
+      "question_set": "PX4",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Resultants of force systems",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 250 N force acts at the point (3, 2) m, directed up and to the right at 30° above the positive x axis. The moment of the force about the origin is most nearly:",
+      "explanation": "Resolve the force: \\(F_x = 250\\cos 30° = 216.5\\) N and \\(F_y = 250\\sin 30° = 125\\) N.\n\nFor a force at \\((x, y)\\), the moment about the origin (counterclockwise positive) is\n\n\\[M_O = xF_y - yF_x = 3(125) - 2(216.5) = 375 - 433 = -58\\ \\text{N}\\cdot\\text{m}\\]\n\nThe negative sign means **clockwise**: \\(F_y\\) turns the point counterclockwise about O, but \\(F_x\\), acting 2 m above O, turns it clockwise, and that term is larger.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "58 N·m counterclockwise",
+          "correct": false,
+          "rationale": "The magnitude is right but the sense is not: M = xFy − yFx is negative, which is clockwise."
+        },
+        {
+          "label": "B",
+          "text": "400 N·m counterclockwise",
+          "correct": false,
+          "rationale": "This swaps the components, computing xFx − yFy."
+        },
+        {
+          "label": "C",
+          "text": "808 N·m counterclockwise",
+          "correct": false,
+          "rationale": "This adds the two moment terms; the moment of Fx about the origin opposes the moment of Fy."
+        },
+        {
+          "label": "D",
+          "text": "58 N·m clockwise",
+          "correct": true,
+          "rationale": "M = 3(125) − 2(216.5) = −58 N·m: clockwise."
+        }
+      ]
+    },
+    {
+      "id": "PX4-0007",
+      "question_set": "PX4",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Kinematics",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A truck traveling at 90 km/h brakes with a constant deceleration of 4.5 m/s². The distance it travels while braking to a stop is most nearly:",
+      "explanation": "With constant deceleration, \\(v^2 = v_0^2 - 2ad\\), and the final speed is zero:\n\n\\[v_0 = \\frac{90\\ \\text{km/h}}{3.6} = 25\\ \\text{m/s}, \\qquad d = \\frac{v_0^2}{2a} = \\frac{25^2}{2(4.5)} = 69.4\\ \\text{m}\\]\n\nThe braking time is \\(t = v_0/a = 5.56\\) s, and \\(d = \\tfrac12 v_0 t\\) gives the same 69.4 m.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "69.4 m",
+          "correct": true,
+          "rationale": "v₀ = 90/3.6 = 25 m/s; d = v₀²/(2a) = 625/9 = 69.4 m."
+        },
+        {
+          "label": "B",
+          "text": "139 m",
+          "correct": false,
+          "rationale": "This leaves out the 2 in v² = v₀² − 2ad."
+        },
+        {
+          "label": "C",
+          "text": "180 m",
+          "correct": false,
+          "rationale": "This converts 90 as if it were mi/h (× 0.447); km/h converts by dividing by 3.6."
+        },
+        {
+          "label": "D",
+          "text": "900 m",
+          "correct": false,
+          "rationale": "This uses 90 km/h without converting it to m/s."
+        }
+      ]
+    },
+    {
+      "id": "PX4-0008",
+      "question_set": "PX4",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Deformations",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A hollow steel shaft (G = 80 GPa) with an outside diameter of 80 mm and an inside diameter of 60 mm is 1.5 m long. It carries a torque of 3 kN·m. The angle of twist is most nearly:",
+      "explanation": "\\[J = \\frac{\\pi}{32}(d_o^4 - d_i^4) = \\frac{\\pi}{32}(0.080^4 - 0.060^4) = 2.749e-06\\ \\text{m}^4\\]\n\n\\[\\phi = \\frac{TL}{GJ} = \\frac{3{,}000(1.5)}{80 \\times 10^9(2.749e-06)} = 0.0205\\ \\text{rad} = 1.17°\\]\n\nKeep the units consistent (N, m, Pa); the formula gives radians, so convert to degrees at the end.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.0205°",
+          "correct": false,
+          "rationale": "This is the angle in radians; convert to degrees by multiplying by 180/π."
+        },
+        {
+          "label": "B",
+          "text": "0.0733°",
+          "correct": false,
+          "rationale": "This puts diameters into J = (π/2)(r_o⁴ − r_i⁴), which needs radii; J comes out 16 times too large."
+        },
+        {
+          "label": "C",
+          "text": "0.801°",
+          "correct": false,
+          "rationale": "This uses J of a solid 80 mm shaft; removing the core lowers J and increases the twist."
+        },
+        {
+          "label": "D",
+          "text": "1.17°",
+          "correct": true,
+          "rationale": "J = (π/32)(0.080⁴ − 0.060⁴) = 2.749e-06 m⁴; φ = TL/(GJ) = 0.0205 rad = 1.17°."
+        }
+      ]
+    },
+    {
+      "id": "PX4-0009",
+      "question_set": "PX4",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Physical and mechanical properties",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A coarse aggregate sample has an oven-dry mass of 3,000 g, a saturated surface-dry (SSD) mass of 3,054 g and a mass in water of 1,910 g. Its apparent specific gravity is most nearly:",
+      "explanation": "With A = oven-dry mass, B = SSD mass and C = mass in water (ASTM C127):\n\n| Specific gravity | Formula | Value |\n|---|---|---|\n| Bulk (oven-dry) | \\(A/(B - C)\\) | 2.622 |\n| Bulk SSD | \\(B/(B - C)\\) | 2.670 |\n| Apparent | \\(A/(A - C)\\) | 2.752 |\n\nThe apparent value counts only the solid material, leaving out the water-permeable pores, so it is always the largest. The absorption is \\((B - A)/A = 54/3{,}000 = 1.8\\%\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.599",
+          "correct": false,
+          "rationale": "This divides by the mass in water; the volume comes from the mass lost in water, not the mass in water."
+        },
+        {
+          "label": "B",
+          "text": "2.622",
+          "correct": false,
+          "rationale": "This is the bulk (oven-dry) specific gravity, A/(B − C), which includes the permeable pores in the volume."
+        },
+        {
+          "label": "C",
+          "text": "2.670",
+          "correct": false,
+          "rationale": "This is the bulk SSD specific gravity, B/(B − C)."
+        },
+        {
+          "label": "D",
+          "text": "2.752",
+          "correct": true,
+          "rationale": "Apparent SG = A/(A − C) = 3,000/(3,000 − 1,910) = 2.752."
+        }
+      ]
+    },
+    {
+      "id": "PX4-0010",
+      "question_set": "PX4",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Flow measurement",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A Pitot-static tube in a water pipe is connected to a differential pressure gauge that reads 4.0 psi (stagnation minus static). Taking the density of water as 1.94 slug/ft³, the velocity at the tube tip is most nearly:",
+      "explanation": "The stagnation pressure exceeds the static pressure by the dynamic pressure:\n\n\\[p_0 - p = \\tfrac12\\rho V^2 \\quad\\Rightarrow\\quad V = \\sqrt{\\frac{2(p_0 - p)}{\\rho}}\\]\n\n\\[\\Delta p = 4.0\\ \\text{psi} \\times 144 = 576\\ \\text{lb/ft}^2, \\qquad V = \\sqrt{\\frac{2(576)}{1.94}} = 24.4\\ \\text{ft/s}\\]\n\nIn USCS units, density must be in slug/ft³ (= lb·s²/ft⁴) for the units to give ft/s.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "2.03 ft/s",
+          "correct": false,
+          "rationale": "This leaves the pressure in psi; convert to lb/ft² (× 144) first."
+        },
+        {
+          "label": "B",
+          "text": "4.30 ft/s",
+          "correct": false,
+          "rationale": "This divides by the specific weight, 62.4 lb/ft³, instead of the density in slug/ft³."
+        },
+        {
+          "label": "C",
+          "text": "17.2 ft/s",
+          "correct": false,
+          "rationale": "This leaves out the 2 in V = √(2Δp/ρ)."
+        },
+        {
+          "label": "D",
+          "text": "24.4 ft/s",
+          "correct": true,
+          "rationale": "Δp = 4.0(144) = 576 lb/ft²; V = √(2Δp/ρ) = √(2(576)/1.94) = 24.4 ft/s."
+        }
+      ]
+    },
+    {
+      "id": "PX4-0011",
+      "question_set": "PX4",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Earthwork and volume computations",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A trench has a 4 ft bottom width and 1:1 side slopes. It is 6 ft deep at one end and 10 ft deep at the other, 50 ft away, and its depth varies uniformly. By the prismoidal formula, the volume of excavation is most nearly:",
+      "explanation": "End areas of the trapezoid (bottom 4 ft, 1:1 slopes, so top width = 4 + 2h):\n\n\\[A = (b + h)h: \\quad A_1 = (4 + 6)(6) = 60\\ \\text{ft}^2, \\quad A_2 = (4 + 10)(10) = 140\\ \\text{ft}^2\\]\n\nThe middle area comes from the middle **dimensions** (8 ft deep), not the average of the end areas:\n\n\\[A_m = (4 + 8)(8) = 96\\ \\text{ft}^2\\]\n\n\\[V = \\frac{L}{6}(A_1 + 4A_m + A_2) = \\frac{50}{6}(60 + 4(96) + 140) = 4{,}867\\ \\text{ft}^3 = 180\\ \\text{yd}^3\\]\n\nThe average end area method gives 5,000 ft³ = 185 yd³, slightly high.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "180 yd³",
+          "correct": true,
+          "rationale": "A₁ = (4 + 6)(6) = 60 ft², A₂ = (4 + 10)(10) = 140 ft², mid-section (8 ft deep) Am = 96 ft²; V = (50/6)(60 + 4·96 + 140) = 4,867 ft³ = 180 yd³."
+        },
+        {
+          "label": "B",
+          "text": "185 yd³",
+          "correct": false,
+          "rationale": "This is the average end area volume, which overestimates a section whose area varies with depth squared."
+        },
+        {
+          "label": "C",
+          "text": "360 yd³",
+          "correct": false,
+          "rationale": "This uses L/3 in place of L/6 in the prismoidal formula."
+        },
+        {
+          "label": "D",
+          "text": "4,867 yd³",
+          "correct": false,
+          "rationale": "This is the volume in ft³; divide by 27 for cubic yards."
+        }
+      ]
+    },
+    {
+      "id": "PX4-0012",
+      "question_set": "PX4",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Groundwater",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A well fully penetrating a confined aquifer with a transmissivity of 0.015 m²/s is pumped at 0.040 m³/s. At steady state, the drawdown 20 m from the well is 2.5 m. The drawdown 80 m from the well is most nearly:",
+      "explanation": "The Thiem equation for a confined aquifer, with \\(T = Kb\\):\n\n\\[Q = \\frac{2\\pi T(s_1 - s_2)}{\\ln(r_2/r_1)} \\quad\\Rightarrow\\quad s_1 - s_2 = \\frac{Q\\ln(r_2/r_1)}{2\\pi T} = \\frac{0.040\\ln(80/20)}{2\\pi(0.015)} = 0.588\\ \\text{m}\\]\n\n\\[s_2 = 2.5 - 0.588 = 1.91\\ \\text{m}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.32 m",
+          "correct": false,
+          "rationale": "This uses πT in place of 2πT."
+        },
+        {
+          "label": "B",
+          "text": "1.91 m",
+          "correct": true,
+          "rationale": "s₁ − s₂ = Q ln(r₂/r₁)/(2πT) = 0.040 ln 4/(2π·0.015) = 0.588 m; s₂ = 2.5 − 0.588 = 1.91 m."
+        },
+        {
+          "label": "C",
+          "text": "2.24 m",
+          "correct": false,
+          "rationale": "This uses log₁₀ in the Thiem equation, which needs the natural log."
+        },
+        {
+          "label": "D",
+          "text": "3.09 m",
+          "correct": false,
+          "rationale": "This adds the difference; drawdown decreases with distance from the well."
+        }
+      ]
+    },
+    {
+      "id": "PX4-0013",
+      "question_set": "PX4",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Basic hydraulics",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 10 ft wide rectangular channel carries 400 ft³/s at a depth of 1.5 ft. The Froude number of the flow is most nearly:",
+      "explanation": "\\[V = \\frac{Q}{by} = \\frac{400}{10(1.5)} = 26.67\\ \\text{ft/s}\\]\n\nFor a rectangular channel the hydraulic depth is the flow depth:\n\n\\[Fr = \\frac{V}{\\sqrt{gy}} = \\frac{26.67}{\\sqrt{32.2(1.5)}} = 3.84\\]\n\nFr > 1, so the flow is **supercritical** (shallow and fast); a hydraulic jump would form if it met subcritical flow downstream.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.49",
+          "correct": false,
+          "rationale": "This uses the channel width in place of the depth in √(gy)."
+        },
+        {
+          "label": "B",
+          "text": "3.84",
+          "correct": true,
+          "rationale": "V = 400/(10 × 1.5) = 26.67 ft/s; Fr = V/√(gy) = 26.67/√(32.2 × 1.5) = 3.84: supercritical."
+        },
+        {
+          "label": "C",
+          "text": "5.76",
+          "correct": false,
+          "rationale": "This uses the unit discharge q = 40 ft²/s in place of the velocity."
+        },
+        {
+          "label": "D",
+          "text": "14.7",
+          "correct": false,
+          "rationale": "This is V²/(gy), the square of the Froude number."
+        }
+      ]
+    },
+    {
+      "id": "PX4-0014",
+      "question_set": "PX4",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Column analysis",
+      "difficulty_score": 7,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "A W12×40 column (rx = 5.13 in, ry = 1.94 in) is 24 ft tall and pinned at both ends. It is braced against weak-axis buckling at its third points. The governing slenderness ratio is most nearly:",
+      "explanation": "Check each axis with its own unbraced length (K = 1.0, pinned ends):\n\n\\[\\left(\\frac{KL}{r}\\right)_x = \\frac{1.0(24 \\times 12)}{5.13} = 56.1, \\qquad \\left(\\frac{KL}{r}\\right)_y = \\frac{1.0(8 \\times 12)}{1.94} = 49.5\\]\n\nThe larger slenderness ratio governs: **56.1** (strong axis). Bracing the weak axis is effective only until the strong axis becomes the more slender one.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "18.7",
+          "correct": false,
+          "rationale": "This applies the 8 ft bracing to the strong axis as well; the braces resist only weak-axis buckling."
+        },
+        {
+          "label": "B",
+          "text": "49.5",
+          "correct": false,
+          "rationale": "This is the braced weak-axis value; the strong axis, unbraced over 24 ft, is more slender."
+        },
+        {
+          "label": "C",
+          "text": "56.1",
+          "correct": true,
+          "rationale": "Strong axis: KL/rx = 1.0(288)/5.13 = 56.1. Weak axis, unbraced 8 ft: KL/ry = 96/1.94 = 49.5. The larger, 56.1, governs."
+        },
+        {
+          "label": "D",
+          "text": "148",
+          "correct": false,
+          "rationale": "This ignores the weak-axis bracing and uses the full 24 ft about the weak axis."
+        }
+      ]
+    },
+    {
+      "id": "PX4-0015",
+      "question_set": "PX4",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Steel design",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A connection uses three 7/8 in diameter Group A (A325) bolts in double shear, with the threads excluded from the shear planes (Fnv = 68 ksi). The LRFD design shear strength of the bolt group is most nearly:",
+      "explanation": "\\[A_b = \\frac{\\pi(0.875)^2}{4} = 0.6013\\ \\text{in}^2\\]\n\n\\[\\phi R_n = \\phi F_{nv}A_b n_s n_b = 0.75(68)(0.6013)(2)(3) = 184\\ \\text{kips}\\]\n\nThreads excluded (X) use 68 ksi for Group A bolts; threads included (N) use 54 ksi. Bearing and tearout at the holes must be checked separately.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "92.0 kips",
+          "correct": false,
+          "rationale": "This counts one shear plane per bolt; in double shear each bolt is cut in two places."
+        },
+        {
+          "label": "B",
+          "text": "146 kips",
+          "correct": false,
+          "rationale": "This uses Fnv = 54 ksi, which applies when threads are included in the shear planes."
+        },
+        {
+          "label": "C",
+          "text": "184 kips",
+          "correct": true,
+          "rationale": "Ab = π(0.875)²/4 = 0.6013 in²; φRn = 0.75(68)(0.6013)(2 planes)(3 bolts) = 184 kips."
+        },
+        {
+          "label": "D",
+          "text": "245 kips",
+          "correct": false,
+          "rationale": "This is the nominal strength Rn, without φ = 0.75."
+        }
+      ]
+    },
+    {
+      "id": "PX4-0016",
+      "question_set": "PX4",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Bearing capacity",
+      "difficulty_score": 7,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "A 1.5 m wide strip footing is founded 1.0 m deep in sand (c = 0, φ = 32°, Nq = 23.18, Nγ = 30.21). The sand has γ = 18.0 kN/m³ above the water table and γsat = 20.0 kN/m³ below it. The water table is 0.6 m below the footing base. The ultimate bearing capacity is most nearly:",
+      "explanation": "The water table is between the base and a depth B below it (case 2), so the overburden term uses the moist unit weight and the third term uses an interpolated unit weight:\n\n\\[\\gamma' = 20.0 - 9.81 = 10.19, \\qquad \\bar\\gamma = \\gamma' + \\frac{d}{B}(\\gamma - \\gamma') = 10.19 + \\frac{0.6}{1.5}(18.0 - 10.19) = 13.31\\ \\text{kN/m}^3\\]\n\n\\[q_{ult} = \\gamma D_f N_q + \\tfrac12\\bar\\gamma BN_\\gamma = 18.0(1.0)(23.18) + 0.5(13.31)(1.5)(30.21) = 417 + 302 = 719\\ \\text{kPa}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "648 kPa",
+          "correct": false,
+          "rationale": "This uses γ′ in the third term as if the water table were at the footing base."
+        },
+        {
+          "label": "B",
+          "text": "719 kPa",
+          "correct": true,
+          "rationale": "γ′ = 20.0 − 9.81 = 10.19; water within B of the base: γ̄ = 10.19 + (0.6/1.5)(18.0 − 10.19) = 13.31 kN/m³; q_ult = 18(1.0)(23.18) + 0.5(13.31)(1.5)(30.21) = 719 kPa."
+        },
+        {
+          "label": "C",
+          "text": "825 kPa",
+          "correct": false,
+          "rationale": "This ignores the water table; it is less than B below the base, so it does reduce the third term."
+        },
+        {
+          "label": "D",
+          "text": "852 kPa",
+          "correct": false,
+          "rationale": "This interpolates with γsat instead of the buoyant unit weight γ′ = γsat − γw."
+        }
+      ]
+    },
+    {
+      "id": "PX4-0017",
+      "question_set": "PX4",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Shear strength",
+      "difficulty_score": 7,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "In an unconfined compression test on a saturated clay, a specimen 1.4 in in diameter fails under an axial load of 32.0 lb at an axial strain of 8%. Correcting the area for the strain, the undrained shear strength is most nearly:",
+      "explanation": "The specimen shortens and bulges, so the area at failure is\n\n\\[A = \\frac{A_0}{1 - \\varepsilon} = \\frac{\\pi(1.4)^2/4}{1 - 0.08} = \\frac{1.539}{0.92} = 1.673\\ \\text{in}^2\\]\n\n\\[q_u = \\frac{P}{A} = \\frac{32.0}{1.673} = 19.12\\ \\text{psi}, \\qquad s_u = \\frac{q_u}{2} = 9.56\\ \\text{psi}\\]\n\nThe test has \\(\\sigma_3 = 0\\), so the Mohr circle passes through the origin and its radius, \\(q_u/2\\), is the undrained strength.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "9.56 psi",
+          "correct": true,
+          "rationale": "A₀ = π(1.4)²/4 = 1.539 in²; A = A₀/(1 − 0.08) = 1.673 in²; qu = 32.0/1.673 = 19.12 psi; su = qu/2 = 9.56 psi."
+        },
+        {
+          "label": "B",
+          "text": "10.4 psi",
+          "correct": false,
+          "rationale": "This leaves out the area correction; the specimen bulges, so the area at failure is larger than A₀."
+        },
+        {
+          "label": "C",
+          "text": "11.3 psi",
+          "correct": false,
+          "rationale": "This multiplies A₀ by (1 − ε); the corrected area is A₀ divided by (1 − ε)."
+        },
+        {
+          "label": "D",
+          "text": "19.1 psi",
+          "correct": false,
+          "rationale": "This is the unconfined compressive strength qu; the undrained shear strength is half of it."
+        }
+      ]
+    },
+    {
+      "id": "PX4-0018",
+      "question_set": "PX4",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Pavement system design",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A flexible pavement needs a structural number of 4.0. It will have a 5 in asphalt surface (a₁ = 0.40) and a 9 in subbase (a₃ = 0.09, m₃ = 1.0). The granular base has a₂ = 0.12 and a drainage coefficient m₂ = 0.8. The required base thickness is most nearly:",
+      "explanation": "\\[SN = a_1D_1 + a_2m_2D_2 + a_3m_3D_3\\]\n\n\\[4.0 = 0.40(5) + 0.12(0.8)D_2 + 0.09(1.0)(9) = 2.00 + 0.096D_2 + 0.81\\]\n\n\\[D_2 = \\frac{4.0 - 2.81}{0.096} = 12.4\\ \\text{in}\\]\n\nA drainage coefficient below 1.0 reduces the layer's effective contribution, so more thickness is needed.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "7.93 in",
+          "correct": false,
+          "rationale": "This multiplies by m₂ instead of dividing; poor drainage makes the base thicker, not thinner."
+        },
+        {
+          "label": "B",
+          "text": "9.92 in",
+          "correct": false,
+          "rationale": "This leaves out the drainage coefficient m₂ = 0.8."
+        },
+        {
+          "label": "C",
+          "text": "12.4 in",
+          "correct": true,
+          "rationale": "SN = a₁D₁ + a₂m₂D₂ + a₃m₃D₃: 4.0 = 2.00 + 0.096D₂ + 0.81, so D₂ = 1.19/0.096 = 12.4 in."
+        },
+        {
+          "label": "D",
+          "text": "20.8 in",
+          "correct": false,
+          "rationale": "This leaves out the subbase's contribution, 0.09(1.0)(9) = 0.81."
+        }
+      ]
+    },
+    {
+      "id": "PX4-0019",
+      "question_set": "PX4",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Transportation planning",
+      "difficulty_score": 7,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "An intersection averages 12 injury crashes per year, each costing $80,000. A $1,500,000 improvement is expected to reduce these crashes by 30% over a 15-year life. At 6% interest, the benefit-cost ratio is most nearly:",
+      "explanation": "Benefits are the crash costs avoided each year:\n\n\\[B = 12(0.30)(\\$80{,}000) = \\$288{,}000\\ \\text{per year}\\]\n\nAnnualize the first cost with the capital recovery factor:\n\n\\[(A/P, 6\\%, 15) = \\frac{0.06(1.06)^{15}}{(1.06)^{15} - 1} = 0.10296, \\qquad C = \\$1{,}500{,}000(0.10296) = \\$154{,}444\\]\n\n\\[B/C = \\frac{288{,}000}{154{,}444} = 1.86\\]\n\nB/C > 1, so the improvement is economically justified. A crash reduction factor (CRF) of 30% is a crash modification factor (CMF) of 0.70.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.86",
+          "correct": true,
+          "rationale": "Annual benefit = 12(0.30)($80,000) = $288,000; annual cost = $1,500,000(A/P, 6%, 15) = $1,500,000(0.10296) = $154,444; B/C = 1.86."
+        },
+        {
+          "label": "B",
+          "text": "2.88",
+          "correct": false,
+          "rationale": "This ignores interest, comparing 15 years of undiscounted benefits with the first cost."
+        },
+        {
+          "label": "C",
+          "text": "4.35",
+          "correct": false,
+          "rationale": "This uses 70% (the crash modification factor) as the reduction; 70% of the crashes remain."
+        },
+        {
+          "label": "D",
+          "text": "6.22",
+          "correct": false,
+          "rationale": "This counts every crash as prevented, leaving out the 30% reduction factor."
+        }
+      ]
+    },
+    {
+      "id": "PX4-0020",
+      "question_set": "PX4",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Project controls",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The critical path of a project has three activities with PERT time estimates (optimistic, most likely, pessimistic) of (5, 7, 12), (3, 6, 9) and (8, 10, 15) days. The expected duration and standard deviation of the path are most nearly:",
+      "explanation": "For each activity, \\(t_e = (a + 4m + b)/6\\) and \\(\\sigma^2 = [(b - a)/6]^2\\):\n\n| Activity | \\(t_e\\) | \\(\\sigma^2\\) |\n|---|---|---|\n| (5, 7, 12) | 7.5 | 1.361 |\n| (3, 6, 9) | 6.0 | 1.000 |\n| (8, 10, 15) | 10.5 | 1.361 |\n\n\\[T_e = 7.5 + 6.0 + 10.5 = 24.0\\ \\text{days}, \\qquad \\sigma_T = \\sqrt{1.361 + 1.000 + 1.361} = \\sqrt{3.722} = 1.93\\ \\text{days}\\]\n\nThe probability of finishing by a date D follows from \\(z = (D - T_e)/\\sigma_T\\) and the normal table.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "23.0 days and 1.93 days",
+          "correct": false,
+          "rationale": "23 days is the sum of the most likely times; the expected time weights a, m and b as (a + 4m + b)/6."
+        },
+        {
+          "label": "B",
+          "text": "24.0 days and 1.93 days",
+          "correct": true,
+          "rationale": "Add the expected times, then add the variances and take the square root."
+        },
+        {
+          "label": "C",
+          "text": "24.0 days and 3.33 days",
+          "correct": false,
+          "rationale": "This adds the standard deviations; variances add, standard deviations do not."
+        },
+        {
+          "label": "D",
+          "text": "24.0 days and 3.72 days",
+          "correct": false,
+          "rationale": "This is the path variance; the standard deviation is its square root."
+        }
+      ]
+    }
+  ]
+}

@@ -120,7 +120,7 @@ def _practice_questions(user, section, skill, count, seen):
     """Up to REVIEW_SHARE past mistakes in the skill, the rest new questions at the student's level."""
     review = past_mistakes(user, skill)[: math.ceil(count * REVIEW_SHARE)]
     review_ids = {q.id for q in review}
-    pool = [q for q in Question.objects.filter(skill=skill, status=Question.Status.APPROVED) if q.id not in review_ids]
+    pool = [q for q in Question.objects.filter(skill=skill, status=Question.Status.APPROVED, question_set="") if q.id not in review_ids]
     fresh = proficiency.choose(pool, section, count - len(review), _skill_theta(user, section, skill), seen | review_ids)
     return review + fresh
 
@@ -153,7 +153,7 @@ def start_skill_practice(user, skill):
         raise AttemptError("Unknown skill.")
     section = DOMAIN_SECTION[domain]
     template = _skill_template(section)
-    available = Question.objects.filter(skill=skill, status=Question.Status.APPROVED).count()
+    available = Question.objects.filter(skill=skill, status=Question.Status.APPROVED, question_set="").count()
     count = min(template.num_questions, available)
     if count < SKILL_PRACTICE_MIN_QUESTIONS:
         raise AttemptError(f"There aren't enough {skill} questions yet for a practice quiz.")
@@ -175,7 +175,7 @@ def start_weak_skills_practice(user, section):
         raise AttemptError("No weak skills to practice in this section right now.")
     template = _skill_template(section)
     available = {
-        s["name"]: Question.objects.filter(skill=s["name"], status=Question.Status.APPROVED).count() for s in weak
+        s["name"]: Question.objects.filter(skill=s["name"], status=Question.Status.APPROVED, question_set="").count() for s in weak
     }
     # Share the quiz across weak skills in proportion to each skill's gap.
     total_gap = sum(s["theta_gap"] for s in weak)

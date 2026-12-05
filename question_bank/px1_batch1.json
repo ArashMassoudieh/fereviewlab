@@ -1,0 +1,958 @@
+{
+  "questions": [
+    {
+      "id": "PX1-0001",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Analytic geometry",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The perpendicular distance from the point (7, 2) to the line \\(3x + 4y - 5 = 0\\) is most nearly:",
+      "explanation": "For a line \\(Ax + By + C = 0\\) and a point \\((x_0, y_0)\\):\n\n\\[d = \\frac{|Ax_0 + By_0 + C|}{\\sqrt{A^2 + B^2}} = \\frac{|3(7) + 4(2) - 5|}{\\sqrt{3^2 + 4^2}} = \\frac{24}{5} = 4.80\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "4.80",
+          "correct": true,
+          "rationale": "|3(7) + 4(2) − 5| / √(3² + 4²) = 24/5 = 4.80."
+        },
+        {
+          "label": "B",
+          "text": "5.80",
+          "correct": false,
+          "rationale": "This leaves out the constant term −5 of the line's equation."
+        },
+        {
+          "label": "C",
+          "text": "6.80",
+          "correct": false,
+          "rationale": "This flips the sign of the constant term (+5 instead of −5)."
+        },
+        {
+          "label": "D",
+          "text": "24.00",
+          "correct": false,
+          "rationale": "This is the numerator only; it still has to be divided by √(A² + B²) = 5."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0002",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Single-variable calculus",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The area under the curve \\(y = 3x^2 - 2x + 1\\) between x = 1 and x = 3 (the curve stays above the x axis) is most nearly:",
+      "explanation": "\\[A = \\int_1^3 (3x^2 - 2x + 1)\\,dx = \\Big[x^3 - x^2 + x\\Big]_1^3 = (27 - 9 + 3) - (1 - 1 + 1) = 21 - 1 = 20\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "18.0",
+          "correct": false,
+          "rationale": "This drops the constant term +1 of the integrand, so its antiderivative x is missing."
+        },
+        {
+          "label": "B",
+          "text": "20.0",
+          "correct": true,
+          "rationale": "∫(3x² − 2x + 1)dx = x³ − x² + x; from 1 to 3: 21 − 1 = 20."
+        },
+        {
+          "label": "C",
+          "text": "21.0",
+          "correct": false,
+          "rationale": "This evaluates the antiderivative at the upper limit only and forgets to subtract its value at x = 1."
+        },
+        {
+          "label": "D",
+          "text": "64.0",
+          "correct": false,
+          "rationale": "This raises each power without dividing by the new exponent (3x³ − 2x² + x)."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0003",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Vector operations",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The angle between the vectors \\(\\mathbf{A} = 5\\mathbf{i} - 2\\mathbf{j} + \\mathbf{k}\\) and \\(\\mathbf{B} = -\\mathbf{i} + 3\\mathbf{j} + 4\\mathbf{k}\\) is most nearly:",
+      "explanation": "\\[\\mathbf{A}\\cdot\\mathbf{B} = (5)(-1) + (-2)(3) + (1)(4) = -7\\]\n\n\\[|\\mathbf{A}| = \\sqrt{25 + 4 + 1} = \\sqrt{30} = 5.477, \\qquad |\\mathbf{B}| = \\sqrt{1 + 9 + 16} = \\sqrt{26} = 5.099\\]\n\n\\[\\cos\\theta = \\frac{\\mathbf{A}\\cdot\\mathbf{B}}{|\\mathbf{A}||\\mathbf{B}|} = \\frac{-7}{27.93} = -0.251 \\quad\\Rightarrow\\quad \\theta = 104.5^\\circ\\]\n\nA negative dot product always means an obtuse angle.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "57.5°",
+          "correct": false,
+          "rationale": "This adds the products of the components as if all were positive (5 + 6 + 4 = 15)."
+        },
+        {
+          "label": "B",
+          "text": "75.5°",
+          "correct": false,
+          "rationale": "This drops the minus sign of A·B; a negative dot product means the angle is greater than 90°."
+        },
+        {
+          "label": "C",
+          "text": "90.5°",
+          "correct": false,
+          "rationale": "This divides by |A|²|B|² (30 × 26) instead of |A||B|; the magnitudes need square roots."
+        },
+        {
+          "label": "D",
+          "text": "104.5°",
+          "correct": true,
+          "rationale": "A·B = −5 − 6 + 4 = −7; |A| = √30, |B| = √26; cos θ = −7/27.93 = -0.251, θ = 104.5°."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0004",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Statistics",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Six moisture-content tests on a borrow soil give 18.2, 21.5, 19.8, 22.4, 20.1 and 17.6 percent. The sample standard deviation is most nearly:",
+      "explanation": "\\[\\bar{x} = \\frac{119.6}{6} = 19.933\\%\\]\n\n\\[\\sum (x_i - \\bar{x})^2 = 17.03\\]\n\n\\[s = \\sqrt{\\frac{\\sum (x_i - \\bar{x})^2}{n - 1}} = \\sqrt{\\frac{17.03}{5}} = 1.85\\%\\]\n\nUse n − 1 for a sample (the six tests stand for the whole borrow area); n is for an entire population.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.75 %",
+          "correct": false,
+          "rationale": "This is the standard error of the mean, s/√n, not the spread of the individual tests."
+        },
+        {
+          "label": "B",
+          "text": "1.68 %",
+          "correct": false,
+          "rationale": "This divides by n = 6, which gives the population standard deviation; a sample uses n − 1."
+        },
+        {
+          "label": "C",
+          "text": "1.85 %",
+          "correct": true,
+          "rationale": "Mean = 19.93%; Σ(x − x̄)² = 17.03; s = √(17.03/5) = 1.85%."
+        },
+        {
+          "label": "D",
+          "text": "3.41 %",
+          "correct": false,
+          "rationale": "This is the sample variance; the standard deviation is its square root."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0005",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Codes of ethics",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Elena, a PE employed by a county, is asked to serve on the panel that will score proposals for a design contract. One of the proposing firms is owned by her brother, although Elena has no financial interest in it. What should she do?",
+      "explanation": "The NCEES Model Rules and the NSPE Code both require engineers to **disclose all known or potential conflicts of interest** to their employer or client, and a public employee should not take part in a decision involving a firm owned by a close relative.\n\nA conflict exists whenever the relationship could reasonably be seen to influence the engineer's judgment; it does not require a financial stake. The usual remedy is disclosure followed by recusal, not resignation.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Score the proposals objectively, since she has no financial interest in her brother's firm.",
+          "correct": false,
+          "rationale": "A close family relationship is a conflict of interest even without money involved; objectivity alone doesn't cure the appearance of bias."
+        },
+        {
+          "label": "B",
+          "text": "Score her brother's firm a little lower than she otherwise would, to offset any bias.",
+          "correct": false,
+          "rationale": "Deliberately distorting the score is unfair to the firm and still hides the conflict from the county."
+        },
+        {
+          "label": "C",
+          "text": "Resign from her county position before the selection begins.",
+          "correct": false,
+          "rationale": "This goes far beyond what is required; disclosure and recusal fully address the conflict."
+        },
+        {
+          "label": "D",
+          "text": "Disclose the relationship to the county and withdraw from scoring the proposals.",
+          "correct": true,
+          "rationale": "Codes of ethics require engineers to disclose known or potential conflicts of interest and to avoid participating in decisions they could influence."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0006",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Licensure",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Omar's PE license expired last month because he forgot to send in his renewal, although he has completed all of his continuing-education hours. A client asks him to seal a drainage report today. What may Omar do?",
+      "explanation": "A license authorizes practice only while it is current. After it lapses, the engineer may not:\n\n- seal or sign engineering documents,\n- offer or perform engineering services to the public, or\n- hold himself out as a PE.\n\nOmar must renew or reinstate his license under the state board's rules first. Completing continuing-education requirements is a condition of renewal, not a substitute for it.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Seal the report, because state law gives every licensee an automatic grace period.",
+          "correct": false,
+          "rationale": "Grace periods are not automatic and vary by state; practicing on an expired license is unlicensed practice."
+        },
+        {
+          "label": "B",
+          "text": "Seal the report and date it before the expiration date.",
+          "correct": false,
+          "rationale": "Back-dating a seal is a fraudulent act and a serious violation in itself."
+        },
+        {
+          "label": "C",
+          "text": "Ask a licensed colleague who hasn't reviewed the work to seal it for him.",
+          "correct": false,
+          "rationale": "A PE may seal only work done under his or her own responsible charge; sealing unreviewed work is plan stamping."
+        },
+        {
+          "label": "D",
+          "text": "Not seal it, or offer the work as a PE, until his license has been renewed or reinstated.",
+          "correct": true,
+          "rationale": "Only a currently licensed engineer may seal documents or practice engineering; completing CE hours doesn't renew the license."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0007",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Time value of money",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A utility must accumulate $2,500,000 in 12 years to replace a filter plant. It will make equal deposits at the end of each year into an account earning 4% per year. The annual deposit is most nearly:",
+      "explanation": "This is a sinking fund: a future amount F is reached with a uniform series A.\n\n\\[(F/P, 4\\%, 12) = 1.04^{12} = 1.6010\\]\n\n\\[(A/F, 4\\%, 12) = \\frac{i}{(1 + i)^n - 1} = \\frac{0.04}{0.6010} = 0.06655\\]\n\n\\[A = 2{,}500{,}000(0.06655) = \\$166{,}380\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$130,120",
+          "correct": false,
+          "rationale": "This discounts the future amount to the present and then divides by 12, mixing a single payment with a series."
+        },
+        {
+          "label": "B",
+          "text": "$166,380",
+          "correct": true,
+          "rationale": "A = F(A/F, 4%, 12) = 2,500,000 × 0.04/(1.04¹² − 1) = 2,500,000 × 0.06655 = $166,380."
+        },
+        {
+          "label": "C",
+          "text": "$208,330",
+          "correct": false,
+          "rationale": "This divides by 12 and ignores the interest earned by the deposits."
+        },
+        {
+          "label": "D",
+          "text": "$266,380",
+          "correct": false,
+          "rationale": "This uses the capital recovery factor (A/P), which treats the $2,500,000 as a present amount."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0008",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Cost",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A contractor can buy a compactor for an annual ownership cost of $18,000 plus $25 per operating hour, or rent one for $85 per hour. The number of operating hours per year at which the two options cost the same is most nearly:",
+      "explanation": "Set the annual costs equal at h hours per year:\n\n\\[18{,}000 + 25h = 85h\\]\n\n\\[h = \\frac{18{,}000}{85 - 25} = 300\\ \\text{hours}\\]\n\nAbove 300 hours per year, buying is cheaper; below it, renting is.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "164 hours",
+          "correct": false,
+          "rationale": "This adds the two hourly rates; break-even uses their difference."
+        },
+        {
+          "label": "B",
+          "text": "212 hours",
+          "correct": false,
+          "rationale": "This compares the ownership cost with the full rental rate and leaves out the $25/h operating cost of owning."
+        },
+        {
+          "label": "C",
+          "text": "300 hours",
+          "correct": true,
+          "rationale": "18,000 + 25h = 85h → h = 18,000/(85 − 25) = 300 hours."
+        },
+        {
+          "label": "D",
+          "text": "720 hours",
+          "correct": false,
+          "rationale": "This divides the fixed cost by the owner's operating cost only."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0009",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Analyses",
+      "difficulty_score": 7,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "A highway safety project costs $1,200,000 now and $30,000 per year to maintain. It is expected to save $210,000 per year in crash costs over a 20-year life, with no salvage value. At 6% interest, the conventional benefit–cost ratio is most nearly:",
+      "explanation": "\\[(P/A, 6\\%, 20) = \\frac{(1.06)^{20} - 1}{0.06(1.06)^{20}} = 11.4699\\]\n\n\\[PW_B = 210{,}000(11.4699) = \\$2{,}408{,}683\\]\n\n\\[PW_C = 1{,}200{,}000 + 30{,}000(11.4699) = \\$1{,}544{,}098\\]\n\n\\[B/C = \\frac{2{,}408{,}683}{1{,}544{,}098} = 1.56\\]\n\nSince B/C > 1, the project is justified. (The modified ratio, (B − M)/I = 1.72, leads to the same decision.)",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.56",
+          "correct": true,
+          "rationale": "(P/A, 6%, 20) = 11.4699; PW benefits = $2,408,683; PW costs = 1,200,000 + $344,098; B/C = 1.56."
+        },
+        {
+          "label": "B",
+          "text": "1.72",
+          "correct": false,
+          "rationale": "This is the modified B/C ratio, which subtracts maintenance from the benefits; the conventional ratio puts it with the costs."
+        },
+        {
+          "label": "C",
+          "text": "2.01",
+          "correct": false,
+          "rationale": "This leaves the maintenance cost out entirely."
+        },
+        {
+          "label": "D",
+          "text": "2.33",
+          "correct": false,
+          "rationale": "This adds 20 years of undiscounted cash flows and ignores the time value of money."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0010",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Resultants of force systems",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Three forces act at a point: 600 N at 30°, 400 N at 135° and 300 N at 250°, each angle measured counterclockwise from the +x axis. The magnitude of the resultant is most nearly:",
+      "explanation": "Resolve each force into components (\\(F\\cos\\theta\\), \\(F\\sin\\theta\\)):\n\n| Force | x (N) | y (N) |\n|---|---|---|\n| 600 N at 30° | 519.6 | 300.0 |\n| 400 N at 135° | −282.8 | 282.8 |\n| 300 N at 250° | −102.6 | −281.9 |\n| **Sum** | **134.2** | **300.9** |\n\n\\[R = \\sqrt{134.2^2 + 300.9^2} = 329\\ \\text{N}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "134 N",
+          "correct": false,
+          "rationale": "This reports only the x component of the resultant."
+        },
+        {
+          "label": "B",
+          "text": "329 N",
+          "correct": true,
+          "rationale": "Rx = 134.2 N, Ry = 300.9 N; R = √(Rx² + Ry²) = 329 N."
+        },
+        {
+          "label": "C",
+          "text": "435 N",
+          "correct": false,
+          "rationale": "This adds Rx and Ry arithmetically; the components combine as perpendicular vectors."
+        },
+        {
+          "label": "D",
+          "text": "1,300 N",
+          "correct": false,
+          "rationale": "This adds the magnitudes as if all three forces pointed the same way."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0011",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Equilibrium of rigid bodies",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The 10 m beam shown has a pin at A and a roller at B. It carries a distributed load that increases linearly from zero at A to 6 kN/m at B, and a 15 kN load 4 m from A. The vertical reaction at B is most nearly:",
+      "explanation": "Replace the triangular load with its resultant:\n\n\\[W = \\tfrac{1}{2}(6)(10) = 30\\ \\text{kN}, \\quad \\text{acting at}\\ \\tfrac{2}{3}(10) = 6.67\\ \\text{m from A}\\]\n\n\\[\\sum M_A = 0: \\quad 10R_B - 30(6.67) - 15(4) = 0 \\quad\\Rightarrow\\quad R_B = \\frac{200 + 60}{10} = 26.0\\ \\text{kN}\\]\n\nCheck: \\(R_A = 30 + 15 - 26 = 19\\) kN.",
+      "figure": "px/px1-0011.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "16.0 kN",
+          "correct": false,
+          "rationale": "This places the resultant one-third of the span from A; the centroid is one-third from the high end, at B."
+        },
+        {
+          "label": "B",
+          "text": "19.0 kN",
+          "correct": false,
+          "rationale": "This is the reaction at A; taking moments about B gives R_A, not R_B."
+        },
+        {
+          "label": "C",
+          "text": "21.0 kN",
+          "correct": false,
+          "rationale": "This places the triangular load's resultant at midspan; it acts at the centroid, two-thirds of the way toward the high end."
+        },
+        {
+          "label": "D",
+          "text": "26.0 kN",
+          "correct": true,
+          "rationale": "Triangle resultant = ½(6)(10) = 30 kN at 2/3(10) = 6.67 m from A. ΣM_A = 0: 10R_B = 30(6.67) + 15(4) → R_B = 26.0 kN."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0012",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Frames and trusses",
+      "difficulty_score": 7,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "The truss shown has six 3 m panels, a depth of 4 m, and a 20 kN load at each interior bottom joint. Using the method of sections, the magnitude of the force in top chord member U2U3 is most nearly:",
+      "explanation": "By symmetry each reaction is \\(R = 5(20)/2 = 50\\) kN.\n\nPass a section through panel 3, cutting U2U3, the diagonal U2L3 and L2L3. Two of the three (U2L3 and L2L3) meet at L3, so take moments about L3 for the left part:\n\n\\[\\sum M_{L3} = 0: \\quad 50(9) - 20(6) - 20(3) - F_{U2U3}(4) = 0\\]\n\n\\[F_{U2U3} = \\frac{450 - 180}{4} = 67.5\\ \\text{kN}\\]\n\nThe top chord is in **compression**, as expected for a simply supported truss under gravity load.",
+      "figure": "px/px1-0012.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "54.0 kN",
+          "correct": false,
+          "rationale": "This divides by the 5 m length of a diagonal; the lever arm of a chord force about L3 is the 4 m truss depth."
+        },
+        {
+          "label": "B",
+          "text": "60.0 kN",
+          "correct": false,
+          "rationale": "This takes moments about L2; the moment center must be L3, where the other two cut members (U2L3 and L2L3) meet."
+        },
+        {
+          "label": "C",
+          "text": "67.5 kN",
+          "correct": true,
+          "rationale": "R = 50 kN. Cut U2U3, U2L3 and L2L3 and take moments about L3: 4F = 50(9) − 20(6) − 20(3) = 270 → F = 67.5 kN (compression)."
+        },
+        {
+          "label": "D",
+          "text": "90.0 kN",
+          "correct": false,
+          "rationale": "This divides by the 3 m panel length instead of the 4 m depth."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0013",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Area moments of inertia",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A built-up I-section has two 300 mm × 20 mm flanges welded to a 260 mm × 20 mm web, for a total depth of 300 mm. Its moment of inertia about the horizontal centroidal axis is most nearly:",
+      "explanation": "By symmetry the centroid is at mid-depth. Each flange centroid is \\(d = 130 + 10 = 140\\) mm from it.\n\n\\[I_{flange} = \\frac{300(20)^3}{12} + (300)(20)(140)^2 = 0.2 \\times 10^6 + 117.6 \\times 10^6 = 117.8 \\times 10^6\\ \\text{mm}^4\\]\n\n\\[I_{web} = \\frac{20(260)^3}{12} = 29.3 \\times 10^6\\ \\text{mm}^4\\]\n\n\\[I = 2(117.8 \\times 10^6) + 29.3 \\times 10^6 = 265 \\times 10^6\\ \\text{mm}^4\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "29.7 × 10⁶ mm⁴",
+          "correct": false,
+          "rationale": "This leaves out the parallel-axis term Ad² for the flanges, which is most of the total."
+        },
+        {
+          "label": "B",
+          "text": "236 × 10⁶ mm⁴",
+          "correct": false,
+          "rationale": "This includes the flanges but leaves out the web."
+        },
+        {
+          "label": "C",
+          "text": "265 × 10⁶ mm⁴",
+          "correct": true,
+          "rationale": "Each flange: 300(20)³/12 + 6,000(140)² = 117.8 × 10⁶; web: 20(260)³/12 = 29.3 × 10⁶; I = 265 × 10⁶ mm⁴."
+        },
+        {
+          "label": "D",
+          "text": "300 × 10⁶ mm⁴",
+          "correct": false,
+          "rationale": "This measures the flange distance to the outer face (150 mm); d goes to each flange's own centroid, 140 mm."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0014",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Kinematics",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A ball is kicked from level ground at 20 m/s and 35° above the horizontal toward a wall 25 m away. Neglecting air resistance, the height at which the ball hits the wall is most nearly:",
+      "explanation": "Horizontal motion has constant velocity; use it to find the time to reach the wall:\n\n\\[v_x = 20\\cos 35^\\circ = 16.38\\ \\text{m/s}, \\qquad t = \\frac{25}{16.38} = 1.526\\ \\text{s}\\]\n\nThen the vertical position at that time:\n\n\\[y = (20\\sin 35^\\circ)t - \\tfrac{1}{2}gt^2 = 11.47(1.526) - 4.905(1.526)^2 = 6.08\\ \\text{m}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "6.08 m",
+          "correct": true,
+          "rationale": "t = 25/(20 cos 35°) = 1.526 s; y = (20 sin 35°)t − ½(9.81)t² = 6.08 m."
+        },
+        {
+          "label": "B",
+          "text": "6.71 m",
+          "correct": false,
+          "rationale": "This is the maximum height of the flight; the ball reaches the wall after its peak."
+        },
+        {
+          "label": "C",
+          "text": "12.4 m",
+          "correct": false,
+          "rationale": "This swaps sine and cosine, using the vertical velocity to cover the horizontal distance."
+        },
+        {
+          "label": "D",
+          "text": "17.5 m",
+          "correct": false,
+          "rationale": "This leaves out gravity, so the ball rises in a straight line."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0015",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Force acceleration",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A block is given an initial speed of 8 m/s up a 20° incline. The coefficient of kinetic friction is 0.25. The distance the block slides up the incline before it stops is most nearly:",
+      "explanation": "Moving up the incline, both the weight component and friction act down the slope:\n\n\\[a = g(\\sin\\theta + \\mu_k\\cos\\theta) = 9.81(\\sin 20^\\circ + 0.25\\cos 20^\\circ) = 9.81(0.342 + 0.235) = 5.66\\ \\text{m/s}^2\\]\n\n\\[0 = v_0^2 - 2as \\quad\\Rightarrow\\quad s = \\frac{8^2}{2(5.66)} = 5.65\\ \\text{m}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "5.65 m",
+          "correct": true,
+          "rationale": "Deceleration = g(sin 20° + 0.25 cos 20°) = 5.66 m/s²; s = v²/2a = 64/11.32 = 5.65 m."
+        },
+        {
+          "label": "B",
+          "text": "7.63 m",
+          "correct": false,
+          "rationale": "This takes the normal force as mg sin θ; it is mg cos θ."
+        },
+        {
+          "label": "C",
+          "text": "9.54 m",
+          "correct": false,
+          "rationale": "This leaves out friction."
+        },
+        {
+          "label": "D",
+          "text": "30.5 m",
+          "correct": false,
+          "rationale": "This has friction acting up the slope; while the block moves up, friction acts down the slope with gravity."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0016",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Shear and moment diagrams",
+      "difficulty_score": 7,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "A 24 ft simply supported beam carries a uniform load of 1.5 kips/ft over its full length and a 12 kip concentrated load 8 ft from the left support. The maximum bending moment is most nearly:",
+      "explanation": "Reactions (\\(\\sum M_B = 0\\)):\n\n\\[R_A = \\frac{1.5(24)(12) + 12(16)}{24} = \\frac{432 + 192}{24} = 26.0\\ \\text{kips}\\]\n\nShear: \\(V = 26 - 1.5x\\) up to the load, so \\(V = 14\\) kips just left of x = 8 ft and \\(14 - 12 = 2\\) kips just right of it. It reaches zero at\n\n\\[x = 8 + \\frac{2}{1.5} = 9.33\\ \\text{ft}\\]\n\n\\[M_{max} = 26(9.33) - \\frac{1.5(9.33)^2}{2} - 12(9.33 - 8) = 161\\ \\text{kipft}\\]\n\nThe maximum moment is where the shear changes sign, not under the load or at midspan.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "108 kip·ft",
+          "correct": false,
+          "rationale": "This is the moment from the uniform load alone; the concentrated load is left out."
+        },
+        {
+          "label": "B",
+          "text": "161 kip·ft",
+          "correct": true,
+          "rationale": "R_A = 26.0 kips; shear is zero at x = 9.33 ft; M = 26(9.33) − 0.75(9.33)² − 12(1.33) = 161 kip·ft."
+        },
+        {
+          "label": "C",
+          "text": "172 kip·ft",
+          "correct": false,
+          "rationale": "This adds the two separate maximum moments, but they occur at different points (midspan and under the load)."
+        },
+        {
+          "label": "D",
+          "text": "180 kip·ft",
+          "correct": false,
+          "rationale": "This treats the 12 kip load as if it were at midspan (PL/4)."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0017",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Stresses and strains",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "An aluminum bar (E = 70 GPa, α = 23 × 10⁻⁶ /°C) 1.5 m long is placed between two rigid walls with a 0.5 mm gap at one end, as shown. Its temperature then rises by 60°C. The compressive stress in the bar is most nearly:",
+      "explanation": "The bar first expands freely until the 0.5 mm gap closes; only the rest of the expansion is prevented.\n\n\\[\\delta_{free} = \\alpha\\,\\Delta T\\,L = (23 \\times 10^{-6})(60)(1{,}500) = 2.07\\ \\text{mm}\\]\n\n\\[\\delta_{restrained} = 2.07 - 0.5 = 1.57\\ \\text{mm}\\]\n\n\\[\\sigma = E\\frac{\\delta_{restrained}}{L} = 70{,}000\\left(\\frac{1.57}{1{,}500}\\right) = 73.3\\ \\text{MPa (compression)}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "23.3 MPa",
+          "correct": false,
+          "rationale": "This is the stress that would close the gap, not the stress left after it closes."
+        },
+        {
+          "label": "B",
+          "text": "27.1 MPa",
+          "correct": false,
+          "rationale": "This uses the thermal coefficient of steel (12 × 10⁻⁶ /°C) instead of aluminum's."
+        },
+        {
+          "label": "C",
+          "text": "73.3 MPa",
+          "correct": true,
+          "rationale": "Free expansion = 23 × 10⁻⁶(60)(1,500) = 2.07 mm; restrained = 2.07 − 0.5 = 1.57 mm; σ = 70,000(1.57)/1,500 = 73.3 MPa."
+        },
+        {
+          "label": "D",
+          "text": "96.6 MPa",
+          "correct": false,
+          "rationale": "This ignores the gap, as if the bar were fixed between the walls from the start."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0018",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Combined stresses, principal stresses, and Mohr's circle",
+      "difficulty_score": 7,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "A point in a plate is in plane stress with σx = 40 MPa (compression), σy = 60 MPa (tension) and τxy = −25 MPa. The minimum (most compressive) principal stress is most nearly:",
+      "explanation": "\\[\\sigma_{avg} = \\frac{\\sigma_x + \\sigma_y}{2} = \\frac{-40 + 60}{2} = 10\\ \\text{MPa}\\]\n\n\\[R = \\sqrt{\\left(\\frac{\\sigma_x - \\sigma_y}{2}\\right)^2 + \\tau_{xy}^2} = \\sqrt{(-50)^2 + (-25)^2} = 55.9\\ \\text{MPa}\\]\n\n\\[\\sigma_2 = \\sigma_{avg} - R = 10 - 55.9 = -45.9\\ \\text{MPa}\\]\n\n(The maximum principal stress is \\(\\sigma_1 = 10 + 55.9 = 65.9\\) MPa.) Compression is negative, and the sign of τxy doesn't change the principal stresses.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "−106 MPa",
+          "correct": false,
+          "rationale": "This takes the center of Mohr's circle as (σx − σy)/2; the center is the average normal stress, (σx + σy)/2."
+        },
+        {
+          "label": "B",
+          "text": "−93.1 MPa",
+          "correct": false,
+          "rationale": "This uses the full difference σx − σy (100 MPa) in the radius instead of half of it."
+        },
+        {
+          "label": "C",
+          "text": "−55.9 MPa",
+          "correct": false,
+          "rationale": "This reports the negative radius and forgets to add the center of the circle (10 MPa)."
+        },
+        {
+          "label": "D",
+          "text": "−45.9 MPa",
+          "correct": true,
+          "rationale": "Center = (−40 + 60)/2 = 10 MPa; R = √(50² + 25²) = 55.9 MPa; σ₂ = 10 − 55.9 = -45.9 MPa."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0019",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Mix design of concrete and asphalt",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A concrete mix is designed with 7.0 sacks of portland cement per cubic yard and a water–cement ratio of 0.42 by weight. The mixing water required per cubic yard is most nearly:",
+      "explanation": "\\[\\text{Cement} = 7.0\\ \\text{sacks} \\times 94\\ \\text{lb/sack} = 658\\ \\text{lb}\\]\n\n\\[\\text{Water} = (w/c)(\\text{cement}) = 0.42(658) = 276\\ \\text{lb}\\]\n\n\\[\\frac{276\\ \\text{lb}}{8.34\\ \\text{lb/gal}} = 33.1\\ \\text{gal}\\]\n\nThis is the net mixing water for SSD aggregates; adjust it for the aggregates' actual moisture in the field.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "4.43 gal",
+          "correct": false,
+          "rationale": "This converts the water's weight to cubic feet (÷ 62.4 lb/ft³), not gallons."
+        },
+        {
+          "label": "B",
+          "text": "33.1 gal",
+          "correct": true,
+          "rationale": "Cement = 7.0(94) = 658 lb; water = 0.42(658) = 276 lb = 276/8.34 = 33.1 gal."
+        },
+        {
+          "label": "C",
+          "text": "35.3 gal",
+          "correct": false,
+          "rationale": "This takes a sack of cement as 100 lb; a U.S. sack of portland cement weighs 94 lb."
+        },
+        {
+          "label": "D",
+          "text": "188 gal",
+          "correct": false,
+          "rationale": "This divides the cement by the w/c ratio instead of multiplying."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0020",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Physical and mechanical properties",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "In a tension test of an aluminum specimen with a 0.357 in diameter, a load of 3,000 lb produces an elongation of 0.0042 in over a 1.400 in gauge length, within the elastic range. The modulus of elasticity is most nearly:",
+      "explanation": "\\[A = \\frac{\\pi(0.357)^2}{4} = 0.1001\\ \\text{in}^2, \\qquad \\sigma = \\frac{3{,}000}{0.1001} = 29{,}971\\ \\text{psi}\\]\n\n\\[\\varepsilon = \\frac{0.0042}{1.400} = 0.0030\\]\n\n\\[E = \\frac{\\sigma}{\\varepsilon} = \\frac{29{,}971}{0.0030} = 9.99 \\times 10^6\\ \\text{psi}\\]\n\nThat is the typical modulus of aluminum, about one-third that of steel.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.71 × 10⁶ psi",
+          "correct": false,
+          "rationale": "This is load divided by elongation, the specimen's stiffness in lb/in, not a material modulus."
+        },
+        {
+          "label": "B",
+          "text": "2.50 × 10⁶ psi",
+          "correct": false,
+          "rationale": "This uses the diameter as the radius when computing the area (A = πd² instead of πd²/4)."
+        },
+        {
+          "label": "C",
+          "text": "7.14 × 10⁶ psi",
+          "correct": false,
+          "rationale": "This uses the elongation as the strain without dividing by the 1.400 in gauge length."
+        },
+        {
+          "label": "D",
+          "text": "9.99 × 10⁶ psi",
+          "correct": true,
+          "rationale": "σ = 3,000/0.1001 = 29,971 psi; ε = 0.0042/1.400 = 0.0030; E = σ/ε = 9.99 × 10⁶ psi."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0021",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Fluid statics",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A rectangular gate 1.5 m wide and 2.5 m long (measured along the slope) lies in a wall inclined at 60° to the horizontal, as shown. Its top edge is 2 m below the water surface. The resultant hydrostatic force on the gate is most nearly:",
+      "explanation": "The force on a plane surface is the pressure at its centroid times its area:\n\n\\[h_c = 2 + \\frac{2.5}{2}\\sin 60^\\circ = 2 + 1.083 = 3.083\\ \\text{m}\\]\n\n\\[F = \\gamma h_c A = 9.81(3.083)(1.5 \\times 2.5) = 113\\ \\text{kN}\\]\n\nOnly vertical depth matters for pressure; the slope length enters through the area and, by its vertical projection, the centroid depth.",
+      "figure": "px/px1-0021.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "73.6 kN",
+          "correct": false,
+          "rationale": "This uses the depth of the top edge instead of the depth of the gate's centroid."
+        },
+        {
+          "label": "B",
+          "text": "96.6 kN",
+          "correct": false,
+          "rationale": "This uses cos 60° to find the centroid's extra depth; the vertical drop along a 60° slope is L sin 60°."
+        },
+        {
+          "label": "C",
+          "text": "113 kN",
+          "correct": true,
+          "rationale": "h_c = 2 + 1.25 sin 60° = 3.083 m; F = γh_cA = 9.81(3.083)(1.5 × 2.5) = 113 kN."
+        },
+        {
+          "label": "D",
+          "text": "120 kN",
+          "correct": false,
+          "rationale": "This adds half the slope length (1.25 m) as if it were vertical depth."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0022",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Energy, impulse, and momentum of fluids",
+      "difficulty_score": 7,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "Water flows upward at 0.03 m³/s through a vertical pipe that contracts from 150 mm diameter at section 1 to 75 mm at section 2, which is 1.5 m higher. The pressure at section 1 is 250 kPa. Neglecting losses, the pressure at section 2 is most nearly:",
+      "explanation": "\\[V_1 = \\frac{0.03}{\\pi(0.150)^2/4} = 1.70\\ \\text{m/s}, \\qquad V_2 = \\frac{0.03}{\\pi(0.075)^2/4} = 6.79\\ \\text{m/s}\\]\n\nBernoulli between 1 and 2 (multiply each head by γ to work in kPa; \\(\\rho = 1{,}000\\) kg/m³):\n\n\\[p_2 = p_1 - \\frac{\\rho(V_2^2 - V_1^2)}{2} - \\gamma(z_2 - z_1) = 250 - \\frac{6.79^2 - 1.70^2}{2} - 9.81(1.5)\\]\n\n\\[p_2 = 250 - 21.6 - 14.7 = 214\\ \\text{kPa}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "214 kPa",
+          "correct": true,
+          "rationale": "V₁ = 1.70 m/s, V₂ = 6.79 m/s; p₂ = 250 − (V₂² − V₁²)/2 − 9.81(1.5) = 250 − 21.6 − 14.7 = 214 kPa."
+        },
+        {
+          "label": "B",
+          "text": "228 kPa",
+          "correct": false,
+          "rationale": "This leaves out the 1.5 m rise in elevation."
+        },
+        {
+          "label": "C",
+          "text": "235 kPa",
+          "correct": false,
+          "rationale": "This leaves out the change in velocity head through the contraction."
+        },
+        {
+          "label": "D",
+          "text": "243 kPa",
+          "correct": false,
+          "rationale": "This adds the elevation term; rising 1.5 m lowers the pressure."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0023",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Flow measurement",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "An orifice meter with a 150 mm diameter opening is installed in a 300 mm water pipe. The orifice coefficient is 0.62, and the measured pressure difference across the orifice is 30 kPa. The flow rate is most nearly:",
+      "explanation": "\\[\\beta = \\frac{150}{300} = 0.5, \\qquad A_0 = \\frac{\\pi(0.150)^2}{4} = 0.01767\\ \\text{m}^2\\]\n\n\\[Q = C A_0 \\sqrt{\\frac{2\\Delta p/\\rho}{1 - \\beta^4}} = 0.62(0.01767)\\sqrt{\\frac{2(30{,}000)/1{,}000}{1 - 0.0625}} = 0.62(0.01767)(8.00) = 0.0877\\ \\text{m}^3/\\text{s}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.0620 m³/s",
+          "correct": false,
+          "rationale": "This leaves the 2 out of √(2Δp/ρ)."
+        },
+        {
+          "label": "B",
+          "text": "0.0877 m³/s",
+          "correct": true,
+          "rationale": "β = 0.5, 1 − β⁴ = 0.9375; Q = 0.62(0.01767)√(2(30,000)/[1,000(0.9375)]) = 0.62(0.01767)(8.00) = 0.0877 m³/s."
+        },
+        {
+          "label": "C",
+          "text": "0.141 m³/s",
+          "correct": false,
+          "rationale": "This leaves out the orifice coefficient, giving the ideal flow."
+        },
+        {
+          "label": "D",
+          "text": "0.351 m³/s",
+          "correct": false,
+          "rationale": "This uses the pipe area instead of the orifice area."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0024",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Angles, distances, and trigonometry",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The latitudes and departures of a closed four-sided traverse are given in the table. The relative precision of the traverse is most nearly:",
+      "explanation": "Add the latitudes and the departures; for a closed traverse each sum should be zero.\n\n\\[\\sum \\text{Lat} = +0.32\\ \\text{ft}, \\qquad \\sum \\text{Dep} = -0.24\\ \\text{ft}\\]\n\n\\[\\text{Linear misclosure} = \\sqrt{(0.32)^2 + (-0.24)^2} = 0.40\\ \\text{ft}\\]\n\n\\[\\text{Perimeter} = 1{,}793.71\\ \\text{ft}, \\qquad \\text{precision} = \\frac{0.40}{1{,}793.71} = \\frac{1}{4{,}484} \\approx 1:4{,}480\\]",
+      "passage": "| Course | Length (ft) | Latitude (ft) | Departure (ft) |\n|---|---|---|---|\n| AB | 465.41 | +412.36 | +215.80 |\n| BC | 417.72 | -148.20 | +390.55 |\n| CD | 408.17 | -390.04 | -120.30 |\n| DA | 502.40 | +126.20 | -486.29 |",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1:3,200",
+          "correct": false,
+          "rationale": "This adds the latitude and departure errors arithmetically; the linear misclosure is their vector sum."
+        },
+        {
+          "label": "B",
+          "text": "1:4,480",
+          "correct": true,
+          "rationale": "ΣLat = +0.32 ft, ΣDep = -0.24 ft; linear misclosure = √(0.32² + 0.24²) = 0.40 ft; precision = 1:(1,793.7/0.40) = 1:4,480."
+        },
+        {
+          "label": "C",
+          "text": "1:5,610",
+          "correct": false,
+          "rationale": "This uses only the error in latitudes and ignores the departure error."
+        },
+        {
+          "label": "D",
+          "text": "1:22,420",
+          "correct": false,
+          "rationale": "This adds the signed errors (0.32 − 0.24 = 0.08 ft), so they partly cancel."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0025",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Leveling",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A level run starts at benchmark A (elevation 104.215 m). Setup 1: backsight 1.842 m on A, foresight 0.937 m on TP1. Setup 2: backsight 2.105 m on TP1, foresight 3.418 m on TP2. Setup 3: backsight 0.774 m on TP2, foresight 2.651 m on point B. The elevation of B is most nearly:",
+      "explanation": "For each setup, HI = elevation + BS, and the next elevation = HI − FS. Over the whole run:\n\n\\[\\text{Elev}_B = \\text{Elev}_A + \\sum BS - \\sum FS\\]\n\n\\[\\sum BS = 1.842 + 2.105 + 0.774 = 4.721\\ \\text{m}, \\qquad \\sum FS = 0.937 + 3.418 + 2.651 = 7.006\\ \\text{m}\\]\n\n\\[\\text{Elev}_B = 104.215 + 4.721 - 7.006 = 101.930\\ \\text{m}\\]\n\nCheck by setups: TP1 = 105.120, TP2 = 103.807, B = 101.930 m.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "101.930 m",
+          "correct": true,
+          "rationale": "Elev B = 104.215 + ΣBS − ΣFS = 104.215 + 4.721 − 7.006 = 101.930 m."
+        },
+        {
+          "label": "B",
+          "text": "103.243 m",
+          "correct": false,
+          "rationale": "This leaves out setup 2 (the TP1 to TP2 readings)."
+        },
+        {
+          "label": "C",
+          "text": "104.581 m",
+          "correct": false,
+          "rationale": "This is the height of instrument at setup 3; the foresight to B still has to be subtracted."
+        },
+        {
+          "label": "D",
+          "text": "106.500 m",
+          "correct": false,
+          "rationale": "This subtracts the backsights and adds the foresights; a backsight is added to get the height of instrument."
+        }
+      ]
+    }
+  ]
+}

@@ -28,6 +28,10 @@ class TestTemplate(models.Model):
         max_length=4, choices=list(DOMAINS.items()), blank=True,
         help_text="Limit the test to one subject (e.g. the Fluid Mechanics quiz). Blank = whole exam.",
     )
+    question_set = models.CharField(
+        max_length=4, blank=True,
+        help_text="Fixed practice exam: use only the questions of this set (e.g. PX1). Blank = the regular bank.",
+    )
     num_questions = models.PositiveSmallIntegerField()
     time_limit_minutes = models.PositiveSmallIntegerField()
     is_active = models.BooleanField(default=True)
@@ -40,7 +44,9 @@ class TestTemplate(models.Model):
         return self.name
 
     def question_pool(self):
-        pool = Question.objects.filter(section=self.section, status=Question.Status.APPROVED)
+        pool = Question.objects.filter(
+            section=self.section, status=Question.Status.APPROVED, question_set=self.question_set,
+        )
         return pool.filter(domain=self.domain) if self.domain else pool
 
     def available_question_count(self):

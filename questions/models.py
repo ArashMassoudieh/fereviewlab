@@ -155,6 +155,11 @@ class Question(models.Model):
         unique=True,
         help_text="Stable ID used by bulk import, e.g. FLM-0001.",
     )
+    question_set = models.CharField(
+        max_length=4, blank=True, db_index=True,
+        help_text="Set for questions written for one fixed practice exam (e.g. PX1). "
+                  "They appear only in that exam, never in subject quizzes or skill practice.",
+    )
     section = models.CharField(max_length=4, choices=Section.choices)
     domain = models.CharField(max_length=4, choices=list(DOMAINS.items()))
     skill = models.CharField(max_length=120)

@@ -1,0 +1,767 @@
+{
+  "questions": [
+    {
+      "id": "PX3-0001",
+      "question_set": "PX3",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Statistics",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Records show that 8% of field welds on a project need repair. If 12 welds are chosen at random, the probability that exactly one of them needs repair is most nearly:",
+      "explanation": "Each weld is an independent trial with \\(p = 0.08\\), so the number needing repair is binomial with \\(n = 12\\):\n\n\\[P(x) = \\binom{n}{x}p^x(1 - p)^{n - x}\\]\n\n\\[P(1) = \\binom{12}{1}(0.08)^1(0.92)^{11} = 12(0.08)(0.3996) = 0.384\\]\n\nRead the wording carefully: \"exactly one\", \"at least one\" \\((1 - 0.92^{12} = 0.632)\\) and \"at most one\" \\((P_0 + P_1 = 0.751)\\) are different questions.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.368",
+          "correct": false,
+          "rationale": "This is the probability that none of the 12 welds needs repair, (0.92)¹²."
+        },
+        {
+          "label": "B",
+          "text": "0.384",
+          "correct": true,
+          "rationale": "P(1) = C(12,1)(0.08)(0.92)¹¹ = 12(0.08)(0.3996) = 0.384."
+        },
+        {
+          "label": "C",
+          "text": "0.632",
+          "correct": false,
+          "rationale": "This is the probability that at least one weld needs repair, 1 − (0.92)¹²."
+        },
+        {
+          "label": "D",
+          "text": "0.751",
+          "correct": false,
+          "rationale": "This is the probability of at most one repair, P(0) + P(1)."
+        }
+      ]
+    },
+    {
+      "id": "PX3-0002",
+      "question_set": "PX3",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Single-variable calculus",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The average value of f(x) = x³ + 2 over the interval 1 ≤ x ≤ 3 is most nearly:",
+      "explanation": "\\[\\bar f = \\frac{1}{b - a}\\int_a^b f(x)\\,dx = \\frac{1}{3 - 1}\\int_1^3 (x^3 + 2)\\,dx\\]\n\n\\[\\int_1^3 (x^3 + 2)\\,dx = \\left[\\frac{x^4}{4} + 2x\\right]_1^3 = \\left(\\frac{81}{4} + 6\\right) - \\left(\\frac{1}{4} + 2\\right) = 24\\]\n\n\\[\\bar f = \\frac{24}{2} = 12\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "10",
+          "correct": false,
+          "rationale": "This is f at the midpoint of the interval, not its average value."
+        },
+        {
+          "label": "B",
+          "text": "12",
+          "correct": true,
+          "rationale": "∫₁³(x³ + 2)dx = [x⁴/4 + 2x]₁³ = 24; average = 24/(3 − 1) = 12."
+        },
+        {
+          "label": "C",
+          "text": "16",
+          "correct": false,
+          "rationale": "This averages the two end values, which is exact only for a straight line."
+        },
+        {
+          "label": "D",
+          "text": "24",
+          "correct": false,
+          "rationale": "This is the integral itself; the average value divides it by the interval length, b − a = 2."
+        }
+      ]
+    },
+    {
+      "id": "PX3-0003",
+      "question_set": "PX3",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Codes of ethics",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "An engineer reviewing shop drawings finds that the contractor has substituted beam connections that do not meet the design and could fail under full load. Her project manager tells her to approve the drawings anyway to keep the job on schedule. Her most appropriate course of action is to:",
+      "explanation": "The codes put the public first: engineers shall **hold paramount the safety, health, and welfare of the public**.\n\nWhen an engineer's judgment is overruled in a way that endangers life or property, she should:\n\n1. Refuse to approve or seal the unsafe work.\n2. Notify her employer or client of the possible consequences, preferably in writing.\n3. If the hazard is not corrected, notify the appropriate authority, such as the owner or the building official.\n\nApproving with a private objection, or deferring to a supervisor, does not meet that duty.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Decline to approve the drawings, explain the hazard to her manager in writing, and notify the owner or the appropriate authority if it is not corrected",
+          "correct": true,
+          "rationale": "Public safety comes first. She must not approve unsafe work, should raise it through her employer first, and must go further if it isn't fixed."
+        },
+        {
+          "label": "B",
+          "text": "Approve the drawings with a note in the file recording her objection",
+          "correct": false,
+          "rationale": "Signing off on work she knows is unsafe violates her duty to the public, whatever she writes in the file."
+        },
+        {
+          "label": "C",
+          "text": "Approve the drawings, since the project manager is responsible for the decision",
+          "correct": false,
+          "rationale": "Her obligation to protect the public is personal; following an instruction does not transfer it."
+        },
+        {
+          "label": "D",
+          "text": "Report the project manager to a newspaper before taking any other step",
+          "correct": false,
+          "rationale": "Going public first skips the steps the codes expect: notify the employer, then the client or the authority."
+        }
+      ]
+    },
+    {
+      "id": "PX3-0004",
+      "question_set": "PX3",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Analyses",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A contractor is choosing between two loaders at an interest rate of 10% per year. Loader A costs $120,000, costs $18,000 per year to operate, and has a $20,000 salvage value after 6 years. Loader B costs $160,000, costs $12,000 per year to operate, and has a $30,000 salvage value after 8 years. The better choice, and the basis for it, is:",
+      "explanation": "With unequal lives, compare **equivalent uniform annual cost** (EUAC). Each life repeats, so one year of service stands for the whole.\n\n\\[EUAC = P(A/P, i, n) + \\text{O\\&M} - S(A/F, i, n)\\]\n\nLoader A, \\(n = 6\\): \\((A/P, 10\\%, 6) = 0.2296\\), \\((A/F, 10\\%, 6) = 0.1296\\)\n\n\\[EUAC_A = 120{,}000(0.2296) + 18{,}000 - 20{,}000(0.1296) = \\$42{,}961\\]\n\nLoader B, \\(n = 8\\): \\((A/P, 10\\%, 8) = 0.1874\\), \\((A/F, 10\\%, 8) = 0.0874\\)\n\n\\[EUAC_B = 160{,}000(0.1874) + 12{,}000 - 30{,}000(0.0874) = \\$39{,}368\\]\n\n**Loader B** costs less per year. A present-worth comparison would need a common study period (24 years here), not the two different lives.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Loader A, because its present worth ($187,100) is lower than B's ($210,000)",
+          "correct": false,
+          "rationale": "Present worths over unequal lives (6 and 8 years) aren't comparable; A's covers 2 fewer years of service."
+        },
+        {
+          "label": "B",
+          "text": "Loader B, because its equivalent uniform annual cost ($39,400) is lower than A's ($43,000)",
+          "correct": true,
+          "rationale": "Annual cost compares the alternatives fairly over different lives, assuming each is replaced in kind."
+        },
+        {
+          "label": "C",
+          "text": "Loader B, because its equivalent uniform annual cost ($42,000) is lower than A's ($45,600)",
+          "correct": false,
+          "rationale": "These annual costs leave out the salvage values, which reduce each loader's cost."
+        },
+        {
+          "label": "D",
+          "text": "Loader A, because its first cost is $40,000 lower",
+          "correct": false,
+          "rationale": "First cost alone ignores the operating costs and salvage values over each loader's life."
+        }
+      ]
+    },
+    {
+      "id": "PX3-0005",
+      "question_set": "PX3",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Equilibrium of rigid bodies",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 150 lb traffic signal hangs from a wire strung between two poles 40 ft apart, as shown. The signal is 12 ft from the left pole, and the wire there sags 4 ft below the two attachment points, which are at the same height. The tension in segment 1 is most nearly:",
+      "explanation": "At the signal, the horizontal components balance, so both segments share the same horizontal tension \\(H\\). The vertical components carry the weight:\n\n\\[H\\tan\\theta_1 + H\\tan\\theta_2 = W \\quad\\Rightarrow\\quad H\\left(\\frac{4}{12} + \\frac{4}{28}\\right) = 150 \\quad\\Rightarrow\\quad H = 315.0\\ \\text{lb}\\]\n\n\\[T_1 = \\frac{H}{\\cos\\theta_1} = 315.0\\,\\frac{\\sqrt{12^2 + 4^2}}{12} = 332\\ \\text{lb}, \\qquad T_2 = 315.0\\,\\frac{\\sqrt{28^2 + 4^2}}{28} = 318\\ \\text{lb}\\]\n\nThe steeper segment, closer to the load, carries the larger share of the weight.",
+      "figure": "px/px3-0005.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "237 lb",
+          "correct": false,
+          "rationale": "This assumes each segment carries half the weight; the steeper segment carries more."
+        },
+        {
+          "label": "B",
+          "text": "315 lb",
+          "correct": false,
+          "rationale": "This is only the horizontal component of the tension, the same in both segments."
+        },
+        {
+          "label": "C",
+          "text": "318 lb",
+          "correct": false,
+          "rationale": "This is the tension in segment 2, the flatter segment, which carries less."
+        },
+        {
+          "label": "D",
+          "text": "332 lb",
+          "correct": true,
+          "rationale": "H(4/12 + 4/28) = 150, so H = 315 lb; T₁ = H√(12² + 4²)/12 = 332 lb."
+        }
+      ]
+    },
+    {
+      "id": "PX3-0006",
+      "question_set": "PX3",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Centroid of area",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The L-shaped area shown is made of a vertical leg 1 in wide and 8 in tall and a horizontal leg 1 in thick that extends to a total width of 6 in. The distance from the bottom edge to the centroid is most nearly:",
+      "explanation": "Split the L into two rectangles that don't overlap: the full-height vertical leg and the remaining 5 in of the horizontal leg.\n\n| Part | \\(A\\) (in²) | \\(\\bar y\\) (in) | \\(A\\bar y\\) (in³) |\n|---|---|---|---|\n| Vertical leg, 1 × 8 | 8 | 4.0 | 32.0 |\n| Horizontal leg, 5 × 1 | 5 | 0.5 | 2.5 |\n| Total | 13 | | 34.5 |\n\n\\[\\bar y = \\frac{\\sum A\\bar y}{\\sum A} = \\frac{34.5}{13} = 2.65\\ \\text{in}\\]\n\nMake sure the corner square is counted only once.",
+      "figure": "px/px3-0006.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.65 in",
+          "correct": false,
+          "rationale": "This is x̄, the distance from the left edge, not from the bottom."
+        },
+        {
+          "label": "B",
+          "text": "2.25 in",
+          "correct": false,
+          "rationale": "This averages the two centroids without weighting them by area."
+        },
+        {
+          "label": "C",
+          "text": "2.50 in",
+          "correct": false,
+          "rationale": "This takes the horizontal leg as the full 6 in, counting the 1 in × 1 in corner twice."
+        },
+        {
+          "label": "D",
+          "text": "2.65 in",
+          "correct": true,
+          "rationale": "Vertical leg 1 × 8 (A = 8, ȳ = 4.0) plus horizontal leg 5 × 1 (A = 5, ȳ = 0.5): ȳ = (32 + 2.5)/13 = 2.65 in."
+        }
+      ]
+    },
+    {
+      "id": "PX3-0007",
+      "question_set": "PX3",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Force acceleration",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 50 kg crate starts from rest and slides 20 m down a ramp inclined at 25° to the horizontal. The coefficient of kinetic friction is 0.20. Its speed at the bottom of the ramp is most nearly:",
+      "explanation": "Use work and energy along the ramp. Gravity does work \\(mgL\\sin\\theta\\); friction removes \\(\\mu_k mg\\cos\\theta \\cdot L\\):\n\n\\[\\tfrac{1}{2}mv^2 = mgL(\\sin\\theta - \\mu_k\\cos\\theta)\\]\n\nThe mass cancels:\n\n\\[v = \\sqrt{2(9.81)(20)(\\sin 25^\\circ - 0.20\\cos 25^\\circ)} = \\sqrt{392.4(0.4226 - 0.1813)} = 9.73\\ \\text{m/s}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "9.35 m/s",
+          "correct": false,
+          "rationale": "This takes the friction force as μmg; on a slope the normal force is mg cos θ."
+        },
+        {
+          "label": "B",
+          "text": "9.73 m/s",
+          "correct": true,
+          "rationale": "v² = 2gL(sin 25° − 0.20 cos 25°) = 2(9.81)(20)(0.2414) → v = 9.73 m/s."
+        },
+        {
+          "label": "C",
+          "text": "12.9 m/s",
+          "correct": false,
+          "rationale": "This ignores friction, so all the drop in height becomes speed."
+        },
+        {
+          "label": "D",
+          "text": "18.0 m/s",
+          "correct": false,
+          "rationale": "This swaps sine and cosine, as if the ramp were inclined at 65°."
+        }
+      ]
+    },
+    {
+      "id": "PX3-0008",
+      "question_set": "PX3",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Combined stresses, principal stresses, and Mohr's circle",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A short 10 in × 16 in concrete pier carries a 120 kip compressive load applied 2 in from the centroid along the 16 in dimension. The maximum compressive stress in the pier is most nearly:",
+      "explanation": "An eccentric load is an axial load plus a moment \\(M = Pe\\):\n\n\\[A = 10(16) = 160\\ \\text{in}^2, \\qquad S = \\frac{bd^2}{6} = \\frac{10(16)^2}{6} = 426.7\\ \\text{in}^3\\]\n\n\\[\\sigma = \\frac{P}{A} \\pm \\frac{Pe}{S} = \\frac{120}{160} \\pm \\frac{120(2)}{426.7} = 0.750 \\pm 0.562\\ \\text{ksi}\\]\n\nThe maximum compression is \\(1.31\\) ksi on the face nearer the load and the minimum is \\(0.188\\) ksi. Both are compressive because \\(e = 2\\) in is inside the kern, \\(d/6 = 2.67\\) in.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.188 ksi",
+          "correct": false,
+          "rationale": "This is the stress on the opposite face, P/A − M/S, the minimum compression."
+        },
+        {
+          "label": "B",
+          "text": "0.750 ksi",
+          "correct": false,
+          "rationale": "This is the average stress P/A only; the eccentric load also bends the pier."
+        },
+        {
+          "label": "C",
+          "text": "1.31 ksi",
+          "correct": true,
+          "rationale": "P/A = 120/160 = 0.750 ksi; M/S = 120(2)/[10(16)²/6] = 0.562 ksi; σmax = 1.31 ksi."
+        },
+        {
+          "label": "D",
+          "text": "1.65 ksi",
+          "correct": false,
+          "rationale": "This uses the section modulus about the weak axis, 16(10)²/6; the load is offset along the 16 in side."
+        }
+      ]
+    },
+    {
+      "id": "PX3-0009",
+      "question_set": "PX3",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Test methods and specifications",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A 100 mm × 200 mm concrete cylinder fails at a load of 260 kN in a compression test (ASTM C39). The compressive strength is most nearly:",
+      "explanation": "In a compression test the load acts on the circular end of the cylinder:\n\n\\[A = \\frac{\\pi d^2}{4} = \\frac{\\pi(100)^2}{4} = 7{,}854\\ \\text{mm}^2\\]\n\n\\[f = \\frac{P}{A} = \\frac{260{,}000\\ \\text{N}}{7{,}854\\ \\text{mm}^2} = 33.1\\ \\text{MPa}\\]\n\n(1 N/mm² = 1 MPa.) A strength test result is the average of at least two cylinders from the same sample.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "8.28 MPa",
+          "correct": false,
+          "rationale": "This is the splitting-tension formula, 2P/(πLD), which applies when the cylinder is loaded on its side."
+        },
+        {
+          "label": "B",
+          "text": "26.0 MPa",
+          "correct": false,
+          "rationale": "This divides by d², the area of a square, instead of πd²/4."
+        },
+        {
+          "label": "C",
+          "text": "33.1 MPa",
+          "correct": true,
+          "rationale": "f = P/A = 260,000 N/[π(100)²/4 mm²] = 260,000/7,854 = 33.1 MPa."
+        },
+        {
+          "label": "D",
+          "text": "132 MPa",
+          "correct": false,
+          "rationale": "This uses the radius (50 mm) in place of the diameter in πd²/4."
+        }
+      ]
+    },
+    {
+      "id": "PX3-0010",
+      "question_set": "PX3",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Energy, impulse, and momentum of fluids",
+      "difficulty_score": 8,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "A horizontal nozzle reduces a 75 mm hose to a 25 mm outlet and discharges 0.010 m³/s of water into the atmosphere. Neglecting losses, the force that the water exerts on the nozzle is most nearly:",
+      "explanation": "**Velocities:**\n\n\\[V_1 = \\frac{Q}{A_1} = \\frac{0.010}{\\pi(0.075)^2/4} = 2.26\\ \\text{m/s}, \\qquad V_2 = \\frac{0.010}{\\pi(0.025)^2/4} = 20.37\\ \\text{m/s}\\]\n\n**Inlet pressure** (Bernoulli, \\(p_2 = 0\\) gage):\n\n\\[p_1 = \\frac{\\rho(V_2^2 - V_1^2)}{2} = \\frac{1000(20.37^2 - 2.26^2)}{2} = 204.9\\ \\text{kPa}\\]\n\n**Momentum** on the water in the nozzle, with \\(F_N\\) the force of the nozzle on the water (positive downstream):\n\n\\[p_1A_1 + F_N = \\rho Q(V_2 - V_1) \\quad\\Rightarrow\\quad F_N = \\rho Q(V_2 - V_1) - p_1A_1 = 181 - 905 = -724\\ \\text{N}\\]\n\nThe water pushes on the nozzle with an equal and opposite force, **724 N downstream**. This is the force the coupling must hold.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "181 N",
+          "correct": false,
+          "rationale": "This is only the momentum change, leaving out the inlet pressure force."
+        },
+        {
+          "label": "B",
+          "text": "724 N",
+          "correct": true,
+          "rationale": "V₁ = 2.26 m/s, V₂ = 20.37 m/s; p₁ = ρ(V₂² − V₁²)/2 = 204.9 kPa; F = p₁A₁ − ρQ(V₂ − V₁) = 905 − 181 = 724 N."
+        },
+        {
+          "label": "C",
+          "text": "905 N",
+          "correct": false,
+          "rationale": "This is the pressure force at the inlet alone; part of it goes into accelerating the water."
+        },
+        {
+          "label": "D",
+          "text": "1086 N",
+          "correct": false,
+          "rationale": "This adds the momentum change with the wrong sign."
+        }
+      ]
+    },
+    {
+      "id": "PX3-0011",
+      "question_set": "PX3",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Angles, distances, and trigonometry",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The azimuth of traverse line AB is 72°15′. At B, the deflection angle to line BC is 38°25′ right. The bearing of line BC is:",
+      "explanation": "A deflection angle is measured from the prolongation of the previous line: add it to the azimuth if it is to the right, and subtract it if it is to the left.\n\n\\[Az_{BC} = 72^\\circ15' + 38^\\circ25' = 110^\\circ40'\\]\n\nAn azimuth between 90° and 180° lies in the southeast quadrant:\n\n\\[\\text{Bearing} = S\\,(180^\\circ - 110^\\circ40')\\,E = S\\,69^\\circ20'\\,E\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "N 33°50′ E",
+          "correct": false,
+          "rationale": "This subtracts the deflection angle (72°15′ − 38°25′), which is correct only for a deflection to the left."
+        },
+        {
+          "label": "B",
+          "text": "N 69°20′ E",
+          "correct": false,
+          "rationale": "The azimuth 110°40′ is in the southeast quadrant, so the bearing is measured from south."
+        },
+        {
+          "label": "C",
+          "text": "S 20°40′ E",
+          "correct": false,
+          "rationale": "This measures the bearing from east (110°40′ − 90°); bearings are measured from north or south."
+        },
+        {
+          "label": "D",
+          "text": "S 69°20′ E",
+          "correct": true,
+          "rationale": "Az BC = 72°15′ + 38°25′ = 110°40′; in the SE quadrant the bearing is S (180° − 110°40′) E = S 69°20′ E."
+        }
+      ]
+    },
+    {
+      "id": "PX3-0012",
+      "question_set": "PX3",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Pumps",
+      "difficulty_score": 7,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "A pump lifts 68°F water (vapor pressure 0.34 psia) from an open sump at sea level (14.7 psia). Friction and entrance losses in the suction line are 3.0 ft, and the pump requires an NPSH of 15 ft. The maximum height of the pump above the sump water surface is most nearly:",
+      "explanation": "For a pump above the supply surface (suction lift \\(z\\)):\n\n\\[NPSH_A = \\frac{p_{atm} - p_v}{\\gamma} - z - h_f\\]\n\n\\[\\frac{p_{atm} - p_v}{\\gamma} = \\frac{(14.7 - 0.34)(144)}{62.4} = 33.14\\ \\text{ft}\\]\n\nSet \\(NPSH_A = NPSH_R\\):\n\n\\[33.14 - z - 3.0 = 15 \\quad\\Rightarrow\\quad z_{max} = 15.1\\ \\text{ft}\\]\n\nA higher setting would cavitate the pump; in practice a margin of a few feet is kept below this limit.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "15.1 ft",
+          "correct": true,
+          "rationale": "NPSHA = (14.7 − 0.34)(144)/62.4 − z − 3.0 ≥ 15 → z ≤ 33.14 − 3.0 − 15 = 15.1 ft."
+        },
+        {
+          "label": "B",
+          "text": "15.9 ft",
+          "correct": false,
+          "rationale": "This leaves out the vapor pressure head, 0.78 ft."
+        },
+        {
+          "label": "C",
+          "text": "18.1 ft",
+          "correct": false,
+          "rationale": "This leaves out the 3.0 ft of suction-line losses."
+        },
+        {
+          "label": "D",
+          "text": "30.1 ft",
+          "correct": false,
+          "rationale": "This sets NPSHA to zero; it must be at least the 15 ft the pump requires."
+        }
+      ]
+    },
+    {
+      "id": "PX3-0013",
+      "question_set": "PX3",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Water and wastewater treatment",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 6.0 MGD water plant has a chlorine demand of 2.8 mg/L and must keep a free residual of 0.6 mg/L. The plant feeds calcium hypochlorite containing 65% available chlorine. The required hypochlorite feed is most nearly:",
+      "explanation": "The dose is the demand plus the residual: \\(3.4\\) mg/L. In US units:\n\n\\[\\text{lb/day} = Q\\,(\\text{MGD}) \\times C\\,(\\text{mg/L}) \\times 8.34 = 6.0(3.4)(8.34) = 170\\ \\text{lb/day of chlorine}\\]\n\nDivide by the fraction of available chlorine:\n\n\\[\\frac{170}{0.65} = 262\\ \\text{lb/day of calcium hypochlorite}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "111 lb/day",
+          "correct": false,
+          "rationale": "This multiplies by 0.65; a weaker product requires more pounds, not fewer."
+        },
+        {
+          "label": "B",
+          "text": "170 lb/day",
+          "correct": false,
+          "rationale": "This is the pure chlorine needed; the product is only 65% available chlorine."
+        },
+        {
+          "label": "C",
+          "text": "216 lb/day",
+          "correct": false,
+          "rationale": "This doses only the demand; the residual must be added on top of it."
+        },
+        {
+          "label": "D",
+          "text": "262 lb/day",
+          "correct": true,
+          "rationale": "Dose = 2.8 + 0.6 = 3.4 mg/L; chlorine = 6.0(3.4)(8.34) = 170 lb/day; hypochlorite = 170/0.65 = 262 lb/day."
+        }
+      ]
+    },
+    {
+      "id": "PX3-0014",
+      "question_set": "PX3",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Loads and load combinations",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A floor is framed on a regular 28 ft × 32 ft column grid. The dead load is 90 psf and the live load is 60 psf. Ignoring live load reduction, the factored load (1.2D + 1.6L) that one floor delivers to a typical interior column is most nearly:",
+      "explanation": "An interior column picks up half of each adjacent bay in both directions, which is one full bay:\n\n\\[A_T = 28(32) = 896\\ \\text{ft}^2\\]\n\n\\[w_u = 1.2(90) + 1.6(60) = 204\\ \\text{psf}, \\qquad P_u = 204(896) = 182{,}784\\ \\text{lb} = 183\\ \\text{kips}\\]\n\nAlso check 1.4D = 1.4(90)(896) = 113 kips, which doesn't govern. (With live load reduction, \\(K_{LL}A_T = 4(896)\\) would allow a smaller L.)",
+      "choices": [
+        {
+          "label": "A",
+          "text": "91 kips",
+          "correct": false,
+          "rationale": "This uses half a bay (448 ft²), the tributary area of an edge column, not an interior one."
+        },
+        {
+          "label": "B",
+          "text": "134 kips",
+          "correct": false,
+          "rationale": "This is the unfactored service load, D + L."
+        },
+        {
+          "label": "C",
+          "text": "183 kips",
+          "correct": true,
+          "rationale": "Tributary area = 28(32) = 896 ft²; wu = 1.2(90) + 1.6(60) = 204 psf; Pu = 204(896) = 183 kips."
+        },
+        {
+          "label": "D",
+          "text": "204 kips",
+          "correct": false,
+          "rationale": "This uses the old ACI factors 1.4D + 1.7L; ASCE 7 uses 1.2D + 1.6L."
+        }
+      ]
+    },
+    {
+      "id": "PX3-0015",
+      "question_set": "PX3",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Analysis of determinate structures",
+      "difficulty_score": 7,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "The beam shown is pinned at A, supported on a roller at B, and overhangs 10 ft to C. It carries a moving 15 kip concentrated load and a uniform live load of 1.2 kips/ft that can occupy any part of the beam. Using the influence line for the reaction at B, the maximum reaction at B is most nearly:",
+      "explanation": "For a unit load at distance \\(x\\) from A, moments about A give \\(R_B = x/30\\). The influence line is a straight line from 0 at A, through 1.0 at B, to \\(40/30 = 4/3\\) at C, and it is positive everywhere on the beam.\n\n- **Uniform load:** load the whole positive region, A to C. Effect = \\(w\\) × area = \\(1.2 \\times \\tfrac{1}{2}(40)(4/3) = 32.0\\) kips.\n- **Concentrated load:** place it at the largest ordinate, C. Effect = \\(15(4/3) = 20.0\\) kips.\n\n\\[R_{B,max} = 32.0 + 20.0 = 52\\ \\text{kips}\\]\n\nLoads on the overhang raise the reaction at B by more than their own value, so the overhang must be loaded too.",
+      "figure": "px/px3-0015.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "33 kips",
+          "correct": false,
+          "rationale": "This loads only the 30 ft span and puts the point load at B; the overhang ordinates are larger than 1."
+        },
+        {
+          "label": "B",
+          "text": "38 kips",
+          "correct": false,
+          "rationale": "This puts the point load at C but leaves the uniform load off the overhang, where it also increases R_B."
+        },
+        {
+          "label": "C",
+          "text": "47 kips",
+          "correct": false,
+          "rationale": "This loads the whole beam but puts the point load at B; its largest ordinate, 4/3, is at C."
+        },
+        {
+          "label": "D",
+          "text": "52 kips",
+          "correct": true,
+          "rationale": "The influence line for R_B rises from 0 at A to 1.0 at B and 4/3 at C. R_B = 1.2(½)(40)(4/3) + 15(4/3) = 32.0 + 20.0 = 52 kips."
+        }
+      ]
+    },
+    {
+      "id": "PX3-0016",
+      "question_set": "PX3",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Effective stress",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Water flows upward through a sand layer 4.0 m thick (saturated unit weight 20.0 kN/m³), losing 1.5 m of total head between the bottom and the top of the layer. Water stands at the top of the sand. The vertical effective stress at the bottom of the sand layer is most nearly:",
+      "explanation": "With upward flow, the pore pressure at the bottom is the hydrostatic value plus the extra head that drives the flow:\n\n\\[\\sigma = 20.0(4.0) = 80.0\\ \\text{kPa}, \\qquad u = 9.81(4.0 + 1.5) = 54.0\\ \\text{kPa}\\]\n\n\\[\\sigma' = \\sigma - u = 80.0 - 54.0 = 26.0\\ \\text{kPa}\\]\n\nEquivalently, \\(\\sigma' = \\gamma' H - i\\gamma_w H\\) with \\(i = 1.5/4.0 = 0.375\\). The critical gradient here is \\(\\gamma'/\\gamma_w = 1.04\\), so the sand is not yet quick.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "26.0 kPa",
+          "correct": true,
+          "rationale": "σ′ = γ′H − Δh·γw = (20.0 − 9.81)(4.0) − 1.5(9.81) = 40.8 − 14.7 = 26.0 kPa."
+        },
+        {
+          "label": "B",
+          "text": "40.8 kPa",
+          "correct": false,
+          "rationale": "This is the effective stress with no flow; upward seepage reduces it."
+        },
+        {
+          "label": "C",
+          "text": "55.5 kPa",
+          "correct": false,
+          "rationale": "This adds the seepage force, which is correct only for downward flow."
+        },
+        {
+          "label": "D",
+          "text": "65.3 kPa",
+          "correct": false,
+          "rationale": "This starts from the total stress, γsat·H, without subtracting the hydrostatic pore pressure."
+        }
+      ]
+    },
+    {
+      "id": "PX3-0017",
+      "question_set": "PX3",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Consolidation and settlement",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A clay layer 7.0 m thick lies on impermeable rock and is overlain by sand. Its coefficient of consolidation is 2.4 m²/yr. The time for 90% primary consolidation (Tv = 0.848) is most nearly:",
+      "explanation": "\\[t = \\frac{T_v H_{dr}^2}{c_v}\\]\n\nThe drainage path is the longest distance water travels to a draining boundary. With sand above and impermeable rock below, the water drains only up through the full thickness: \\(H_{dr} = 7.0\\) m.\n\n\\[t_{90} = \\frac{0.848(7.0)^2}{2.4} = 17.3\\ \\text{yr}\\]\n\nIf the rock were replaced by sand, \\(H_{dr}\\) would be 3.5 m and the time would drop to a quarter.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "4.02 yr",
+          "correct": false,
+          "rationale": "This uses Tv = 0.197, the time factor for 50% consolidation."
+        },
+        {
+          "label": "B",
+          "text": "4.33 yr",
+          "correct": false,
+          "rationale": "This uses H_dr = 3.5 m (double drainage); the rock below is impermeable, so water drains only upward."
+        },
+        {
+          "label": "C",
+          "text": "17.3 yr",
+          "correct": true,
+          "rationale": "Single drainage, so H_dr = 7.0 m: t = TvH²/cv = 0.848(7.0)²/2.4 = 17.3 yr."
+        },
+        {
+          "label": "D",
+          "text": "69.3 yr",
+          "correct": false,
+          "rationale": "This doubles the layer thickness; for single drainage H_dr equals the full thickness."
+        }
+      ]
+    },
+    {
+      "id": "PX3-0018",
+      "question_set": "PX3",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Traffic capacity and flow theory",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Spot speeds of five vehicles passing a point on a highway are 35, 42, 48, 55 and 65 mph. The space-mean speed is most nearly:",
+      "explanation": "Time-mean speed is the arithmetic mean of spot speeds; space-mean speed is their **harmonic mean**:\n\n\\[\\bar v_s = \\frac{n}{\\sum 1/v_i} = \\frac{5}{\\frac{1}{35} + \\frac{1}{42} + \\frac{1}{48} + \\frac{1}{55} + \\frac{1}{65}} = \\frac{5}{0.10678} = 46.8\\ \\text{mph}\\]\n\nThe time-mean speed is \\(49.0\\) mph. The space-mean speed is always the smaller of the two, because faster vehicles pass a point more often and weigh more in the spot sample. Use \\(\\bar v_s\\) in \\(q = \\bar v_s k\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "46.8 mph",
+          "correct": true,
+          "rationale": "Space-mean speed is the harmonic mean of the spot speeds: 5/(1/35 + 1/42 + 1/48 + 1/55 + 1/65) = 46.8 mph."
+        },
+        {
+          "label": "B",
+          "text": "48.0 mph",
+          "correct": false,
+          "rationale": "This is the median spot speed."
+        },
+        {
+          "label": "C",
+          "text": "49.0 mph",
+          "correct": false,
+          "rationale": "This is the arithmetic mean of the spot speeds, which is the time-mean speed."
+        },
+        {
+          "label": "D",
+          "text": "51.7 mph",
+          "correct": false,
+          "rationale": "This adds σ²/v̄t to the time-mean speed; the space-mean speed is lower than the time-mean speed, not higher."
+        }
+      ]
+    },
+    {
+      "id": "PX3-0019",
+      "question_set": "PX3",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Geometric design",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A horizontal curve has a radius of 800 ft and a superelevation of 0.06. For a car traveling at 55 mph, the side friction factor needed to hold the curve is most nearly:",
+      "explanation": "The point-mass curve equation, with \\(V\\) in mph and \\(R\\) in ft:\n\n\\[e + f = \\frac{V^2}{15R} = \\frac{55^2}{15(800)} = 0.252\\]\n\n\\[f = 0.252 - 0.06 = 0.192\\]\n\nThis is well above the side friction AASHTO allows for design at 55 mph (about 0.14), so 55 mph is too fast for this curve.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.192",
+          "correct": true,
+          "rationale": "e + f = V²/(15R) = 55²/[15(800)] = 0.252; f = 0.252 − 0.06 = 0.192."
+        },
+        {
+          "label": "B",
+          "text": "0.252",
+          "correct": false,
+          "rationale": "This is e + f; the superelevation supplies part of the needed force, so subtract e."
+        },
+        {
+          "label": "C",
+          "text": "0.312",
+          "correct": false,
+          "rationale": "This adds e instead of subtracting it."
+        },
+        {
+          "label": "D",
+          "text": "0.482",
+          "correct": false,
+          "rationale": "This uses the speed in ft/s (80.7) in V²/(15R), which is written for mph."
+        }
+      ]
+    },
+    {
+      "id": "PX3-0020",
+      "question_set": "PX3",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Construction operations and methods",
+      "difficulty_score": 7,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "An embankment needs 15,000 yd³ of compacted fill at 95% of the maximum dry unit weight of 118 lb/ft³. The borrow soil has an in-place dry unit weight of 105 lb/ft³. The volume to excavate from the borrow pit is most nearly:",
+      "explanation": "The mass of dry soil is the same in the borrow pit and in the fill:\n\n\\[V_{bank}\\,\\gamma_{d,bank} = V_{fill}\\,\\gamma_{d,fill}\\]\n\n\\[\\gamma_{d,fill} = 0.95(118) = 112.1\\ \\text{lb/ft}^3\\]\n\n\\[V_{bank} = 15{,}000\\left(\\frac{112.1}{105}\\right) = 16{,}014\\ \\text{yd}^3\\]\n\nBecause the fill is denser than the soil in place, more bank volume is needed than the compacted volume.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "13,300 yd³",
+          "correct": false,
+          "rationale": "This inverts the ratio and also leaves out the 95%."
+        },
+        {
+          "label": "B",
+          "text": "14,000 yd³",
+          "correct": false,
+          "rationale": "This inverts the ratio; the denser fill needs more than 15,000 yd³ of looser bank soil."
+        },
+        {
+          "label": "C",
+          "text": "16,000 yd³",
+          "correct": true,
+          "rationale": "Fill dry unit weight = 0.95(118) = 112.1 lb/ft³; bank volume = 15,000(112.1)/105 = 16,014 yd³."
+        },
+        {
+          "label": "D",
+          "text": "16,900 yd³",
+          "correct": false,
+          "rationale": "This compacts to 100% of the maximum dry unit weight; the specification asks for 95%."
+        }
+      ]
+    }
+  ]
+}

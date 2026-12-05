@@ -2,7 +2,7 @@
 {"slug": "structures-2-determinacy-analysis", "domain": "STR", "part": 2,
  "title": "Determinacy and Analysis of Determinate Structures",
  "summary": "Determinacy and stability of beams, trusses and frames; beams with internal hinges; reactions and moment diagrams of determinate frames, including corner moments; three-hinged frames; and truss forces by the method of sections, with zero-force members.",
- "sort_order": 11, "reading_minutes": 22,
+ "sort_order": 11, "reading_minutes": 26,
  "videos": [
             {"title": "Truss Analysis (FE Exam Review)", "url": "https://www.youtube.com/watch?v=-K-yXDLIWSs", "minutes": 3},
             {"title": "FE Exam: Structural Engineering - Frames Determinacy", "url": "https://www.youtube.com/watch?v=RnVMd1Qe8bY", "minutes": 5}],
@@ -25,6 +25,34 @@ Count the unknowns and compare them with the equations available. In each formul
 - Unknowns **equal** to equations: **determinate**, *if* it is also geometrically stable.
 - Unknowns **greater** than equations: **indeterminate**, to a degree equal to the difference.
 
+### Where the frame count comes from
+
+The frame formula is easiest to trust if you take the frame apart, as in the figure. Cut every member free at both ends. Each support point counts as a joint too, so the fixed-base portal frame has **m = 3** members (AB, BC, CD) and **j = 4** joints (A, B, C, D).
+
+![Counting the unknowns of a fixed-base portal frame. (a) As built: members 1, 2 and 3, joints A to D, and six reactions, Ax, Ay and MA at A and Dx, Dy and MD at D. (b) Taken apart: each member end carries an axial force N, a shear V and a moment M, so each member has six end forces; the reactions act on joints A and D.](/static/figures/str/les-det-frame-count.svg)
+
+- **Unknowns.** Each member end carries three internal forces: an axial force N, a shear V and a moment M. That gives **6 end forces per member**, plus the **r** support reactions. A fixed support gives 3 (two forces and a moment), a pin 2 and a roller 1. The forces a member puts on a joint are the same forces reversed, so they are not new unknowns.
+- **Equations.** Every free body gives three equations: ΣFx = 0, ΣFy = 0 and ΣM = 0. There are m member free bodies and j joint free bodies, so **3m + 3j** equations, plus **c**, one for each moment released by a hinge.
+
+For the fixed-base portal frame:
+
+| Count | Unknowns | Equations |
+|---|---|---|
+| Members | 6 end forces × 3 members = 18 | 3 per member × 3 = 9 |
+| Supports and joints | r = 3 + 3 = 6 | 3 per joint × 4 = 12 |
+| Total | **24** | **21** |
+
+There are 24 − 21 = 3 more unknowns than equations, so the frame is **indeterminate to the third degree**.
+
+The formula in the table is the same count, shortened. Each member's own three equations always pair off against three of its six end forces: once three are known, the member's equilibrium gives the other three. Cancel them from both sides and 6m + r against 3m + 3j + c becomes **3m + r against 3j + c**. For the portal frame that is 15 against 12, the same three extra unknowns.
+
+Supports and hinges change the count like this:
+- **Pinned bases:** each base gives 2 reactions instead of 3, so r = 4. 3(3) + 4 = 13 against 12: first degree.
+- **A pin and a roller:** r = 2 + 1 = 3. 12 against 12: determinate, and stable, because the three reactions are neither parallel nor concurrent.
+- **An internal hinge** sets M = 0 at that point, which is one extra equation, so c = 1. Where n members meet at one hinge, c = n − 1. A hinge partway along a member counts as a joint, which splits that member in two. That is why the three-hinged frame in Example 2.1 has m = 4 and j = 5.
+
+A quick cross-check: each **closed loop** of members, counting the ground as one member, is indeterminate to the third degree. Subtract one for each released force or moment. A pinned base releases 1 (the moment), a roller releases 2 and a hinge releases 1. The fixed-base portal frame is one closed loop, so it is 3rd degree. With pinned bases it is 3 − 2 = 1st degree. The three-hinged frame is 3 − 3 = 0: determinate.
+
 Counting is necessary but not sufficient. A structure is also **geometrically unstable** if:
 - all its reactions are **parallel**, so it can slide sideways
 - all its reactions are **concurrent**, meeting at one point, so it can rotate about that point
@@ -36,7 +64,7 @@ Counting is necessary but not sufficient. A structure is also **geometrically un
 >
 > - **Propped cantilever** (fixed end plus roller): r = 4, c = 0. 4 > 3, so it is indeterminate to the **first degree**.
 > - **Pratt truss** (shown in Section 2.5): j = 8, m = 13, r = 3. m + r = 16 = 2j, so it is **determinate**. Adding a second diagonal in one panel makes m = 14 and the truss indeterminate to the first degree.
-> - **Portal frame with fixed bases:** m = 3, j = 4, r = 6. 3m + r = 15 against 3j = 12, so it is indeterminate to the **third degree**. With pinned bases, r = 4 gives the first degree. With a pin and a roller, r = 3 gives a determinate frame.
+> - **Portal frame with fixed bases** (counted in full above): m = 3, j = 4, r = 6. 3m + r = 15 against 3j = 12, so it is indeterminate to the **third degree**. With pinned bases, r = 4 gives the first degree. With a pin and a roller, r = 3 gives a determinate frame.
 > - **Three-hinged frame** (pinned bases, hinge at the crown): m = 4, j = 5, r = 4, c = 1. 3(4) + 4 = 16 = 3(5) + 1, so it is **determinate**.
 
 ## 2.2 Beams with internal hinges

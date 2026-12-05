@@ -1,0 +1,954 @@
+{
+  "questions": [
+    {
+      "id": "PX1-0026",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Earthwork and volume computations",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Cut cross sections along a roadway have end areas of 145 ft² at station 22+00, 260 ft² at station 23+00 and 190 ft² at station 23+75. By the average end area method, the volume of cut from 22+00 to 23+75 is most nearly:",
+      "explanation": "Apply the average end area formula to each interval, then add:\n\n\\[V = \\frac{A_1 + A_2}{2}L_{12} + \\frac{A_2 + A_3}{2}L_{23} = \\frac{145 + 260}{2}(100) + \\frac{260 + 190}{2}(75)\\]\n\n\\[V = 20{,}250 + 16{,}875 = 37{,}125\\ \\text{ft}^3 \\div 27 = 1{,}375\\ \\text{yd}^3\\]\n\nRead the station spacing from the stations themselves: 23+00 to 23+75 is 75 ft, not a full station.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1,375 yd³",
+          "correct": true,
+          "rationale": "V = [(145 + 260)/2](100) + [(260 + 190)/2](75) = 37,125 ft³ = 1,375 yd³."
+        },
+        {
+          "label": "B",
+          "text": "1,583 yd³",
+          "correct": false,
+          "rationale": "This uses 100 ft for the second interval; 23+00 to 23+75 is only 75 ft."
+        },
+        {
+          "label": "C",
+          "text": "2,208 yd³",
+          "correct": false,
+          "rationale": "This measures the second interval from 22+00 (175 ft) instead of from 23+00."
+        },
+        {
+          "label": "D",
+          "text": "2,750 yd³",
+          "correct": false,
+          "rationale": "This leaves out the 1/2 in the average of the end areas."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0027",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Basic hydrology",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A 35-acre drainage area is 10 acres of roofs and pavement (C = 0.85) and 25 acres of lawn (C = 0.25). Its time of concentration is 25 min. The local IDF curve gives 3.2 in./h for a 25-min duration and 1.9 in./h for a 60-min duration. By the rational method, the peak runoff is most nearly:",
+      "explanation": "Area-weight the runoff coefficient, then use the intensity for a duration equal to \\(t_c\\):\n\n\\[C = \\frac{10(0.85) + 25(0.25)}{35} = \\frac{14.75}{35} = 0.421\\]\n\n\\[Q = CiA = 0.421(3.2\\ \\text{in./h})(35\\ \\text{ac}) = 47.2\\ \\text{cfs}\\]\n\nIn US units the rational formula gives cfs directly from in./h and acres (1 ac·in./h ≈ 1.008 cfs).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "28.0 cfs",
+          "correct": false,
+          "rationale": "This uses the 60-min intensity; the design storm duration equals the time of concentration, 25 min."
+        },
+        {
+          "label": "B",
+          "text": "47.2 cfs",
+          "correct": true,
+          "rationale": "C = [10(0.85) + 25(0.25)]/35 = 0.421; Q = CiA = 0.421(3.2)(35) = 47.2 cfs."
+        },
+        {
+          "label": "C",
+          "text": "61.6 cfs",
+          "correct": false,
+          "rationale": "This takes a simple average of the two C values instead of weighting them by area."
+        },
+        {
+          "label": "D",
+          "text": "95.2 cfs",
+          "correct": false,
+          "rationale": "This applies the pavement C to the whole area."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0028",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Basic hydraulics",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A rectangular concrete channel 8.0 ft wide flows uniformly 2.5 ft deep. Manning's n is 0.013, and the slope is 0.002 ft/ft. The flow rate is most nearly:",
+      "explanation": "\\[A = 8.0(2.5) = 20.0\\ \\text{ft}^2, \\quad P = 8.0 + 2(2.5) = 13.0\\ \\text{ft}, \\quad R = A/P = 1.538\\ \\text{ft}\\]\n\n\\[Q = \\frac{1.49}{n}AR^{2/3}S^{1/2} = \\frac{1.49}{0.013}(20.0)(1.538)^{2/3}(0.002)^{1/2} = 137\\ \\text{cfs}\\]\n\nThe wetted perimeter is the bottom plus the two walls, not the free surface.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "92 cfs",
+          "correct": false,
+          "rationale": "This uses the SI form of Manning's equation (1.0) with US units; use 1.49."
+        },
+        {
+          "label": "B",
+          "text": "99 cfs",
+          "correct": false,
+          "rationale": "This counts all four sides in the wetted perimeter; the free surface is not wetted."
+        },
+        {
+          "label": "C",
+          "text": "137 cfs",
+          "correct": true,
+          "rationale": "A = 20 ft², P = 8 + 2(2.5) = 13 ft, R = 1.538 ft; Q = (1.49/0.013)(20)(1.538)^(2/3)(0.002)^(1/2) = 137 cfs."
+        },
+        {
+          "label": "D",
+          "text": "189 cfs",
+          "correct": false,
+          "rationale": "This uses only the bottom width as the wetted perimeter and leaves out the two walls."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0029",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Pumps",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A pump lifts 0.08 m³/s of water against a total dynamic head of 35 m. The pump efficiency is 72%. The power the pump draws from its motor is most nearly:",
+      "explanation": "\\[P_{water} = \\gamma QH = 9.81(0.08)(35) = 27.47\\ \\text{kW}\\]\n\n\\[P_{input} = \\frac{P_{water}}{\\eta} = \\frac{27.47}{0.72} = 38.2\\ \\text{kW}\\]\n\nWith γ in kN/m³, Q in m³/s and H in m, γQH comes out in kW.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "3.89 kW",
+          "correct": false,
+          "rationale": "This uses ρ = 1,000 kg/m³ without g; γ = ρg = 9.81 kN/m³."
+        },
+        {
+          "label": "B",
+          "text": "19.8 kW",
+          "correct": false,
+          "rationale": "This multiplies by the efficiency; the input power is larger than the water power, so divide."
+        },
+        {
+          "label": "C",
+          "text": "27.5 kW",
+          "correct": false,
+          "rationale": "This is the water (hydraulic) power, before the efficiency is applied."
+        },
+        {
+          "label": "D",
+          "text": "38.2 kW",
+          "correct": true,
+          "rationale": "P = γQH/η = 9.81(0.08)(35)/0.72 = 38.2 kW."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0030",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Groundwater",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A confined sand aquifer is 15 m thick, with a hydraulic conductivity of 25 m/day and an effective porosity of 0.20. Piezometric heads in two wells 800 m apart along the flow direction are 48.6 m and 46.2 m. The flow through a 1.2-km-wide section of the aquifer is most nearly:",
+      "explanation": "Darcy's law with the gradient between the two wells:\n\n\\[i = \\frac{48.6 - 46.2}{800} = 0.0030\\]\n\n\\[Q = KiA = 25(0.0030)(15 \\times 1{,}200) = 1{,}350\\ \\text{m}^3/\\text{day}\\]\n\nPorosity matters only for travel time: \\(v_s = Ki/n_e = 25(0.003)/0.20 = 0.375\\) m/day.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "90 m³/day",
+          "correct": false,
+          "rationale": "This leaves out the aquifer thickness; the flow area is thickness × width."
+        },
+        {
+          "label": "B",
+          "text": "1,350 m³/day",
+          "correct": true,
+          "rationale": "i = (48.6 − 46.2)/800 = 0.003; Q = KiA = 25(0.003)(15 × 1,200) = 1,350 m³/day."
+        },
+        {
+          "label": "C",
+          "text": "4,266 m³/day",
+          "correct": false,
+          "rationale": "This uses the average head as the flow depth; a confined aquifer flows through its full thickness, 15 m."
+        },
+        {
+          "label": "D",
+          "text": "6,750 m³/day",
+          "correct": false,
+          "rationale": "Dividing by porosity gives the seepage velocity, not the flow; Q = KiA uses the full area."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0031",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "WRE",
+      "skill": "Water and wastewater treatment",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A rectangular sedimentation basin is 30 m long, 8 m wide and 3.5 m deep and treats 6,000 m³/day. Its surface overflow rate is most nearly:",
+      "explanation": "The overflow rate is the flow divided by the basin's surface (plan) area:\n\n\\[v_0 = \\frac{Q}{A_s} = \\frac{6{,}000}{30 \\times 8} = 25.0\\ \\text{m}^3/\\text{m}^2\\cdot\\text{day}\\]\n\nAny particle settling faster than \\(v_0\\) is removed. For comparison, the detention time is \\(V/Q = 840/6{,}000 = 0.14\\) day = 3.4 h.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "25.0 m³/m²·day",
+          "correct": true,
+          "rationale": "v₀ = Q/A_s = 6,000/(30 × 8) = 25.0 m³/m²·day."
+        },
+        {
+          "label": "B",
+          "text": "57.1 m³/m²·day",
+          "correct": false,
+          "rationale": "This divides by the side-wall area (L × depth); the overflow rate uses the plan (surface) area."
+        },
+        {
+          "label": "C",
+          "text": "214 m³/m²·day",
+          "correct": false,
+          "rationale": "Dividing by the cross section (W × depth) gives the horizontal flow-through velocity, in m/day."
+        },
+        {
+          "label": "D",
+          "text": "750 m³/m²·day",
+          "correct": false,
+          "rationale": "This is the flow per meter of the 8 m outlet end, a weir loading rate."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0032",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Analysis of determinate structures",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A simply supported beam spans 24 ft and carries a single 18-kip concentrated load 8 ft from the left support. Neglecting self-weight, the maximum bending moment is most nearly:",
+      "explanation": "\\[R_L = \\frac{P b}{L} = \\frac{18(16)}{24} = 12\\ \\text{kips}\\]\n\nThe maximum moment is under the load:\n\n\\[M_{max} = R_L a = 12(8) = \\frac{Pab}{L} = 96\\ \\text{kip-ft}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "96 kip-ft",
+          "correct": true,
+          "rationale": "R_left = 18(16)/24 = 12 kips; M_max = 12(8) = 96 kip-ft, under the load."
+        },
+        {
+          "label": "B",
+          "text": "108 kip-ft",
+          "correct": false,
+          "rationale": "PL/4 applies only when the load is at midspan."
+        },
+        {
+          "label": "C",
+          "text": "144 kip-ft",
+          "correct": false,
+          "rationale": "This multiplies the load by its distance from the support; the moment uses the reaction, not the load."
+        },
+        {
+          "label": "D",
+          "text": "192 kip-ft",
+          "correct": false,
+          "rationale": "This multiplies the left reaction by the 16 ft distance to the far support."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0033",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Column analysis",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A W10×33 column (Ix = 171 in⁴, Iy = 36.6 in⁴, E = 29,000 ksi) is 22 ft long and pinned at both ends, with no intermediate bracing. Its elastic (Euler) buckling load is most nearly:",
+      "explanation": "Both ends pinned, so K = 1.0, and with no bracing the column buckles about its weak axis (smaller I):\n\n\\[P_{cr} = \\frac{\\pi^2 EI_y}{(KL)^2} = \\frac{\\pi^2(29{,}000)(36.6)}{[1.0(22)(12)]^2} = 150\\ \\text{kips}\\]\n\nUsing \\(I_x\\) would give 702 kips, but the column fails at the lower load. Keep L in inches when E is in ksi.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "15.2 kips",
+          "correct": false,
+          "rationale": "This leaves out π²."
+        },
+        {
+          "label": "B",
+          "text": "37.6 kips",
+          "correct": false,
+          "rationale": "This uses K = 2.0, the value for a cantilever (fixed–free) column."
+        },
+        {
+          "label": "C",
+          "text": "47.8 kips",
+          "correct": false,
+          "rationale": "This uses π instead of π²."
+        },
+        {
+          "label": "D",
+          "text": "150 kips",
+          "correct": true,
+          "rationale": "P_cr = π²EI_y/(KL)² = π²(29,000)(36.6)/(264)² = 150 kips, with K = 1.0 and the weak axis."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0034",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Loads and load combinations",
+      "difficulty_score": 7,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "A column carries axial service loads of D = 20 kips (dead), L = 12 kips (floor live), Lr = 4 kips (roof live) and W = 10 kips (wind, compression). Using the ASCE 7 strength (LRFD) load combinations, the governing factored axial load is most nearly:",
+      "explanation": "Check each combination:\n\n| Combination | Factored load (kips) |\n|---|---|\n| 1.4D | 28.0 |\n| 1.2D + 1.6L + 0.5Lr | 45.2 |\n| 1.2D + 1.6Lr + L | 42.4 |\n| 1.2D + 1.0W + L + 0.5Lr | 48.0 |\n| 0.9D + 1.0W | 28.0 |\n\nThe largest, **48 kips**, governs. In each combination one load takes its full factor and the others take reduced (companion) factors.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "28.0 kips",
+          "correct": false,
+          "rationale": "This is 1.4D, which governs only when the dead load dominates."
+        },
+        {
+          "label": "B",
+          "text": "45.2 kips",
+          "correct": false,
+          "rationale": "This assumes 1.2D + 1.6L + 0.5Lr governs; check the wind combination too."
+        },
+        {
+          "label": "C",
+          "text": "48.0 kips",
+          "correct": true,
+          "rationale": "1.2D + 1.0W + L + 0.5Lr = 24 + 10 + 12 + 2 = 48 kips governs."
+        },
+        {
+          "label": "D",
+          "text": "59.2 kips",
+          "correct": false,
+          "rationale": "This applies the full 1.6 factor to both live and wind load at once; only one load takes its full factor in a combination."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0035",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Steel design",
+      "difficulty_score": 7,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "A W8×24 tension member of A992 steel (Fy = 50 ksi, Fu = 65 ksi, Ag = 7.08 in²) is bolted through its flanges. The net area is An = 5.80 in², and the shear lag factor is U = 0.85. Its LRFD design tensile strength is most nearly:",
+      "explanation": "Check both limit states and take the smaller:\n\n\\[\\phi_tP_n = 0.90F_yA_g = 0.90(50)(7.08) = 319\\ \\text{kips} \\quad \\text{(yielding)}\\]\n\n\\[A_e = UA_n = 0.85(5.80) = 4.93\\ \\text{in}^2, \\qquad \\phi_tP_n = 0.75F_uA_e = 0.75(65)(4.93) = 240\\ \\text{kips} \\quad \\text{(rupture)}\\]\n\nRupture governs: \\(\\phi_tP_n = 240\\) kips.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "240 kips",
+          "correct": true,
+          "rationale": "Yielding: 0.90(50)(7.08) = 319 kips. Rupture: 0.75(65)(0.85)(5.80) = 240 kips. Rupture governs."
+        },
+        {
+          "label": "B",
+          "text": "283 kips",
+          "correct": false,
+          "rationale": "This leaves out the shear lag factor; the effective net area is Ae = U·An."
+        },
+        {
+          "label": "C",
+          "text": "293 kips",
+          "correct": false,
+          "rationale": "This uses the gross area for rupture; rupture is checked on the effective net area."
+        },
+        {
+          "label": "D",
+          "text": "319 kips",
+          "correct": false,
+          "rationale": "This is gross-section yielding only; net-section rupture is smaller and governs."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0036",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "STR",
+      "skill": "Reinforced concrete design",
+      "difficulty_score": 7,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "A rectangular beam has b = 14 in, d = 22.5 in and four No. 9 bars (As = 4.00 in²) of Grade 60 steel, with f′c = 5,000 psi. Its design moment strength φMn is most nearly:",
+      "explanation": "\\[a = \\frac{A_sf_y}{0.85f'_cb} = \\frac{4.00(60{,}000)}{0.85(5{,}000)(14)} = 4.03\\ \\text{in}, \\qquad c = \\frac{a}{\\beta_1} = \\frac{4.03}{0.80} = 5.04\\ \\text{in}\\]\n\n\\[\\varepsilon_t = 0.003\\frac{d - c}{c} = 0.003\\frac{22.5 - 5.04}{5.04} = 0.0104 \\ge 0.005 \\Rightarrow \\phi = 0.90\\]\n\n\\[\\phi M_n = 0.90A_sf_y\\left(d - \\frac{a}{2}\\right) = 0.90(240)(22.5 - 2.02)/12 = 369\\ \\text{kip-ft}\\]\n\nFor f′c = 5,000 psi, β₁ = 0.85 − 0.05(1) = 0.80.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "266 kip-ft",
+          "correct": false,
+          "rationale": "This uses φ = 0.65 for a compression-controlled section; εt exceeds 0.005, so the section is tension-controlled and φ = 0.90."
+        },
+        {
+          "label": "B",
+          "text": "332 kip-ft",
+          "correct": false,
+          "rationale": "This uses d − a for the lever arm; the compression resultant acts at a/2."
+        },
+        {
+          "label": "C",
+          "text": "369 kip-ft",
+          "correct": true,
+          "rationale": "a = 4.00(60,000)/[0.85(5,000)(14)] = 4.03 in; εt = 0.0104 ≥ 0.005, so φ = 0.90; φMn = 0.90(240)(22.5 − 2.02)/12 = 369 kip-ft."
+        },
+        {
+          "label": "D",
+          "text": "410 kip-ft",
+          "correct": false,
+          "rationale": "This is the nominal strength Mn, without the φ factor."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0037",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Phase relations",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A soil sample has a moist unit weight of 19.2 kN/m³, a water content of 21% and a specific gravity of solids of 2.68. Its void ratio is most nearly:",
+      "explanation": "\\[\\gamma_d = \\frac{\\gamma}{1 + w} = \\frac{19.2}{1.21} = 15.87\\ \\text{kN/m}^3\\]\n\n\\[e = \\frac{G_s\\gamma_w}{\\gamma_d} - 1 = \\frac{2.68(9.81)}{15.87} - 1 = 0.657\\]\n\nCheck: the degree of saturation is \\(S = wG_s/e = 0.21(2.68)/0.657 = 0.86\\), a plausible value.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.369",
+          "correct": false,
+          "rationale": "This uses the moist unit weight in e = Gsγw/γd − 1; it needs the dry unit weight."
+        },
+        {
+          "label": "B",
+          "text": "0.657",
+          "correct": true,
+          "rationale": "γd = 19.2/1.21 = 15.87 kN/m³; e = Gsγw/γd − 1 = 2.68(9.81)/15.87 − 1 = 0.657."
+        },
+        {
+          "label": "C",
+          "text": "0.689",
+          "correct": false,
+          "rationale": "This takes γw as 10 kN/m³; use 9.81 kN/m³."
+        },
+        {
+          "label": "D",
+          "text": "0.733",
+          "correct": false,
+          "rationale": "This computes γd as γ(1 − w); the correct relation is γd = γ/(1 + w)."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0038",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Effective stress",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A soil profile has 16 ft of sand over a thick clay. The water table is 6 ft below the ground surface. The sand above the water table weighs 110 lb/ft³, the sand below it 125 lb/ft³ (saturated), and the clay 118 lb/ft³ (saturated). The vertical effective stress at a depth of 24 ft is most nearly:",
+      "explanation": "\\[\\sigma = 6(110) + 10(125) + 8(118) = 660 + 1{,}250 + 944 = 2{,}854\\ \\text{psf}\\]\n\n\\[u = \\gamma_w(24 - 6) = 62.4(18) = 1{,}123\\ \\text{psf}\\]\n\n\\[\\sigma' = \\sigma - u = 2{,}854 - 1{,}123 = 1{,}731\\ \\text{psf}\\]\n\nEquivalently, use the buoyant weights below the water table: \\(6(110) + 10(62.6) + 8(55.6) = 1{,}731\\) psf.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1,356 psf",
+          "correct": false,
+          "rationale": "This measures the pore pressure from the ground surface; it starts at the water table, 18 ft above the point."
+        },
+        {
+          "label": "B",
+          "text": "1,731 psf",
+          "correct": true,
+          "rationale": "σ = 6(110) + 10(125) + 8(118) = 2,854 psf; u = 18(62.4) = 1,123 psf; σ′ = 1,731 psf."
+        },
+        {
+          "label": "C",
+          "text": "1,821 psf",
+          "correct": false,
+          "rationale": "This uses the saturated weight for the sand above the water table, where the 110 lb/ft³ applies."
+        },
+        {
+          "label": "D",
+          "text": "2,854 psf",
+          "correct": false,
+          "rationale": "This is the total stress; subtract the pore water pressure."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0039",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Shear strength",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A clay has drained strength parameters c′ = 10 kPa and φ′ = 26°. On a plane within the clay, the total normal stress is 180 kPa and the pore water pressure is 60 kPa. The drained shear strength on that plane is most nearly:",
+      "explanation": "Drained strength follows the Mohr–Coulomb envelope in effective stress:\n\n\\[\\sigma' = \\sigma - u = 180 - 60 = 120\\ \\text{kPa}\\]\n\n\\[\\tau_f = c' + \\sigma'\\tan\\phi' = 10 + 120\\tan 26^\\circ = 10 + 58.5 = 68.5\\ \\text{kPa}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "58.5 kPa",
+          "correct": false,
+          "rationale": "This leaves out the cohesion intercept c′."
+        },
+        {
+          "label": "B",
+          "text": "62.6 kPa",
+          "correct": false,
+          "rationale": "This uses sin φ′ instead of tan φ′."
+        },
+        {
+          "label": "C",
+          "text": "68.5 kPa",
+          "correct": true,
+          "rationale": "τf = c′ + σ′tan φ′ = 10 + (180 − 60)tan 26° = 68.5 kPa."
+        },
+        {
+          "label": "D",
+          "text": "97.8 kPa",
+          "correct": false,
+          "rationale": "This uses the total normal stress; drained strength depends on the effective stress, σ − u."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0040",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Bearing capacity",
+      "difficulty_score": 7,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "A strip footing 5 ft wide is founded 3 ft deep in a soil with c = 400 psf, φ = 20° and γ = 115 lb/ft³. The water table is deep. The bearing capacity factors are Nc = 14.83, Nq = 6.40 and Nγ = 5.39. Using a factor of safety of 3, the allowable (gross) bearing pressure is most nearly:",
+      "explanation": "For a strip footing:\n\n\\[q_{ult} = cN_c + qN_q + \\tfrac12\\gamma BN_\\gamma, \\qquad q = \\gamma D_f = 115(3) = 345\\ \\text{psf}\\]\n\n\\[q_{ult} = 400(14.83) + 345(6.40) + 0.5(115)(5)(5.39) = 5{,}932 + 2{,}208 + 1{,}550 = 9{,}690\\ \\text{psf}\\]\n\n\\[q_a = \\frac{q_{ult}}{FS} = \\frac{9{,}690}{3} = 3{,}230\\ \\text{psf}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1,253 psf",
+          "correct": false,
+          "rationale": "This drops the cohesion term cNc; the soil has c = 400 psf."
+        },
+        {
+          "label": "B",
+          "text": "2,494 psf",
+          "correct": false,
+          "rationale": "This drops the overburden term qNq, with q = γDf = 345 psf."
+        },
+        {
+          "label": "C",
+          "text": "3,115 psf",
+          "correct": false,
+          "rationale": "This is the net allowable pressure, (q_ult − γDf)/FS; the question asks for the gross value."
+        },
+        {
+          "label": "D",
+          "text": "3,230 psf",
+          "correct": true,
+          "rationale": "q_ult = 400(14.83) + 345(6.40) + 0.5(115)(5)(5.39) = 9,690 psf; q_a = 9,690/3 = 3,230 psf."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0041",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "GEO",
+      "skill": "Consolidation and settlement",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 12-ft layer of normally consolidated clay has a compression index of 0.42 and an initial void ratio of 0.95. At the middle of the layer, the initial effective stress is 1,400 psf, and a new fill adds 900 psf. The primary consolidation settlement is most nearly:",
+      "explanation": "For a normally consolidated clay:\n\n\\[S_c = \\frac{C_cH}{1 + e_0}\\log\\frac{\\sigma'_0 + \\Delta\\sigma}{\\sigma'_0} = \\frac{0.42(144\\ \\text{in})}{1.95}\\log\\frac{2{,}300}{1{,}400}\\]\n\n\\[S_c = 31.02(0.2156) = 6.69\\ \\text{in}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "5.95 in",
+          "correct": false,
+          "rationale": "This takes the log of Δσ/σ′₀ instead of (σ′₀ + Δσ)/σ′₀."
+        },
+        {
+          "label": "B",
+          "text": "6.69 in",
+          "correct": true,
+          "rationale": "S = [0.42(144)/1.95]log(2,300/1,400) = 6.69 in."
+        },
+        {
+          "label": "C",
+          "text": "13.0 in",
+          "correct": false,
+          "rationale": "This leaves out the (1 + e₀) in the denominator."
+        },
+        {
+          "label": "D",
+          "text": "15.4 in",
+          "correct": false,
+          "rationale": "This uses the natural log; the compression index is defined with log base 10."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0042",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Geometric design",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A horizontal curve has a degree of curve (arc definition) of 4°30′ and an intersection angle of 38°00′. The length of the curve is most nearly:",
+      "explanation": "By the arc definition, D is the central angle subtended by a 100 ft arc, so\n\n\\[L = \\frac{100\\Delta}{D} = \\frac{100(38.0^\\circ)}{4.5^\\circ} = 844.4\\ \\text{ft}\\]\n\nCheck with the radius: \\(R = 5{,}729.58/D = 1{,}273.2\\) ft and \\(L = R\\Delta\\pi/180 = 844.4\\) ft. Convert minutes to decimal degrees first: 4°30′ = 4.5°.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "438 ft",
+          "correct": false,
+          "rationale": "This is the tangent length T = R tan(Δ/2), not the curve length."
+        },
+        {
+          "label": "B",
+          "text": "829 ft",
+          "correct": false,
+          "rationale": "This is the long chord, 2R sin(Δ/2), which is shorter than the arc."
+        },
+        {
+          "label": "C",
+          "text": "844 ft",
+          "correct": true,
+          "rationale": "L = 100Δ/D = 100(38)/4.5 = 844.4 ft (R = 5,729.58/4.5 = 1,273.2 ft)."
+        },
+        {
+          "label": "D",
+          "text": "884 ft",
+          "correct": false,
+          "rationale": "This reads 4°30′ as 4.30°; 30′ is 0.5°, so D = 4.5°."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0043",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Geometric design",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A sag vertical curve joins a −3.5% grade to a +2.5% grade. The design stopping sight distance is 570 ft. The minimum curve length that satisfies the headlight sight distance criterion is most nearly:",
+      "explanation": "\\[A = |G_2 - G_1| = |2.5 - (-3.5)| = 6.0\\]\n\nAssume S < L:\n\n\\[L = \\frac{AS^2}{400 + 3.5S} = \\frac{6.0(570)^2}{400 + 3.5(570)} = \\frac{1{,}949{,}400}{2{,}395} = 814\\ \\text{ft}\\]\n\nL = 814 ft > S = 570 ft, so the assumption holds. Had L come out shorter than S, the S > L equation would apply instead.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "136 ft",
+          "correct": false,
+          "rationale": "This takes A as 3.5 − 2.5 = 1.0; A is the algebraic difference, +2.5 − (−3.5) = 6.0."
+        },
+        {
+          "label": "B",
+          "text": "741 ft",
+          "correct": false,
+          "rationale": "This uses the S > L equation; the S < L result (814 ft) is longer than S, so the S < L equation applies."
+        },
+        {
+          "label": "C",
+          "text": "814 ft",
+          "correct": true,
+          "rationale": "A = 6.0; assuming S < L, L = 6.0(570)²/[400 + 3.5(570)] = 814 ft, which is longer than 570 ft, so the assumption holds."
+        },
+        {
+          "label": "D",
+          "text": "977 ft",
+          "correct": false,
+          "rationale": "This leaves out the 400 in the denominator (the 2.0 ft headlight height term)."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0044",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Pavement system design",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A flexible pavement has 4 in. of asphalt concrete (a₁ = 0.44), 8 in. of crushed-stone base (a₂ = 0.14, m₂ = 1.2) and 10 in. of granular subbase (a₃ = 0.11, m₃ = 1.1). Its AASHTO structural number is most nearly:",
+      "explanation": "\\[SN = a_1D_1 + a_2D_2m_2 + a_3D_3m_3\\]\n\n\\[SN = 0.44(4) + 0.14(8)(1.2) + 0.11(10)(1.1) = 1.76 + 1.344 + 1.21 = 4.31\\]\n\nDrainage coefficients greater than 1.0 reward layers that drain quickly; they apply to the unbound base and subbase, not to the asphalt.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "3.10",
+          "correct": false,
+          "rationale": "This leaves out the subbase layer."
+        },
+        {
+          "label": "B",
+          "text": "3.69",
+          "correct": false,
+          "rationale": "This divides by the drainage coefficients; they multiply the layer contributions."
+        },
+        {
+          "label": "C",
+          "text": "3.98",
+          "correct": false,
+          "rationale": "This ignores the drainage coefficients m₂ and m₃."
+        },
+        {
+          "label": "D",
+          "text": "4.31",
+          "correct": true,
+          "rationale": "SN = 0.44(4) + 0.14(8)(1.2) + 0.11(10)(1.1) = 1.76 + 1.344 + 1.21 = 4.31."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0045",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Traffic capacity and flow theory",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A three-lane directional freeway segment carries 5,100 veh/h. The time-mean speed is 55 mph and the space-mean speed is 52 mph. The density on the segment, for all three lanes together, is most nearly:",
+      "explanation": "The fundamental relation \\(q = kv_s\\) uses the space-mean speed:\n\n\\[k = \\frac{q}{v_s} = \\frac{5{,}100\\ \\text{veh/h}}{52\\ \\text{mi/h}} = 98.1\\ \\text{veh/mi}\\]\n\nPer lane that is 32.7 veh/mi/ln. The time-mean speed is always at least the space-mean speed, so using it understates density.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "32.7 veh/mi",
+          "correct": false,
+          "rationale": "This is the density per lane; the question asks for all three lanes together."
+        },
+        {
+          "label": "B",
+          "text": "66.9 veh/mi",
+          "correct": false,
+          "rationale": "This converts the speed to ft/s but keeps the flow in veh/h, which mixes units."
+        },
+        {
+          "label": "C",
+          "text": "92.7 veh/mi",
+          "correct": false,
+          "rationale": "This uses the time-mean speed; q = kv holds with the space-mean speed."
+        },
+        {
+          "label": "D",
+          "text": "98.1 veh/mi",
+          "correct": true,
+          "rationale": "k = q/v_s = 5,100/52 = 98.1 veh/mi (about 32.7 veh/mi per lane)."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0046",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Transportation planning",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A signalized intersection had 27 reported crashes in 3 years. The total entering volume (all approaches) averages 18,500 veh/day. Its crash rate per million entering vehicles is most nearly:",
+      "explanation": "For an intersection, exposure is the number of vehicles entering:\n\n\\[R_{MEV} = \\frac{N(10^6)}{365\\,T\\,V} = \\frac{27(10^6)}{365(3)(18{,}500)} = 1.33\\ \\text{crashes per million entering vehicles}\\]\n\nSegments use vehicle-miles instead: \\(R = N(10^8)/(365\\,T\\,V\\,L)\\) per 100 million vehicle-miles.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.33",
+          "correct": true,
+          "rationale": "R = 27(10⁶)/[365(3)(18,500)] = 1.33 crashes per MEV."
+        },
+        {
+          "label": "B",
+          "text": "4.00",
+          "correct": false,
+          "rationale": "This leaves out the 3 years in the exposure."
+        },
+        {
+          "label": "C",
+          "text": "133",
+          "correct": false,
+          "rationale": "This uses 10⁸, the factor for segment rates per 100 million vehicle-miles."
+        },
+        {
+          "label": "D",
+          "text": "486",
+          "correct": false,
+          "rationale": "This leaves out the 365 days per year, so it treats the daily volume as the yearly volume."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0047",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Project administration",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "While excavating for a foundation, a contractor encounters a layer of rock that the boring logs in the contract documents did not show. The contract clause under which the contractor can seek an equitable adjustment in price and time is the:",
+      "explanation": "A **differing site conditions** clause lets the contractor recover added cost and time when:\n\n- **Type I:** subsurface or latent conditions differ materially from those indicated in the contract documents (the boring logs here), or\n- **Type II:** unknown conditions of an unusual nature differ from those ordinarily encountered in such work.\n\nThe owner benefits too: bidders don't have to price every unknown into their bids. The contractor must give prompt written notice before disturbing the condition.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Liquidated damages clause",
+          "correct": false,
+          "rationale": "Liquidated damages set the owner's recovery for late completion; they do not compensate the contractor."
+        },
+        {
+          "label": "B",
+          "text": "No-damages-for-delay clause",
+          "correct": false,
+          "rationale": "This clause limits the contractor to a time extension for delays; it works against a cost claim."
+        },
+        {
+          "label": "C",
+          "text": "Force majeure clause",
+          "correct": false,
+          "rationale": "Force majeure covers events beyond either party's control, such as war or extreme weather, and usually gives time only."
+        },
+        {
+          "label": "D",
+          "text": "Differing site conditions clause",
+          "correct": true,
+          "rationale": "A Type I differing site condition is one that differs materially from what the contract documents indicate, as here."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0048",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Project controls",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "At a monthly update, a project's budgeted cost of work scheduled (BCWS) is $420,000, its budgeted cost of work performed (BCWP) is $378,000, and its actual cost of work performed (ACWP) is $405,000. The cost performance index (CPI) is most nearly:",
+      "explanation": "\\[CPI = \\frac{BCWP}{ACWP} = \\frac{378{,}000}{405{,}000} = 0.933\\]\n\nCPI < 1 means each dollar spent is earning less than a dollar of budgeted work: over budget. For comparison, \\(SPI = BCWP/BCWS = 0.900\\): behind schedule.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.900",
+          "correct": false,
+          "rationale": "This is the schedule performance index, SPI = BCWP/BCWS."
+        },
+        {
+          "label": "B",
+          "text": "0.933",
+          "correct": true,
+          "rationale": "CPI = BCWP/ACWP = 378,000/405,000 = 0.933: the project is over budget."
+        },
+        {
+          "label": "C",
+          "text": "1.037",
+          "correct": false,
+          "rationale": "This compares the scheduled budget with the actual cost; CPI uses the earned value, BCWP."
+        },
+        {
+          "label": "D",
+          "text": "1.071",
+          "correct": false,
+          "rationale": "This is the inverse of the CPI."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0049",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Construction estimating",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A continuous wall footing 2.5 ft wide and 1.25 ft deep runs around a rectangular building whose footing centerline measures 64 ft × 40 ft. Allowing 5% for waste, the concrete to order is most nearly:",
+      "explanation": "Using the centerline perimeter counts each corner once:\n\n\\[P = 2(64 + 40) = 208\\ \\text{ft}, \\qquad V = 208(2.5)(1.25) = 650\\ \\text{ft}^3 = \\frac{650}{27} = 24.07\\ \\text{yd}^3\\]\n\n\\[V_{order} = 24.07(1.05) = 25.3\\ \\text{yd}^3\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "12.6 yd³",
+          "correct": false,
+          "rationale": "This uses 64 + 40 = 104 ft, which is half the perimeter."
+        },
+        {
+          "label": "B",
+          "text": "24.1 yd³",
+          "correct": false,
+          "rationale": "This leaves out the 5% waste allowance."
+        },
+        {
+          "label": "C",
+          "text": "25.3 yd³",
+          "correct": true,
+          "rationale": "V = 2(64 + 40)(2.5)(1.25) = 650 ft³ = 24.07 yd³; × 1.05 = 25.3 yd³."
+        },
+        {
+          "label": "D",
+          "text": "75.8 yd³",
+          "correct": false,
+          "rationale": "This divides by 9 (ft² per yd²); there are 27 ft³ in a cubic yard."
+        }
+      ]
+    },
+    {
+      "id": "PX1-0050",
+      "question_set": "PX1",
+      "section": "FEC",
+      "domain": "CONS",
+      "skill": "Construction operations and methods",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A wheel loader with a 4.0 yd³ (loose, heaped) bucket loads trucks with a soil that swells 25%. The bucket fill factor is 0.90, the cycle time is 0.6 min, and the job efficiency is 50 min per hour. The loader's production in bank cubic yards per hour is most nearly:",
+      "explanation": "\\[\\text{Cycles per hour} = \\frac{50\\ \\text{min}}{0.6\\ \\text{min}} = 83.3\\]\n\n\\[\\text{Loose production} = 4.0(0.90)(83.3) = 300\\ \\text{LCY/h}\\]\n\n\\[\\text{Bank production} = \\frac{300}{1 + 0.25} = 240\\ \\text{BCY/h}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "240 BCY/h",
+          "correct": true,
+          "rationale": "LCY/h = 4.0(0.90)(50/0.6) = 300; BCY/h = 300/1.25 = 240."
+        },
+        {
+          "label": "B",
+          "text": "267 BCY/h",
+          "correct": false,
+          "rationale": "This leaves out the 0.90 bucket fill factor."
+        },
+        {
+          "label": "C",
+          "text": "300 BCY/h",
+          "correct": false,
+          "rationale": "This is loose cubic yards; divide by 1.25 to convert to bank measure."
+        },
+        {
+          "label": "D",
+          "text": "375 BCY/h",
+          "correct": false,
+          "rationale": "This multiplies by 1.25; loose volume is larger than bank volume, so divide."
+        }
+      ]
+    }
+  ]
+}

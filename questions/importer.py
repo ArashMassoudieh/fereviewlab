@@ -64,6 +64,7 @@ def import_questions(entries, status=Question.Status.DRAFT):
             defaults={
                 "section": entry["section"],
                 "domain": entry["domain"],
+                "question_set": entry.get("question_set", ""),
                 "skill": entry["skill"],
                 "difficulty": entry["difficulty"],
                 "difficulty_score": entry.get("difficulty_score"),

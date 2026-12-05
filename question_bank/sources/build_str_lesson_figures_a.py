@@ -237,6 +237,88 @@ parts += [
 FIGURES["les-det-truss.svg"] = svg(520, 300, *parts)
 
 
+# ---------------------------------------------------------------------
+# Part 2: counting unknowns in a fixed-base portal frame, whole and taken apart
+# ---------------------------------------------------------------------
+def sub(base, low):
+    return f'{base}<tspan dy="4" font-size="10">{low}</tspan>'
+
+
+def moment_arc(cx, cy, r=10, start=200, end=-20):
+    import math
+    a1, a2 = math.radians(start), math.radians(end)
+    x1, y1 = cx + r * math.cos(a1), cy - r * math.sin(a1)
+    x2, y2 = cx + r * math.cos(a2), cy - r * math.sin(a2)
+    return (f'<path d="M{x1:.1f},{y1:.1f} A{r},{r} 0 1 1 {x2:.1f},{y2:.1f}" fill="none" stroke="{BLUE}" '
+            f'stroke-width="1.3" marker-end="url(#a)"/>')
+
+
+def bline(x1, y1, x2, y2):
+    return (f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{BLUE}" '
+            f'stroke-width="1.3" marker-end="url(#a)"/>')
+
+
+def end_forces(x, y, ux, uy, labels=False):
+    """N, V and M at a member end; (ux, uy) points out of the member along its axis."""
+    px, py = -uy, ux
+    vx, vy = x - 6 * ux, y - 6 * uy
+    mx, my = x - 22 * ux, y - 22 * uy
+    parts = [bline(x, y, x + 16 * ux, y + 16 * uy),                         # N, along the member
+             bline(vx - 9 * px, vy - 9 * py, vx + 9 * px, vy + 9 * py),     # V, across it
+             moment_arc(mx, my, 8)]                                         # M
+    if labels:
+        parts += [text(x + 16 * ux, y - 8, "N", cls="s"), text(vx + 4, vy + 24, "V", cls="s"),
+                  text(mx, my - 14, "M", cls="s")]
+    return "\n".join(parts)
+
+
+def joint(x, y, name):
+    return "\n".join([circle(x, y, 7, "#fff"), text(x, y + 4, name, cls="s")])
+
+
+def reactions(x, y, name, side, below=10):
+    """Ax, Ay and MA acting at a fixed base; side = -1 puts Ax on the left, +1 on the right."""
+    return "\n".join([
+        bline(x + side * 42, y - 12, x + side * 4, y - 12),
+        bline(x, y + below + 36, x, y + below + 2),
+        moment_arc(x - side * 22, y + below + 20, 8),
+        text(x + side * 46, y - 8, sub(name, "x"), "end" if side < 0 else "start"),
+        text(x + side * 6, y + below + 44, sub(name, "y"), "end" if side < 0 else "start"),
+        text(x - side * 38, y + below + 25, sub("M", name), "start" if side < 0 else "end"),
+    ])
+
+
+parts = []
+# (a) the frame as built
+ax_, top, bot, dx_ = 70, 100, 250, 230
+parts += [line(ax_, bot, ax_, top), line(ax_, top, dx_, top), line(dx_, top, dx_, bot),
+          fixed_base(ax_, bot, 34), fixed_base(dx_, bot, 34),
+          text(ax_ - 12, top - 6, "B"), text(dx_ + 12, top - 6, "C"), text(ax_ - 12, bot - 30, "A"), text(dx_ + 12, bot - 30, "D"),
+          circle(ax_ + 16, (top + bot) / 2, 9, "#fff", "thin"), text(ax_ + 16, (top + bot) / 2 + 4, "1", cls="s"),
+          circle((ax_ + dx_) / 2, top + 16, 9, "#fff", "thin"), text((ax_ + dx_) / 2, top + 20, "2", cls="s"),
+          circle(dx_ - 16, (top + bot) / 2, 9, "#fff", "thin"), text(dx_ - 16, (top + bot) / 2 + 4, "3", cls="s"),
+          reactions(ax_, bot, "A", -1), reactions(dx_, bot, "D", 1),
+          text(150, 30, "(a) As built", cls="s"), text(150, 46, "m = 3 members, j = 4 joints, r = 6", cls="s")]
+
+# (b) the same frame taken apart into members and joints
+JB, JC, JA, JD = (360, 100), (620, 100), (360, 290), (620, 290)
+g = 40   # gap between a joint and the member end
+parts += [line(JB[0] + g, JB[1], JC[0] - g, JC[1]), line(JB[0], JB[1] + g, JA[0], JA[1] - g),
+          line(JC[0], JC[1] + g, JD[0], JD[1] - g),
+          end_forces(JB[0] + g, JB[1], -1, 0, labels=True), end_forces(JC[0] - g, JC[1], 1, 0),
+          end_forces(JB[0], JB[1] + g, 0, -1), end_forces(JA[0], JA[1] - g, 0, 1),
+          end_forces(JC[0], JC[1] + g, 0, -1), end_forces(JD[0], JD[1] - g, 0, 1),
+          joint(*JB, "B"), joint(*JC, "C"), joint(*JA, "A"), joint(*JD, "D"),
+          reactions(JA[0], JA[1], "A", -1, below=6), reactions(JD[0], JD[1], "D", 1, below=6),
+          circle(490, 118, 9, "#fff", "thin"), text(490, 122, "2", cls="s"),
+          circle(340, 195, 9, "#fff", "thin"), text(340, 199, "1", cls="s"),
+          circle(640, 195, 9, "#fff", "thin"), text(640, 199, "3", cls="s"),
+          text(490, 30, "(b) Taken apart into members and joints", cls="s"),
+          text(490, 46, "N, V and M at each member end: 6 end forces per member", cls="s"),
+          text(490, 368, "Each member and each joint gives 3 equations: ΣFx = 0, ΣFy = 0, ΣM = 0", cls="s")]
+FIGURES["les-det-frame-count.svg"] = svg(720, 380, *parts)
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for name, content in FIGURES.items():

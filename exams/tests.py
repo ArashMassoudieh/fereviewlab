@@ -6,7 +6,7 @@ from django.urls import reverse
 from django.utils import timezone
 
 from accounts.models import User
-from conftest import flm_entries, spr_entry
+from conftest import clone, flm_entries, spr_entry
 from questions.importer import import_questions
 from questions.models import SKILLS, Question
 
@@ -226,3 +226,33 @@ def test_auto_submit_is_labeled_timed_out(client, bank, student, math_quiz):
     client.post(reverse("exams:submit", args=[attempt.pk]), {"auto": "1"})
     attempt.refresh_from_db()
     assert attempt.is_submitted and attempt.timed_out
+
+
+# ---------- Fixed practice exams ----------
+
+def test_practice_exam_uses_only_its_own_question_set(bank, student):
+    """A PX exam gets exactly its set; subject quizzes and the general bank never see PX questions."""
+    px = [clone(e, f"PX9-{i + 1:04d}", question_set="PX9") for i, e in enumerate(flm_entries()[:6])]
+    import_questions(px, status=Question.Status.APPROVED)
+    exam = TestTemplate.objects.create(name="PX9", section="FEC", question_set="PX9", num_questions=6, time_limit_minutes=18)
+    quiz = TestTemplate.objects.create(name="Fluids", section="FEC", domain="FLM", num_questions=5, time_limit_minutes=10)
+    assert {q.external_id for q in exam.question_pool()} == {e["id"] for e in px}
+    assert not quiz.question_pool().filter(question_set="PX9").exists()
+    attempt = start_attempt(student, exam)
+    assert sorted(i.question.external_id for i in attempt.items.all()) == sorted(e["id"] for e in px)
+
+
+def test_skill_practice_leaves_out_practice_exam_questions(bank, student):
+    from .services import start_skill_practice
+    TestTemplate.objects.create(name="Skill", kind="skill", section="FEC", num_questions=40, time_limit_minutes=30)
+    skill = flm_entries()[0]["skill"]
+    px = [clone(e, f"PX9-{i + 1:04d}", question_set="PX9") for i, e in enumerate(flm_entries()) if e["skill"] == skill]
+    import_questions(px, status=Question.Status.APPROVED)
+    attempt = start_skill_practice(student, skill)
+    assert not attempt.items.filter(question__question_set="PX9").exists()
+
+
+@pytest.mark.django_db
+def test_the_four_practice_exams_exist():
+    exams = {t.question_set: (t.num_questions, t.time_limit_minutes) for t in TestTemplate.objects.exclude(question_set="")}
+    assert exams == {"PX1": (50, 150), "PX2": (50, 150), "PX3": (20, 60), "PX4": (20, 60)}

@@ -1,0 +1,958 @@
+{
+  "questions": [
+    {
+      "id": "PX2-0001",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Analytic geometry",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The distance between the two foci of the ellipse \\(16x^2 + 25y^2 = 400\\) is most nearly:",
+      "explanation": "Put the equation in standard form by dividing by 400:\n\n\\[\\frac{x^2}{25} + \\frac{y^2}{16} = 1 \\quad\\Rightarrow\\quad a = 5,\\ b = 4\\]\n\nFor an ellipse the focal distance c satisfies \\(c^2 = a^2 - b^2\\):\n\n\\[c = \\sqrt{25 - 16} = 3, \\qquad \\text{distance between foci} = 2c = 6\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "3.00",
+          "correct": false,
+          "rationale": "This is c, the distance from the center to one focus; the foci are 2c apart."
+        },
+        {
+          "label": "B",
+          "text": "6.00",
+          "correct": true,
+          "rationale": "Dividing by 400 gives x²/25 + y²/16 = 1, so a = 5, b = 4 and c = √(25 − 16) = 3; the foci are 2c = 6 apart."
+        },
+        {
+          "label": "C",
+          "text": "10.0",
+          "correct": false,
+          "rationale": "This is 2a, the length of the major axis."
+        },
+        {
+          "label": "D",
+          "text": "12.8",
+          "correct": false,
+          "rationale": "This uses c² = a² + b², the relation for a hyperbola; for an ellipse c² = a² − b²."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0002",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Single-variable calculus",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The local maximum value of \\(f(x) = x^3 - 12x + 5\\) is:",
+      "explanation": "Set the first derivative to zero:\n\n\\[f'(x) = 3x^2 - 12 = 0 \\quad\\Rightarrow\\quad x = \\pm 2\\]\n\nUse the second derivative \\(f''(x) = 6x\\) to classify: \\(f''(-2) = -12 < 0\\) (maximum), \\(f''(2) = 12 > 0\\) (minimum).\n\n\\[f(-2) = (-2)^3 - 12(-2) + 5 = 21\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "−11",
+          "correct": false,
+          "rationale": "This is f(2), the local minimum: f″(2) = +12 > 0."
+        },
+        {
+          "label": "B",
+          "text": "−2",
+          "correct": false,
+          "rationale": "This is the x location of the maximum, not the value of f there."
+        },
+        {
+          "label": "C",
+          "text": "5",
+          "correct": false,
+          "rationale": "This is f(0), where f″ = 0; that is the inflection point, not an extremum."
+        },
+        {
+          "label": "D",
+          "text": "21",
+          "correct": true,
+          "rationale": "f′(x) = 3x² − 12 = 0 at x = ±2. f″(−2) = −12 < 0, so x = −2 is the maximum: f(−2) = −8 + 24 + 5 = 21."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0003",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Vector operations",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The area of the parallelogram with sides \\(\\mathbf{A} = 2\\mathbf{i} + \\mathbf{j} - \\mathbf{k}\\) and \\(\\mathbf{B} = \\mathbf{i} - 3\\mathbf{j} + 2\\mathbf{k}\\) is most nearly:",
+      "explanation": "The area of a parallelogram is the magnitude of the cross product of its sides:\n\n\\[\\mathbf{A} \\times \\mathbf{B} = \\begin{vmatrix} \\mathbf{i} & \\mathbf{j} & \\mathbf{k} \\\\ 2 & 1 & -1 \\\\ 1 & -3 & 2 \\end{vmatrix} = (2 - 3)\\mathbf{i} - (4 + 1)\\mathbf{j} + (-6 - 1)\\mathbf{k} = -\\mathbf{i} - 5\\mathbf{j} - 7\\mathbf{k}\\]\n\n\\[\\text{area} = \\sqrt{1 + 25 + 49} = \\sqrt{75} = 8.66\\]\n\nHalf of this, \\(4.33\\), would be the area of the triangle formed by A and B.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "3.00",
+          "correct": false,
+          "rationale": "This is the magnitude of the dot product A · B, which depends on cos θ, not sin θ."
+        },
+        {
+          "label": "B",
+          "text": "4.33",
+          "correct": false,
+          "rationale": "This is half the cross product, the area of the triangle with sides A and B."
+        },
+        {
+          "label": "C",
+          "text": "8.66",
+          "correct": true,
+          "rationale": "A × B = -1i -5j -7k; its magnitude √75 = 8.66 is the parallelogram's area."
+        },
+        {
+          "label": "D",
+          "text": "9.17",
+          "correct": false,
+          "rationale": "This multiplies |A||B| and leaves out sin θ."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0004",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "MTH",
+      "skill": "Statistics",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Annual rainfall at a site is normally distributed with a mean of 42 in and a standard deviation of 6 in. The probability that next year's rainfall is between 36 in and 51 in is most nearly:",
+      "explanation": "Standardize both limits:\n\n\\[z_1 = \\frac{36 - 42}{6} = -1.0, \\qquad z_2 = \\frac{51 - 42}{6} = 1.5\\]\n\nFrom the unit normal table, \\(\\Phi(1.5) = 0.9332\\) and \\(\\Phi(-1.0) = 1 - 0.8413 = 0.1587\\):\n\n\\[P(36 < X < 51) = 0.9332 - 0.1587 = 0.775\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.0918",
+          "correct": false,
+          "rationale": "This uses z = +1.0 for 36 in; 36 in is below the mean, so its z is negative."
+        },
+        {
+          "label": "B",
+          "text": "0.225",
+          "correct": false,
+          "rationale": "This is the probability of falling outside the range."
+        },
+        {
+          "label": "C",
+          "text": "0.775",
+          "correct": true,
+          "rationale": "z = (36 − 42)/6 = −1.0 and z = (51 − 42)/6 = 1.5; P = Φ(1.5) − Φ(−1.0) = 0.9332 − 0.1587 = 0.775."
+        },
+        {
+          "label": "D",
+          "text": "0.933",
+          "correct": false,
+          "rationale": "This is the probability of rainfall below 51 in; the area below 36 in must be subtracted."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0005",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Professional liability",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Kofi, a PE, designs a site's storm drainage using the governing codes and the methods that competent local engineers use. Two years later an extreme storm, far larger than the design storm, floods a building. The owner sues Kofi for negligence. Kofi is most likely:",
+      "explanation": "To win a negligence claim the plaintiff must show four things:\n\n1. a **duty** owed by the engineer,\n2. a **breach** of that duty: failing to meet the **standard of care**, the skill and care a reasonably prudent engineer would use under similar circumstances,\n3. **causation**, and\n4. **damages**.\n\nDesigning to the governing codes and accepted local practice is strong evidence that the standard of care was met. A storm far beyond the design event is a risk the design never claimed to cover, and engineers do not guarantee results unless the contract says so.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Not liable, because he met the standard of care; negligence requires a failure to use the care a reasonably prudent engineer would use, not a perfect outcome.",
+          "correct": true,
+          "rationale": "Engineers are judged by the standard of care, not by results."
+        },
+        {
+          "label": "B",
+          "text": "Liable, because the drainage system failed to prevent the flooding.",
+          "correct": false,
+          "rationale": "A failure alone does not prove negligence; the owner must show Kofi fell below the standard of care."
+        },
+        {
+          "label": "C",
+          "text": "Liable, because a sealed design is a guarantee that the work will perform in every event.",
+          "correct": false,
+          "rationale": "Professional services carry no implied guarantee of results unless the contract expressly gives one."
+        },
+        {
+          "label": "D",
+          "text": "Not liable, because negligence claims can only be brought against the contractor who built the system.",
+          "correct": false,
+          "rationale": "Designers can be sued for negligence in their own services; the question is whether they met the standard of care."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0006",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "ETH",
+      "skill": "Contracts and contract law",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "After a project is finished and the engineer has been paid in full, the developer writes to the engineer promising a $5,000 bonus \"for the excellent work you did.\" The developer later refuses to pay. The promise is most likely unenforceable because:",
+      "explanation": "A valid contract needs:\n\n- **offer and acceptance** (mutual agreement),\n- **consideration**: each party gives something of value in exchange for the other's promise,\n- **competent parties** (legal capacity), and\n- a **lawful purpose**.\n\nHere the engineer's work was finished and paid for before the promise was made. Past performance cannot be consideration for a new promise, so the bonus promise is an unenforceable gift promise even though it is in writing.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "The promise lacks a lawful purpose.",
+          "correct": false,
+          "rationale": "Paying a bonus is perfectly lawful; lawful purpose is not the missing element."
+        },
+        {
+          "label": "B",
+          "text": "The developer was not competent to make a contract.",
+          "correct": false,
+          "rationale": "Nothing suggests the developer lacked legal capacity."
+        },
+        {
+          "label": "C",
+          "text": "The promise was not notarized.",
+          "correct": false,
+          "rationale": "Contracts do not need to be notarized to be enforceable."
+        },
+        {
+          "label": "D",
+          "text": "There is no consideration: the engineer gives nothing new in return, and work already completed is past consideration.",
+          "correct": true,
+          "rationale": "A promise made for something already done is a gift promise, not a bargain."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0007",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Time value of money",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A rental income is $8,000 at the end of year 1 and decreases by $600 each year after that, ending at year 10. At 6% interest, the equivalent uniform annual amount is most nearly:",
+      "explanation": "Split the cash flow into a uniform base of $8,000 and a decreasing arithmetic gradient of $600 per year. Convert the gradient to an annual amount:\n\n\\[(A/G,\\ 6\\%,\\ 10) = \\frac{1}{i} - \\frac{n}{(1+i)^n - 1} = \\frac{1}{0.06} - \\frac{10}{1.06^{10} - 1} = 4.0220\\]\n\n\\[A = 8{,}000 - 600(4.0220) = \\$5{,}587\\]\n\nThe gradient is zero in year 1, so the base amount is the year-1 cash flow.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$4,987",
+          "correct": false,
+          "rationale": "This starts the decrease in year 1 (base $7,400); in the standard gradient the first change comes at the end of year 2."
+        },
+        {
+          "label": "B",
+          "text": "$5,300",
+          "correct": false,
+          "rationale": "This is the simple average of the first and last amounts ($8,000 and $2,600), which ignores the time value of money."
+        },
+        {
+          "label": "C",
+          "text": "$5,587",
+          "correct": true,
+          "rationale": "(A/G, 6%, 10) = 4.0220; A = 8,000 − 600(4.0220) = $5,587."
+        },
+        {
+          "label": "D",
+          "text": "$10,413",
+          "correct": false,
+          "rationale": "This adds the gradient; the income decreases, so the gradient series is subtracted."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0008",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Cost",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A loader costs $90,000, has a 6-year life and a $15,000 salvage value, and costs $6,000 per year to operate and maintain. At 8% interest, its equivalent uniform annual cost of ownership and operation is most nearly:",
+      "explanation": "Capital recovery with salvage, plus the annual operating cost:\n\n\\[(A/P,\\ 8\\%,\\ 6) = \\frac{0.08(1.08)^6}{1.08^6 - 1} = 0.21632\\]\n\n\\[EUAC = (P - S)(A/P) + S\\,i + O\\&M = 75{,}000(0.21632) + 15{,}000(0.08) + 6{,}000 = \\$23{,}424\\]\n\nThe same result comes from \\(P(A/P) - S(A/F) + O\\&M\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$18,500",
+          "correct": false,
+          "rationale": "This uses straight-line depreciation, (P − S)/n, which leaves out the interest on the money tied up in the loader."
+        },
+        {
+          "label": "B",
+          "text": "$21,024",
+          "correct": false,
+          "rationale": "This subtracts the interest on the salvage value; the term S·i is added, because the salvage amount stays invested for the whole life."
+        },
+        {
+          "label": "C",
+          "text": "$23,424",
+          "correct": true,
+          "rationale": "(A/P, 8%, 6) = 0.21632; EUAC = (90,000 − 15,000)(0.21632) + 15,000(0.08) + 6,000 = $23,424."
+        },
+        {
+          "label": "D",
+          "text": "$25,468",
+          "correct": false,
+          "rationale": "This leaves out the salvage value."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0009",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "ECON",
+      "skill": "Uncertainty",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A contractor estimates a 30% chance of winning a job that would earn a $120,000 profit. Preparing the bid costs $8,000, which is spent whether or not the bid wins. The expected value of submitting the bid is most nearly:",
+      "explanation": "Weight each outcome by its probability. The $8,000 is spent in both outcomes:\n\n\\[EV = 0.30(\\$120{,}000 - \\$8{,}000) + 0.70(-\\$8{,}000) = 0.30(\\$120{,}000) - \\$8{,}000 = \\$28{,}000\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "$28,000",
+          "correct": true,
+          "rationale": "EV = 0.30(120,000) − 8,000 = $28,000."
+        },
+        {
+          "label": "B",
+          "text": "$30,400",
+          "correct": false,
+          "rationale": "This charges the bid cost only when the bid loses; it is spent in both outcomes."
+        },
+        {
+          "label": "C",
+          "text": "$33,600",
+          "correct": false,
+          "rationale": "This charges the bid cost only when the bid wins."
+        },
+        {
+          "label": "D",
+          "text": "$36,000",
+          "correct": false,
+          "rationale": "This leaves out the bid preparation cost."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0010",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Equivalent force systems",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The 600 N force shown acts at point B of the bracket, directed down and to the right with a 3:4 slope. When it is replaced by an equivalent force and couple at A, the magnitude of the couple is most nearly:",
+      "explanation": "Resolve the force using the 3-4-5 slope: \\(F_x = 600(4/5) = 480\\ \\text{N}\\) (to the right) and \\(F_y = 600(3/5) = 360\\ \\text{N}\\) (down). B is 1.5 m right of and 0.8 m above A.\n\nTaking counterclockwise as positive:\n\n\\[M_A = x F_y - y F_x = 1.5(-360) - 0.8(480) = -540 - 384 = -924\\ \\text{N}\\cdot\\text{m}\\]\n\nThe equivalent system at A is the 600 N force plus a couple of \\(924\\ \\text{N}\\cdot\\text{m}\\) clockwise. The 360 N downward pull acts to the right of A and the 480 N pull acts above A, so both turn the bracket clockwise.",
+      "figure": "px/px2-0010.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "156 N·m",
+          "correct": false,
+          "rationale": "This gives the two component moments opposite senses; both components turn the bracket clockwise about A."
+        },
+        {
+          "label": "B",
+          "text": "540 N·m",
+          "correct": false,
+          "rationale": "This keeps only the moment of the vertical component and drops the 480 N horizontal component."
+        },
+        {
+          "label": "C",
+          "text": "924 N·m",
+          "correct": true,
+          "rationale": "Fx = 480 N →, Fy = 360 N ↓. M_A = −1.5(360) − 0.8(480) = -924 N·m, so 924 N·m clockwise."
+        },
+        {
+          "label": "D",
+          "text": "1,020 N·m",
+          "correct": false,
+          "rationale": "This multiplies the force by the straight-line distance AB, which is not perpendicular to the force."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0011",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Centroid of area",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "For the L-shaped area shown (both legs 20 mm thick), the distance from the left edge to the centroid is most nearly:",
+      "explanation": "Split the area into two rectangles that do not overlap:\n\n| Part | Area (mm²) | x (mm) | A·x (mm³) |\n|---|---|---|---|\n| vertical leg, 20 × 120 | 2,400 | 10 | 24,000 |\n| bottom leg, 80 × 20 | 1,600 | 60 | 96,000 |\n| total | 4,000 | | 120,000 |\n\n\\[\\bar{x} = \\frac{\\sum A x}{\\sum A} = \\frac{120{,}000}{4{,}000} = 30.0\\ \\text{mm}\\]",
+      "figure": "px/px2-0011.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "28.2 mm",
+          "correct": false,
+          "rationale": "This uses the full 100 mm width for the bottom leg, so the 20 mm × 20 mm corner is counted twice."
+        },
+        {
+          "label": "B",
+          "text": "30.0 mm",
+          "correct": true,
+          "rationale": "Vertical leg 20 × 120 = 2,400 mm² at x = 10; horizontal leg 80 × 20 = 1,600 mm² at x = 60. x̄ = (24,000 + 96,000)/4,000 = 30.0 mm."
+        },
+        {
+          "label": "C",
+          "text": "35.0 mm",
+          "correct": false,
+          "rationale": "This averages the two centroids without weighting them by area."
+        },
+        {
+          "label": "D",
+          "text": "40.0 mm",
+          "correct": false,
+          "rationale": "This is the distance up from the bottom edge (ȳ), not from the left edge."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0012",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Static friction",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 100 kg crate rests on a level floor (μs = 0.40). A rope pulls on it at 30° above the horizontal. The rope tension needed to start the crate sliding is most nearly:",
+      "explanation": "At impending motion, friction reaches \\(\\mu_s N\\). With W = 100(9.81) = 981 N:\n\n\\[\\sum F_y = 0: \\quad N = 981 - P\\sin 30^\\circ\\]\n\n\\[\\sum F_x = 0: \\quad P\\cos 30^\\circ = 0.40(981 - P\\sin 30^\\circ)\\]\n\n\\[P = \\frac{0.40(981)}{\\cos 30^\\circ + 0.40\\sin 30^\\circ} = \\frac{392.4}{0.866 + 0.200} = 368\\ \\text{N}\\]\n\nThe upward pull reduces the normal force, so less tension is needed than for a horizontal pull.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "368 N",
+          "correct": true,
+          "rationale": "P cos 30° = 0.40(981 − P sin 30°), so P = 392.4/(0.866 + 0.200) = 368 N."
+        },
+        {
+          "label": "B",
+          "text": "392 N",
+          "correct": false,
+          "rationale": "This is μW, the force for a horizontal pull; the angled rope also lifts and has a smaller horizontal component."
+        },
+        {
+          "label": "C",
+          "text": "453 N",
+          "correct": false,
+          "rationale": "This uses the horizontal component of the pull but keeps N = W; the upward component reduces the normal force."
+        },
+        {
+          "label": "D",
+          "text": "589 N",
+          "correct": false,
+          "rationale": "This adds the vertical component to the normal force, as if the rope pushed down on the crate."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0013",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "STAT",
+      "skill": "Frames and trusses",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The two-member bracket shown is pinned to the wall at A and B and carries a 12 kN load at joint C. The force in member AC is:",
+      "explanation": "Draw the free body of joint C. Member BC rises 3 m over 4 m (length 5 m), so its direction cosines are 3/5 (vertical) and 4/5 (horizontal).\n\n\\[\\sum F_y = 0: \\quad F_{BC}\\left(\\tfrac{3}{5}\\right) = 12 \\quad\\Rightarrow\\quad F_{BC} = 20\\ \\text{kN (tension, pulling C toward B)}\\]\n\n\\[\\sum F_x = 0: \\quad F_{AC} = F_{BC}\\left(\\tfrac{4}{5}\\right) = 16\\ \\text{kN}\\]\n\nBC pulls C to the left, so AC must push C to the right: member AC is in **compression**.",
+      "figure": "px/px2-0013.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "16.0 kN (compression)",
+          "correct": true,
+          "rationale": "From joint C: F_BC(3/5) = 12 gives F_BC = 20 kN; F_AC = 20(4/5) = 16 kN, pushing on joint C, so AC is in compression."
+        },
+        {
+          "label": "B",
+          "text": "16.0 kN (tension)",
+          "correct": false,
+          "rationale": "The magnitude is right, but AC pushes outward on joint C to balance the inward pull of BC; it is in compression."
+        },
+        {
+          "label": "C",
+          "text": "20.0 kN (compression)",
+          "correct": false,
+          "rationale": "20 kN is the tension in member BC, not the force in AC."
+        },
+        {
+          "label": "D",
+          "text": "9.0 kN (compression)",
+          "correct": false,
+          "rationale": "This uses 12(3/4), inverting the slope; the horizontal component of BC is 4/5 of its force."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0014",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Kinematics",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A pulley with a radius of 0.25 m starts from rest and turns with a constant angular acceleration of 4.0 rad/s². At t = 1.5 s, the magnitude of the total acceleration of a point on its rim is most nearly:",
+      "explanation": "With constant α starting from rest, \\(\\omega = \\alpha t = 4.0(1.5) = 6.0\\ \\text{rad/s}\\).\n\n\\[a_t = \\alpha r = 4.0(0.25) = 1.0\\ \\text{m/s}^2, \\qquad a_n = \\omega^2 r = 6.0^2(0.25) = 9.0\\ \\text{m/s}^2\\]\n\nThe components are perpendicular:\n\n\\[a = \\sqrt{a_t^2 + a_n^2} = \\sqrt{1.0^2 + 9.0^2} = 9.06\\ \\text{m/s}^2\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "9.00 m/s²",
+          "correct": false,
+          "rationale": "This is the normal component alone; the tangential component αr must be added as a vector."
+        },
+        {
+          "label": "B",
+          "text": "9.06 m/s²",
+          "correct": true,
+          "rationale": "ω = 4(1.5) = 6 rad/s; a_t = αr = 1.0 m/s²; a_n = ω²r = 9.0 m/s²; a = √(1.0² + 9.0²) = 9.06 m/s²."
+        },
+        {
+          "label": "C",
+          "text": "10.0 m/s²",
+          "correct": false,
+          "rationale": "This adds the components as scalars; they are perpendicular, so combine them with the Pythagorean theorem."
+        },
+        {
+          "label": "D",
+          "text": "18.1 m/s²",
+          "correct": false,
+          "rationale": "This uses the 0.50 m diameter as the radius in both components."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0015",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "DYN",
+      "skill": "Mass moments of inertia",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A uniform slender rod has a mass of 8 kg and a length of 1.2 m. Its mass moment of inertia about an axis perpendicular to the rod, located 0.30 m from one end, is most nearly:",
+      "explanation": "The axis is 0.30 m from one end, so it is \\(d = 0.60 - 0.30 = 0.30\\ \\text{m}\\) from the center of the rod. Use the parallel-axis theorem:\n\n\\[I_c = \\frac{mL^2}{12} = \\frac{8(1.2)^2}{12} = 0.96\\ \\text{kg}\\cdot\\text{m}^2\\]\n\n\\[I = I_c + m d^2 = 0.96 + 8(0.30)^2 = 0.96 + 0.72 = 1.68\\ \\text{kg}\\cdot\\text{m}^2\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.240 kg·m²",
+          "correct": false,
+          "rationale": "This subtracts md²; moving the axis away from the centroid always increases I."
+        },
+        {
+          "label": "B",
+          "text": "0.720 kg·m²",
+          "correct": false,
+          "rationale": "This is only the parallel-axis term md²; the centroidal moment of inertia must be added to it."
+        },
+        {
+          "label": "C",
+          "text": "0.960 kg·m²",
+          "correct": false,
+          "rationale": "This is the centroidal value mL²/12; the axis is 0.30 m from the center, so add md²."
+        },
+        {
+          "label": "D",
+          "text": "1.68 kg·m²",
+          "correct": true,
+          "rationale": "d = 0.60 − 0.30 = 0.30 m; I = mL²/12 + m d² = 8(1.2²)/12 + 8(0.30²) = 0.96 + 0.72 = 1.68 kg·m²."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0016",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Stresses and strains",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A hollow steel shaft has an outside diameter of 80 mm and an inside diameter of 60 mm. It transmits a torque of 4.0 kN·m. The maximum shear stress in the shaft is most nearly:",
+      "explanation": "For a hollow circular shaft, the shear stress is greatest at the outside surface:\n\n\\[J = \\frac{\\pi(D_o^4 - D_i^4)}{32} = \\frac{\\pi(80^4 - 60^4)}{32} = 2{,}748{,}894\\ \\text{mm}^4\\]\n\n\\[\\tau_{max} = \\frac{T c}{J} = \\frac{(4.0 \\times 10^6\\ \\text{N}\\cdot\\text{mm})(40\\ \\text{mm})}{2{,}748{,}894\\ \\text{mm}^4} = 58.2\\ \\text{MPa}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "39.8 MPa",
+          "correct": false,
+          "rationale": "This treats the shaft as solid; the hole reduces J, so the stress is higher."
+        },
+        {
+          "label": "B",
+          "text": "43.7 MPa",
+          "correct": false,
+          "rationale": "This uses the inside radius; that is the smallest shear stress, at the inner surface. The maximum is at the outside."
+        },
+        {
+          "label": "C",
+          "text": "52.0 MPa",
+          "correct": false,
+          "rationale": "This uses the thin-walled tube formula T/(2A_m t), which is not accurate for a wall this thick (t = 10 mm on a 35 mm mean radius)."
+        },
+        {
+          "label": "D",
+          "text": "58.2 MPa",
+          "correct": true,
+          "rationale": "J = π(80⁴ − 60⁴)/32 = 2,748,894 mm⁴; τ = Tc/J = 4.0 × 10⁶(40)/2,748,894 = 58.2 MPa."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0017",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Deformations",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The aluminum bar shown (E = 70 GPa) is fixed at A. Segment AB is 1.2 m long with A = 600 mm², and segment BC is 0.8 m long with A = 300 mm². Axial loads of 30 kN at B and 20 kN at C both act to the right. The elongation of the bar is most nearly:",
+      "explanation": "Find the internal force in each segment from a cut and the free body to its right:\n\n- BC: \\(P_{BC} = 20\\ \\text{kN}\\)\n- AB: \\(P_{AB} = 30 + 20 = 50\\ \\text{kN}\\)\n\n\\[\\delta = \\sum \\frac{PL}{AE} = \\frac{50{,}000(1{,}200)}{600(70{,}000)} + \\frac{20{,}000(800)}{300(70{,}000)} = 1.429 + 0.762 = 2.19\\ \\text{mm}\\]",
+      "figure": "px/px2-0017.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.762 mm",
+          "correct": false,
+          "rationale": "This is the elongation of segment BC alone."
+        },
+        {
+          "label": "B",
+          "text": "1.33 mm",
+          "correct": false,
+          "rationale": "This uses 20 kN in segment AB; AB carries both loads, 50 kN."
+        },
+        {
+          "label": "C",
+          "text": "1.62 mm",
+          "correct": false,
+          "rationale": "This uses only the 30 kN applied at B for segment AB; the 20 kN at C also passes through AB."
+        },
+        {
+          "label": "D",
+          "text": "2.19 mm",
+          "correct": true,
+          "rationale": "P_AB = 30 + 20 = 50 kN, P_BC = 20 kN. δ = 50,000(1,200)/(600 × 70,000) + 20,000(800)/(300 × 70,000) = 1.429 + 0.762 = 2.19 mm."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0018",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Shear and moment diagrams",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 3 m cantilever with a rectangular cross section 120 mm wide and 240 mm deep carries an 8 kN load at its free end. The maximum bending stress is most nearly:",
+      "explanation": "For a cantilever with an end load, the maximum moment is at the fixed support:\n\n\\[M_{max} = PL = 8(3) = 24\\ \\text{kN}\\cdot\\text{m}\\]\n\n\\[I = \\frac{bh^3}{12} = \\frac{120(240)^3}{12} = 1.382 \\times 10^8\\ \\text{mm}^4, \\qquad c = \\frac{h}{2} = 120\\ \\text{mm}\\]\n\n\\[\\sigma = \\frac{Mc}{I} = \\frac{24 \\times 10^6 (120)}{1.382 \\times 10^8} = 20.8\\ \\text{MPa}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "5.21 MPa",
+          "correct": false,
+          "rationale": "This uses I = bh³/3, the moment of inertia about the base; bending is about the centroidal axis, bh³/12."
+        },
+        {
+          "label": "B",
+          "text": "20.8 MPa",
+          "correct": true,
+          "rationale": "M_max = 8(3) = 24 kN·m at the wall; S = bh²/6 = 120(240²)/6 = 1.152 × 10⁶ mm³; σ = 24 × 10⁶/1.152 × 10⁶ = 20.8 MPa."
+        },
+        {
+          "label": "C",
+          "text": "31.2 MPa",
+          "correct": false,
+          "rationale": "This treats the 8 kN point load as 8 kN/m spread over the span (M = wL²/2)."
+        },
+        {
+          "label": "D",
+          "text": "41.7 MPa",
+          "correct": false,
+          "rationale": "This takes c as the full depth; c is the distance from the neutral axis to the extreme fiber, h/2."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0019",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Test methods and specifications",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "In a sieve analysis of a 500 g sand sample, the masses retained are: No. 4, 20 g; No. 8, 60 g; No. 16, 90 g; No. 30, 110 g; No. 50, 120 g; No. 100, 70 g; pan, 30 g. The percent passing the No. 50 sieve is most nearly:",
+      "explanation": "Percent passing a sieve is 100 minus the **cumulative** percent retained on that sieve and every coarser sieve:\n\n\\[\\text{cumulative retained (No. 50)} = 20 + 60 + 90 + 110 + 120 = 400\\ \\text{g} = \\frac{400}{500} = 80\\%\\]\n\n\\[\\text{percent passing No. 50} = 100 - 80 = 20\\%\\]\n\nCheck: what passes the No. 50 is what was caught on the No. 100 and in the pan, 70 + 30 = 100 g, or 20%.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "6 %",
+          "correct": false,
+          "rationale": "This is the pan only, the percent passing the No. 100 sieve."
+        },
+        {
+          "label": "B",
+          "text": "20 %",
+          "correct": true,
+          "rationale": "Cumulative retained through No. 50 = 20 + 60 + 90 + 110 + 120 = 400 g = 80%; percent passing = 100 − 80 = 20%."
+        },
+        {
+          "label": "C",
+          "text": "76 %",
+          "correct": false,
+          "rationale": "This subtracts only the mass retained on the No. 50 sieve; everything retained on the coarser sieves is also not passing."
+        },
+        {
+          "label": "D",
+          "text": "80 %",
+          "correct": false,
+          "rationale": "This is the cumulative percent retained, not the percent passing."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0020",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "MATL",
+      "skill": "Mix design of concrete and asphalt",
+      "difficulty_score": 7,
+      "difficulty": "H",
+      "answer_type": "MCQ",
+      "stem": "A compacted asphalt specimen has a bulk specific gravity of 2.41 and a theoretical maximum specific gravity of 2.52. The aggregate is 94.5% of the mix by weight and has a bulk specific gravity of 2.68. The voids filled with asphalt (VFA) are most nearly:",
+      "explanation": "Three volumetric steps:\n\n\\[V_a = 100\\left(1 - \\frac{G_{mb}}{G_{mm}}\\right) = 100\\left(1 - \\frac{2.41}{2.52}\\right) = 4.37\\%\\]\n\n\\[VMA = 100 - \\frac{G_{mb} P_s}{G_{sb}} = 100 - \\frac{2.41(94.5)}{2.68} = 15.02\\%\\]\n\n\\[VFA = 100\\,\\frac{VMA - V_a}{VMA} = 100\\,\\frac{15.02 - 4.37}{15.02} = 70.9\\%\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "15.0 %",
+          "correct": false,
+          "rationale": "This is the VMA itself, the voids in the mineral aggregate; VFA is the share of the VMA filled with asphalt."
+        },
+        {
+          "label": "B",
+          "text": "29.1 %",
+          "correct": false,
+          "rationale": "This is Va/VMA, the share of the VMA that is air; VFA is the remainder, (VMA − Va)/VMA."
+        },
+        {
+          "label": "C",
+          "text": "56.7 %",
+          "correct": false,
+          "rationale": "This computes VMA without the 94.5% aggregate fraction (Ps), which underestimates VMA."
+        },
+        {
+          "label": "D",
+          "text": "70.9 %",
+          "correct": true,
+          "rationale": "Va = 100(1 − 2.41/2.52) = 4.37%; VMA = 100 − 2.41(94.5)/2.68 = 15.02%; VFA = (15.02 − 4.37)/15.02 = 70.9%."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0021",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Fluid properties",
+      "difficulty_score": 6,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 60 mm diameter shaft turns at 1,200 rpm in a sleeve bearing 100 mm long. The radial clearance of 0.20 mm is filled with oil (μ = 0.08 Pa·s). Assuming a linear velocity profile in the oil film, the torque needed to overcome viscous friction is most nearly:",
+      "explanation": "Surface speed of the shaft:\n\n\\[\\omega = \\frac{1{,}200(2\\pi)}{60} = 125.7\\ \\text{rad/s}, \\qquad V = \\omega r = 125.7(0.030) = 3.77\\ \\text{m/s}\\]\n\nShear stress in the film and the drag force on the shaft surface:\n\n\\[\\tau = \\mu \\frac{V}{h} = 0.08\\,\\frac{3.77}{0.0002} = 1{,}508\\ \\text{Pa}, \\qquad F = \\tau(\\pi d L) = 1{,}508\\,\\pi(0.060)(0.100) = 28.4\\ \\text{N}\\]\n\n\\[T = F r = 28.4(0.030) = 0.853\\ \\text{N}\\cdot\\text{m}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.853 N·m",
+          "correct": true,
+          "rationale": "V = ωr = 125.7(0.030) = 3.77 m/s; τ = μV/h = 1,508 Pa; F = τπdL = 28.4 N; T = F(r) = 0.853 N·m."
+        },
+        {
+          "label": "B",
+          "text": "1.71 N·m",
+          "correct": false,
+          "rationale": "This uses the diameter instead of the radius for the surface speed (V = ωd)."
+        },
+        {
+          "label": "C",
+          "text": "8.14 N·m",
+          "correct": false,
+          "rationale": "This uses 1,200 as if it were rad/s; convert rpm with 2π/60."
+        },
+        {
+          "label": "D",
+          "text": "28.4 N·m",
+          "correct": false,
+          "rationale": "This is the viscous drag force on the shaft; multiply by the radius to get the torque."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0022",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Energy, impulse, and momentum of fluids",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Water flows at 3.0 ft³/s through 1,500 ft of horizontal 12-in-diameter pipe with a Darcy friction factor of 0.018. The pressure drop caused by friction is most nearly:",
+      "explanation": "Velocity in the pipe:\n\n\\[V = \\frac{Q}{A} = \\frac{3.0}{\\pi(1.0)^2/4} = 3.82\\ \\text{ft/s}\\]\n\nDarcy-Weisbach head loss:\n\n\\[h_f = f\\frac{L}{D}\\frac{V^2}{2g} = 0.018\\left(\\frac{1{,}500}{1.0}\\right)\\frac{3.82^2}{2(32.2)} = 6.12\\ \\text{ft}\\]\n\nIn a horizontal pipe of constant diameter the friction loss appears as a pressure drop:\n\n\\[\\Delta p = \\gamma h_f = \\frac{62.4(6.12)}{144} = 2.65\\ \\text{psi}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.221 psi",
+          "correct": false,
+          "rationale": "This puts the diameter into L/D in inches (12) while L is in feet; use D = 1.0 ft."
+        },
+        {
+          "label": "B",
+          "text": "1.64 psi",
+          "correct": false,
+          "rationale": "This puts the flow rate (3.0) in place of the velocity; first find V = Q/A."
+        },
+        {
+          "label": "C",
+          "text": "2.65 psi",
+          "correct": true,
+          "rationale": "V = 3.0/0.7854 = 3.82 ft/s; h_f = 0.018(1,500/1)(3.82²/64.4) = 6.12 ft; Δp = 62.4(6.12)/144 = 2.65 psi."
+        },
+        {
+          "label": "D",
+          "text": "6.12 psi",
+          "correct": false,
+          "rationale": "This is the head loss in feet of water, not the pressure drop in psi; multiply by γ = 62.4 lb/ft³ and divide by 144."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0023",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "FLM",
+      "skill": "Fluid statics",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A rectangular barge is 12 m long, 5 m wide and 2.5 m deep, and it weighs 300 kN empty. Its draft (depth below the waterline) may not exceed 1.5 m in fresh water. The largest cargo load it can carry is most nearly:",
+      "explanation": "For a floating body, buoyancy equals total weight. The displaced volume at the maximum draft is \\(12(5)(1.5) = 90\\ \\text{m}^3\\):\n\n\\[F_B = \\gamma V = 9.81(90) = 883\\ \\text{kN}\\]\n\n\\[W_{cargo} = F_B - W_{barge} = 883 - 300 = 583\\ \\text{kN}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "289 kN",
+          "correct": false,
+          "rationale": "This uses the 1.0 m freeboard (2.5 − 1.5) as the submerged depth."
+        },
+        {
+          "label": "B",
+          "text": "583 kN",
+          "correct": true,
+          "rationale": "Buoyancy at 1.5 m draft = 12(5)(1.5)(9.81) = 883 kN; cargo = 883 − 300 = 583 kN."
+        },
+        {
+          "label": "C",
+          "text": "883 kN",
+          "correct": false,
+          "rationale": "This is the total buoyant force; the barge's own 300 kN weight must come out of it."
+        },
+        {
+          "label": "D",
+          "text": "1,172 kN",
+          "correct": false,
+          "rationale": "This submerges the full 2.5 m depth; the draft is limited to 1.5 m."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0024",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Area computations",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A lot has corners with these coordinates in feet (easting, northing): A (100, 100), B (520, 160), C (460, 480) and D (140, 400). By the coordinate method, its area is most nearly:",
+      "explanation": "Go around the lot in order and return to the first point:\n\n\\[2A = \\sum (x_i y_{i+1} - x_{i+1} y_i)\\]\n\n| Side | \\(x_i y_{i+1} - x_{i+1} y_i\\) |\n|---|---|\n| A→B | 100(160) − 520(100) = −36,000 |\n| B→C | 520(480) − 460(160) = 176,000 |\n| C→D | 460(400) − 140(480) = 116,800 |\n| D→A | 140(100) − 100(400) = −26,000 |\n\n\\[2A = 230{,}800 \\quad\\Rightarrow\\quad A = 115{,}400\\ \\text{ft}^2\\ (\\approx 2.65\\ \\text{acres})\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "115,400 ft²",
+          "correct": true,
+          "rationale": "Σ(x_i y_(i+1) − x_(i+1) y_i) = −36,000 + 176,000 + 116,800 − 26,000 = 230,800; area = 230,800/2 = 115,400 ft²."
+        },
+        {
+          "label": "B",
+          "text": "128,400 ft²",
+          "correct": false,
+          "rationale": "This leaves out the closing term from D back to A."
+        },
+        {
+          "label": "C",
+          "text": "177,400 ft²",
+          "correct": false,
+          "rationale": "This adds the absolute value of each cross-product term; the signs must be kept."
+        },
+        {
+          "label": "D",
+          "text": "230,800 ft²",
+          "correct": false,
+          "rationale": "This leaves out the 1/2 in the coordinate (shoelace) formula."
+        }
+      ]
+    },
+    {
+      "id": "PX2-0025",
+      "question_set": "PX2",
+      "section": "FEC",
+      "domain": "SURV",
+      "skill": "Coordinate systems",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Point 1 has coordinates N 5,240.00 ft, E 3,180.00 ft, and point 2 has N 4,912.00 ft, E 3,626.00 ft. The bearing and length of line 1–2 are:",
+      "explanation": "Compute the coordinate differences from point 1 to point 2:\n\n\\[\\Delta N = 4{,}912.00 - 5{,}240.00 = -328.00\\ \\text{ft}, \\qquad \\Delta E = 3{,}626.00 - 3{,}180.00 = +446.00\\ \\text{ft}\\]\n\nNegative ΔN and positive ΔE put the line in the SE quadrant.\n\n\\[\\beta = \\arctan\\frac{|\\Delta E|}{|\\Delta N|} = \\arctan\\frac{446}{328} = 53.67^\\circ = 53°40′ \\quad\\Rightarrow\\quad \\text{S } 53°40′ \\text{ E}\\]\n\n\\[L = \\sqrt{328^2 + 446^2} = 553.6\\ \\text{ft}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "N 53°40′ E, 553.6 ft",
+          "correct": false,
+          "rationale": "The northing decreases (ΔN = −328 ft), so the line runs south, not north."
+        },
+        {
+          "label": "B",
+          "text": "S 36°20′ E, 553.6 ft",
+          "correct": false,
+          "rationale": "This takes the arctangent of ΔN/ΔE; the bearing angle is measured from the north–south line, tan β = |ΔE|/|ΔN|."
+        },
+        {
+          "label": "C",
+          "text": "S 53°40′ E, 774.0 ft",
+          "correct": false,
+          "rationale": "The bearing is right, but the length adds |ΔN| + |ΔE|; the length is √(ΔN² + ΔE²)."
+        },
+        {
+          "label": "D",
+          "text": "S 53°40′ E, 553.6 ft",
+          "correct": true,
+          "rationale": "ΔN = −328, ΔE = +446: south and east; β = arctan(446/328) = 53°40′; L = √(328² + 446²) = 553.6 ft."
+        }
+      ]
+    }
+  ]
+}

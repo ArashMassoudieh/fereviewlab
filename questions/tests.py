@@ -141,3 +141,40 @@ def test_subject_bank_matches_the_fe_taxonomy(domain, filename, count):
     # Answers are spread over the four positions, not bunched on one letter.
     letters = [next(c["label"] for c in e["choices"] if c["correct"]) for e in entries]
     assert max(letters.count(x) for x in "ABCD") <= count // 2
+
+
+# Questions per subject in each fixed practice exam: the NCEES FE Civil ranges, scaled to the exam length.
+PX_SPLIT = {
+    50: {"MTH": 4, "ETH": 2, "ECON": 3, "STAT": 4, "DYN": 2, "MOM": 3, "MATL": 2, "FLM": 3, "SURV": 3,
+         "WRE": 5, "STR": 5, "GEO": 5, "TRAN": 5, "CONS": 4},
+    20: {"MTH": 2, "ETH": 1, "ECON": 1, "STAT": 2, "DYN": 1, "MOM": 1, "MATL": 1, "FLM": 1, "SURV": 1,
+         "WRE": 2, "STR": 2, "GEO": 2, "TRAN": 2, "CONS": 1},
+}
+
+
+@pytest.mark.parametrize("qset, files, count", [
+    ("PX1", ["px1_batch1.json", "px1_batch2.json"], 50), ("PX2", ["px2_batch1.json", "px2_batch2.json"], 50),
+    ("PX3", ["px3_batch1.json"], 20), ("PX4", ["px4_batch1.json"], 20),
+])
+def test_practice_exam_bank(qset, files, count):
+    """Each practice exam has its own IDs and set, the exam's subject weights, valid skills,
+    one right answer with a rationale per choice, and answers spread over A-D."""
+    from collections import Counter
+
+    from django.conf import settings
+
+    from .models import SKILLS
+    entries = [e for f in files for e in load_file(BANK / f)]
+    assert len({e["id"] for e in entries}) == count
+    assert all(e["id"].startswith(f"{qset}-") and e["question_set"] == qset for e in entries)
+    assert Counter(e["domain"] for e in entries) == PX_SPLIT[count]
+    for e in entries:
+        assert e["skill"] in SKILLS[e["domain"]], e["id"]
+        assert e["answer_type"] == "MCQ" and len(e["choices"]) == 4, e["id"]
+        assert sum(c["correct"] for c in e["choices"]) == 1, e["id"]
+        assert all(c["rationale"] for c in e["choices"]), e["id"]
+        assert e["explanation"].strip(), e["id"]
+        if e.get("figure"):
+            assert (settings.BASE_DIR / "static" / "figures" / e["figure"]).exists(), e["id"]
+    letters = Counter(next(c["label"] for c in e["choices"] if c["correct"]) for e in entries)
+    assert max(letters.values()) - min(letters.values()) <= 2
