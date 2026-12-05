@@ -3,7 +3,8 @@
  "title": "Groundwater and Wells",
  "summary": "Aquifers and their properties, Darcy's law, seepage velocity and travel time, transmissivity and storativity, well drawdown with the Thiem equations, and flow nets for seepage under dams.",
  "sort_order": 10, "reading_minutes": 20,
- "videos": [],
+ "videos": [
+            {"title": "FE review: groundwater and Darcy's law", "url": "https://www.youtube.com/watch?v=kZhMNDrvjyM", "minutes": 14}],
  "quiz": {"name": "Water Resources quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on water resources and environmental engineering, about 3 minutes each"}}
 ---

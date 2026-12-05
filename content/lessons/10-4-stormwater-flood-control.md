@@ -3,7 +3,9 @@
  "title": "Stormwater, Culverts, and Flood Control",
  "summary": "Sizing storm sewers with the Rational Method and Manning's equation, culverts in inlet and outlet control, detention ponds and routing, spillways, and flood risk over a design life.",
  "sort_order": 10, "reading_minutes": 20,
- "videos": [],
+ "videos": [
+            {"title": "FE problem: culvert flow", "url": "https://www.youtube.com/watch?v=zPEb5pJTOA8", "minutes": 18},
+            {"title": "FE/PE: choosing a method for pond storage", "url": "https://www.youtube.com/watch?v=-Vn37socO8Q", "minutes": 3}],
  "quiz": {"name": "Water Resources quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on water resources and environmental engineering, about 3 minutes each"}}
 ---

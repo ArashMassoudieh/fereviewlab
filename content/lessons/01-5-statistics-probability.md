@@ -3,7 +3,9 @@
  "title": "Descriptive Statistics and Probability",
  "summary": "Mean, median, mode, standard deviation (sample and population), coefficient of variation and weighted means; probability rules, conditional probability and Bayes; permutations and combinations; binomial and Poisson distributions; expected value.",
  "sort_order": 1, "reading_minutes": 25,
- "videos": [],
+ "videos": [
+            {"title": "FE problem: standard deviation", "url": "https://www.youtube.com/watch?v=S-v4KvKHxq0", "minutes": 4},
+            {"title": "FE Civil statistics practice problems", "url": "https://www.youtube.com/watch?v=TYc-Uz5XGI0", "minutes": 18}],
  "quiz": {"name": "Mathematics and Statistics quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on mathematics and statistics, about 3 minutes each"}}
 ---

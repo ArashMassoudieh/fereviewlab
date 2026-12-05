@@ -12,9 +12,13 @@
       {% if lesson.summary %}<p class="lead">{{ lesson.summary }}</p>{% endif %}
       {% if not lesson.is_published %}<p class="pill skip">Draft: only staff can see this lesson.</p>{% endif %}
 
+
+      <div class="content lesson-body">{{ lesson.body_with_static_urls|content }}</div>
+
       {% if videos %}
         <section class="videos">
-          <h2>Videos</h2>
+          <h2>Optional FE review videos</h2>
+          <p class="muted">Short FE-style walkthroughs by other instructors, for extra practice after the reading. They are hosted on YouTube.</p>
           {% for v in videos %}
             <div class="video">
               {% if v.embed %}
@@ -26,8 +30,6 @@
           {% endfor %}
         </section>
       {% endif %}
-
-      <div class="content lesson-body">{{ lesson.body_with_static_urls|content }}</div>
 
       <nav class="part-nav" aria-label="Lesson parts">
         {% if previous %}<a class="btn secondary" href="{{ previous.get_absolute_url }}">← Part {{ previous.part }}: {{ previous.title }}</a>{% else %}<span></span>{% endif %}

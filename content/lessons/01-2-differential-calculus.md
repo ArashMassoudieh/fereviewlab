@@ -3,7 +3,9 @@
  "title": "Differential Calculus",
  "summary": "Derivative rules, tangent lines, maxima and minima, inflection points, related rates, L'Hôpital's rule, partial derivatives, curvature, and Newton's method.",
  "sort_order": 1, "reading_minutes": 20,
- "videos": [],
+ "videos": [
+            {"title": "FE problem: differentials", "url": "https://www.youtube.com/watch?v=8ry-zABHqU0", "minutes": 8},
+            {"title": "FE problem: partial derivatives", "url": "https://www.youtube.com/watch?v=RkH8yIxb8X0", "minutes": 2}],
  "quiz": {"name": "Mathematics and Statistics quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on mathematics and statistics, about 3 minutes each"}}
 ---

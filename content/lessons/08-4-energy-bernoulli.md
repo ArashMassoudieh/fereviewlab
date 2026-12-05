@@ -3,7 +3,9 @@
  "title": "Continuity, Energy, and Bernoulli",
  "summary": "Flow rate and continuity, the energy equation and Bernoulli's equation, pumps and turbines, siphons, and the energy and hydraulic grade lines.",
  "sort_order": 8, "reading_minutes": 20,
- "videos": [],
+ "videos": [
+            {"title": "FE review: continuity, Bernoulli, momentum", "url": "https://www.youtube.com/watch?v=zPbzTUBiVTE", "minutes": 10},
+            {"title": "FE problem: energy equation in head form", "url": "https://www.youtube.com/watch?v=yNcCaSc7qvo", "minutes": 3}],
  "quiz": {"name": "Fluid Mechanics quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on fluid mechanics, about 3 minutes each"}}
 ---

@@ -3,7 +3,9 @@
  "title": "Integral Calculus and Differential Equations",
  "summary": "Integrals and areas, average values, centroids, volumes of revolution, the trapezoidal and Simpson's rules, and first- and second-order differential equations.",
  "sort_order": 1, "reading_minutes": 25,
- "videos": [],
+ "videos": [
+            {"title": "FE review: integrals", "url": "https://www.youtube.com/watch?v=6FP8XegxgBc", "minutes": 11},
+            {"title": "FE problem: separable differential equation", "url": "https://www.youtube.com/watch?v=VyipD_xGSDs", "minutes": 7}],
  "quiz": {"name": "Mathematics and Statistics quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on mathematics and statistics, about 3 minutes each"}}
 ---

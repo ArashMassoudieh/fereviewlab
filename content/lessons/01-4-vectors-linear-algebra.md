@@ -3,7 +3,8 @@
  "title": "Vectors and Linear Algebra",
  "summary": "Vector components, unit vectors, direction cosines, dot and cross products (angles, projections, work, moments), then matrices, determinants, 2×2 inverses, Cramer's rule, and eigenvalues.",
  "sort_order": 1, "reading_minutes": 20,
- "videos": [],
+ "videos": [
+            {"title": "FE review: vectors, dot and cross products", "url": "https://www.youtube.com/watch?v=L3-wBuDA4TA", "minutes": 13}],
  "quiz": {"name": "Mathematics and Statistics quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on mathematics and statistics, about 3 minutes each"}}
 ---

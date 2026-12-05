@@ -3,7 +3,8 @@
  "title": "Pumps and Water Distribution",
  "summary": "Total dynamic head, pump and system curves, power and efficiency, pumps in series and parallel, NPSH and cavitation, the affinity laws, water demand and storage, and the Hardy Cross method for pipe networks.",
  "sort_order": 10, "reading_minutes": 20,
- "videos": [],
+ "videos": [
+            {"title": "FE/PE problem: monthly pump operating cost", "url": "https://www.youtube.com/watch?v=qqKwHGcb4pk", "minutes": 7}],
  "quiz": {"name": "Water Resources quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on water resources and environmental engineering, about 3 minutes each"}}
 ---

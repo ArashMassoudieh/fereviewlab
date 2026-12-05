@@ -3,7 +3,9 @@
  "title": "Hydrostatic Forces and Buoyancy",
  "summary": "Forces on plane and curved submerged surfaces, the center of pressure, hinged gates, buoyancy, and floating stability.",
  "sort_order": 8, "reading_minutes": 25,
- "videos": [],
+ "videos": [
+            {"title": "FE problem: force on a submerged slanted gate", "url": "https://www.youtube.com/watch?v=uyCvfg23Jk0", "minutes": 16},
+            {"title": "FE review: buoyancy and Archimedes' principle", "url": "https://www.youtube.com/watch?v=C8oGVRwmDJA", "minutes": 18}],
  "quiz": {"name": "Fluid Mechanics quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on fluid mechanics, about 3 minutes each"}}
 ---

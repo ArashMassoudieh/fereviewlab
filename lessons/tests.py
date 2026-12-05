@@ -163,6 +163,10 @@ def test_every_subject_module_is_consistent():
         assert len({h["slug"] for h in headers}) == len(parts), domain
         assert len({json.dumps(h["quiz"], sort_keys=True) for h in headers}) == 1, domain
         assert 110 <= sum(h["reading_minutes"] for h in headers) <= 140, domain
+        for h in headers:
+            for v in h["videos"]:
+                assert v["title"] and v["minutes"] > 0, h["slug"]
+                assert re.match(r"https://www\.youtube\.com/watch\?v=[\w-]{11}$", v["url"]), v["url"]
         for _, text in parts:
             for name in re.findall(r"/static/(figures/[\w/.-]+\.svg)", text):
                 assert (settings.BASE_DIR / "static" / name).exists(), name

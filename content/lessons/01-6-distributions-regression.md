@@ -3,7 +3,9 @@
  "title": "Distributions, Confidence Intervals, and Regression",
  "summary": "The normal distribution and unit normal table, the central limit theorem, confidence intervals with z and t, hypothesis-test basics, and least-squares regression with r, R², and curve fitting. Ends with an equation summary and exam strategy.",
  "sort_order": 1, "reading_minutes": 25,
- "videos": [],
+ "videos": [
+            {"title": "FE problem: normal distribution probability", "url": "https://www.youtube.com/watch?v=fZoIpPukGOc", "minutes": 3},
+            {"title": "FE problem: least-squares regression", "url": "https://www.youtube.com/watch?v=81T7g-ktSFo", "minutes": 6}],
  "quiz": {"name": "Mathematics and Statistics quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on mathematics and statistics, about 3 minutes each"}}
 ---

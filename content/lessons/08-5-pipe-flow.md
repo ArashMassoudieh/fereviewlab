@@ -3,7 +3,9 @@
  "title": "Pipe Flow, Friction, and Minor Losses",
  "summary": "Reynolds number, laminar and turbulent friction, the Moody diagram, Hazen–Williams, minor losses, and pipes in series and parallel.",
  "sort_order": 8, "reading_minutes": 20,
- "videos": [],
+ "videos": [
+            {"title": "FE review: internal pipe flow", "url": "https://www.youtube.com/watch?v=xzGtqV4W3X8", "minutes": 13},
+            {"title": "FE problem: head loss with Hazen-Williams", "url": "https://www.youtube.com/watch?v=oFvofysl-DU", "minutes": 5}],
  "quiz": {"name": "Fluid Mechanics quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on fluid mechanics, about 3 minutes each"}}
 ---

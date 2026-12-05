@@ -3,7 +3,9 @@
  "title": "Fluid Properties and Units",
  "summary": "The six-part Fluid Mechanics module: properties, pressure, hydrostatic forces, energy, pipe flow, and momentum and flow measurement. Part 1 covers units and the fluid properties every later calculation depends on.",
  "sort_order": 8, "reading_minutes": 20,
- "videos": [],
+ "videos": [
+            {"title": "FE review: fluid properties", "url": "https://www.youtube.com/watch?v=XLJxeNvjyhI", "minutes": 6},
+            {"title": "FE fluid mechanics review session (whole module, optional)", "url": "https://www.youtube.com/watch?v=XqjfnpqGWS0", "minutes": 115}],
  "quiz": {"name": "Fluid Mechanics quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on fluid mechanics, about 3 minutes each"}}
 ---

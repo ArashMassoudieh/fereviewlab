@@ -3,7 +3,10 @@
  "title": "Hydrology: Rainfall and Runoff",
  "summary": "The six-part Water Resources module. Part 1 covers the water budget, rainfall averaging, return periods and IDF curves, infiltration, the Rational Method, the SCS curve number method, and unit hydrographs.",
  "sort_order": 10, "reading_minutes": 25,
- "videos": [],
+ "videos": [
+            {"title": "FE problem: Rational Method peak runoff", "url": "https://www.youtube.com/watch?v=tu9ZaqiAiss", "minutes": 5},
+            {"title": "FE problem: runoff depth from the SCS curve number", "url": "https://www.youtube.com/watch?v=iMQBmiakjrk", "minutes": 4},
+            {"title": "FE water resources review session (whole module, optional)", "url": "https://www.youtube.com/watch?v=-M2hNo1RC98", "minutes": 116}],
  "quiz": {"name": "Water Resources quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on water resources and environmental engineering, about 3 minutes each"}}
 ---

@@ -3,7 +3,9 @@
  "title": "Open-Channel Flow",
  "summary": "Channel geometry and the hydraulic radius, Manning's equation and normal depth, specific energy and critical depth, the Froude number, hydraulic jumps, and weirs.",
  "sort_order": 10, "reading_minutes": 25,
- "videos": [],
+ "videos": [
+            {"title": "FE problem: open-channel flow with Manning", "url": "https://www.youtube.com/watch?v=lJQEtcaWgP8", "minutes": 6},
+            {"title": "FE review: Manning, sewer design, critical depth", "url": "https://www.youtube.com/watch?v=g47LRUNLuu8", "minutes": 13}],
  "quiz": {"name": "Water Resources quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on water resources and environmental engineering, about 3 minutes each"}}
 ---

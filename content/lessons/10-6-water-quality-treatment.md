@@ -3,7 +3,9 @@
  "title": "Water Quality and Treatment",
  "summary": "Mixing at outfalls, BOD and the oxygen sag curve, hardness, the water treatment train (flocculation, sedimentation, filtration, disinfection), and activated-sludge wastewater treatment. Ends with an equation summary and exam strategy.",
  "sort_order": 10, "reading_minutes": 25,
- "videos": [],
+ "videos": [
+            {"title": "FE review: water quality and dissolved oxygen", "url": "https://www.youtube.com/watch?v=t4iVOVI4FwU", "minutes": 20},
+            {"title": "FE review: BOD testing", "url": "https://www.youtube.com/watch?v=HEjcHESqYkM", "minutes": 12}],
  "quiz": {"name": "Water Resources quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on water resources and environmental engineering, about 3 minutes each"}}
 ---

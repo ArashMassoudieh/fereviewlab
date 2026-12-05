@@ -3,7 +3,9 @@
  "title": "Momentum and Flow Measurement",
  "summary": "The momentum equation for jets, vanes, and pipe bends, then Pitot tubes, Venturi meters, and orifices. Ends with an equation summary and exam strategy.",
  "sort_order": 8, "reading_minutes": 20,
- "videos": [],
+ "videos": [
+            {"title": "FE problem: momentum force on a moving vane", "url": "https://www.youtube.com/watch?v=rTQ1tMnLe5w", "minutes": 6},
+            {"title": "FE problem: velocity from a Pitot tube", "url": "https://www.youtube.com/watch?v=X8-AUp01ZM8", "minutes": 3}],
  "quiz": {"name": "Fluid Mechanics quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on fluid mechanics, about 3 minutes each"}}
 ---

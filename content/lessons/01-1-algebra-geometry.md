@@ -3,7 +3,9 @@
  "title": "Algebra, Trigonometry, and Analytic Geometry",
  "summary": "The six-part Mathematics and Statistics module. Part 1 covers the quadratic formula, logarithms, triangle trigonometry, lines, conic sections, and the areas and volumes you'll use in every other subject.",
  "sort_order": 1, "reading_minutes": 20,
- "videos": [],
+ "videos": [
+            {"title": "FE practice: straight-line analytic geometry (10 problems)", "url": "https://www.youtube.com/watch?v=VXe9MKN9v58", "minutes": 21},
+            {"title": "FE math review session (whole module, optional)", "url": "https://www.youtube.com/watch?v=hnXVcDEmUbs", "minutes": 103}],
  "quiz": {"name": "Mathematics and Statistics quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on mathematics and statistics, about 3 minutes each"}}
 ---

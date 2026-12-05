@@ -3,7 +3,9 @@
  "title": "Pressure and Manometers",
  "summary": "Absolute and gauge pressure, the hydrostatic equation, layered fluids, barometers, and how to read any manometer.",
  "sort_order": 8, "reading_minutes": 20,
- "videos": [],
+ "videos": [
+            {"title": "FE review: fluid statics and manometers", "url": "https://www.youtube.com/watch?v=ErfW-5eHFYU", "minutes": 9},
+            {"title": "FE problem: manometer pressure at a pipe", "url": "https://www.youtube.com/watch?v=ZqDGI9qNHZs", "minutes": 6}],
  "quiz": {"name": "Fluid Mechanics quiz", "num_questions": 25, "time_limit_minutes": 75,
           "description": "25 FE-style questions on fluid mechanics, about 3 minutes each"}}
 ---
