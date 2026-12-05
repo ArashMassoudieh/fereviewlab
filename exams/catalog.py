@@ -37,6 +37,15 @@ class Exam:
     composite_sections: tuple = () # sections averaged into a composite score, if any
     tagline: str = ""
     section_names: dict = field(default_factory=dict)
+    authors: tuple = ()            # names credited on the About page and in the footer
+
+    @property
+    def credit(self):
+        """The authors as one phrase: "A", "A and B", "A, B, and C"."""
+        names = list(self.authors)
+        if len(names) <= 2:
+            return " and ".join(names)
+        return ", ".join(names[:-1]) + ", and " + names[-1]
 
     def section_name(self, code):
         return dict(Question.Section.choices)[code]
@@ -56,6 +65,7 @@ FE = Exam(
     trademark="FE® and NCEES® are registered trademarks of the National Council of Examiners for Engineering and Surveying, which is not affiliated with and does not endorse this site.",
     score_badges=((70, "On Track", "🥉"), (85, "Exam Ready", "🏆")),
     tagline="Learn it, then prove it: FE Civil review, one subject at a time.",
+    authors=("Arash Massoudieh", "Bruno"),
 )
 
 EXAMS = {FE.code: FE}

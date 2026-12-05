@@ -33,7 +33,7 @@
   </main>
   {% block footer %}
   <footer class="site-footer">
-    <p>© {% now "Y" %} {{ site.site_name }}. All rights reserved.</p>
+    <p>© {% now "Y" %} {{ site.site_name }}. All rights reserved.{% if site.authors %} Created by {{ site.credit }}.{% endif %} <a href="{% url 'about' %}">About</a></p>
     {{ site.trademark }}
   </footer>
   {% endblock %}

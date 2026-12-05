@@ -12,6 +12,7 @@
         <a class="btn btn-lg" href="{% url 'signup' %}">Create a free account</a>
         <a class="btn btn-lg secondary" href="{% url 'lessons:index' %}">Browse subjects</a>
       </div>
+      {% if site.authors %}<p class="muted small byline">Created by {{ site.credit }}. <a href="{% url 'about' %}">About the site</a></p>{% endif %}
     </div>
 
     <div class="preview" aria-hidden="true">
@@ -49,9 +50,9 @@
   <section class="how">
     <h2>How it works</h2>
     <ol class="steps">
-      <li><strong>Pick a subject</strong><span class="muted">Start with Fluid Mechanics; more subjects are on the way.</span></li>
+      <li><strong>Pick a subject</strong><span class="muted">Each subject follows the NCEES FE Civil specification.</span></li>
       <li><strong>Read and watch</strong><span class="muted">A focused lesson with examples and videos.</span></li>
-      <li><strong>Take the quiz</strong><span class="muted">25 questions in 75 minutes, graded with full solutions.</span></li>
+      <li><strong>Take the quiz</strong><span class="muted">A timed FE-style quiz, graded with full solutions.</span></li>
     </ol>
   </section>
 

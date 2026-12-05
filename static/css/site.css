@@ -329,3 +329,9 @@ a.subject-title { text-decoration: none; }
 .report-detail img.figure { max-width: 420px; display: block; margin: 8px 0; }
 .report-detail table.breakdown { margin: 8px 0 12px; }
 .report-questions td.nowrap { white-space: nowrap; }
+
+/* About page and home-page credit */
+.about { max-width: 720px; margin: 0 auto; }
+.about h2 { margin-top: 1.6em; }
+.about li { margin-bottom: .4em; }
+.byline { margin-top: 14px; }

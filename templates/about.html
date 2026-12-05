@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}About · {{ site.site_name }}{% endblock %}
+
+{% block content %}
+  <article class="about">
+    <h1>About {{ site.site_name }}</h1>
+
+    <p class="lead">{{ site.site_name }} is a free review site for the {{ site.test_name }} exam{% if site.authors %}, created by {{ site.credit }}{% endif %}.</p>
+
+    <h2>What it is for</h2>
+    <p>The site is for students who have already taken the courses and now need to review them for the exam. It doesn't teach each subject from scratch. Each subject has:</p>
+    <ul>
+      <li><strong>Short review lessons</strong> organized like the NCEES specification, using the equations and tables from the <em>FE Reference Handbook</em>.</li>
+      <li><strong>Selected FE-review videos</strong> where a good one exists.</li>
+      <li><strong>A timed, FE-style quiz</strong> with diagrams. It's graded when you finish, with a worked solution for every question. Each wrong choice comes from a common mistake, and the solution explains it.</li>
+    </ul>
+
+    <h2>How to use it</h2>
+    <p>Pick a subject, read the lessons, then take the quiz. Your home page tracks your readiness score and the skills that need more work, so you know what to review next.</p>
+
+    {% if site.authors %}
+    <h2>Who made it</h2>
+    <p>{{ site.site_name }} was created by {{ site.credit }}.</p>
+    {% endif %}
+  </article>
+{% endblock %}
