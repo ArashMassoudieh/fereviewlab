@@ -335,3 +335,30 @@ a.subject-title { text-decoration: none; }
 .about h2 { margin-top: 1.6em; }
 .about li { margin-bottom: .4em; }
 .byline { margin-top: 14px; }
+
+/* FE Reference Handbook side panel (the student's own PDF, kept in their browser) */
+:root { --handbook-width: 46vw; }
+.handbook { position: fixed; top: 0; right: 0; bottom: 0; width: var(--handbook-width); z-index: 40; background: var(--card); border-left: 1px solid var(--border); display: flex; flex-direction: column; box-shadow: -4px 0 16px rgba(0, 0, 0, .06); }
+.handbook-bar { display: flex; align-items: center; gap: 12px; padding: 10px 14px; border-bottom: 1px solid var(--border); white-space: nowrap; font-size: .92rem; }
+.handbook-file { font-size: .85rem; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex: 1; }
+.handbook-setup { padding: 16px 20px; overflow: auto; }
+.handbook-setup ol { padding-left: 1.3em; }
+.handbook-setup li { margin-bottom: 8px; }
+.handbook-error { color: var(--bad); min-height: 1.2em; }
+.handbook-frame { flex: 1; width: 100%; border: 0; }
+.handbook-resize { position: absolute; left: -5px; top: 0; bottom: 0; width: 10px; cursor: col-resize; z-index: 1; }
+.handbook-resize:hover, .handbook-resizing .handbook-resize { background: var(--accent-soft); }
+.handbook-resizing .handbook-frame { pointer-events: none; }
+.handbook-resizing { user-select: none; }
+@media (min-width: 900px) {
+  body.handbook-open main, body.handbook-open .site-header, body.handbook-open .site-footer { margin-right: var(--handbook-width); }
+  body.handbook-open.taking main { max-width: none; }
+}
+@media (max-width: 899px) {
+  .handbook { width: 100%; }
+  .handbook-resize { display: none; }
+  .handbook-bar { flex-wrap: wrap; row-gap: 4px; }
+  .handbook-file { display: none; }
+  #handbook-close { margin-left: auto; order: -1; }
+  #handbook-title { order: -2; }
+}

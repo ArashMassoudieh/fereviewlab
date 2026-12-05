@@ -1,0 +1,24 @@
+{# Side panel for the student's own copy of the NCEES FE Reference Handbook. The PDF is kept in this browser (IndexedDB) and is never uploaded. #}
+<aside class="handbook" id="handbook" aria-labelledby="handbook-title" hidden>
+  <div class="handbook-resize" id="handbook-resize" role="separator" aria-orientation="vertical" aria-label="Drag to resize the handbook panel" title="Drag to resize"></div>
+  <div class="handbook-bar">
+    <strong id="handbook-title">FE Reference Handbook</strong>
+    <span class="handbook-file muted" id="handbook-file"></span>
+    <a class="linklike" id="handbook-newtab" href="#" target="_blank" rel="noopener" hidden>Open in new tab</a>
+    <button class="linklike" type="button" id="handbook-replace" hidden>Replace</button>
+    <button class="linklike" type="button" id="handbook-remove" hidden>Remove</button>
+    <button class="linklike" type="button" id="handbook-close" aria-label="Close the handbook">Close ✕</button>
+  </div>
+  <div class="handbook-setup" id="handbook-setup">
+    <p>On exam day you get the NCEES FE Reference Handbook as a searchable PDF beside the questions. Practice the same way here.</p>
+    <ol>
+      <li>Download the handbook free from NCEES. Sign in to your MyNCEES account, or create one, from the <a href="https://ncees.org/exams/fe-exam/" target="_blank" rel="noopener">NCEES FE exam page</a>.</li>
+      <li>Choose that PDF below. It's kept in this browser on this device. It is <strong>never uploaded</strong> to FE Review Lab.</li>
+    </ol>
+    <label class="btn" for="handbook-input">Choose the handbook PDF</label>
+    <input type="file" id="handbook-input" accept="application/pdf,.pdf" class="sr-only">
+    <p class="handbook-error" id="handbook-error" role="alert"></p>
+    <p class="muted">You only need to do this once per browser. Search it the way you will on the exam: click inside the handbook, then press Ctrl+F (⌘F on a Mac).</p>
+  </div>
+  <iframe class="handbook-frame" id="handbook-frame" title="FE Reference Handbook" hidden></iframe>
+</aside>

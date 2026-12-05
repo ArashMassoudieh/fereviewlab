@@ -6,6 +6,7 @@
 {% block content %}
   <p class="muted">{% if lesson %}<a href="{{ lesson.get_absolute_url }}">← Back to {{ lesson.domain_name }}</a>{% else %}<a href="{% url 'exams:dashboard' %}">← Practice tests</a>{% endif %}</p>
   <h1>{{ attempt.title }}</h1>
+  <p><button class="linklike" type="button" data-handbook-toggle aria-controls="handbook" aria-expanded="false">Reference Handbook</button> <span class="muted">· open it beside the solutions</span></p>
 
   {% if reward %}
   <section class="celebrate" id="celebrate" data-attempt="{{ attempt.pk }}">
@@ -127,9 +128,11 @@
     </details>
     {% endwith %}
   {% endfor %}
+  {% include "exams/_handbook.html" %}
 {% endblock %}
 
 {% block scripts %}
+<script src="{% static 'js/handbook.js' %}"></script>
 <script>
   // A short confetti burst the first time a student sees these results.
   (function () {

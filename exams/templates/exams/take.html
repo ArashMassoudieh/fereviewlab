@@ -11,6 +11,7 @@
   <span class="title">{{ attempt.title }}</span>
   <span class="timer" id="timer" aria-live="off">--:--</span>
   <button class="linklike" type="button" id="toggle-timer">Hide timer</button>
+  <button class="linklike" type="button" data-handbook-toggle aria-controls="handbook" aria-expanded="false">Reference Handbook</button>
   <span class="save-status" id="save-status" role="status"></span>
 </div>
 
@@ -77,6 +78,7 @@
 </dialog>
 
 {{ state|json_script:"attempt-state" }}
+{% include "exams/_handbook.html" %}
 {% endblock %}
 
-{% block scripts %}<script src="{% static 'js/take.js' %}"></script>{% endblock %}
+{% block scripts %}<script src="{% static 'js/take.js' %}"></script><script src="{% static 'js/handbook.js' %}"></script>{% endblock %}
