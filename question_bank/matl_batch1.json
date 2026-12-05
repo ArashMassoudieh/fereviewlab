@@ -491,32 +491,32 @@
       "difficulty_score": 2,
       "difficulty": "E",
       "answer_type": "MCQ",
-      "stem": "Using the ACI expression for normal-weight concrete, the modulus of elasticity of concrete with f′c = 4,000 psi is most nearly:",
-      "explanation": "\\[E_c = 57{,}000\\sqrt{f'_c} = 57{,}000\\sqrt{4{,}000} = 3{,}604{,}997\\ \\text{psi} \\approx 3{,}605\\ \\text{ksi}\\]\n\n(f′c in psi.) In SI, \\(E_c = 4{,}700\\sqrt{f'_c}\\) with f′c in MPa. Concrete's modulus is roughly one-eighth of steel's 29,000 ksi.",
+      "stem": "Using the ACI expression for normal-weight concrete, the modulus of elasticity of concrete with f′c = 6,000 psi is most nearly:",
+      "explanation": "\\[E_c = 57{,}000\\sqrt{f'_c} = 57{,}000\\sqrt{6{,}000} = 4{,}415{,}201\\ \\text{psi} \\approx 4{,}415\\ \\text{ksi}\\]\n\n(f′c in psi.) In SI, \\(E_c = 4{,}700\\sqrt{f'_c}\\) with f′c in MPa. Concrete's modulus is roughly one-eighth of steel's 29,000 ksi.",
       "choices": [
         {
           "label": "A",
-          "text": "0.474 ksi",
+          "text": "0.581 ksi",
           "correct": false,
           "rationale": "This is the modulus of rupture, 7.5√f′c, not the modulus of elasticity."
         },
         {
           "label": "B",
-          "text": "114 ksi",
+          "text": "140 ksi",
           "correct": false,
           "rationale": "This uses f′c in ksi inside the square root; the formula needs psi."
         },
         {
           "label": "C",
-          "text": "297 ksi",
+          "text": "364 ksi",
           "correct": false,
           "rationale": "This is the SI form, 4,700√f′c, which needs f′c in MPa and gives MPa."
         },
         {
           "label": "D",
-          "text": "3,600 ksi",
+          "text": "4,420 ksi",
           "correct": true,
-          "rationale": "Ec = 57,000√4,000 = 3,604,997 psi ≈ 3,605 ksi."
+          "rationale": "Ec = 57,000√6,000 = 4,415,201 psi ≈ 4,415 ksi."
         }
       ]
     },

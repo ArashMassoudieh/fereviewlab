@@ -788,30 +788,30 @@
       "difficulty_score": 3,
       "difficulty": "E",
       "answer_type": "MCQ",
-      "stem": "Using the FE Reference Handbook's combined correction for earth curvature and atmospheric refraction, the correction for a sight 3,000 ft long is most nearly:",
-      "explanation": "\\[h_{cr} = 0.0206 M^2 = 0.0206(3.0)^2 = 0.185\\ \\text{ft} \\qquad (M \\text{ in thousands of feet})\\]\n\nIn SI, \\(h_{cr} = 0.0675K^2\\) m with K in kilometers. Balancing backsight and foresight distances cancels this error in differential leveling.",
+      "stem": "Using the FE Reference Handbook's combined correction for earth curvature and atmospheric refraction, the correction for a sight 4,000 ft long is most nearly:",
+      "explanation": "\\[h_{cr} = 0.0206 M^2 = 0.0206(4.0)^2 = 0.330\\ \\text{ft} \\qquad (M \\text{ in thousands of feet})\\]\n\nIn SI, \\(h_{cr} = 0.0675K^2\\) m with K in kilometers. Balancing backsight and foresight distances cancels this error in differential leveling.",
       "choices": [
         {
           "label": "A",
-          "text": "0.0618 ft",
+          "text": "0.0824 ft",
           "correct": false,
           "rationale": "This leaves out the square; the correction grows with the square of the distance."
         },
         {
           "label": "B",
-          "text": "0.185 ft",
+          "text": "0.33 ft",
           "correct": true,
-          "rationale": "h_cr = 0.0206M² with M in thousands of feet: 0.0206(3.0)² = 0.185 ft."
+          "rationale": "h_cr = 0.0206M² with M in thousands of feet: 0.0206(4.0)² = 0.330 ft."
         },
         {
           "label": "C",
-          "text": "0.215 ft",
+          "text": "0.382 ft",
           "correct": false,
           "rationale": "This is curvature alone (0.0239M²); refraction bends the sight back down and reduces it."
         },
         {
           "label": "D",
-          "text": "18.5 ft",
+          "text": "33 ft",
           "correct": false,
           "rationale": "This uses the distance in hundreds of feet; M is in thousands of feet."
         }

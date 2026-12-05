@@ -467,14 +467,14 @@ Check: ΣBS − ΣFS = 8.28 − 11.21 = −2.93 = {elevB:.2f} − 352.18.""",
   unit="ft", figure="surv-level.svg", fmt=f2)
 
 # 22. Curvature and refraction
-M22 = 3.0
+M22 = 4.0
 q(22, LEVEL, 3,
-  "Using the FE Reference Handbook's combined correction for earth curvature and atmospheric refraction, the correction for a sight 3,000 ft long is most nearly:",
-  (0.0206 * M22 ** 2, f"h_cr = 0.0206M² with M in thousands of feet: 0.0206(3.0)² = {0.0206 * M22 ** 2:.3f} ft."),
+  "Using the FE Reference Handbook's combined correction for earth curvature and atmospheric refraction, the correction for a sight 4,000 ft long is most nearly:",
+  (0.0206 * M22 ** 2, f"h_cr = 0.0206M² with M in thousands of feet: 0.0206(4.0)² = {0.0206 * M22 ** 2:.3f} ft."),
   [(0.0206 * M22, "This leaves out the square; the correction grows with the square of the distance."),
    (0.0239 * M22 ** 2, "This is curvature alone (0.0239M²); refraction bends the sight back down and reduces it."),
-   (0.0206 * 30 ** 2, "This uses the distance in hundreds of feet; M is in thousands of feet.")],
-  f"""\\[h_{{cr}} = 0.0206 M^2 = 0.0206(3.0)^2 = {0.0206 * M22 ** 2:.3f}\\ \\text{{ft}} \\qquad (M \\text{{ in thousands of feet}})\\]
+   (0.0206 * (M22 * 10) ** 2, "This uses the distance in hundreds of feet; M is in thousands of feet.")],
+  f"""\\[h_{{cr}} = 0.0206 M^2 = 0.0206(4.0)^2 = {0.0206 * M22 ** 2:.3f}\\ \\text{{ft}} \\qquad (M \\text{{ in thousands of feet}})\\]
 
 In SI, \\(h_{{cr}} = 0.0675K^2\\) m with K in kilometers. Balancing backsight and foresight distances cancels this error in differential leveling.""",
   unit="ft", fmt=lambda x: f"{x:.3g}")

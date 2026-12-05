@@ -495,14 +495,15 @@ q(23, RC, 5,
 \\[\\phi M_n = 0.90A_s f_y\\left(d - \\frac{{a}}{{2}}\\right) = 0.90(3.0)(60)(20 - {a / 2:.2f}) = {0.9 * Mn * 12:,.0f}\\ \\text{{kip-in}} = {0.9 * Mn:.0f}\\ \\text{{kip-ft}}\\]""",
   unit="kip-ft")
 
-Vc = 2 * math.sqrt(4000) * b * d / 1000
+b24, d24 = 14, 22
+Vc = 2 * math.sqrt(4000) * b24 * d24 / 1000
 q(24, RC, 3,
-  "A rectangular beam has bw = 12 in and d = 20 in, with normal-weight concrete of f′c = 4,000 psi. Using the simplified ACI expression, the design shear strength provided by the concrete, φVc, is most nearly:",
-  (0.75 * Vc, f"Vc = 2√4,000(12)(20) = {Vc * 1000:,.0f} lb = {Vc:.1f} kips; φVc = 0.75({Vc:.1f}) = {0.75 * Vc:.1f} kips."),
+  "A rectangular beam has bw = 14 in and d = 22 in, with normal-weight concrete of f′c = 4,000 psi. Using the simplified ACI expression, the design shear strength provided by the concrete, φVc, is most nearly:",
+  (0.75 * Vc, f"Vc = 2√4,000(14)(22) = {Vc * 1000:,.0f} lb = {Vc:.1f} kips; φVc = 0.75({Vc:.1f}) = {0.75 * Vc:.1f} kips."),
   [(Vc, "This is the nominal Vc without φ = 0.75."),
-   (0.75 * 2 * math.sqrt(4) * b * d / 1000, "This puts f′c in ksi under the root; the 2√f′c expression needs psi."),
+   (0.75 * 2 * math.sqrt(4) * b24 * d24 / 1000, "This puts f′c in ksi under the root; the 2√f′c expression needs psi."),
    (0.9 * Vc, "This uses φ = 0.90; shear uses φ = 0.75.")],
-  f"""\\[V_c = 2\\lambda\\sqrt{{f'_c}}\\,b_w d = 2(1.0)\\sqrt{{4{{,}}000}}(12)(20) = {Vc * 1000:,.0f}\\ \\text{{lb}} = {Vc:.1f}\\ \\text{{kips}}\\]
+  f"""\\[V_c = 2\\lambda\\sqrt{{f'_c}}\\,b_w d = 2(1.0)\\sqrt{{4{{,}}000}}(14)(22) = {Vc * 1000:,.0f}\\ \\text{{lb}} = {Vc:.1f}\\ \\text{{kips}}\\]
 
 \\[\\phi V_c = 0.75({Vc:.1f}) = {0.75 * Vc:.1f}\\ \\text{{kips}}\\]
 

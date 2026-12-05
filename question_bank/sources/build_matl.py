@@ -302,15 +302,15 @@ text_q(13, TEST, 2,
 # =====================================================================
 
 # 14. Modulus of elasticity of concrete
-fc14 = 4000
+fc14 = 6000
 Ec = 57_000 * math.sqrt(fc14) / 1000
 q(14, PROP, 2,
-  "Using the ACI expression for normal-weight concrete, the modulus of elasticity of concrete with f′c = 4,000 psi is most nearly:",
-  (Ec, f"Ec = 57,000√4,000 = {Ec * 1000:,.0f} psi ≈ {Ec:,.0f} ksi."),
-  [(57_000 * math.sqrt(4) / 1000, "This uses f′c in ksi inside the square root; the formula needs psi."),
+  "Using the ACI expression for normal-weight concrete, the modulus of elasticity of concrete with f′c = 6,000 psi is most nearly:",
+  (Ec, f"Ec = 57,000√6,000 = {Ec * 1000:,.0f} psi ≈ {Ec:,.0f} ksi."),
+  [(57_000 * math.sqrt(fc14 / 1000) / 1000, "This uses f′c in ksi inside the square root; the formula needs psi."),
    (4700 * math.sqrt(fc14) / 1000, "This is the SI form, 4,700√f′c, which needs f′c in MPa and gives MPa."),
    (7.5 * math.sqrt(fc14) / 1000, "This is the modulus of rupture, 7.5√f′c, not the modulus of elasticity.")],
-  f"""\\[E_c = 57{{,}}000\\sqrt{{f'_c}} = 57{{,}}000\\sqrt{{4{{,}}000}} = {Ec * 1000:,.0f}\\ \\text{{psi}} \\approx {Ec:,.0f}\\ \\text{{ksi}}\\]
+  f"""\\[E_c = 57{{,}}000\\sqrt{{f'_c}} = 57{{,}}000\\sqrt{{6{{,}}000}} = {Ec * 1000:,.0f}\\ \\text{{psi}} \\approx {Ec:,.0f}\\ \\text{{ksi}}\\]
 
 (f′c in psi.) In SI, \\(E_c = 4{{,}}700\\sqrt{{f'_c}}\\) with f′c in MPa. Concrete's modulus is roughly one-eighth of steel's 29,000 ksi.""",
   unit="ksi")

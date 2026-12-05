@@ -860,30 +860,30 @@
       "difficulty_score": 3,
       "difficulty": "E",
       "answer_type": "MCQ",
-      "stem": "A rectangular beam has bw = 12 in and d = 20 in, with normal-weight concrete of f′c = 4,000 psi. Using the simplified ACI expression, the design shear strength provided by the concrete, φVc, is most nearly:",
-      "explanation": "\\[V_c = 2\\lambda\\sqrt{f'_c}\\,b_w d = 2(1.0)\\sqrt{4{,}000}(12)(20) = 30{,}358\\ \\text{lb} = 30.4\\ \\text{kips}\\]\n\n\\[\\phi V_c = 0.75(30.4) = 22.8\\ \\text{kips}\\]\n\nStirrups are required where \\(V_u > \\phi V_c/2\\).",
+      "stem": "A rectangular beam has bw = 14 in and d = 22 in, with normal-weight concrete of f′c = 4,000 psi. Using the simplified ACI expression, the design shear strength provided by the concrete, φVc, is most nearly:",
+      "explanation": "\\[V_c = 2\\lambda\\sqrt{f'_c}\\,b_w d = 2(1.0)\\sqrt{4{,}000}(14)(22) = 38{,}959\\ \\text{lb} = 39.0\\ \\text{kips}\\]\n\n\\[\\phi V_c = 0.75(39.0) = 29.2\\ \\text{kips}\\]\n\nStirrups are required where \\(V_u > \\phi V_c/2\\).",
       "choices": [
         {
           "label": "A",
-          "text": "0.72 kips",
+          "text": "0.924 kips",
           "correct": false,
           "rationale": "This puts f′c in ksi under the root; the 2√f′c expression needs psi."
         },
         {
           "label": "B",
-          "text": "22.8 kips",
+          "text": "29.2 kips",
           "correct": true,
-          "rationale": "Vc = 2√4,000(12)(20) = 30,358 lb = 30.4 kips; φVc = 0.75(30.4) = 22.8 kips."
+          "rationale": "Vc = 2√4,000(14)(22) = 38,959 lb = 39.0 kips; φVc = 0.75(39.0) = 29.2 kips."
         },
         {
           "label": "C",
-          "text": "27.3 kips",
+          "text": "35.1 kips",
           "correct": false,
           "rationale": "This uses φ = 0.90; shear uses φ = 0.75."
         },
         {
           "label": "D",
-          "text": "30.4 kips",
+          "text": "39 kips",
           "correct": false,
           "rationale": "This is the nominal Vc without φ = 0.75."
         }
