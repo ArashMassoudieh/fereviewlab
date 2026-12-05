@@ -156,7 +156,7 @@ def test_every_subject_module_is_consistent():
         header = json.loads(text.split("---")[1])
         assert header["domain"] in DOMAINS, path.name
         modules[header["domain"]].append((header, text))
-    assert {"MTH", "ETH", "ECON", "STAT", "DYN", "FLM", "WRE"} <= set(modules)
+    assert {"MTH", "ETH", "ECON", "STAT", "DYN", "MOM", "FLM", "WRE"} <= set(modules)
     # Minutes of reading: about two hours for heavily tested subjects, about one hour for Ethics, in between for Economics.
     expected = {"ETH": (50, 80), "ECON": (70, 100), "DYN": (65, 95)}
     for domain, parts in modules.items():

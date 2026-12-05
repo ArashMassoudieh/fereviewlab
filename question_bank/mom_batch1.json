@@ -1,0 +1,937 @@
+{
+  "questions": [
+    {
+      "id": "MOM-0001",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Shear and moment diagrams",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The 8 m simply supported beam shown carries a 40 kN load at midspan. The maximum bending moment is:",
+      "explanation": "Reactions are 20 kN each. The moment peaks under the load:\n\n\\[M_{max} = R_A \\cdot \\frac{L}{2} = 20(4) = 80\\ \\text{kN-m} = \\frac{PL}{4}\\]\n\nThe shear diagram is +20 kN to midspan and −20 kN after; the moment diagram is a triangle.",
+      "figure": "mom/mom-ss-center.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "40.0 kN·m",
+          "correct": false,
+          "rationale": "This is PL/8, the fixed-end moment of a fixed-fixed beam, not the simply supported value."
+        },
+        {
+          "label": "B",
+          "text": "80.0 kN·m",
+          "correct": true,
+          "rationale": "Each reaction is 20 kN; M_max = 20(4) = 80 kN·m (PL/4)."
+        },
+        {
+          "label": "C",
+          "text": "160 kN·m",
+          "correct": false,
+          "rationale": "This uses PL/2; the reaction is P/2, so M = (P/2)(L/2) = PL/4."
+        },
+        {
+          "label": "D",
+          "text": "320 kN·m",
+          "correct": false,
+          "rationale": "This multiplies the load by the full span."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0002",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Shear and moment diagrams",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A 20 ft simply supported beam carries a uniform load of 3 kips/ft over its full length. The maximum bending moment is:",
+      "explanation": "\\[M_{max} = \\frac{wL^2}{8} = \\frac{3(20)^2}{8} = 150\\ \\text{kip-ft}\\]\n\nIt occurs at midspan, where the shear crosses zero. Check by the area method: the shear-diagram area from the support to midspan is \\(\\tfrac12(30)(10) = 150\\). ✓",
+      "choices": [
+        {
+          "label": "A",
+          "text": "150 kip·ft",
+          "correct": true,
+          "rationale": "M_max = wL²/8 = 3(400)/8 = 150 kip·ft."
+        },
+        {
+          "label": "B",
+          "text": "300 kip·ft",
+          "correct": false,
+          "rationale": "This uses wL²/4; the simply supported value is wL²/8."
+        },
+        {
+          "label": "C",
+          "text": "600 kip·ft",
+          "correct": false,
+          "rationale": "This is wL²/2, the fixed-end moment of a cantilever with this load."
+        },
+        {
+          "label": "D",
+          "text": "1,200 kip·ft",
+          "correct": false,
+          "rationale": "This uses wL² without the 1/8."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0003",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Shear and moment diagrams",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The 3 m cantilever shown carries a uniform load of 4 kN/m and a 6 kN load at its free end. The maximum shear force in the beam is:",
+      "explanation": "Shear grows from the free end toward the wall as more load accumulates:\n\n\\[V_{max} = 6 + 4(3) = 18\\ \\text{kN} \\ (\\text{at the wall})\\]\n\nThe moment at the wall is \\(4(3)(1.5) + 6(3) = 36\\) kN-m.",
+      "figure": "mom/mom-cantilever.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "6.00 kN",
+          "correct": false,
+          "rationale": "This is the shear just at the free end, under the point load."
+        },
+        {
+          "label": "B",
+          "text": "12.0 kN",
+          "correct": false,
+          "rationale": "This includes only the uniform load."
+        },
+        {
+          "label": "C",
+          "text": "18.0 kN",
+          "correct": true,
+          "rationale": "At the wall, V = 4(3) + 6 = 18 kN."
+        },
+        {
+          "label": "D",
+          "text": "36.0 kN",
+          "correct": false,
+          "rationale": "This is the moment at the wall (36 kN·m), not the shear."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0004",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Shear and moment diagrams",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The 10 m simply supported beam shown carries 6 kN/m over its left half only. The maximum bending moment occurs at a distance from A of most nearly:",
+      "explanation": "Reactions: \\(\\Sigma M_B = 0\\): \\(10R_A = 30(7.5)\\), so \\(R_A = 22.5\\) kN (and \\(R_B = 7.5\\) kN).\n\nWithin the loaded part, \\(V(x) = 22.5 - 6x\\). The moment is maximum where \\(V = 0\\):\n\n\\[x = \\frac{22.5}{6} = 3.75\\ \\text{m}, \\qquad M_{max} = 22.5(3.75) - \\frac{6(3.75)^2}{2} = 42.2\\ \\text{kN-m}\\]",
+      "figure": "mom/mom-partial.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "3.75 m",
+          "correct": true,
+          "rationale": "R_A = 30(7.5)/10 = 22.5 kN; V = 22.5 − 6x = 0 at x = 3.75 m."
+        },
+        {
+          "label": "B",
+          "text": "5.00 m",
+          "correct": false,
+          "rationale": "This is midspan, where the maximum moment would be only for a symmetric load."
+        },
+        {
+          "label": "C",
+          "text": "6.25 m",
+          "correct": false,
+          "rationale": "This measures the zero-shear point from B instead of A."
+        },
+        {
+          "label": "D",
+          "text": "7.50 m",
+          "correct": false,
+          "rationale": "This is the distance from B to the load's resultant; the maximum moment is where the shear is zero."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0005",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Shear and moment diagrams",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The beam shown has supports at A and B, 6 m apart, and a 10 kN load at the end of a 2 m overhang. The magnitude of the maximum bending moment is:",
+      "explanation": "Cut the beam just at B and look to the right: only the 10 kN load, 2 m away.\n\n\\[M_B = -10(2) = -20\\ \\text{kN-m}\\]\n\nBetween A and B the moment varies linearly from 0 at A to −20 kN-m at B (the reaction at A acts downward, 3.33 kN), so the beam bends with tension on top everywhere.",
+      "figure": "mom/mom-overhang.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "10.0 kN·m",
+          "correct": false,
+          "rationale": "This is the load itself, not a moment."
+        },
+        {
+          "label": "B",
+          "text": "13.3 kN·m",
+          "correct": false,
+          "rationale": "This is the reaction at B, 13.3 kN, not a moment."
+        },
+        {
+          "label": "C",
+          "text": "20.0 kN·m",
+          "correct": true,
+          "rationale": "The maximum moment is at B: M = −10(2) = −20 kN·m (hogging)."
+        },
+        {
+          "label": "D",
+          "text": "80.0 kN·m",
+          "correct": false,
+          "rationale": "This takes the moment about A; the internal moment at B uses only the overhang to its right."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0006",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Shear and moment diagrams",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Along a beam segment with no distributed load (only point loads at its ends), the shear diagram and moment diagram are:",
+      "explanation": "The load–shear–moment relationships:\n\n\\[\\frac{dV}{dx} = -w, \\qquad \\frac{dM}{dx} = V\\]\n\nWith \\(w = 0\\), V is constant and M is linear. Under a uniform load, V is linear and M parabolic; under a linearly varying load, V is parabolic and M cubic. A point load makes a jump in V; an applied couple makes a jump in M.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Shear constant; moment linear",
+          "correct": true,
+          "rationale": "With w = 0, dV/dx = 0 so V is constant, and dM/dx = V is constant, so M is a straight line."
+        },
+        {
+          "label": "B",
+          "text": "Shear linear; moment parabolic",
+          "correct": false,
+          "rationale": "This is the pattern under a uniform load: dV/dx = −w is constant, so V is linear and M is parabolic."
+        },
+        {
+          "label": "C",
+          "text": "Shear zero; moment zero",
+          "correct": false,
+          "rationale": "Shear and moment are generally nonzero between loads; only their slopes follow from the loading."
+        },
+        {
+          "label": "D",
+          "text": "Shear constant; moment constant",
+          "correct": false,
+          "rationale": "M is constant only where V = 0, for example between two equal symmetric loads (pure bending)."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0007",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Stresses and strains",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A 20 mm diameter steel rod carries an axial tensile load of 50 kN. The normal stress in the rod is most nearly:",
+      "explanation": "\\[A = \\frac{\\pi d^2}{4} = \\frac{\\pi (20)^2}{4} = 314.2\\ \\text{mm}^2, \\qquad \\sigma = \\frac{P}{A} = \\frac{50{,}000\\ \\text{N}}{314.2\\ \\text{mm}^2} = 159\\ \\text{MPa}\\]\n\nN/mm² is the same as MPa, which keeps SI problems simple.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "39.8 MPa",
+          "correct": false,
+          "rationale": "This uses πd² for the area; the area of a circle is πd²/4."
+        },
+        {
+          "label": "B",
+          "text": "125 MPa",
+          "correct": false,
+          "rationale": "This uses d² for the area, leaving out π/4."
+        },
+        {
+          "label": "C",
+          "text": "159 MPa",
+          "correct": true,
+          "rationale": "σ = P/A = 50,000/(π·20²/4) = 50,000/314.2 = 159 MPa."
+        },
+        {
+          "label": "D",
+          "text": "637 MPa",
+          "correct": false,
+          "rationale": "This uses the radius in the πd²/4 formula."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0008",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Stresses and strains",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A 30 kN load is carried through a clevis by a 16 mm diameter pin in double shear, as shown. The average shear stress in the pin is most nearly:",
+      "explanation": "In a clevis the pin is sheared on **two** planes, one at each face of the center plate:\n\n\\[\\tau = \\frac{P}{2A} = \\frac{30{,}000}{2(201.1)} = 74.6\\ \\text{MPa}, \\qquad A = \\frac{\\pi(16)^2}{4} = 201.1\\ \\text{mm}^2\\]\n\nThe bearing stress on the center plate is \\(P/(dt) = 30{,}000/(16 \\times 10) = 188\\) MPa.",
+      "figure": "mom/mom-clevis.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "18.7 MPa",
+          "correct": false,
+          "rationale": "This uses πd² for the pin's area; it is πd²/4."
+        },
+        {
+          "label": "B",
+          "text": "74.6 MPa",
+          "correct": true,
+          "rationale": "Two shear planes: τ = P/(2A) = 30,000/(2·201.1) = 74.6 MPa."
+        },
+        {
+          "label": "C",
+          "text": "149 MPa",
+          "correct": false,
+          "rationale": "This is single shear; the pin is cut on two planes, so each carries half the load."
+        },
+        {
+          "label": "D",
+          "text": "188 MPa",
+          "correct": false,
+          "rationale": "This is the bearing stress on the 10 mm plate, P/(dt), not the pin shear."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0009",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Stresses and strains",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 50 mm diameter steel bar (E = 200 GPa, ν = 0.3) is loaded to an axial tensile stress of 200 MPa. The decrease in its diameter is most nearly:",
+      "explanation": "\\[\\varepsilon_{axial} = \\frac{\\sigma}{E} = \\frac{200}{200{,}000} = 0.001, \\qquad \\varepsilon_{lat} = -\\nu\\varepsilon_{axial} = -0.0003\\]\n\n\\[\\Delta d = \\varepsilon_{lat}\\, d = -0.0003(50) = -0.015\\ \\text{mm}\\]\n\nThe bar gets longer and thinner.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.015 mm",
+          "correct": true,
+          "rationale": "ε_axial = 200/200,000 = 0.001; ε_lateral = −0.3(0.001) = −0.0003; Δd = 0.0003(50) = 0.015 mm."
+        },
+        {
+          "label": "B",
+          "text": "0.05 mm",
+          "correct": false,
+          "rationale": "This uses the axial strain for the diameter; the lateral strain is ν times smaller."
+        },
+        {
+          "label": "C",
+          "text": "0.15 mm",
+          "correct": false,
+          "rationale": "This uses E = 20 GPa; 200 GPa is 200,000 MPa."
+        },
+        {
+          "label": "D",
+          "text": "0.167 mm",
+          "correct": false,
+          "rationale": "This divides by ν instead of multiplying."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0010",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Stresses and strains",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A steel bar (E = 200 GPa, α = 12 × 10⁻⁶ /°C) is fixed between two rigid walls with no initial stress. Its temperature then rises 40°C. The magnitude of the thermal stress is most nearly:",
+      "explanation": "The walls prevent the free expansion \\(\\alpha\\Delta T L\\), so the bar carries a compressive strain of the same size:\n\n\\[\\sigma = E\\alpha\\Delta T = 200{,}000(12 \\times 10^{-6})(40) = 96\\ \\text{MPa (compression)}\\]\n\nThe length and cross-section don't matter.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0 MPa",
+          "correct": false,
+          "rationale": "This assumes no stress because the length doesn't change; the walls prevent the expansion, which creates the stress."
+        },
+        {
+          "label": "B",
+          "text": "0.000480 MPa",
+          "correct": false,
+          "rationale": "This is the free thermal strain, αΔT, not the stress."
+        },
+        {
+          "label": "C",
+          "text": "48.0 MPa",
+          "correct": false,
+          "rationale": "This halves the stress; the full thermal strain is suppressed."
+        },
+        {
+          "label": "D",
+          "text": "96.0 MPa",
+          "correct": true,
+          "rationale": "σ = EαΔT = 200,000(12 × 10⁻⁶)(40) = 96 MPa (compression)."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0011",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Stresses and strains",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A solid circular shaft of 50 mm diameter transmits a torque of 2 kN·m. The maximum shear stress in the shaft is most nearly:",
+      "explanation": "\\[J = \\frac{\\pi d^4}{32} = \\frac{\\pi (50)^4}{32} = 613{,}592\\ \\text{mm}^4, \\qquad \\tau_{max} = \\frac{Tc}{J} = \\frac{2 \\times 10^6 (25)}{613{,}592} = 81.5\\ \\text{MPa}\\]\n\nFor a solid shaft this simplifies to \\(\\tau = 16T/(\\pi d^3)\\). Note 2 kN-m = 2 × 10⁶ N-mm.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "40.7 MPa",
+          "correct": false,
+          "rationale": "This uses πd⁴/16 for J; for a solid shaft J = πd⁴/32."
+        },
+        {
+          "label": "B",
+          "text": "81.5 MPa",
+          "correct": true,
+          "rationale": "τ = Tc/J = 16T/(πd³) = 16(2 × 10⁶)/(π·50³) = 81.5 MPa."
+        },
+        {
+          "label": "C",
+          "text": "163 MPa",
+          "correct": false,
+          "rationale": "This uses c = d; the outer fiber is at c = d/2."
+        },
+        {
+          "label": "D",
+          "text": "652 MPa",
+          "correct": false,
+          "rationale": "This puts the radius into 16T/(πd³), which needs the diameter."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0012",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Stresses and strains",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A motor delivers 50 hp to a shaft turning at 1,750 rpm. The torque in the shaft is most nearly:",
+      "explanation": "\\[P = T\\omega, \\qquad \\omega = \\frac{2\\pi(1{,}750)}{60} = 183.3\\ \\text{rad/s}, \\qquad P = 50(550) = 27{,}500\\ \\text{ft-lb/s}\\]\n\n\\[T = \\frac{27{,}500}{183.3} = 150.1\\ \\text{lb-ft} = 1{,}801\\ \\text{lb-in}\\]\n\nThe shortcut \\(T\\ (\\text{lb-in}) = 63{,}025\\,\\text{hp}/\\text{rpm}\\) gives the same result directly.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "150 lb·in",
+          "correct": false,
+          "rationale": "This is the torque in lb·ft (150), labeled lb·in."
+        },
+        {
+          "label": "B",
+          "text": "189 lb·in",
+          "correct": false,
+          "rationale": "This uses rpm as if it were rad/s; convert rpm to rad/s with ω = 2π(rpm)/60."
+        },
+        {
+          "label": "C",
+          "text": "1,800 lb·in",
+          "correct": true,
+          "rationale": "T = 63,025(hp)/rpm = 63,025(50)/1,750 = 1,801 lb·in."
+        },
+        {
+          "label": "D",
+          "text": "21,600 lb·in",
+          "correct": false,
+          "rationale": "This multiplies by 12 when converting; going from lb·ft to lb·in is ×12, but the value was already in lb·in."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0013",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Stresses and strains",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A rectangular timber beam 100 mm wide and 300 mm deep carries a maximum bending moment of 45 kN·m about its strong axis. The maximum bending stress is most nearly:",
+      "explanation": "\\[S = \\frac{bh^2}{6} = \\frac{100(300)^2}{6} = 1.5 \\times 10^6\\ \\text{mm}^3, \\qquad \\sigma = \\frac{M}{S} = \\frac{45 \\times 10^6}{1.5 \\times 10^6} = 30\\ \\text{MPa}\\]\n\nEquivalently \\(\\sigma = Mc/I\\) with \\(I = bh^3/12 = 2.25 \\times 10^8\\) mm⁴ and \\(c = 150\\) mm.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "15 MPa",
+          "correct": false,
+          "rationale": "This uses bh²/3 for the section modulus; it is bh²/6."
+        },
+        {
+          "label": "B",
+          "text": "30 MPa",
+          "correct": true,
+          "rationale": "S = bh²/6 = 100(300)²/6 = 1.5 × 10⁶ mm³; σ = M/S = 45 × 10⁶/1.5 × 10⁶ = 30 MPa."
+        },
+        {
+          "label": "C",
+          "text": "60 MPa",
+          "correct": false,
+          "rationale": "This uses c = h; the extreme fiber is h/2 from the neutral axis."
+        },
+        {
+          "label": "D",
+          "text": "90 MPa",
+          "correct": false,
+          "rationale": "This swaps b and h, which is the weak-axis section modulus."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0014",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Stresses and strains",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The same 100 mm × 300 mm beam carries a maximum shear force of 60 kN. The maximum transverse shear stress is most nearly:",
+      "explanation": "\\[\\tau = \\frac{VQ}{Ib}, \\quad Q = \\left(100 \\times 150\\right)(75) = 1.125 \\times 10^6\\ \\text{mm}^3, \\quad I = \\frac{100(300)^3}{12} = 2.25 \\times 10^8\\ \\text{mm}^4\\]\n\n\\[\\tau_{max} = \\frac{60{,}000(1.125 \\times 10^6)}{2.25 \\times 10^8 (100)} = 3.0\\ \\text{MPa} = 1.5\\frac{V}{A}\\]\n\nThe shear stress is largest at the neutral axis and zero at the top and bottom.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "2.0 MPa",
+          "correct": false,
+          "rationale": "This is the average shear, V/A; the maximum in a rectangle is 1.5 times that."
+        },
+        {
+          "label": "B",
+          "text": "2.7 MPa",
+          "correct": false,
+          "rationale": "This uses 4V/(3A), the factor for a solid circle."
+        },
+        {
+          "label": "C",
+          "text": "3.0 MPa",
+          "correct": true,
+          "rationale": "For a rectangle, τ_max = 1.5V/A = 1.5(60,000)/30,000 = 3.0 MPa, at the neutral axis."
+        },
+        {
+          "label": "D",
+          "text": "12.0 MPa",
+          "correct": false,
+          "rationale": "This uses Q for the whole section about its base; Q is for the area above the neutral axis, about the neutral axis."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0015",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Deformations",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A 2 m long steel bar (E = 200 GPa) with a cross-sectional area of 500 mm² carries an axial load of 80 kN. Its elongation is most nearly:",
+      "explanation": "Keep units consistent (N, mm, MPa):\n\n\\[\\delta = \\frac{PL}{AE} = \\frac{80{,}000(2{,}000)}{500(200{,}000)} = 1.6\\ \\text{mm}\\]\n\nThe stress is 160 MPa, below yield for structural steel, so Hooke's law applies.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.0008 mm",
+          "correct": false,
+          "rationale": "This is the strain, P/(AE), not the elongation."
+        },
+        {
+          "label": "B",
+          "text": "0.8 mm",
+          "correct": false,
+          "rationale": "This uses half the length."
+        },
+        {
+          "label": "C",
+          "text": "1.6 mm",
+          "correct": true,
+          "rationale": "δ = PL/AE = 80,000(2,000)/(500 × 200,000) = 1.6 mm."
+        },
+        {
+          "label": "D",
+          "text": "16 mm",
+          "correct": false,
+          "rationale": "This uses E = 20 GPa; 200 GPa = 200,000 MPa (N/mm²)."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0016",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Deformations",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The steel bar shown (E = 29,000 ksi) has a 4 ft segment with A = 2 in² and a 3 ft segment with A = 1 in², and carries a 10 kip axial load. Its total elongation is most nearly:",
+      "explanation": "Add the segments; each carries the full 10 kips:\n\n\\[\\delta = \\sum \\frac{PL}{AE} = \\frac{10}{29{,}000}\\left(\\frac{48}{2} + \\frac{36}{1}\\right) = \\frac{10(60)}{29{,}000} = 0.0207\\ \\text{in}\\]\n\nLengths in inches, force in kips, area in in², E in ksi: consistent.",
+      "figure": "mom/mom-stepped.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.00172 in",
+          "correct": false,
+          "rationale": "This uses the lengths in feet with E in ksi; the lengths must be in inches."
+        },
+        {
+          "label": "B",
+          "text": "0.0124 in",
+          "correct": false,
+          "rationale": "This includes only the 3 ft segment; both segments stretch."
+        },
+        {
+          "label": "C",
+          "text": "0.0145 in",
+          "correct": false,
+          "rationale": "This uses the larger area for the whole length."
+        },
+        {
+          "label": "D",
+          "text": "0.0207 in",
+          "correct": true,
+          "rationale": "δ = (P/E)ΣL/A = (10/29,000)(48/2 + 36/1) = 0.0207 in."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0017",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Deformations",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 40 mm diameter solid steel shaft (G = 80 GPa), 1.5 m long, carries a torque of 500 N·m. The angle of twist is most nearly:",
+      "explanation": "\\[J = \\frac{\\pi (40)^4}{32} = 251{,}327\\ \\text{mm}^4, \\qquad \\phi = \\frac{TL}{GJ} = \\frac{500{,}000(1{,}500)}{80{,}000(251{,}327)} = 0.0373\\ \\text{rad}\\]\n\n\\[\\phi = 0.0373 \\times \\frac{180}{\\pi} = 2.14^\\circ\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.0373°",
+          "correct": false,
+          "rationale": "This is the angle in radians, labeled as degrees."
+        },
+        {
+          "label": "B",
+          "text": "0.134°",
+          "correct": false,
+          "rationale": "This uses the diameter as the radius in J = πr⁴/2."
+        },
+        {
+          "label": "C",
+          "text": "1.07°",
+          "correct": false,
+          "rationale": "This uses πd⁴/16 for J; for a solid shaft J = πd⁴/32."
+        },
+        {
+          "label": "D",
+          "text": "2.14°",
+          "correct": true,
+          "rationale": "φ = TL/GJ = 500,000(1,500)/(80,000 × 251,300) = 0.0373 rad = 2.14°."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0018",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Deformations",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 6 m simply supported steel beam (E = 200 GPa, I = 80 × 10⁶ mm⁴) carries a 20 kN load at midspan. The midspan deflection is most nearly:",
+      "explanation": "From the Handbook beam table (simply supported, center load):\n\n\\[\\delta_{max} = \\frac{PL^3}{48EI} = \\frac{20{,}000(6{,}000)^3}{48(200{,}000)(80 \\times 10^6)} = 5.62\\ \\text{mm}\\]\n\nThat is L/1067, typical of serviceability limits like L/360 for live load.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.00562 mm",
+          "correct": false,
+          "rationale": "This leaves the load in kN while the other units are N and mm."
+        },
+        {
+          "label": "B",
+          "text": "1.41 mm",
+          "correct": false,
+          "rationale": "This uses PL³/(192EI), the value for a beam fixed at both ends."
+        },
+        {
+          "label": "C",
+          "text": "3.52 mm",
+          "correct": false,
+          "rationale": "This uses 5/384, the uniform-load coefficient, with a point load."
+        },
+        {
+          "label": "D",
+          "text": "5.62 mm",
+          "correct": true,
+          "rationale": "δ = PL³/(48EI) = 20,000(6,000)³/(48 × 200,000 × 80 × 10⁶) = 5.62 mm."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0019",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Deformations",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 10 ft steel cantilever (E = 29,000 ksi, I = 300 in⁴) carries a uniform load of 2 kips/ft. The deflection at the free end is most nearly:",
+      "explanation": "Convert to kips and inches: \\(w = 2/12 = 0.1667\\) kip/in, \\(L = 120\\) in.\n\n\\[\\delta = \\frac{wL^4}{8EI} = \\frac{0.1667(120)^4}{8(29{,}000)(300)} = 0.497\\ \\text{in}\\]\n\nUnit mismatches (kips/ft with inches) are the most common error in deflection problems.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.0517 in",
+          "correct": false,
+          "rationale": "This uses 5wL⁴/(384EI), the simply supported beam's midspan deflection."
+        },
+        {
+          "label": "B",
+          "text": "0.497 in",
+          "correct": true,
+          "rationale": "δ = wL⁴/(8EI) with w = 2/12 kip/in and L = 120 in: 0.497 in."
+        },
+        {
+          "label": "C",
+          "text": "1.32 in",
+          "correct": false,
+          "rationale": "This treats the whole load (20 kips) as a point load at the free end."
+        },
+        {
+          "label": "D",
+          "text": "5.96 in",
+          "correct": false,
+          "rationale": "This leaves w in kips/ft while L is in inches; w must be 2/12 kip/in."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0020",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Deformations",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A 4 m steel column (E = 200 GPa, I = 8 × 10⁶ mm⁴ about its weak axis) is pinned at both ends. Its Euler critical buckling load is most nearly:",
+      "explanation": "For pinned–pinned, the effective length factor is \\(K = 1\\):\n\n\\[P_{cr} = \\frac{\\pi^2 EI}{(KL)^2} = \\frac{\\pi^2(200{,}000)(8 \\times 10^6)}{(4{,}000)^2} = 986{,}960\\ \\text{N} \\approx 987\\ \\text{kN}\\]\n\nAlways use the **weak-axis** I (smallest r): the column buckles about the axis that gives the lowest load.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "247 kN",
+          "correct": false,
+          "rationale": "This uses K = 2, the value for a column fixed at one end and free at the other."
+        },
+        {
+          "label": "B",
+          "text": "987 kN",
+          "correct": true,
+          "rationale": "P_cr = π²EI/(KL)² with K = 1: π²(200,000)(8 × 10⁶)/(4,000)² = 987 kN."
+        },
+        {
+          "label": "C",
+          "text": "2,010 kN",
+          "correct": false,
+          "rationale": "This uses K = 0.7, for one end fixed and the other pinned."
+        },
+        {
+          "label": "D",
+          "text": "3,950 kN",
+          "correct": false,
+          "rationale": "This uses K = 0.5, for both ends fixed."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0021",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Combined stresses, principal stresses, and Mohr's circle",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "An element is in plane stress with σx = 80 MPa (tension), σy = −20 MPa (compression), and τxy = 30 MPa, as shown. The maximum principal stress is most nearly:",
+      "explanation": "\\[\\sigma_{1,2} = \\frac{\\sigma_x + \\sigma_y}{2} \\pm \\sqrt{\\left(\\frac{\\sigma_x - \\sigma_y}{2}\\right)^2 + \\tau_{xy}^2} = 30 \\pm \\sqrt{50^2 + 30^2} = 30 \\pm 58.3\\]\n\n\\[\\sigma_1 = 88.3\\ \\text{MPa}, \\qquad \\sigma_2 = -28.3\\ \\text{MPa}\\]\n\nOn Mohr's circle: center at 30, radius 58.3.",
+      "figure": "mom/mom-element.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "−28.3 MPa",
+          "correct": false,
+          "rationale": "This is the minimum principal stress, σ₂."
+        },
+        {
+          "label": "B",
+          "text": "58.3 MPa",
+          "correct": false,
+          "rationale": "This is the radius of Mohr's circle, the maximum in-plane shear stress."
+        },
+        {
+          "label": "C",
+          "text": "80.0 MPa",
+          "correct": false,
+          "rationale": "This is σx; the shear stress makes the principal stress larger."
+        },
+        {
+          "label": "D",
+          "text": "88.3 MPa",
+          "correct": true,
+          "rationale": "Center (80 − 20)/2 = 30, R = √(50² + 30²) = 58.3; σ₁ = 30 + 58.3 = 88.3 MPa."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0022",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Combined stresses, principal stresses, and Mohr's circle",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "An element has σx = 60 ksi, σy = 20 ksi, and τxy = 15 ksi. The maximum in-plane shear stress is:",
+      "explanation": "\\[\\tau_{max} = R = \\sqrt{\\left(\\frac{\\sigma_x - \\sigma_y}{2}\\right)^2 + \\tau_{xy}^2} = \\sqrt{20^2 + 15^2} = 25\\ \\text{ksi}\\]\n\nIt acts on planes 45° from the principal planes, where the normal stress equals the average, 40 ksi.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "25 ksi",
+          "correct": true,
+          "rationale": "τ_max = √[((60 − 20)/2)² + 15²] = √(400 + 225) = 25 ksi."
+        },
+        {
+          "label": "B",
+          "text": "40 ksi",
+          "correct": false,
+          "rationale": "This is the average normal stress, the center of Mohr's circle."
+        },
+        {
+          "label": "C",
+          "text": "50 ksi",
+          "correct": false,
+          "rationale": "This is the diameter of Mohr's circle; the maximum shear is the radius."
+        },
+        {
+          "label": "D",
+          "text": "65 ksi",
+          "correct": false,
+          "rationale": "This is the maximum principal stress, σ₁ = 40 + 25."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0023",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Combined stresses, principal stresses, and Mohr's circle",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A cylindrical tank with an inside radius of 0.75 m and a wall thickness of 12 mm holds gas at 2 MPa. The hoop (circumferential) stress is most nearly:",
+      "explanation": "\\[\\sigma_{hoop} = \\frac{pr}{t} = \\frac{2(750)}{12} = 125\\ \\text{MPa}, \\qquad \\sigma_{long} = \\frac{pr}{2t} = 62.5\\ \\text{MPa}\\]\n\nThe hoop stress is twice the longitudinal stress, which is why cylinders split lengthwise. Thin-wall theory applies since \\(r/t = 62.5 > 10\\). The Handbook uses the mean radius, r = 750 + 6 = 756 mm, which gives 126 MPa, the same choice.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.125 MPa",
+          "correct": false,
+          "rationale": "This uses the radius in meters with the thickness in millimeters."
+        },
+        {
+          "label": "B",
+          "text": "62.5 MPa",
+          "correct": false,
+          "rationale": "This is the longitudinal stress, pr/(2t)."
+        },
+        {
+          "label": "C",
+          "text": "125 MPa",
+          "correct": true,
+          "rationale": "σ_hoop = pr/t = 2(750)/12 = 125 MPa."
+        },
+        {
+          "label": "D",
+          "text": "250 MPa",
+          "correct": false,
+          "rationale": "This uses the diameter in place of the radius."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0024",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Combined stresses, principal stresses, and Mohr's circle",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A short 200 mm × 200 mm post carries a 400 kN compressive load applied 30 mm from its centroid along one axis, as shown. The maximum compressive stress is most nearly:",
+      "explanation": "An eccentric load equals a centric load plus a moment \\(M = Pe = 400{,}000(30) = 12 \\times 10^6\\) N-mm.\n\n\\[\\sigma = \\frac{P}{A} \\pm \\frac{Mc}{I} = \\frac{400{,}000}{40{,}000} \\pm \\frac{12 \\times 10^6 (100)}{200(200)^3/12} = 10 \\pm 9\\ \\text{MPa}\\]\n\nMaximum 19 MPa on the loaded side, minimum 1 MPa (still compression) on the far side. The whole section stays in compression because e = 30 mm is inside the kern (b/6 = 33.3 mm).",
+      "figure": "mom/mom-post.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1 MPa",
+          "correct": false,
+          "rationale": "This is the minimum stress, on the far side (P/A − Mc/I)."
+        },
+        {
+          "label": "B",
+          "text": "9 MPa",
+          "correct": false,
+          "rationale": "This is the bending stress alone."
+        },
+        {
+          "label": "C",
+          "text": "10 MPa",
+          "correct": false,
+          "rationale": "This is P/A alone; the eccentricity adds bending."
+        },
+        {
+          "label": "D",
+          "text": "19 MPa",
+          "correct": true,
+          "rationale": "P/A = 10 MPa; Mc/I = 400,000(30)(100)/(1.333 × 10⁸) = 9 MPa; σ_max = 19 MPa."
+        }
+      ]
+    },
+    {
+      "id": "MOM-0025",
+      "section": "FEC",
+      "domain": "MOM",
+      "skill": "Combined stresses, principal stresses, and Mohr's circle",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "For the element of the earlier problem (σx = 80 MPa, σy = −20 MPa, τxy = 30 MPa), the angle from the x axis to the plane of maximum principal stress is most nearly:",
+      "explanation": "\\[\\tan 2\\theta_p = \\frac{2\\tau_{xy}}{\\sigma_x - \\sigma_y} = \\frac{2(30)}{80 - (-20)} = 0.6 \\quad\\Rightarrow\\quad 2\\theta_p = 31.0^\\circ, \\quad \\theta_p = 15.5^\\circ\\]\n\nAngles on Mohr's circle are **twice** the physical rotation of the element. Since σx > σy and τxy > 0, this angle (counterclockwise from x) locates σ₁.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "15.5°",
+          "correct": true,
+          "rationale": "tan 2θp = 2τxy/(σx − σy) = 60/100, 2θp = 31.0°, θp = 15.5°."
+        },
+        {
+          "label": "B",
+          "text": "16.7°",
+          "correct": false,
+          "rationale": "This takes tan θp = τxy/(σx − σy), without the double angle."
+        },
+        {
+          "label": "C",
+          "text": "31.0°",
+          "correct": false,
+          "rationale": "This is 2θp, the angle on Mohr's circle; the element rotates half as much."
+        },
+        {
+          "label": "D",
+          "text": "105.5°",
+          "correct": false,
+          "rationale": "This locates the plane of the minimum principal stress, 90° from the σ₁ plane."
+        }
+      ]
+    }
+  ]
+}

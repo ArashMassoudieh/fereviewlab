@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="600" height="420" fill="#fff"/>
+<rect x="70" y="70" width="450" height="12" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<polygon points="70,82 59,99 81,99" class="o" style="fill:#fff"/>
+<line x1="53" y1="99" x2="87" y2="99" class="o"/>
+<rect x="53" y="99" width="34" height="6" style="fill:url(#hatch);stroke:none"/>
+<polygon points="520,82 509,95 531,95" class="o" style="fill:#fff"/>
+<circle cx="515" cy="99" r="4" class="thin" style="fill:#fff"/>
+<circle cx="525" cy="99" r="4" class="thin" style="fill:#fff"/>
+<line x1="503" y1="103" x2="537" y2="103" class="o"/>
+<rect x="503" y="103" width="34" height="6" style="fill:url(#hatch);stroke:none"/>
+<line x1="220" y1="20" x2="220" y2="68" stroke="#111" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="226" y="32" text-anchor="start">30 kN</text>
+<text x="66" y="118" text-anchor="middle">A</text>
+<text x="524" y="120" text-anchor="middle">B</text>
+<text x="70" y="62" text-anchor="middle" class="s">20 kN ↑</text>
+<text x="520" y="62" text-anchor="middle" class="s">10 kN ↑</text>
+<line x1="70" y1="136" x2="220" y2="136" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="145.0" y="129" text-anchor="middle">2 m</text>
+<line x1="220" y1="136" x2="520" y2="136" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="370.0" y="129" text-anchor="middle">4 m</text>
+<text x="60" y="215" text-anchor="end" class="i">V</text>
+<polygon points="70,210 70,166.0 220,166.0 220,210 520,210 520,210" class="thin" style="fill:#d6e6f5"/>
+<polygon points="70,210 70,210 220,210 220,232.0 520,232.0 520,210" class="thin" style="fill:#f6d5d5"/>
+<line x1="70" y1="210" x2="520" y2="210" class="thin"/>
+<path d="M 70.0 166.0 L 220.0 166.0 L 220.0 232.0 L 520.0 232.0" class="o" style="fill:none"/>
+<text x="145" y="160.0" text-anchor="middle" class="s">+20 kN</text>
+<text x="370" y="248.0" text-anchor="middle" class="s">−10 kN</text>
+<text x="60" y="375" text-anchor="end" class="i">M</text>
+<polygon points="70,370 70,370.0 220,290.0 520,370.0 520,370" class="thin" style="fill:#d6e6f5"/>
+<polygon points="70,370 70,370.0 220,370 520,370.0 520,370" class="thin" style="fill:#f6d5d5"/>
+<line x1="70" y1="370" x2="520" y2="370" class="thin"/>
+<path d="M 70.0 370.0 L 220.0 290.0 L 520.0 370.0" class="o" style="fill:none"/>
+<text x="265.0" y="282.0" text-anchor="middle" class="s">40 kN·m</text>
+<line x1="220" y1="82" x2="220" y2="380" class="dash"/>
+</svg>

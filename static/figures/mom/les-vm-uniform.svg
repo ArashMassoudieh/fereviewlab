@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="600" height="420" fill="#fff"/>
+<line x1="70" y1="56" x2="520.0" y2="56" class="thin"/>
+<line x1="70.0" y1="56" x2="70.0" y2="79" stroke="#111" stroke-width="1.1" marker-end="url(#a)"/>
+<line x1="115.0" y1="56" x2="115.0" y2="79" stroke="#111" stroke-width="1.1" marker-end="url(#a)"/>
+<line x1="160.0" y1="56" x2="160.0" y2="79" stroke="#111" stroke-width="1.1" marker-end="url(#a)"/>
+<line x1="205.0" y1="56" x2="205.0" y2="79" stroke="#111" stroke-width="1.1" marker-end="url(#a)"/>
+<line x1="250.0" y1="56" x2="250.0" y2="79" stroke="#111" stroke-width="1.1" marker-end="url(#a)"/>
+<line x1="295.0" y1="56" x2="295.0" y2="79" stroke="#111" stroke-width="1.1" marker-end="url(#a)"/>
+<line x1="340.0" y1="56" x2="340.0" y2="79" stroke="#111" stroke-width="1.1" marker-end="url(#a)"/>
+<line x1="385.0" y1="56" x2="385.0" y2="79" stroke="#111" stroke-width="1.1" marker-end="url(#a)"/>
+<line x1="430.0" y1="56" x2="430.0" y2="79" stroke="#111" stroke-width="1.1" marker-end="url(#a)"/>
+<line x1="475.0" y1="56" x2="475.0" y2="79" stroke="#111" stroke-width="1.1" marker-end="url(#a)"/>
+<line x1="520.0" y1="56" x2="520.0" y2="79" stroke="#111" stroke-width="1.1" marker-end="url(#a)"/>
+<text x="295.0" y="48" text-anchor="middle">w = 4 kips/ft</text>
+<rect x="70" y="80" width="450.0" height="12" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<polygon points="70.0,92 59.0,109 81.0,109" class="o" style="fill:#fff"/>
+<line x1="53.0" y1="109" x2="87.0" y2="109" class="o"/>
+<rect x="53.0" y="109" width="34" height="6" style="fill:url(#hatch);stroke:none"/>
+<polygon points="520.0,92 509.0,105 531.0,105" class="o" style="fill:#fff"/>
+<circle cx="515.0" cy="109" r="4" class="thin" style="fill:#fff"/>
+<circle cx="525.0" cy="109" r="4" class="thin" style="fill:#fff"/>
+<line x1="503.0" y1="113" x2="537.0" y2="113" class="o"/>
+<rect x="503.0" y="113" width="34" height="6" style="fill:url(#hatch);stroke:none"/>
+<line x1="70" y1="140" x2="520.0" y2="140" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="295.0" y="133" text-anchor="middle">20 ft</text>
+<text x="60" y="220" text-anchor="end" class="i">V</text>
+<polygon points="70.0,215 70.0,171.0 92.5,175.4 115.0,179.8 137.5,184.2 160.0,188.6 182.5,193.0 205.0,197.4 227.5,201.8 250.0,206.2 272.5,210.6 295.0,215.0 317.5,215 340.0,215 362.5,215 385.0,215 407.5,215 430.0,215 452.5,215 475.0,215 497.5,215 520.0,215 520.0,215" class="thin" style="fill:#d6e6f5"/>
+<polygon points="70.0,215 70.0,215 92.5,215 115.0,215 137.5,215 160.0,215 182.5,215 205.0,215 227.5,215 250.0,215 272.5,215 295.0,215.0 317.5,219.4 340.0,223.8 362.5,228.2 385.0,232.6 407.5,237.0 430.0,241.4 452.5,245.8 475.0,250.2 497.5,254.6 520.0,259.0 520.0,215" class="thin" style="fill:#f6d5d5"/>
+<line x1="70" y1="215" x2="520.0" y2="215" class="thin"/>
+<path d="M 70.0 171.0 L 92.5 175.4 L 115.0 179.8 L 137.5 184.2 L 160.0 188.6 L 182.5 193.0 L 205.0 197.4 L 227.5 201.8 L 250.0 206.2 L 272.5 210.6 L 295.0 215.0 L 317.5 219.4 L 340.0 223.8 L 362.5 228.2 L 385.0 232.6 L 407.5 237.0 L 430.0 241.4 L 452.5 245.8 L 475.0 250.2 L 497.5 254.6 L 520.0 259.0" class="o" style="fill:none"/>
+<text x="106.0" y="165.0" text-anchor="middle" class="s">+40 kips</text>
+<text x="483.99999999999994" y="275.0" text-anchor="middle" class="s">−40 kips</text>
+<text x="60" y="385" text-anchor="end" class="i">M</text>
+<polygon points="70.0,380 70.0,380.0 92.5,361.0 115.0,344.0 137.5,329.0 160.0,316.0 182.5,305.0 205.0,296.0 227.5,289.0 250.0,284.0 272.5,281.0 295.0,280.0 317.5,281.0 340.0,284.0 362.5,289.0 385.0,296.0 407.5,305.0 430.0,316.0 452.5,329.0 475.0,344.0 497.5,361.0 520.0,380.0 520.0,380" class="thin" style="fill:#d6e6f5"/>
+<polygon points="70.0,380 70.0,380.0 92.5,380 115.0,380 137.5,380 160.0,380 182.5,380 205.0,380 227.5,380 250.0,380 272.5,380 295.0,380 317.5,380 340.0,380 362.5,380 385.0,380 407.5,380 430.0,380 452.5,380 475.0,380 497.5,380 520.0,380.0 520.0,380" class="thin" style="fill:#f6d5d5"/>
+<line x1="70" y1="380" x2="520.0" y2="380" class="thin"/>
+<path d="M 70.0 380.0 L 92.5 361.0 L 115.0 344.0 L 137.5 329.0 L 160.0 316.0 L 182.5 305.0 L 205.0 296.0 L 227.5 289.0 L 250.0 284.0 L 272.5 281.0 L 295.0 280.0 L 317.5 281.0 L 340.0 284.0 L 362.5 289.0 L 385.0 296.0 L 407.5 305.0 L 430.0 316.0 L 452.5 329.0 L 475.0 344.0 L 497.5 361.0 L 520.0 380.0" class="o" style="fill:none"/>
+<text x="295.0" y="272.0" text-anchor="middle" class="s">wL²/8 = 200 kip·ft</text>
+<line x1="295.0" y1="200" x2="295.0" y2="250" class="dash"/>
+<text x="301.0" y="246" text-anchor="start" class="s">V = 0</text>
+</svg>

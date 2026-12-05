@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="640" height="160" fill="#fff"/>
+<rect x="8" y="50" width="12" height="60" style="fill:url(#hatch);stroke:none"/>
+<line x1="20" y1="50" x2="20" y2="110" class="o"/>
+<rect x="20" y="74" width="150" height="12" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<line x1="20" y1="52" x2="170" y2="52" class="thin"/>
+<line x1="20.0" y1="52" x2="20.0" y2="73" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="38.75" y1="52" x2="38.75" y2="73" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="57.5" y1="52" x2="57.5" y2="73" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="76.25" y1="52" x2="76.25" y2="73" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="95.0" y1="52" x2="95.0" y2="73" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="113.75" y1="52" x2="113.75" y2="73" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="132.5" y1="52" x2="132.5" y2="73" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="151.25" y1="52" x2="151.25" y2="73" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="170.0" y1="52" x2="170.0" y2="73" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<polygon points="170,86 160,102 180,102" class="o" style="fill:#fff"/>
+<circle cx="165" cy="106" r="3.5" class="o" style="fill:#fff"/>
+<circle cx="175" cy="106" r="3.5" class="o" style="fill:#fff"/>
+<text x="95" y="144" text-anchor="middle" class="s">propped cantilever</text>
+<text x="205" y="84" text-anchor="middle">=</text>
+<rect x="228" y="50" width="12" height="60" style="fill:url(#hatch);stroke:none"/>
+<line x1="240" y1="50" x2="240" y2="110" class="o"/>
+<rect x="240" y="74" width="150" height="12" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<line x1="240" y1="52" x2="390" y2="52" class="thin"/>
+<line x1="240.0" y1="52" x2="240.0" y2="73" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="258.75" y1="52" x2="258.75" y2="73" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="277.5" y1="52" x2="277.5" y2="73" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="296.25" y1="52" x2="296.25" y2="73" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="315.0" y1="52" x2="315.0" y2="73" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="333.75" y1="52" x2="333.75" y2="73" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="352.5" y1="52" x2="352.5" y2="73" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="371.25" y1="52" x2="371.25" y2="73" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<line x1="390.0" y1="52" x2="390.0" y2="73" stroke="#111" stroke-width="1.0" marker-end="url(#a)"/>
+<text x="315.0" y="144" text-anchor="middle" class="s">δ₁ = wL⁴/8EI (down)</text>
+<text x="425" y="84" text-anchor="middle">+</text>
+<rect x="448" y="50" width="12" height="60" style="fill:url(#hatch);stroke:none"/>
+<line x1="460" y1="50" x2="460" y2="110" class="o"/>
+<rect x="460" y="74" width="150" height="12" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<line x1="610" y1="126" x2="610" y2="88" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="535.0" y="144" text-anchor="middle" class="s">δ₂ = RL³/3EI (up)</text>
+<text x="612" y="132" text-anchor="start" class="i">R</text>
+<text x="320" y="22" text-anchor="middle">δ₁ = δ₂  ⟹  R = 3wL/8</text>
+</svg>

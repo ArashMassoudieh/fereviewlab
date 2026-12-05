@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="640" height="250" fill="#fff"/>
+<rect x="28" y="60" width="12" height="120" style="fill:url(#hatch);stroke:none"/>
+<line x1="40" y1="60" x2="40" y2="180" class="o"/>
+<rect x="40" y="92" width="260" height="56" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<ellipse cx="300" cy="120" rx="10" ry="28" class="o" style="fill:#e4e4e4"/>
+<path d="M292.3,150.6 A40,40 0 1,0 292.3,89.4" fill="none" stroke="#111" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="370" y="86" text-anchor="start" class="i">T</text>
+<line x1="40" y1="120" x2="300" y2="120" class="dash"/>
+<text x="170" y="176" text-anchor="middle" class="s">length L</text>
+<circle cx="510" cy="120" r="70" class="o" style="fill:#e4e4e4"/>
+<circle cx="510" cy="120" r="2.5" class="o" style="fill:#111"/>
+<line x1="510" y1="120" x2="510" y2="50" class="thin"/>
+<line x1="510" y1="50" x2="552" y2="50" stroke="#111" stroke-width="1.4" marker-end="url(#a)"/>
+<line x1="510" y1="73" x2="538" y2="73" stroke="#111" stroke-width="1.4" marker-end="url(#a)"/>
+<line x1="510" y1="97" x2="524" y2="97" stroke="#111" stroke-width="1.4" marker-end="url(#a)"/>
+<line x1="510" y1="120" x2="552" y2="50" class="dash"/>
+<text x="558" y="54" text-anchor="start" class="s">τ<tspan font-size='9' dy='3'>max</tspan><tspan dy='-3'> = Tc/J</tspan></text>
+<text x="510" y="212" text-anchor="middle" class="s">τ grows linearly from 0 at the center</text>
+<text x="510" y="228" text-anchor="middle" class="s">to τ<tspan font-size='9' dy='3'>max</tspan><tspan dy='-3'> at the surface</tspan></text>
+</svg>

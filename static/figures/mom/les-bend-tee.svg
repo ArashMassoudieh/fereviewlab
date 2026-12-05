@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 0 460 270" width="460" height="270">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="-40" width="460" height="270" fill="#fff"/>
+<rect x="104.0" y="70.0" width="32.0" height="160.0" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<rect x="24.0" y="38.0" width="192.0" height="32.0" fill="#e4e4e4" class="o" style="fill:#e4e4e4"/>
+<line x1="4.0" y1="97.63199999999998" x2="236.0" y2="97.63199999999998" class="dash"/>
+<text x="240.0" y="101.63199999999998" text-anchor="start" class="s">N.A.</text>
+<line x1="276.0" y1="38.0" x2="276.0" y2="97.63199999999998" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="284.0" y="72.81599999999999" text-anchor="start">c_top = 37.3 mm</text>
+<line x1="276.0" y1="97.63199999999998" x2="276.0" y2="230" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="284.0" y="168.81599999999997" text-anchor="start">c_bot = 82.7 mm</text>
+<line x1="24.0" y1="24.0" x2="216.0" y2="24.0" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="120.0" y="17.0" text-anchor="middle">120 mm</text>
+<line x1="104.0" y1="252" x2="136.0" y2="252" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="120.0" y="270" text-anchor="middle">20 mm</text>
+<line x1="8.0" y1="38.0" x2="8.0" y2="70.0" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="0.0" y="59.0" text-anchor="end">20 mm</text>
+<line x1="86" y1="70.0" x2="86" y2="230" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="78" y="155.0" text-anchor="end">100 mm</text>
+</svg>

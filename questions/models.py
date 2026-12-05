@@ -64,6 +64,12 @@ SKILLS["STAT"] = [
     "Static friction",
 ]
 SKILLS["DYN"] = ["Kinematics", "Mass moments of inertia", "Force acceleration"]
+SKILLS["MOM"] = [
+    "Shear and moment diagrams",
+    "Stresses and strains",
+    "Deformations",
+    "Combined stresses, principal stresses, and Mohr's circle",
+]
 SKILLS["WRE"] = [
     "Basic hydrology",
     "Basic hydraulics",
