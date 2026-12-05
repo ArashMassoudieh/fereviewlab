@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 275" width="600" height="275">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="600" height="275" fill="#fff"/>
+<text x="140" y="73" text-anchor="end" class="s">Phase 1 (N–S)</text>
+<rect x="150.0" y="50" width="168.0" height="34" fill="#7cc47f" class="thin" style="fill:#7cc47f"/>
+<text x="234.0" y="72" text-anchor="middle" class="s">G = 21</text>
+<rect x="318.0" y="50" width="28.0" height="34" fill="#f2d14b" class="thin" style="fill:#f2d14b"/>
+<rect x="346.0" y="50" width="12.0" height="34" fill="#e58a80" class="thin" style="fill:#e58a80"/>
+<rect x="358.0" y="50" width="192.0" height="34" fill="#e58a80" class="thin" style="fill:#e58a80"/>
+<text x="454.0" y="72" text-anchor="middle" class="s">red</text>
+<text x="140" y="133" text-anchor="end" class="s">Phase 2 (E–W)</text>
+<rect x="150.0" y="110" width="208.0" height="34" fill="#e58a80" class="thin" style="fill:#e58a80"/>
+<text x="254.0" y="132" text-anchor="middle" class="s">red</text>
+<rect x="358.0" y="110" width="152.0" height="34" fill="#7cc47f" class="thin" style="fill:#7cc47f"/>
+<text x="434.0" y="132" text-anchor="middle" class="s">G = 19</text>
+<rect x="510.0" y="110" width="28.0" height="34" fill="#f2d14b" class="thin" style="fill:#f2d14b"/>
+<rect x="538.0" y="110" width="12.0" height="34" fill="#e58a80" class="thin" style="fill:#e58a80"/>
+<text x="332.0" y="40" text-anchor="middle" class="s">Y</text>
+<text x="352.0" y="40" text-anchor="middle" class="s">AR</text>
+<text x="524.0" y="162" text-anchor="middle" class="s">Y</text>
+<text x="544.0" y="162" text-anchor="middle" class="s">AR</text>
+<line x1="150.0" y1="210" x2="150.0" y2="215" class="thin"/>
+<text x="150.0" y="230" text-anchor="middle" class="s">0</text>
+<line x1="230.0" y1="210" x2="230.0" y2="215" class="thin"/>
+<text x="230.0" y="230" text-anchor="middle" class="s">10</text>
+<line x1="310.0" y1="210" x2="310.0" y2="215" class="thin"/>
+<text x="310.0" y="230" text-anchor="middle" class="s">20</text>
+<line x1="390.0" y1="210" x2="390.0" y2="215" class="thin"/>
+<text x="390.0" y="230" text-anchor="middle" class="s">30</text>
+<line x1="470.0" y1="210" x2="470.0" y2="215" class="thin"/>
+<text x="470.0" y="230" text-anchor="middle" class="s">40</text>
+<line x1="550.0" y1="210" x2="550.0" y2="215" class="thin"/>
+<text x="550.0" y="230" text-anchor="middle" class="s">50</text>
+<line x1="150.0" y1="210" x2="550.0" y2="210" class="thin"/>
+<text x="558.0" y="234" text-anchor="start" class="s">s</text>
+<line x1="150.0" y1="262" x2="550.0" y2="262" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="350.0" y="255" text-anchor="middle">cycle length C = 50 s</text>
+</svg>

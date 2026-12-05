@@ -105,6 +105,13 @@ SKILLS["GEO"] = [
     "Slope stability",
     "Soil stabilization",
 ]
+SKILLS["TRAN"] = [
+    "Geometric design",
+    "Pavement system design",
+    "Traffic capacity and flow theory",
+    "Traffic control devices",
+    "Transportation planning",
+]
 SKILLS["WRE"] = [
     "Basic hydrology",
     "Basic hydraulics",

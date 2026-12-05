@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 390" width="520" height="390">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="520" height="390" fill="#fff"/>
+<path d="M135.0,143.5 A250,250 0 0,1 385.0,143.5" class="o" style="fill:none"/>
+<line x1="97.5" y1="165.14428414850127" x2="260" y2="71.32486540518715" class="o"/>
+<line x1="260" y1="71.32486540518715" x2="422.5" y2="165.14428414850127" class="o"/>
+<line x1="260" y1="71.32486540518715" x2="316.25" y2="38.848912763270725" class="dash"/>
+<line x1="135.0" y1="143.49364905389032" x2="385.0" y2="143.49364905389032" class="thin"/>
+<line x1="260" y1="360" x2="135.0" y2="143.49364905389032" class="thin"/>
+<line x1="260" y1="360" x2="385.0" y2="143.49364905389032" class="thin"/>
+<line x1="260" y1="75.32486540518715" x2="260" y2="110" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="268" y="97.66243270259358" text-anchor="start">E</text>
+<line x1="260" y1="110" x2="260" y2="143.49364905389032" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="268" y="131.74682452694515" text-anchor="start">M</text>
+<circle cx="135.0" cy="143.5" r="3.5" style="fill:#111"/>
+<circle cx="385.0" cy="143.5" r="3.5" style="fill:#111"/>
+<circle cx="260.0" cy="71.3" r="3.5" style="fill:#111"/>
+<circle cx="260.0" cy="360.0" r="3" style="fill:#111"/>
+<text x="125.0" y="135.49364905389032" text-anchor="end">PC</text>
+<text x="395.0" y="135.49364905389032" text-anchor="start">PT</text>
+<text x="260" y="59.324865405187154" text-anchor="middle">PI</text>
+<text x="260" y="382" text-anchor="middle">O</text>
+<path d="M294.0,52.3 A40,40 0 0,1 294.0,90.3" class="thin" style="fill:none"/>
+<text x="306" y="75.32486540518715" text-anchor="start">Δ</text>
+<path d="M240.0,325.4 A40,40 0 0,1 280.0,325.4" class="thin" style="fill:none"/>
+<text x="260" y="312" text-anchor="middle">Δ</text>
+<text x="183" y="98" text-anchor="end" class="i">T</text>
+<text x="337" y="98" text-anchor="start" class="i">T</text>
+<text x="318" y="137" text-anchor="start" class="i">L</text>
+<text x="200" y="160" text-anchor="middle" class="i">LC</text>
+<text x="180" y="260" text-anchor="end" class="i">R</text>
+<text x="340" y="260" text-anchor="start" class="i">R</text>
+</svg>

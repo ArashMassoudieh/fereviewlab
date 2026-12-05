@@ -1,0 +1,931 @@
+{
+  "questions": [
+    {
+      "id": "TRAN-0001",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Geometric design",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A horizontal curve with a radius of 1,200 ft joins two tangents that intersect at station 32+40.00 with a deflection angle Δ = 36°, as shown. The station of the PT is most nearly:",
+      "explanation": "\\[T = R\\tan\\frac{\\Delta}{2} = 1{,}200\\tan 18^\\circ = 389.90\\ \\text{ft}, \\qquad L = \\frac{\\pi R\\Delta}{180^\\circ} = \\frac{\\pi(1{,}200)(36^\\circ)}{180^\\circ} = 753.98\\ \\text{ft}\\]\n\n\\[\\text{PC} = 3{,}240.00 - 389.90 = 2850.10 \\;(\\text{sta } 28+50.10), \\qquad \\text{PT} = 2850.10 + 753.98 = 3604.08 \\;(\\text{sta } 36+04.08)\\]\n\nThe PT is always **less** than PI + T, because the curve is shorter than the two tangents.",
+      "figure": "tran/tran-curve.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "35+91.74",
+          "correct": false,
+          "rationale": "This adds the long chord; the stationing follows the arc length L."
+        },
+        {
+          "label": "B",
+          "text": "36+04.08",
+          "correct": true,
+          "rationale": "T = R tan(Δ/2) = 389.90 ft; PC = 32+40.00 − 389.90 = 28+50.10; L = RΔ = 753.98 ft; PT = PC + L = 36+04.08."
+        },
+        {
+          "label": "C",
+          "text": "36+29.90",
+          "correct": false,
+          "rationale": "This adds T to the PI station; stations run along the curve, so PT = PC + L."
+        },
+        {
+          "label": "D",
+          "text": "39+93.98",
+          "correct": false,
+          "rationale": "This adds L to the PI station; L is measured from the PC."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0002",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Geometric design",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A highway curve is designed for 65 mph with a maximum superelevation of 0.06 and a side friction factor of 0.11. The minimum radius is most nearly:",
+      "explanation": "\\[R_{min} = \\frac{V^2}{15(e + f)} = \\frac{65^2}{15(0.06 + 0.11)} = 1{,}657\\ \\text{ft}\\]\n\n(V in mph, R in ft.) The SI form is \\(R = V^2/[127(e + f)]\\) with V in km/h and R in m.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1,660 ft",
+          "correct": true,
+          "rationale": "R = V²/[15(e + f)] = 65²/[15(0.17)] = 1,657 ft."
+        },
+        {
+          "label": "B",
+          "text": "2,560 ft",
+          "correct": false,
+          "rationale": "This leaves out the superelevation; e and f together resist the outward pull."
+        },
+        {
+          "label": "C",
+          "text": "3,560 ft",
+          "correct": false,
+          "rationale": "This puts V in ft/s into a formula written for mph."
+        },
+        {
+          "label": "D",
+          "text": "4,690 ft",
+          "correct": false,
+          "rationale": "This leaves out side friction."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0003",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Geometric design",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Using a perception-reaction time of 2.5 s and a deceleration rate of 11.2 ft/s², the stopping sight distance for a design speed of 50 mph on a 3% downgrade is most nearly:",
+      "explanation": "\\[SSD = 1.47Vt + \\frac{V^2}{30\\left(\\frac{a}{g} + G\\right)} = 1.47(50)(2.5) + \\frac{50^2}{30\\left(\\frac{11.2}{32.2} - 0.03\\right)} = 183.8 + 262.2 = 446\\ \\text{ft}\\]\n\nG is negative for a downgrade.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "262 ft",
+          "correct": false,
+          "rationale": "This is the braking distance alone; add the 1.47Vt traveled during perception-reaction."
+        },
+        {
+          "label": "B",
+          "text": "404 ft",
+          "correct": false,
+          "rationale": "This treats the downgrade as an upgrade (G = +0.03)."
+        },
+        {
+          "label": "C",
+          "text": "423 ft",
+          "correct": false,
+          "rationale": "This ignores the grade; a downgrade lengthens the braking distance."
+        },
+        {
+          "label": "D",
+          "text": "446 ft",
+          "correct": true,
+          "rationale": "SSD = 1.47Vt + V²/[30(a/g + G)] = 183.8 + 2,500/[30(0.348 − 0.03)] = 446 ft."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0004",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Geometric design",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A crest vertical curve joins a +3.0% grade to a −2.0% grade. The design stopping sight distance is 500 ft (driver eye 3.5 ft, object 2.0 ft). Assuming the sight distance is less than the curve length, the minimum curve length is most nearly:",
+      "explanation": "\\[A = |G_2 - G_1| = |-2.0 - 3.0| = 5\\%, \\qquad L = \\frac{AS^2}{2{,}158} = \\frac{5(500)^2}{2{,}158} = 579\\ \\text{ft}\\]\n\nL > S, so the S < L formula was the right one. If it had come out shorter than S, use \\(L = 2S - 2{,}158/A\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "5.79 ft",
+          "correct": false,
+          "rationale": "This uses A = 0.05; in this formula A is in percent."
+        },
+        {
+          "label": "B",
+          "text": "116 ft",
+          "correct": false,
+          "rationale": "This takes A = 3.0 − 2.0 = 1; A is the algebraic difference, |G₂ − G₁| = 5."
+        },
+        {
+          "label": "C",
+          "text": "579 ft",
+          "correct": true,
+          "rationale": "A = |−2.0 − 3.0| = 5; L = AS²/2,158 = 5(500)²/2,158 = 579 ft (> S, as assumed)."
+        },
+        {
+          "label": "D",
+          "text": "941 ft",
+          "correct": false,
+          "rationale": "This uses 1,329, the old constant for a 0.5 ft object; current AASHTO uses a 2.0 ft object and 2,158."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0005",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Geometric design",
+      "difficulty_score": 5,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "The crest vertical curve shown joins a +2.5% grade to a −1.5% grade. The PVI is at station 20+00, elevation 350.00 ft, and the curve is 600 ft long. The elevation of the highest point on the curve is most nearly:",
+      "explanation": "Work from the BVC, at station 20+00 − 3+00 = 17+00:\n\n\\[y_{BVC} = 350.00 - 0.025(300) = 342.50\\ \\text{ft}, \\qquad r = \\frac{G_2 - G_1}{L} = \\frac{-1.5 - 2.5}{6\\ \\text{sta}} = -0.6667\\ \\%/\\text{sta}\\]\n\nThe grade is zero at\n\n\\[x = -\\frac{G_1}{r} = \\frac{2.5}{0.6667} = 3.75\\ \\text{sta} \\;(\\text{sta } 20+75.00)\\]\n\n\\[y = y_{BVC} + G_1x + \\frac{r}{2}x^2 = 342.50 + 2.5(3.75) - 0.3333(3.75)^2 = 347.19\\ \\text{ft}\\]",
+      "figure": "tran/tran-vcurve.svg",
+      "choices": [
+        {
+          "label": "A",
+          "text": "342.50 ft",
+          "correct": false,
+          "rationale": "This leaves out the ½ in (r/2)x², which brings you back to the BVC elevation."
+        },
+        {
+          "label": "B",
+          "text": "347.00 ft",
+          "correct": false,
+          "rationale": "This is the curve elevation at the PVI station (PVI − AL/800); the high point is farther along, where the grade is zero."
+        },
+        {
+          "label": "C",
+          "text": "347.19 ft",
+          "correct": true,
+          "rationale": "BVC at 17+00, elev 342.50; r = (−1.5 − 2.5)/6 = -0.667 %/sta; high point at x = 2.5/0.667 = 3.75 sta; y = 342.50 + 2.5(3.75) − 0.3333(3.75)² = 347.19 ft."
+        },
+        {
+          "label": "D",
+          "text": "350.00 ft",
+          "correct": false,
+          "rationale": "This is the PVI elevation; the curve passes below the PVI."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0006",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Geometric design",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A horizontal curve has a radius of 800 ft measured to the center of the inside lane. To provide a stopping sight distance of 400 ft, the minimum clear distance from the center of the inside lane to a roadside obstruction is most nearly:",
+      "explanation": "\\[HSO = R\\left[1 - \\cos\\left(\\frac{28.65S}{R}\\right)\\right] = 800\\left[1 - \\cos\\left(\\frac{28.65(400)}{800}\\right)\\right] = 800(1 - \\cos 14.325^\\circ) = 24.9\\ \\text{ft}\\]\n\nThe angle is in degrees: 28.65 = 90/π, half of 57.3°/rad. Trees, cut slopes or buildings must stay outside this offset.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "24.9 ft",
+          "correct": true,
+          "rationale": "HSO = R[1 − cos(28.65S/R)] = 800[1 − cos 14.325°] = 24.9 ft."
+        },
+        {
+          "label": "B",
+          "text": "97.9 ft",
+          "correct": false,
+          "rationale": "This uses 57.3S/R, the full central angle; the sightline spans half of it, 28.65S/R."
+        },
+        {
+          "label": "C",
+          "text": "602 ft",
+          "correct": false,
+          "rationale": "This uses sine in place of cosine."
+        },
+        {
+          "label": "D",
+          "text": "949 ft",
+          "correct": false,
+          "rationale": "This takes the cosine of 14.3 in radians; 28.65S/R is in degrees."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0007",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Geometric design",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The main operational drawback of a full cloverleaf interchange is:",
+      "explanation": "Common interchange types:\n\n- **Diamond:** simple and compact, but left turns on the crossroad need signals or stop control.\n- **Partial cloverleaf (parclo):** loops in some quadrants; fewer conflicts than a diamond.\n- **Full cloverleaf:** no signals, but loops create **weaving** on the freeway between successive loops; collector-distributor roads move the weave off the main lanes.\n- **Directional:** high-speed direct ramps for every movement; the most expensive.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "It needs traffic signals on the crossroad",
+          "correct": false,
+          "rationale": "A full cloverleaf has no signals or left turns across traffic; that is a drawback of a diamond."
+        },
+        {
+          "label": "B",
+          "text": "Weaving between entering and exiting loop-ramp traffic",
+          "correct": true,
+          "rationale": "Traffic entering from one loop must cross traffic leaving for the next loop in a short distance on the freeway."
+        },
+        {
+          "label": "C",
+          "text": "It provides no access for some movements",
+          "correct": false,
+          "rationale": "A full cloverleaf serves all eight turning movements."
+        },
+        {
+          "label": "D",
+          "text": "It requires left-hand exits from the freeway",
+          "correct": false,
+          "rationale": "All cloverleaf ramps exit and enter on the right."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0008",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Pavement system design",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The design lane of a highway carries 400 trucks per day, all of one type: a 12-kip single axle (load equivalency factor 0.19) and two 32-kip tandem axles (0.89 each). With no traffic growth, the total 18-kip ESALs over a 20-year design life are most nearly:",
+      "explanation": "\\[TF = 0.19 + 2(0.89) = 1.97\\ \\text{ESAL per truck}\\]\n\n\\[ESAL = (400\\ \\text{trucks/day})(1.97)(365)(20) = 5{,}752{,}400\\]\n\nWith growth, multiply the first-year ESALs by the growth factor \\([(1 + g)^n - 1]/g\\) in place of n.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "15,800",
+          "correct": false,
+          "rationale": "This leaves out the 365 days per year."
+        },
+        {
+          "label": "B",
+          "text": "3.15 × 10⁶",
+          "correct": false,
+          "rationale": "This counts one tandem axle; the truck has two."
+        },
+        {
+          "label": "C",
+          "text": "5.75 × 10⁶",
+          "correct": true,
+          "rationale": "Truck factor = 0.19 + 2(0.89) = 1.97; ESAL = 400(1.97)(365)(20) = 5.75 × 10⁶."
+        },
+        {
+          "label": "D",
+          "text": "1.15 × 10⁷",
+          "correct": false,
+          "rationale": "This doubles for two directions; the 400 trucks are already in the design lane."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0009",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Pavement system design",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Using the fourth-power law, one pass of a 24-kip single axle does about how many times the pavement damage of one pass of the standard 18-kip single axle?",
+      "explanation": "\\[LEF \\approx \\left(\\frac{P}{18}\\right)^4 = \\left(\\frac{24}{18}\\right)^4 = 3.16\\]\n\nA 33% heavier axle does about three times the damage, which is why overloaded trucks matter so much.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1.33",
+          "correct": false,
+          "rationale": "This uses the load ratio directly; damage grows with about the fourth power of the load."
+        },
+        {
+          "label": "B",
+          "text": "1.78",
+          "correct": false,
+          "rationale": "This squares the ratio; the exponent is about 4."
+        },
+        {
+          "label": "C",
+          "text": "2.37",
+          "correct": false,
+          "rationale": "This cubes the ratio; the exponent is about 4."
+        },
+        {
+          "label": "D",
+          "text": "3.16",
+          "correct": true,
+          "rationale": "(24/18)⁴ = 3.16."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0010",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Pavement system design",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A flexible pavement needs a structural number of 4.2. It will have an 8 in granular base (a₂ = 0.14, m₂ = 1.0) and a 10 in subbase (a₃ = 0.11, m₃ = 0.9) under an asphalt surface (a₁ = 0.44). The minimum asphalt thickness is most nearly:",
+      "explanation": "\\[SN = a_1D_1 + a_2D_2m_2 + a_3D_3m_3\\]\n\n\\[4.2 = 0.44D_1 + 0.14(8)(1.0) + 0.11(10)(0.9) = 0.44D_1 + 1.12 + 0.99\\]\n\n\\[D_1 = \\frac{4.2 - 2.11}{0.44} = 4.75\\ \\text{in}\\]\n\nIn practice, round up to the nearest half inch: 5.0 in.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.92 in",
+          "correct": false,
+          "rationale": "This multiplies by a₁; solve SN₁ = a₁D₁ for D₁ by dividing."
+        },
+        {
+          "label": "B",
+          "text": "4.5 in",
+          "correct": false,
+          "rationale": "This leaves out the subbase drainage coefficient m₃ = 0.9."
+        },
+        {
+          "label": "C",
+          "text": "4.75 in",
+          "correct": true,
+          "rationale": "SN = a₁D₁ + a₂D₂m₂ + a₃D₃m₃: 4.2 = 0.44D₁ + 1.12 + 0.99, D₁ = 4.75 in."
+        },
+        {
+          "label": "D",
+          "text": "9.55 in",
+          "correct": false,
+          "rationale": "This ignores the base and subbase; they carry part of the required SN."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0011",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Pavement system design",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Repeated tensile strain at the bottom of the asphalt layer under wheel loads causes which pavement distress?",
+      "explanation": "Mechanistic-empirical design controls two critical strains:\n\n- **Horizontal tensile strain at the bottom of the asphalt** → fatigue (alligator) cracking.\n- **Vertical compressive strain at the top of the subgrade** → rutting.\n\nThermal cracking, bleeding and raveling come from climate and materials rather than load.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Transverse (thermal) cracking",
+          "correct": false,
+          "rationale": "Thermal cracks form when the asphalt shrinks in cold weather, not from wheel loads."
+        },
+        {
+          "label": "B",
+          "text": "Rutting",
+          "correct": false,
+          "rationale": "Rutting is permanent deformation from vertical compressive strain, often at the top of the subgrade."
+        },
+        {
+          "label": "C",
+          "text": "Bleeding",
+          "correct": false,
+          "rationale": "Bleeding is excess binder rising to the surface, a mix-design problem."
+        },
+        {
+          "label": "D",
+          "text": "Alligator (fatigue) cracking",
+          "correct": true,
+          "rationale": "Cracks start at the bottom of the layer and spread up into an interconnected pattern in the wheel paths."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0012",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Traffic capacity and flow theory",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A freeway lane follows the Greenshields model with a free-flow speed of 60 mph and a jam density of 200 veh/mi. When the space-mean speed is 45 mph, the flow is most nearly:",
+      "explanation": "Greenshields: speed falls linearly with density, \\(v = v_f(1 - k/k_j)\\).\n\n\\[k = k_j\\left(1 - \\frac{v}{v_f}\\right) = 200\\left(1 - \\frac{45}{60}\\right) = 50\\ \\text{veh/mi}, \\qquad q = vk = 45(50) = 2{,}250\\ \\text{veh/h}\\]\n\nCapacity is \\(q_{max} = v_fk_j/4 = 3{,}000\\) veh/h, at \\(v = v_f/2\\) and \\(k = k_j/2\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "2,250 veh/h",
+          "correct": true,
+          "rationale": "k = kj(1 − v/vf) = 200(0.25) = 50 veh/mi; q = vk = 45(50) = 2,250 veh/h."
+        },
+        {
+          "label": "B",
+          "text": "3,000 veh/h",
+          "correct": false,
+          "rationale": "This is the capacity, vf·kj/4, reached only at 30 mph."
+        },
+        {
+          "label": "C",
+          "text": "6,750 veh/h",
+          "correct": false,
+          "rationale": "This takes k = kj(v/vf); density falls as speed rises, so k = kj(1 − v/vf)."
+        },
+        {
+          "label": "D",
+          "text": "9,000 veh/h",
+          "correct": false,
+          "rationale": "This uses the jam density; at jam density the speed is zero."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0013",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Traffic capacity and flow theory",
+      "difficulty_score": 2,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "Fifteen-minute counts during the peak hour at a site are 420, 465, 510 and 480 vehicles. The peak hour factor is most nearly:",
+      "explanation": "\\[PHF = \\frac{V}{4V_{15}} = \\frac{420 + 465 + 510 + 480}{4(510)} = \\frac{1{,}875}{2{,}040} = 0.919\\]\n\nThe PHF is between 0.25 and 1. Divide an hourly volume by the PHF to get the peak 15-minute flow rate used in capacity analysis.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.919",
+          "correct": true,
+          "rationale": "PHF = V/(4V₁₅) = 1,875/[4(510)] = 0.919."
+        },
+        {
+          "label": "B",
+          "text": "1.000",
+          "correct": false,
+          "rationale": "This divides by four times the average count, which always gives 1."
+        },
+        {
+          "label": "C",
+          "text": "1.088",
+          "correct": false,
+          "rationale": "This inverts the ratio; the PHF cannot exceed 1."
+        },
+        {
+          "label": "D",
+          "text": "1.116",
+          "correct": false,
+          "rationale": "This uses the lowest 15-minute count; the PHF uses the highest, and cannot exceed 1."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0014",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Traffic capacity and flow theory",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Four vehicles cross a 1,000 ft section of road in 10, 12, 14 and 16 s. The space-mean speed is most nearly:",
+      "explanation": "\\[v_s = \\frac{d}{\\bar t} = \\frac{1{,}000}{(10 + 12 + 14 + 16)/4} = \\frac{1{,}000}{13} = 76.9\\ \\text{ft/s} = \\frac{76.9}{1.467} = 52.4\\ \\text{mph}\\]\n\nThe time-mean speed, \\(\\tfrac14(100 + 83.3 + 71.4 + 62.5) = 79.3\\) ft/s = 54.1 mph, is always at least the space-mean speed. Use space-mean speed in \\(q = vk\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "52.4 mph",
+          "correct": true,
+          "rationale": "vs = d/t̄ = 1,000/13 = 76.9 ft/s = 52.4 mph."
+        },
+        {
+          "label": "B",
+          "text": "54.1 mph",
+          "correct": false,
+          "rationale": "This is the time-mean speed, the average of the individual speeds; space-mean speed uses the average travel time."
+        },
+        {
+          "label": "C",
+          "text": "76.9 mph",
+          "correct": false,
+          "rationale": "This is in ft/s, not mph."
+        },
+        {
+          "label": "D",
+          "text": "112.8 mph",
+          "correct": false,
+          "rationale": "This multiplies by 1.467; 1 mph = 1.467 ft/s, so divide."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0015",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Traffic capacity and flow theory",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "A two-lane (one direction) basic freeway segment carries 3,000 veh/h with a peak hour factor of 0.92 and a heavy-vehicle adjustment factor of 0.96. The average passenger-car speed is 62 mph. Using the density thresholds A ≤ 11, B ≤ 18, C ≤ 26, D ≤ 35, E ≤ 45 pc/mi/ln, the level of service is:",
+      "explanation": "\\[v_p = \\frac{V}{PHF \\cdot N \\cdot f_{HV}} = \\frac{3{,}000}{0.92(2)(0.96)} = 1{,}698\\ \\text{pc/h/ln}\\]\n\n\\[D = \\frac{v_p}{S} = \\frac{1{,}698}{62} = 27.4\\ \\text{pc/mi/ln} \\quad\\Rightarrow\\quad \\text{LOS D}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "LOS C",
+          "correct": false,
+          "rationale": "This skips the PHF and heavy-vehicle adjustments: 1,500/62 = 24.2 pc/mi/ln."
+        },
+        {
+          "label": "B",
+          "text": "LOS D",
+          "correct": true,
+          "rationale": "vp = 3,000/[0.92(2)(0.96)] = 1,698 pc/h/ln; D = 1,698/62 = 27.4 pc/mi/ln, between 26 and 35."
+        },
+        {
+          "label": "C",
+          "text": "LOS E",
+          "correct": false,
+          "rationale": "LOS E needs a density between 35 and 45 pc/mi/ln; here D = 27.4."
+        },
+        {
+          "label": "D",
+          "text": "LOS F",
+          "correct": false,
+          "rationale": "This forgets to divide by the 2 lanes: D = 54.8 pc/mi/ln."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0016",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Traffic capacity and flow theory",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "In a traffic stream the average headway is 2.4 s and the average spacing is 120 ft. The space-mean speed is most nearly:",
+      "explanation": "\\[q = \\frac{3{,}600}{h} = \\frac{3{,}600}{2.4} = 1{,}500\\ \\text{veh/h}, \\qquad k = \\frac{5{,}280}{s} = \\frac{5{,}280}{120} = 44\\ \\text{veh/mi}\\]\n\n\\[v = \\frac{q}{k} = \\frac{1{,}500}{44} = 34.1\\ \\text{mph}\\]\n\nEquivalently, \\(v = s/h = 120/2.4 = 50\\) ft/s = 34.1 mph.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "12.5 mph",
+          "correct": false,
+          "rationale": "This divides the flow by the spacing; density is 5,280/spacing in veh/mi."
+        },
+        {
+          "label": "B",
+          "text": "34.1 mph",
+          "correct": true,
+          "rationale": "q = 3,600/2.4 = 1,500 veh/h; k = 5,280/120 = 44 veh/mi; v = q/k = 34.1 mph."
+        },
+        {
+          "label": "C",
+          "text": "50 mph",
+          "correct": false,
+          "rationale": "This is spacing/headway in ft/s, not mph."
+        },
+        {
+          "label": "D",
+          "text": "73.3 mph",
+          "correct": false,
+          "rationale": "This multiplies ft/s by 1.467; divide to get mph."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0017",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Traffic control devices",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "An approach to a signalized intersection is level and has a speed of 45 mph. Using a perception-reaction time of 1.0 s and a deceleration rate of 10 ft/s², the ITE yellow change interval is most nearly:",
+      "explanation": "\\[y = t + \\frac{v}{2a + 2Gg} = 1.0 + \\frac{66}{2(10) + 0} = 4.30\\ \\text{s}\\]\n\nv = 45(1.467) = 66 ft/s; on a level approach G = 0.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "3.25 s",
+          "correct": false,
+          "rationale": "This uses the speed in mph; v must be in ft/s (45 mph = 66 ft/s)."
+        },
+        {
+          "label": "B",
+          "text": "3.30 s",
+          "correct": false,
+          "rationale": "This leaves out the perception-reaction time."
+        },
+        {
+          "label": "C",
+          "text": "4.30 s",
+          "correct": true,
+          "rationale": "y = t + v/(2a + 2Gg) = 1.0 + 66/[2(10)] = 4.30 s."
+        },
+        {
+          "label": "D",
+          "text": "7.60 s",
+          "correct": false,
+          "rationale": "This leaves out the 2 in the denominator."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0018",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Traffic control devices",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "The same 45 mph approach (66 ft/s) crosses an intersection 60 ft wide, and the design vehicle is 20 ft long. The all-red clearance interval is most nearly:",
+      "explanation": "\\[r = \\frac{W + L}{v} = \\frac{60 + 20}{66} = 1.21\\ \\text{s}\\]\n\nThe yellow and all-red intervals together make up the change and clearance period.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.61 s",
+          "correct": false,
+          "rationale": "This subtracts the vehicle length; it is added."
+        },
+        {
+          "label": "B",
+          "text": "0.91 s",
+          "correct": false,
+          "rationale": "This leaves out the vehicle length; the whole vehicle must clear the far side."
+        },
+        {
+          "label": "C",
+          "text": "1.21 s",
+          "correct": true,
+          "rationale": "r = (W + L)/v = (60 + 20)/66 = 1.21 s."
+        },
+        {
+          "label": "D",
+          "text": "1.78 s",
+          "correct": false,
+          "rationale": "This uses the speed in mph; v must be in ft/s."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0019",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Traffic control devices",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A three-phase signal has a total lost time of 12 s per cycle. The critical flow ratios (v/s) of the phases are 0.30, 0.25 and 0.15. Webster's optimum cycle length is most nearly:",
+      "explanation": "\\[Y = \\sum\\left(\\frac{v}{s}\\right)_{crit} = 0.30 + 0.25 + 0.15 = 0.70\\]\n\n\\[C_0 = \\frac{1.5L + 5}{1 - Y} = \\frac{1.5(12) + 5}{1 - 0.70} = 76.7\\ \\text{s}\\]\n\nRound up to a practical value such as 80 s, then split the effective green \\(C - L\\) among the phases in proportion to their v/s ratios.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "32.9 s",
+          "correct": false,
+          "rationale": "This divides by Y; the denominator is 1 − Y."
+        },
+        {
+          "label": "B",
+          "text": "36.7 s",
+          "correct": false,
+          "rationale": "This uses the 4 s lost per phase in place of the 12 s total."
+        },
+        {
+          "label": "C",
+          "text": "56.7 s",
+          "correct": false,
+          "rationale": "This leaves out the 1.5 on the lost time."
+        },
+        {
+          "label": "D",
+          "text": "76.7 s",
+          "correct": true,
+          "rationale": "Y = 0.30 + 0.25 + 0.15 = 0.70; C₀ = (1.5L + 5)/(1 − Y) = (18 + 5)/0.30 = 76.7 s."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0020",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Traffic control devices",
+      "difficulty_score": 1,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "In the MUTCD, an orange background on a sign indicates:",
+      "explanation": "MUTCD sign colors:\n\n| Color | Use |\n|---|---|\n| Red | stop, yield, prohibition |\n| Yellow | general warning |\n| Fluorescent yellow-green | school, pedestrian and bicycle warning |\n| Orange | temporary traffic control |\n| White | regulatory |\n| Green | guidance and directions |\n| Blue | motorist services |\n| Brown | recreational and cultural interest |",
+      "choices": [
+        {
+          "label": "A",
+          "text": "Temporary traffic control (work zones)",
+          "correct": true,
+          "rationale": "Orange is reserved for temporary traffic control, such as construction and maintenance."
+        },
+        {
+          "label": "B",
+          "text": "A general warning",
+          "correct": false,
+          "rationale": "General warning signs are yellow."
+        },
+        {
+          "label": "C",
+          "text": "Recreational and cultural interest",
+          "correct": false,
+          "rationale": "Those guide signs are brown."
+        },
+        {
+          "label": "D",
+          "text": "Motorist services",
+          "correct": false,
+          "rationale": "Service signs are blue."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0021",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Transportation planning",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A trip-generation model gives daily trips per household as T = 0.5 + 2.1P + 1.6A, where P is persons and A is autos per household. A zone has 300 households averaging 3.0 persons and 1.5 autos. The daily trips produced by the zone are most nearly:",
+      "explanation": "\\[T = 0.5 + 2.1(3.0) + 1.6(1.5) = 9.2\\ \\text{trips per household}\\]\n\n\\[T_{zone} = 300(9.2) = 2{,}760\\ \\text{trips/day}\\]",
+      "choices": [
+        {
+          "label": "A",
+          "text": "1,500 trips/day",
+          "correct": false,
+          "rationale": "This uses one person per household in place of 3.0."
+        },
+        {
+          "label": "B",
+          "text": "2,040 trips/day",
+          "correct": false,
+          "rationale": "This leaves out the autos term."
+        },
+        {
+          "label": "C",
+          "text": "2,610 trips/day",
+          "correct": false,
+          "rationale": "This adds the constant once for the zone; the model is per household, so the 0.5 applies to each."
+        },
+        {
+          "label": "D",
+          "text": "2,760 trips/day",
+          "correct": true,
+          "rationale": "T = 0.5 + 2.1(3.0) + 1.6(1.5) = 9.2 trips/household; 300(9.2) = 2,760 trips/day."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0022",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Transportation planning",
+      "difficulty_score": 4,
+      "difficulty": "M",
+      "answer_type": "MCQ",
+      "stem": "Zone 1 produces 1,000 trips. Zone 2 attracts 300 trips and zone 3 attracts 500, and the friction factors from zone 1 are F₁₂ = 40 and F₁₃ = 20. Using the gravity model with no adjustment factors, the trips from zone 1 to zone 2 are most nearly:",
+      "explanation": "\\[T_{12} = P_1\\frac{A_2F_{12}}{A_2F_{12} + A_3F_{13}} = 1{,}000\\left[\\frac{300(40)}{300(40) + 500(20)}\\right] = 1{,}000\\left(\\frac{12{,}000}{22{,}000}\\right) = 545\\ \\text{trips}\\]\n\nZone 3 gets the remaining 455. Friction factors fall with travel time, so nearer zones get more trips.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "231 trips",
+          "correct": false,
+          "rationale": "This divides by the friction factors; a larger friction factor means a more attractive trip, so multiply."
+        },
+        {
+          "label": "B",
+          "text": "375 trips",
+          "correct": false,
+          "rationale": "This ignores the friction factors and splits the trips by attractions alone."
+        },
+        {
+          "label": "C",
+          "text": "455 trips",
+          "correct": false,
+          "rationale": "This is the trip to zone 3."
+        },
+        {
+          "label": "D",
+          "text": "545 trips",
+          "correct": true,
+          "rationale": "T₁₂ = P₁A₂F₁₂/ΣAⱼF₁ⱼ = 1,000(300)(40)/[300(40) + 500(20)] = 1,000(12,000/22,000) = 545."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0023",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Transportation planning",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "In a binary logit mode-choice model, the utility of auto is −1.2 and the utility of bus is −2.0. The probability of choosing the bus is most nearly:",
+      "explanation": "\\[P(\\text{bus}) = \\frac{e^{U_b}}{e^{U_a} + e^{U_b}} = \\frac{e^{-2.0}}{e^{-1.2} + e^{-2.0}} = \\frac{0.135}{0.301 + 0.135} = 0.310\\]\n\nOnly the difference in utilities matters: \\(P(\\text{bus}) = 1/(1 + e^{U_a - U_b}) = 1/(1 + e^{0.8})\\).",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.135",
+          "correct": false,
+          "rationale": "This is e^U for bus alone, without dividing by the sum over both modes."
+        },
+        {
+          "label": "B",
+          "text": "0.310",
+          "correct": true,
+          "rationale": "P(bus) = e^(−2.0)/[e^(−1.2) + e^(−2.0)] = 0.135/(0.301 + 0.135) = 0.310."
+        },
+        {
+          "label": "C",
+          "text": "0.375",
+          "correct": false,
+          "rationale": "This divides the utilities directly; the logit model uses their exponentials."
+        },
+        {
+          "label": "D",
+          "text": "0.690",
+          "correct": false,
+          "rationale": "This is the probability of choosing auto."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0024",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Transportation planning",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "A 4.2 mi highway segment with an ADT of 18,000 vehicles had 36 crashes in 5 years. The crash rate per 100 million vehicle-miles traveled is most nearly:",
+      "explanation": "\\[R = \\frac{N(10^8)}{(ADT)(365)(Y)(L)} = \\frac{36(10^8)}{18{,}000(365)(5)(4.2)} = 26.1\\ \\text{crashes per 100 million VMT}\\]\n\nFor an intersection, use the entering vehicles and no length: \\(R = N(10^6)/[(ADT)(365)(Y)]\\) per million entering vehicles.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "0.261",
+          "correct": false,
+          "rationale": "This is the rate per million VMT; the question asks per 100 million."
+        },
+        {
+          "label": "B",
+          "text": "26.1",
+          "correct": true,
+          "rationale": "R = 36(10⁸)/[18,000(365)(5)(4.2)] = 26.1 crashes per 100 million VMT."
+        },
+        {
+          "label": "C",
+          "text": "110",
+          "correct": false,
+          "rationale": "This leaves out the segment length; a segment rate is per vehicle-mile."
+        },
+        {
+          "label": "D",
+          "text": "9,520",
+          "correct": false,
+          "rationale": "This leaves out the 365 days per year."
+        }
+      ]
+    },
+    {
+      "id": "TRAN-0025",
+      "section": "FEC",
+      "domain": "TRAN",
+      "skill": "Transportation planning",
+      "difficulty_score": 3,
+      "difficulty": "E",
+      "answer_type": "MCQ",
+      "stem": "An intersection averages 30 crashes per year. Two countermeasures are installed, with crash modification factors of 0.80 and 0.90. Assuming their effects are independent, the expected crashes per year afterward are most nearly:",
+      "explanation": "\\[N_{after} = N_{before} \\times CMF_1 \\times CMF_2 = 30(0.80)(0.90) = 21.6\\ \\text{crashes/yr}\\]\n\nThe combined CMF is 0.72, a 28% reduction, less than the 30% you'd get by adding.",
+      "choices": [
+        {
+          "label": "A",
+          "text": "8.4 crashes/yr",
+          "correct": false,
+          "rationale": "This is the number of crashes prevented, not the number expected afterward."
+        },
+        {
+          "label": "B",
+          "text": "21.0 crashes/yr",
+          "correct": false,
+          "rationale": "This adds the 20% and 10% reductions; CMFs multiply."
+        },
+        {
+          "label": "C",
+          "text": "21.6 crashes/yr",
+          "correct": true,
+          "rationale": "N = 30(0.80)(0.90) = 21.6 crashes/yr."
+        },
+        {
+          "label": "D",
+          "text": "25.5 crashes/yr",
+          "correct": false,
+          "rationale": "This averages the CMFs; they multiply."
+        }
+      ]
+    }
+  ]
+}

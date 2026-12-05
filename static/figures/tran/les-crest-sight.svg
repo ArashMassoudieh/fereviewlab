@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 220" width="520" height="220">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="520" height="220" fill="#fff"/>
+<path d="M40,170 Q260,60 480,170" class="o" style="fill:none"/>
+<line x1="110" y1="108.56818181818184" x2="410" y2="120.56818181818184" class="dash"/>
+<line x1="110" y1="140.56818181818184" x2="110" y2="108.56818181818184" class="thin"/>
+<circle cx="110.0" cy="108.6" r="3.5" style="fill:#111"/>
+<polygon points="404,140.56818181818184 416,140.56818181818184 416,120.56818181818184 404,120.56818181818184" class="thin" style="fill:#555"/>
+<line x1="92" y1="108.56818181818184" x2="92" y2="140.56818181818184" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="84" y="129.56818181818184" text-anchor="end">h₁ = 3.5 ft</text>
+<line x1="430" y1="120.56818181818184" x2="430" y2="140.56818181818184" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="438" y="135.56818181818184" text-anchor="start">h₂ = 2.0 ft</text>
+<line x1="110" y1="70" x2="410" y2="70" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="260.0" y="63" text-anchor="middle">S (sight distance)</text>
+<line x1="110" y1="76" x2="110" y2="102.56818181818184" class="dim"/>
+<line x1="410" y1="76" x2="410" y2="114.56818181818184" class="dim"/>
+<text x="260" y="200" text-anchor="middle" class="s">crest vertical curve</text>
+</svg>

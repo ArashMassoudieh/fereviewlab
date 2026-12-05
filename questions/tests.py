@@ -117,6 +117,7 @@ def test_import_rejects_bad_difficulty_score(bad):
     ("SURV", "surv_batch1.json", 25),
     ("STR", "str_batch1.json", 25),
     ("GEO", "geo_batch1.json", 25),
+    ("TRAN", "tran_batch1.json", 25),
 ])
 @pytest.mark.django_db
 def test_subject_bank_matches_the_fe_taxonomy(domain, filename, count):

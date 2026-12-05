@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 270" width="500" height="270">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="500" height="270" fill="#fff"/>
+<polygon points="60,210 440,157 440,171 60,224" class="o" style="fill:#d9d9d9"/>
+<g transform="rotate(-7.94 250 183.5)"><rect x="205" y="143.5" width="90" height="34" class="o" style="fill:#fff"/><circle cx="222" cy="177.5" r="6" class="o" style="fill:#555"/><circle cx="278" cy="177.5" r="6" class="o" style="fill:#555"/></g>
+<circle cx="247.2" cy="163.7" r="3" style="fill:#111"/>
+<line x1="247.23726847095745" y1="163.69173620686473" x2="247.23726847095745" y2="243.69173620686473" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="255.23726847095745" y="241.69173620686473" text-anchor="start">W</text>
+<line x1="247.23726847095745" y1="163.69173620686473" x2="367.2372684709575" y2="163.69173620686473" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="343.2372684709575" y="153.69173620686473" text-anchor="start">mV²/R</text>
+<line x1="60" y1="210" x2="170" y2="210" class="dash"/>
+<path d="M140,210 A80,80 0 0,0 139.2,198.9" class="thin" style="fill:none"/>
+<text x="152" y="208" text-anchor="start">θ</text>
+<text x="290" y="250" text-anchor="start" class="s">e = tan θ (rise/run of the pavement)</text>
+<text x="290" y="220" text-anchor="start" class="s">side friction f acts along the pavement</text>
+<line x1="150" y1="60" x2="70" y2="60" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="160" y="65" text-anchor="start" class="s">to center of curve</text>
+</svg>

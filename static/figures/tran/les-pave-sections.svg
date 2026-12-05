@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" width="680" height="250">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="680" height="250" fill="#fff"/>
+<rect x="60" y="40" width="230" height="30" style="fill:#5b5b5b;stroke:none"/>
+<rect x="60" y="70" width="230" height="50" style="fill:#d8cfbd;stroke:none"/>
+<rect x="60" y="120" width="230" height="60" style="fill:#e8e0cc;stroke:none"/>
+<rect x="60" y="180" width="230" height="50" style="fill:#efe6d2;stroke:none"/>
+<rect x="60" y="40" width="230" height="190" fill="none" class="o" style="fill:none"/>
+<line x1="60" y1="70" x2="290" y2="70" class="o"/>
+<line x1="60" y1="120" x2="290" y2="120" class="o"/>
+<line x1="60" y1="180" x2="290" y2="180" class="o"/>
+<text x="175" y="60" text-anchor="middle" style="fill:#fff">asphalt surface: a₁, D₁</text>
+<text x="175" y="100" text-anchor="middle">granular base: a₂, D₂, m₂</text>
+<text x="175" y="155" text-anchor="middle">subbase: a₃, D₃, m₃</text>
+<text x="175" y="210" text-anchor="middle">subgrade: resilient modulus</text>
+<text x="60" y="26" text-anchor="start">Flexible</text>
+<rect x="400" y="40" width="230" height="45" style="fill:#d9d9d9;stroke:none"/>
+<rect x="400" y="85" width="230" height="35" style="fill:#d8cfbd;stroke:none"/>
+<rect x="400" y="120" width="230" height="110" style="fill:#efe6d2;stroke:none"/>
+<rect x="400" y="40" width="230" height="190" fill="none" class="o" style="fill:none"/>
+<line x1="400" y1="85" x2="630" y2="85" class="o"/>
+<line x1="400" y1="120" x2="630" y2="120" class="o"/>
+<line x1="550" y1="40" x2="550" y2="85" class="dash"/>
+<text x="475" y="67" text-anchor="middle">PCC slab, D</text>
+<text x="590" y="67" text-anchor="middle" class="s">joint</text>
+<text x="515" y="107" text-anchor="middle" class="s">base</text>
+<text x="515" y="180" text-anchor="middle">subgrade: modulus of reaction k</text>
+<text x="400" y="26" text-anchor="start">Rigid</text>
+<line x1="175" y1="4" x2="175" y2="38" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="475" y1="4" x2="475" y2="38" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+</svg>

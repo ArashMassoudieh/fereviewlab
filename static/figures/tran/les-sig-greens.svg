@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 305" width="560" height="305">
+
+<style>
+  .o { fill: none; stroke: #111; stroke-width: 1.6; }
+  .thin { fill: none; stroke: #111; stroke-width: 1; }
+  .dash { fill: none; stroke: #111; stroke-width: 1.1; stroke-dasharray: 7 4; }
+  .dim { fill: none; stroke: #111; stroke-width: 0.9; }
+  text { font-family: Arial, Helvetica, sans-serif; font-size: 14px; fill: #111; }
+  text.i { font-style: italic; }
+  text.s { font-size: 12px; }
+</style>
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <path d="M0,1 L10,5 L0,9 z" fill="#111"/>
+  </marker>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#111" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect x="0" width="560" height="305" fill="#fff"/>
+<rect x="94" y="80" width="348" height="150" fill="#e6f2e6" class="thin" style="fill:#e6f2e6"/>
+<line x1="70" y1="230" x2="526" y2="230" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="70" y1="230" x2="70" y2="40" stroke="#111" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 70 230 C 88.0 230 94 80 118 80 L 430 80 C 454 80 466 230 478 230" style="fill:none;stroke:#2f6db5;stroke-width:2.0"/>
+<text x="64" y="84" text-anchor="end" class="i">s</text>
+<line x1="66" y1="80" x2="70" y2="80" class="thin"/>
+<text x="262" y="130" text-anchor="middle" class="s">effective green g</text>
+<text x="262" y="148" text-anchor="middle" class="s">(area = s × g)</text>
+<text x="286" y="70" text-anchor="middle" class="s">discharge at saturation flow s</text>
+<line x1="70" y1="252" x2="430" y2="252" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="250.0" y="270" text-anchor="middle">G</text>
+<line x1="430" y1="252" x2="478" y2="252" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="454.0" y="270" text-anchor="middle"></text>
+<text x="454" y="270" text-anchor="middle" class="s">Y</text>
+<line x1="70" y1="230" x2="70" y2="256" class="thin"/>
+<line x1="430" y1="230" x2="430" y2="256" class="thin"/>
+<line x1="478" y1="230" x2="478" y2="256" class="thin"/>
+<text x="100" y="214" text-anchor="start" class="s">l₁</text>
+<text x="450" y="214" text-anchor="end" class="s">l₂</text>
+<text x="526" y="222" text-anchor="end" class="s">time</text>
+<text x="64" y="48" text-anchor="end" class="s">flow</text>
+<text x="298" y="292" text-anchor="middle" class="s">g = G + Y − tL, with lost time tL = l₁ + l₂</text>
+</svg>
