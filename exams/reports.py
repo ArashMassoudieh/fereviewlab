@@ -66,8 +66,10 @@ class SkillRow:
         return DOMAINS.get(self.domain, self.domain)
 
 
-def graded_items(domain=None, since=None):
-    items = AttemptItem.objects.filter(attempt__submitted_at__isnull=False, attempt__user__is_staff=False)
+def graded_items(domain=None, since=None, users=None):
+    """Answers from submitted attempts: by the given users, or by all non-staff users when users is None."""
+    items = AttemptItem.objects.filter(attempt__submitted_at__isnull=False)
+    items = items.filter(attempt__user__in=users) if users is not None else items.filter(attempt__user__is_staff=False)
     if domain:
         items = items.filter(question__domain=domain)
     if since:
@@ -75,9 +77,9 @@ def graded_items(domain=None, since=None):
     return items
 
 
-def question_report(domain=None, since=None, sort="hardest", min_seen=1):
+def question_report(domain=None, since=None, sort="hardest", min_seen=1, users=None):
     """Per-question rows (with the answer each student picked) and per-subtopic totals."""
-    items = graded_items(domain, since)
+    items = graded_items(domain, since, users)
     totals = {
         row["question_id"]: row
         for row in items.values("question_id").annotate(seen=Count("id"), correct=Count("id", filter=Q(is_correct=True)))
@@ -99,3 +101,30 @@ def question_report(domain=None, since=None, sort="hardest", min_seen=1):
     students = items.values("attempt__user").distinct().count()
     attempts = items.values("attempt").distinct().count()
     return {"rows": rows, "skills": skills, "students": students, "attempts": attempts}
+
+
+SORT_CHOICES = [("hardest", "Lowest % correct"), ("easiest", "Highest % correct"), ("most_seen", "Most answered"), ("id", "Question ID")]
+
+
+def report_view_context(params, users=None):
+    """Read the report filters from a GET query and build the page context (shared by staff and instructors)."""
+    from datetime import date
+
+    domain = params.get("subject") or ""
+    domain = domain if domain in DOMAINS else ""
+    try:
+        since = date.fromisoformat(params.get("since", ""))
+    except ValueError:
+        since = None
+    sort = params.get("sort") if params.get("sort") in SORTS else "hardest"
+    try:
+        min_seen = max(1, int(params.get("min_seen", 1)))
+    except ValueError:
+        min_seen = 1
+    report = question_report(domain or None, since, sort, min_seen, users)
+    subjects = Question.objects.values_list("domain", flat=True).distinct()
+    return {
+        **report,
+        "subjects": sorted(((d, DOMAINS[d]) for d in set(subjects) if d in DOMAINS), key=lambda s: s[1]),
+        "subject": domain, "since": since, "sort": sort, "min_seen": min_seen, "sorts": SORT_CHOICES,
+    }

@@ -164,3 +164,50 @@ def test_empty_class_page(client, instructor, course):
     client.force_login(instructor)
     content = client.get(reverse("classes:detail", args=[course.pk])).content.decode()
     assert "No one has joined yet" in content
+
+
+# ---------- Class question report ----------
+
+def test_class_report_counts_only_this_classes_students(client, instructor, course, roster):
+    client.force_login(instructor)
+    response = client.get(reverse("classes:report", args=[course.pk]), {"subject": "FLM"})
+    assert response.status_code == 200
+    ctx = response.context
+    # ace (2 tests) and bea (1 test); not cal (no tests), the invited-only student, or the outsider
+    assert ctx["students"] == 2 and ctx["attempts"] == 3
+    # Questions are picked adaptively, so check totals: 3 quizzes x 10 answers, ace's 20 all right, bea's 10 all wrong.
+    assert sum(r.seen for r in ctx["rows"]) == 30
+    assert sum(r.correct for r in ctx["rows"]) == 20
+    content = response.content.decode()
+    assert "Class report: CE 401" in content
+    assert "/admin/" not in content  # instructors aren't staff, so no admin links
+
+
+def test_class_report_filters_still_work(client, instructor, course, roster):
+    client.force_login(instructor)
+    url = reverse("classes:report", args=[course.pk])
+    assert client.get(url, {"subject": "WRE"}).context["rows"] == []
+    assert client.get(url, {"min_seen": "4"}).context["rows"] == []
+    assert client.get(url, {"since": "2999-01-01"}).context["rows"] == []
+
+
+def test_empty_class_report(client, instructor, course):
+    client.force_login(instructor)
+    response = client.get(reverse("classes:report", args=[course.pk]))
+    assert response.context["rows"] == [] and response.context["students"] == 0
+
+
+def test_class_report_is_private(client, course, roster):
+    url = reverse("classes:report", args=[course.pk])
+    client.force_login(make_user("otherprof", is_instructor=True))
+    assert client.get(url).status_code == 404
+    client.force_login(roster["ace"])
+    assert client.get(url).status_code == 403
+
+
+def test_staff_report_is_unchanged(client, course, roster):
+    staff = User.objects.create_user("boss", "boss@example.com", "pw-for-tests-123", is_staff=True)
+    client.force_login(staff)
+    response = client.get(reverse("exams:class_report"), {"subject": "FLM"})
+    assert response.context["students"] == 4  # every non-staff student: ace, bea, pending, outsider
+    assert "course" not in response.context

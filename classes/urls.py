@@ -10,6 +10,7 @@ urlpatterns = [
     path("<int:pk>/", views.course_detail, name="detail"),
     path("<int:pk>/invite/", views.invite, name="invite"),
     path("<int:pk>/progress.csv", views.export_csv, name="export_csv"),
+    path("<int:pk>/report/", views.class_report, name="report"),
     path("<int:pk>/students/<int:student_id>/", views.student_detail, name="student"),
     path("<int:pk>/students/<int:enrollment_id>/resend/", views.resend, name="resend"),
     path("<int:pk>/students/<int:enrollment_id>/remove/", views.remove, name="remove"),

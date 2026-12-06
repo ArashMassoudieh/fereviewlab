@@ -1,10 +1,16 @@
 {% extends "base.html" %}
 {% load content static %}
-{% block title %}Class report · {{ site.site_name }}{% endblock %}
+{% block title %}{% if course %}Class report · {{ course.name }}{% else %}Class report{% endif %} · {{ site.site_name }}{% endblock %}
 {% block extra_head %}{% include "katex.html" %}{% endblock %}
 {% block content %}
-  <h1>Class report</h1>
-  <p class="muted">How students did on each question, from submitted quizzes only. Staff accounts are left out, so trying a quiz yourself doesn't change the numbers.</p>
+  {% if course %}
+    <p class="muted"><a href="{% url 'classes:list' %}">My classes</a> › <a href="{% url 'classes:detail' course.pk %}">{{ course.name }}</a></p>
+    <h1>Class report: {{ course.name }}</h1>
+    <p class="muted">How the students who joined this class did on each question, from their submitted tests and quizzes. Use it to see which topics and mistakes to go over in class.</p>
+  {% else %}
+    <h1>Class report</h1>
+    <p class="muted">How students did on each question, from submitted quizzes only. Staff accounts are left out, so trying a quiz yourself doesn't change the numbers.</p>
+  {% endif %}
 
   <form method="get" class="report-filters">
     <label>Subject
@@ -55,7 +61,7 @@
         <tbody>
           {% for r in rows %}
             <tr>
-              <td class="nowrap"><a href="{% url 'admin:questions_question_change' r.question.pk %}">{{ r.question.external_id }}</a></td>
+              <td class="nowrap">{% if user.is_staff %}<a href="{% url 'admin:questions_question_change' r.question.pk %}">{{ r.question.external_id }}</a>{% else %}{{ r.question.external_id }}{% endif %}</td>
               <td>{{ r.question.skill }}</td>
               <td>{{ r.seen }}</td>
               <td><span class="pill {% if r.percent >= 70 %}good{% elif r.percent < 50 %}bad{% else %}skip{% endif %}">{{ r.percent }}%</span></td>

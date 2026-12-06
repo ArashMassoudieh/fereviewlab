@@ -97,6 +97,16 @@ def export_csv(request, pk):
 
 
 @instructor_required
+def class_report(request, pk):
+    """The question-by-question report, limited to students who joined this class."""
+    from exams.reports import report_view_context
+
+    course = _own_course(request, pk)
+    context = report_view_context(request.GET, users=visible_students(request.user, course))
+    return render(request, "exams/class_report.html", {**context, "course": course})
+
+
+@instructor_required
 def student_detail(request, pk, student_id):
     """One student's progress, read-only. Only for students who joined this instructor's class."""
     from exams.models import Attempt

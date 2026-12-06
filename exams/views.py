@@ -238,28 +238,6 @@ def report(request, attempt_id):
 @staff_member_required
 def class_report(request):
     """How students did on each question and subtopic, to see what to review in class."""
-    from datetime import date
+    from .reports import report_view_context
 
-    from questions.models import DOMAINS
-
-    from .reports import SORTS, question_report
-
-    domain = request.GET.get("subject") or ""
-    domain = domain if domain in DOMAINS else ""
-    try:
-        since = date.fromisoformat(request.GET.get("since", ""))
-    except ValueError:
-        since = None
-    sort = request.GET.get("sort") if request.GET.get("sort") in SORTS else "hardest"
-    try:
-        min_seen = max(1, int(request.GET.get("min_seen", 1)))
-    except ValueError:
-        min_seen = 1
-    report = question_report(domain or None, since, sort, min_seen)
-    subjects = Question.objects.values_list("domain", flat=True).distinct()
-    return render(request, "exams/class_report.html", {
-        **report,
-        "subjects": sorted(((d, DOMAINS[d]) for d in set(subjects) if d in DOMAINS), key=lambda s: s[1]),
-        "subject": domain, "since": since, "sort": sort, "min_seen": min_seen,
-        "sorts": [("hardest", "Lowest % correct"), ("easiest", "Highest % correct"), ("most_seen", "Most answered"), ("id", "Question ID")],
-    })
+    return render(request, "exams/class_report.html", report_view_context(request.GET))

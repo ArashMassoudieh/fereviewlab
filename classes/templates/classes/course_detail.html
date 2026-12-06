@@ -5,7 +5,8 @@
   <div class="page-head">
     <h1>{{ course.name }}</h1>
     <div class="form-actions" style="margin:0">
-      {% if summaries %}<a class="btn secondary" href="{% url 'classes:export_csv' course.pk %}">Download CSV</a>{% endif %}
+      {% if summaries %}<a class="btn secondary" href="{% url 'classes:report' course.pk %}">Question report</a>
+        <a class="btn secondary" href="{% url 'classes:export_csv' course.pk %}">Download CSV</a>{% endif %}
       {% if course.is_active %}<a class="btn" href="{% url 'classes:invite' course.pk %}">Invite students</a>{% endif %}
     </div>
   </div>
