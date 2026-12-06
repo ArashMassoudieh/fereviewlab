@@ -38,6 +38,7 @@ INSTALLED_APPS = [
     "questions",
     "exams",
     "lessons",
+    "classes",
 ]
 
 MIDDLEWARE = [

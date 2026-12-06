@@ -1,0 +1,118 @@
+"""Instructor classes: a course, the students invited to it, and who has joined.
+
+Privacy rule: an instructor sees a student's progress only after the student
+accepts an invitation (or joins with the class code). Matching an email alone
+never links a student to a class, so typing someone's address can't expose
+their scores. Every instructor-facing query goes through visible_students().
+"""
+
+import secrets
+
+from django.conf import settings
+from django.db import models
+from django.utils import timezone
+
+from exams.catalog import EXAMS
+
+# No 0/O or 1/I/L, so codes read cleanly off a slide.
+JOIN_CODE_ALPHABET = "ABCDEFGHJKMNPQRSTUVWXYZ23456789"
+JOIN_CODE_LENGTH = 6
+
+
+def new_join_code():
+    return "".join(secrets.choice(JOIN_CODE_ALPHABET) for _ in range(JOIN_CODE_LENGTH))
+
+
+def new_invite_token():
+    return secrets.token_urlsafe(24)
+
+
+class CourseQuerySet(models.QuerySet):
+    def taught_by(self, user):
+        if not (user.is_authenticated and user.is_instructor):
+            return self.none()
+        return self.filter(instructor=user)
+
+
+class Course(models.Model):
+    instructor = models.ForeignKey(
+        settings.AUTH_USER_MODEL, related_name="courses_taught", on_delete=models.CASCADE,
+        limit_choices_to={"is_instructor": True},
+    )
+    name = models.CharField(max_length=120, help_text='For example "CE 401, Spring 2027".')
+    exam = models.CharField(max_length=10, choices=[(code, e.test_name) for code, e in EXAMS.items()], default="FE")
+    join_code = models.CharField(max_length=JOIN_CODE_LENGTH, unique=True, default=new_join_code)
+    is_active = models.BooleanField(default=True, help_text="Archived classes stay readable but take no new students.")
+    created_at = models.DateTimeField(default=timezone.now)
+
+    objects = CourseQuerySet.as_manager()
+
+    class Meta:
+        ordering = ("-created_at",)
+
+    def __str__(self):
+        return self.name
+
+    def active_enrollments(self):
+        return self.enrollments.filter(status=Enrollment.Status.ACTIVE).select_related("student")
+
+
+class Enrollment(models.Model):
+    class Status(models.TextChoices):
+        INVITED = "invited", "Invited"
+        ACTIVE = "active", "Joined"
+        REMOVED = "removed", "Removed"
+
+    course = models.ForeignKey(Course, related_name="enrollments", on_delete=models.CASCADE)
+    email = models.EmailField(help_text="The address the invitation went to (stored lowercase).")
+    student = models.ForeignKey(
+        settings.AUTH_USER_MODEL, related_name="enrollments", on_delete=models.CASCADE,
+        null=True, blank=True, help_text="Set when the student accepts.",
+    )
+    status = models.CharField(max_length=10, choices=Status.choices, default=Status.INVITED)
+    token = models.CharField(max_length=64, unique=True, default=new_invite_token, editable=False)
+    invited_at = models.DateTimeField(default=timezone.now)
+    accepted_at = models.DateTimeField(null=True, blank=True)
+
+    class Meta:
+        ordering = ("email",)
+        constraints = [
+            models.UniqueConstraint(fields=["course", "email"], name="unique_enrollment_email"),
+            models.UniqueConstraint(
+                fields=["course", "student"], condition=models.Q(student__isnull=False),
+                name="unique_enrollment_student",
+            ),
+        ]
+
+    def __str__(self):
+        return f"{self.email} in {self.course}"
+
+    def save(self, *args, **kwargs):
+        self.email = self.email.strip().lower()
+        super().save(*args, **kwargs)
+
+    def accept(self, user):
+        """Link the student who opened the invitation and let the instructor see their progress."""
+        if self.status != self.Status.INVITED:
+            raise ValueError("This invitation is no longer open.")
+        self.student = user
+        self.status = self.Status.ACTIVE
+        self.accepted_at = timezone.now()
+        self.save(update_fields=["student", "status", "accepted_at"])
+
+    def remove(self):
+        """Stop sharing (student leaves, or instructor drops them). Keeps the row so it isn't re-invited by accident."""
+        self.status = self.Status.REMOVED
+        self.save(update_fields=["status"])
+
+
+def visible_students(instructor, course=None):
+    """The students whose progress this instructor may see: joined, not removed, in a class they teach."""
+    from accounts.models import User
+
+    courses = Course.objects.taught_by(instructor)
+    if course is not None:
+        courses = courses.filter(pk=course.pk)
+    return User.objects.filter(
+        enrollments__course__in=courses, enrollments__status=Enrollment.Status.ACTIVE,
+    ).distinct()

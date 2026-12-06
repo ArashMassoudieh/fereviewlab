@@ -11,9 +11,9 @@ from .models import User
 
 @admin.register(User)
 class SATUserAdmin(UserAdmin):
-    fieldsets = UserAdmin.fieldsets + (("FE Review Lab", {"fields": ("is_content_editor",)}),)
+    fieldsets = UserAdmin.fieldsets + (("FE Review Lab", {"fields": ("is_content_editor", "is_instructor")}),)
     list_display = ("username", "first_name", "email", "date_joined", "last_login", "tests_finished", "is_staff")
-    list_filter = ("is_staff", "is_active", "date_joined", "last_login")
+    list_filter = ("is_staff", "is_instructor", "is_active", "date_joined", "last_login")
     ordering = ("-date_joined",)
     actions = ["export_csv"]
 

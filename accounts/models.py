@@ -10,3 +10,7 @@ class User(AbstractUser):
         default=False,
         help_text="Can add and edit questions in the question bank.",
     )
+    is_instructor = models.BooleanField(
+        default=False,
+        help_text="Can create classes, invite students, and see the progress of students who join.",
+    )
