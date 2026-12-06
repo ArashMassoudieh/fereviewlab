@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Invite students · {{ course.name }} · {{ site.site_name }}{% endblock %}
+{% block content %}
+  <p class="muted"><a href="{% url 'classes:list' %}">My classes</a> › <a href="{% url 'classes:detail' course.pk %}">{{ course.name }}</a></p>
+  <div class="card invite-form">
+    <h1>Invite students to {{ course.name }}</h1>
+    <p class="muted">Each student gets an email with a link to join. You'll see their progress once they accept. You can check the list before anything is sent.</p>
+    <form method="post" enctype="multipart/form-data">
+      {% csrf_token %}
+      <input type="hidden" name="step" value="preview">
+      {{ form.non_field_errors }}
+      {{ form.as_p }}
+      <button class="btn" type="submit">Check the list</button>
+    </form>
+  </div>
+{% endblock %}

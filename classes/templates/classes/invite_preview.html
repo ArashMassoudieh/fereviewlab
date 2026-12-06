@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}Check invitations · {{ course.name }} · {{ site.site_name }}{% endblock %}
+{% block content %}
+  <p class="muted"><a href="{% url 'classes:list' %}">My classes</a> › <a href="{% url 'classes:detail' course.pk %}">{{ course.name }}</a></p>
+  <h1>Check the list</h1>
+
+  {% if too_many %}<ul class="messages"><li class="error">That's more than {{ max_emails }} addresses. Only the first {{ max_emails }} are included; invite the rest in another batch.</li></ul>{% endif %}
+
+  {% if plan.sending %}
+    <h2>Will be invited ({{ plan.sending|length }})</h2>
+    <ul class="email-list">
+      {% for a in plan.to_invite %}<li>{{ a }}</li>{% endfor %}
+      {% for a in plan.to_reinvite %}<li>{{ a }} <span class="muted">(removed earlier; will be invited again)</span></li>{% endfor %}
+    </ul>
+  {% else %}
+    <p>Nobody new to invite.</p>
+  {% endif %}
+
+  {% if parsed.invalid %}
+    <h2>Not valid email addresses ({{ parsed.invalid|length }})</h2>
+    <p class="muted">These are left out. Fix them and invite them separately.</p>
+    <ul class="email-list bad">{% for a in parsed.invalid %}<li>{{ a }}</li>{% endfor %}</ul>
+  {% endif %}
+
+  {% if plan.already_joined or plan.already_invited or parsed.repeats or plan.yourself %}
+    <h2>Skipped</h2>
+    <ul class="email-list muted">
+      {% for a in plan.already_joined %}<li>{{ a }} (already joined)</li>{% endfor %}
+      {% for a in plan.already_invited %}<li>{{ a }} (already invited; use Resend on the class page)</li>{% endfor %}
+      {% if parsed.repeats %}<li>{{ parsed.repeats }} address{{ parsed.repeats|pluralize:"es" }} listed more than once</li>{% endif %}
+      {% if plan.yourself %}<li>Your own address</li>{% endif %}
+    </ul>
+  {% endif %}
+
+  <div class="form-actions">
+    {% if plan.sending %}
+      <form method="post">
+        {% csrf_token %}
+        <input type="hidden" name="step" value="send">
+        <input type="hidden" name="confirmed" value="{{ confirmed }}">
+        <button class="btn" type="submit">Send {{ plan.sending|length }} invitation{{ plan.sending|length|pluralize }}</button>
+      </form>
+    {% endif %}
+    <a class="btn secondary" href="{% url 'classes:invite' course.pk %}">Start over</a>
+  </div>
+{% endblock %}

@@ -1,0 +1,16 @@
+{% autoescape off %}Hi,
+
+{{ instructor }} has invited you to join {{ course.name }} on {{ site_name }}, a free review site for the {{ test_name }} exam.
+
+To join, open this link:
+
+{{ link }}
+
+If you don't have an account yet, you can create one from that page. Once you accept, {{ instructor }} will be able to see your practice test scores and progress on {{ site_name }}. Nothing is shared until you accept, and you can leave the class at any time.
+
+If the link doesn't work, go to {{ join_page }} and enter the class code {{ course.join_code }}.
+
+Questions about the class? Just reply to this email; it goes to {{ instructor }}.
+
+{{ site_name }}
+{% endautoescape %}

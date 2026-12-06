@@ -14,6 +14,7 @@ urlpatterns = [
     path("study-plan/", study_plan, name="study_plan"),
     path("subjects/", include("lessons.urls")),
     path("tests/", include("exams.urls")),
+    path("classes/", include("classes.urls")),
     path("accounts/signup/", signup, name="signup"),
     path("accounts/password_reset/", BrandedPasswordResetView.as_view(), name="password_reset"),
     path("accounts/", include("django.contrib.auth.urls")),

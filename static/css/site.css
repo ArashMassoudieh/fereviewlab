@@ -392,3 +392,17 @@ a.subject-title { text-decoration: none; }
   .plan-areas td.why { grid-column: 1 / -1; color: var(--muted); }
   .plan-areas .q-unit { display: inline; }
 }
+
+/* Instructor classes */
+.page-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
+.page-head h1 { margin: 0; }
+.invite-form { max-width: 640px; }
+.invite-form textarea { width: 100%; padding: 8px 10px; border: 1px solid var(--border); border-radius: 6px; font: inherit; }
+.email-list { columns: 2 260px; padding-left: 20px; margin: 0 0 16px; }
+.email-list.bad li { color: var(--bad); }
+.form-actions { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-top: 24px; }
+.form-actions form { margin: 0; }
+.row-actions { display: flex; gap: 14px; justify-content: flex-end; }
+.row-actions form { margin: 0; }
+.linklike.danger { color: var(--bad); }
+.nowrap { white-space: nowrap; }

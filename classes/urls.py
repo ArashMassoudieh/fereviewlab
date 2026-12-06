@@ -1,0 +1,16 @@
+from django.urls import path
+
+from . import views
+
+app_name = "classes"
+
+urlpatterns = [
+    path("", views.course_list, name="list"),
+    path("new/", views.course_create, name="create"),
+    path("<int:pk>/", views.course_detail, name="detail"),
+    path("<int:pk>/invite/", views.invite, name="invite"),
+    path("<int:pk>/students/<int:enrollment_id>/resend/", views.resend, name="resend"),
+    path("<int:pk>/students/<int:enrollment_id>/remove/", views.remove, name="remove"),
+    path("join/", views.join_with_code, name="join_with_code"),
+    path("join/<str:token>/", views.join, name="join"),
+]

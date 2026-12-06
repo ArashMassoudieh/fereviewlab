@@ -100,6 +100,15 @@ class Enrollment(models.Model):
         self.accepted_at = timezone.now()
         self.save(update_fields=["student", "status", "accepted_at"])
 
+    def reopen(self):
+        """Invite again after a removal: a fresh link, and the old student link cleared until they accept."""
+        self.student = None
+        self.status = self.Status.INVITED
+        self.token = new_invite_token()
+        self.invited_at = timezone.now()
+        self.accepted_at = None
+        self.save(update_fields=["student", "status", "token", "invited_at", "accepted_at"])
+
     def remove(self):
         """Stop sharing (student leaves, or instructor drops them). Keeps the row so it isn't re-invited by accident."""
         self.status = self.Status.REMOVED

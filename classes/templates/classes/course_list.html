@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}My classes · {{ site.site_name }}{% endblock %}
+{% block content %}
+  <div class="page-head">
+    <h1>My classes</h1>
+    <a class="btn" href="{% url 'classes:create' %}">New class</a>
+  </div>
+  {% if courses %}
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>Class</th><th>Joined</th><th>Waiting to accept</th><th>Join code</th><th>Created</th></tr></thead>
+        <tbody>
+          {% for c in courses %}
+            <tr>
+              <td><a href="{% url 'classes:detail' c.pk %}">{{ c.name }}</a>{% if not c.is_active %} <span class="pill skip">Archived</span>{% endif %}</td>
+              <td>{{ c.joined }}</td>
+              <td>{{ c.pending }}</td>
+              <td><code>{{ c.join_code }}</code></td>
+              <td>{{ c.created_at|date:"M j, Y" }}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% else %}
+    <div class="card">
+      <p>You don't have any classes yet. Create one, invite your students by email, and you'll see their progress here once they accept.</p>
+      <a class="btn" href="{% url 'classes:create' %}">Create your first class</a>
+    </div>
+  {% endif %}
+{% endblock %}

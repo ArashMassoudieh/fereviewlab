@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% block title %}{{ course.name }} · {{ site.site_name }}{% endblock %}
+{% block content %}
+  <p class="muted"><a href="{% url 'classes:list' %}">My classes</a></p>
+  <div class="page-head">
+    <h1>{{ course.name }}</h1>
+    {% if course.is_active %}<a class="btn" href="{% url 'classes:invite' course.pk %}">Invite students</a>{% endif %}
+  </div>
+  <div class="stat-row">
+    <div class="stat-tile"><div class="stat-label">Joined</div><div class="stat-value">{{ counts.active }}</div></div>
+    <div class="stat-tile"><div class="stat-label">Waiting to accept</div><div class="stat-value">{{ counts.invited }}</div></div>
+    <div class="stat-tile"><div class="stat-label">Class code</div><div class="stat-value"><code>{{ course.join_code }}</code></div>
+      <div class="muted small">Students without an invitation can join with this code.</div></div>
+  </div>
+
+  {% if enrollments %}
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>Email</th><th>Student</th><th>Status</th><th>Invited</th><th></th></tr></thead>
+        <tbody>
+          {% for e in enrollments %}
+            <tr>
+              <td>{{ e.email }}</td>
+              <td>{% if e.student %}{{ e.student.get_full_name|default:e.student.first_name|default:e.student.username }}{% else %}<span class="muted">—</span>{% endif %}</td>
+              <td>
+                {% if e.status == Status.ACTIVE %}<span class="pill good">Joined {{ e.accepted_at|date:"M j" }}</span>
+                {% elif e.status == Status.INVITED %}<span class="pill skip">Invited</span>
+                {% else %}<span class="pill bad">Removed</span>{% endif %}
+              </td>
+              <td class="nowrap">{{ e.invited_at|date:"M j, Y" }}</td>
+              <td class="row-actions">
+                {% if e.status == Status.INVITED %}
+                  <form method="post" action="{% url 'classes:resend' course.pk e.pk %}">{% csrf_token %}<button class="linklike" type="submit">Resend</button></form>
+                {% endif %}
+                {% if e.status != Status.REMOVED %}
+                  <form method="post" action="{% url 'classes:remove' course.pk e.pk %}"
+                        onsubmit="return confirm('{% if e.status == Status.INVITED %}Cancel the invitation for {{ e.email|escapejs }}?{% else %}Remove {{ e.email|escapejs }} from this class? You will no longer see their progress.{% endif %}')">
+                    {% csrf_token %}<button class="linklike danger" type="submit">{% if e.status == Status.INVITED %}Cancel{% else %}Remove{% endif %}</button>
+                  </form>
+                {% endif %}
+              </td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="muted small">You see a student's progress only after they accept. Students who haven't accepted see nothing shared.</p>
+  {% else %}
+    <div class="card">
+      <p>No students yet.</p>
+      {% if course.is_active %}<a class="btn" href="{% url 'classes:invite' course.pk %}">Invite students</a>{% endif %}
+    </div>
+  {% endif %}
+{% endblock %}

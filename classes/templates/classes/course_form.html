@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}New class · {{ site.site_name }}{% endblock %}
+{% block content %}
+  <p class="muted"><a href="{% url 'classes:list' %}">My classes</a></p>
+  <div class="card narrow">
+    <h1>New class</h1>
+    <form method="post">
+      {% csrf_token %}
+      {{ form.as_p }}
+      <button class="btn" type="submit">Create class</button>
+    </form>
+  </div>
+{% endblock %}
