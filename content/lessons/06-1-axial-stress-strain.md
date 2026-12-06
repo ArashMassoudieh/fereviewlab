@@ -1,7 +1,7 @@
 ---
 {"slug": "mechanics-1-axial", "domain": "MOM", "part": 1,
  "title": "Stress, Strain, and Axial Loading",
- "summary": "Part 1 of the six-part Mechanics of Materials module: normal, shear and bearing stress, strain and Hooke's law, axial deformation, thermal stress, and statically indeterminate bars.",
+ "summary": "The six-part Mechanics of Materials module: axial loading, torsion, shear and moment diagrams, beam stresses, deflection and columns, and combined stress. Part 1 covers normal, shear and bearing stress, strain and Hooke's law, axial deformation, thermal stress, and indeterminate bars.",
  "sort_order": 6, "reading_minutes": 20,
  "videos": [
             {"title": "FE exam review: uniaxial loading and deformation", "url": "https://www.youtube.com/watch?v=fejtn_KZIVg", "minutes": 8},

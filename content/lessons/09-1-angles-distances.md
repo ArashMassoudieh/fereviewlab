@@ -1,7 +1,7 @@
 ---
 {"slug": "surveying-1-angles-distances", "domain": "SURV", "part": 1,
  "title": "Angles, Distances, and Trigonometry",
- "summary": "Part 1 of the five-part Surveying module: bearings and azimuths, interior and deflection angles and angle closure, slope distance and zenith angles, tape corrections, and the laws of sines and cosines.",
+ "summary": "The five-part Surveying module: angles and distances, traverses and areas, earthwork, coordinate systems, and leveling. Part 1 covers bearings and azimuths, interior and deflection angles and angle closure, slope distance and zenith angles, tape corrections, and the laws of sines and cosines.",
  "sort_order": 9, "reading_minutes": 24,
  "videos": [
             {"title": "FE Review - Surveying - Angles, Distances and Trigonometry", "url": "https://www.youtube.com/watch?v=TNkSbm4C4SU", "minutes": 10},

@@ -1,7 +1,7 @@
 ---
 {"slug": "mathematics-statistics-1-geometry", "domain": "MTH", "part": 1,
  "title": "Algebra, Trigonometry, and Analytic Geometry",
- "summary": "The six-part Mathematics and Statistics module. Part 1 covers the quadratic formula, logarithms, triangle trigonometry, lines, conic sections, and the areas and volumes you'll use in every other subject.",
+ "summary": "The six-part Mathematics and Statistics module: algebra and geometry, calculus, differential equations, linear algebra, probability, and regression. Part 1 covers the quadratic formula, logarithms, triangle trigonometry, lines, conic sections, and the areas and volumes used in every other subject.",
  "sort_order": 1, "reading_minutes": 20,
  "videos": [
             {"title": "FE practice: straight-line analytic geometry (10 problems)", "url": "https://www.youtube.com/watch?v=VXe9MKN9v58", "minutes": 21},

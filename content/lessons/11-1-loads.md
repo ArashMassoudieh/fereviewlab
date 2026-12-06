@@ -1,7 +1,7 @@
 ---
 {"slug": "structures-1-loads", "domain": "STR", "part": 1,
  "title": "Loads, Load Combinations, and Load Paths",
- "summary": "Part 1 of the six-part Structural Engineering module: dead, live, snow, wind and seismic loads, LRFD and ASD load combinations, tributary areas and load paths, live load reduction, and influence lines for moving loads.",
+ "summary": "The six-part Structural Engineering module: loads, determinate analysis, deflections and columns, indeterminate structures, steel design, and concrete design. Part 1 covers design loads, LRFD and ASD load combinations, tributary areas and load paths, live load reduction, and influence lines.",
  "sort_order": 11, "reading_minutes": 22,
  "videos": [
             {"title": "FE Exam Concepts - Structural Engineering - Load Path and Tributary Area", "url": "https://www.youtube.com/watch?v=rUvMwH9Ucqw", "minutes": 3},

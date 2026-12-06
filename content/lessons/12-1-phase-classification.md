@@ -1,7 +1,7 @@
 ---
 {"slug": "geotechnical-1-phase-classification", "domain": "GEO", "part": 1,
  "title": "Phase Relations and Soil Classification",
- "summary": "Part 1 of the six-part Geotechnical Engineering module: the phase diagram, void ratio, porosity, water content, saturation and unit weights, relative density, grain size, Atterberg limits, and USCS and AASHTO classification.",
+ "summary": "The six-part Geotechnical Engineering module: classification, effective stress, consolidation, shear strength and slopes, retaining structures, and foundations. Part 1 covers phase relations, unit weights, relative density, grain size, Atterberg limits, and USCS and AASHTO classification.",
  "sort_order": 12, "reading_minutes": 22,
  "videos": [
             {"title": "FE Civil Geotechnical - Phase Relationships Concepts & Equations", "url": "https://www.youtube.com/watch?v=s1zU3aJwG8g", "minutes": 4},

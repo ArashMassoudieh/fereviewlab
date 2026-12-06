@@ -1,7 +1,7 @@
 ---
 {"slug": "transportation-1-horizontal-curves", "domain": "TRAN", "part": 1,
  "title": "Horizontal Curves and Superelevation",
- "summary": "Part 1 of the six-part Transportation Engineering module: circular curve elements, stationing of the PC and PT, deflection angles, superelevation and side friction, runoff and spirals, and the horizontal sightline offset.",
+ "summary": "The six-part Transportation Engineering module: horizontal curves, vertical curves and sight distance, traffic flow, intersections, pavements, and planning and safety. Part 1 covers circular curve elements, stationing, deflection angles, superelevation, runoff and spirals, and sightline offsets.",
  "sort_order": 13, "reading_minutes": 20,
  "videos": [],
  "quiz": {"name": "Transportation Engineering quiz", "num_questions": 25, "time_limit_minutes": 75,

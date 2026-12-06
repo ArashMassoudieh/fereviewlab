@@ -1,7 +1,7 @@
 ---
 {"slug": "materials-1-concrete", "domain": "MATL", "part": 1,
  "title": "Concrete: Properties and Mix Design",
- "summary": "Part 1 of the four-part Materials module: concrete constituents, w/c ratio and strength, air entrainment, curing and strength gain, modulus and tensile strength, required average strength, and ACI 211 mix design.",
+ "summary": "The four-part Materials module: concrete, aggregates and asphalt, metals and wood, and test methods. Part 1 covers concrete constituents, w/c ratio and strength, air entrainment, curing and strength gain, modulus and tensile strength, required average strength, and ACI 211 mix design.",
  "sort_order": 7, "reading_minutes": 22,
  "videos": [
             {"title": "FE Civil concrete: modulus of elasticity (worked problem)", "url": "https://www.youtube.com/watch?v=LOnECWu44gg", "minutes": 6},

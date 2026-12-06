@@ -1,7 +1,7 @@
 ---
 {"slug": "construction-1-administration-drawings", "domain": "CONS", "part": 1,
  "title": "Project Administration and Drawings",
- "summary": "Part 1 of the four-part Construction Engineering module: delivery methods, contract types, bidding, contract documents, bonds, retainage, changes and delays, liquidated damages, and reading engineering drawings and scales.",
+ "summary": "The four-part Construction Engineering module: project administration, scheduling, estimating and earned value, and operations and safety. Part 1 covers delivery methods, contract types, bidding, contract documents, bonds, retainage, changes and delays, liquidated damages, and drawings.",
  "sort_order": 14, "reading_minutes": 19,
  "videos": [],
  "quiz": {"name": "Construction Engineering quiz", "num_questions": 20, "time_limit_minutes": 50,
