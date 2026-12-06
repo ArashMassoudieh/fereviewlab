@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}Classes · {{ site.site_name }}{% endblock %}
+{% block content %}
+  <h1>Classes</h1>
+  {% if memberships %}
+    <p class="muted">The instructors of these classes can see your practice progress.</p>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>Class</th><th>Instructor</th><th>Joined</th><th></th></tr></thead>
+        <tbody>
+          {% for m in memberships %}
+            <tr>
+              <td>{{ m.course.name }}</td>
+              <td>{{ m.course.instructor.get_full_name|default:m.course.instructor.username }}</td>
+              <td>{{ m.accepted_at|date:"M j, Y" }}</td>
+              <td class="row-actions">
+                <form method="post" action="{% url 'classes:leave' m.pk %}"
+                      onsubmit="return confirm('Leave {{ m.course.name|escapejs }}? Your instructor will no longer see your progress.')">
+                  {% csrf_token %}<button class="linklike danger" type="submit">Leave</button>
+                </form>
+              </td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% else %}
+    <p class="muted">You're not in any classes. If your instructor uses {{ site.site_name }}, they'll email you an invitation, or give you a class code to enter below.</p>
+  {% endif %}
+
+  <div class="card join-card">
+    {% if found %}
+      <h2>Join {{ found.name }}?</h2>
+      <p><strong>{{ instructor }}</strong> will be able to see your practice test scores, FE readiness score, strong and weak subjects, and when you practiced, including practice from before you joined. You can leave at any time.</p>
+      <form method="post" class="form-actions">
+        {% csrf_token %}
+        <input type="hidden" name="code" value="{{ code }}">
+        <button class="btn" type="submit" name="confirm" value="1">Join the class</button>
+        <a class="btn secondary" href="{% url 'classes:joined' %}">Cancel</a>
+      </form>
+    {% else %}
+      <h2>Join with a class code</h2>
+      <form method="post" class="code-form">
+        {% csrf_token %}
+        <label for="code">Class code</label>
+        <input id="code" name="code" type="text" value="{{ code }}" maxlength="10" autocomplete="off" autocapitalize="characters" placeholder="6 letters or numbers">
+        {% if error %}<p class="errorlist">{{ error }}</p>{% endif %}
+        <button class="btn" type="submit">Find class</button>
+      </form>
+    {% endif %}
+  </div>
+{% endblock %}

@@ -9,7 +9,7 @@ their scores. Every instructor-facing query goes through visible_students().
 import secrets
 
 from django.conf import settings
-from django.db import models
+from django.db import models, transaction
 from django.utils import timezone
 
 from exams.catalog import EXAMS
@@ -61,7 +61,9 @@ class Enrollment(models.Model):
     class Status(models.TextChoices):
         INVITED = "invited", "Invited"
         ACTIVE = "active", "Joined"
-        REMOVED = "removed", "Removed"
+        REMOVED = "removed", "Removed"     # by the instructor (cancelled invite, or dropped after joining)
+        DECLINED = "declined", "Declined"  # the student said no to the invitation
+        LEFT = "left", "Left"              # the student left after joining
 
     course = models.ForeignKey(Course, related_name="enrollments", on_delete=models.CASCADE)
     email = models.EmailField(help_text="The address the invitation went to (stored lowercase).")
@@ -110,9 +112,55 @@ class Enrollment(models.Model):
         self.save(update_fields=["student", "status", "token", "invited_at", "accepted_at"])
 
     def remove(self):
-        """Stop sharing (student leaves, or instructor drops them). Keeps the row so it isn't re-invited by accident."""
+        """The instructor drops the student or cancels the invitation.
+
+        Keeps the student link, so a dropped student can't rejoin with the
+        class code; the instructor can still invite them again.
+        """
         self.status = self.Status.REMOVED
         self.save(update_fields=["status"])
+
+    def decline(self):
+        self.student = None
+        self.status = self.Status.DECLINED
+        self.save(update_fields=["student", "status"])
+
+    def leave(self):
+        """The student stops sharing. They can rejoin later with the class code or a new invitation."""
+        self.student = None
+        self.status = self.Status.LEFT
+        self.save(update_fields=["student", "status"])
+
+
+def accept_invitation(enrollment, user):
+    """Accept an emailed invitation. Returns "joined" or "already" (they were in the class already)."""
+    course = enrollment.course
+    earlier = course.enrollments.filter(student=user).exclude(pk=enrollment.pk).first()
+    if earlier and earlier.status == Enrollment.Status.ACTIVE:
+        enrollment.delete()  # a second invitation (e.g. to another address) for someone already in
+        return "already"
+    with transaction.atomic():
+        if earlier:  # dropped before; the instructor chose to invite them again
+            earlier.student = None
+            earlier.save(update_fields=["student"])
+        enrollment.accept(user)
+    return "joined"
+
+
+def join_with_code(course, user):
+    """Join a class with its code. Returns "joined", "already", or "blocked" (the instructor removed them)."""
+    mine = course.enrollments.filter(student=user).first()
+    if mine:
+        return "already" if mine.status == Enrollment.Status.ACTIVE else "blocked"
+    email = user.email.strip().lower()
+    enrollment = course.enrollments.filter(email=email).first()
+    if enrollment is None:
+        enrollment = Enrollment(course=course, email=email)
+    enrollment.student = user
+    enrollment.status = Enrollment.Status.ACTIVE
+    enrollment.accepted_at = timezone.now()
+    enrollment.save()
+    return "joined"
 
 
 def visible_students(instructor, course=None):

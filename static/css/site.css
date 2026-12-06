@@ -406,3 +406,10 @@ a.subject-title { text-decoration: none; }
 .row-actions form { margin: 0; }
 .linklike.danger { color: var(--bad); }
 .nowrap { white-space: nowrap; }
+.join-card { max-width: 600px; margin-top: 24px; }
+.join-card:first-child { margin-top: 0; }
+.share-note { background: var(--accent-soft); border-radius: 8px; padding: 12px 16px; margin: 16px 0; }
+.share-note p { margin: 0 0 6px; }
+.share-note ul { margin: 0 0 8px; padding-left: 20px; }
+.code-form input { font: inherit; font-size: 1.2rem; letter-spacing: .15em; text-transform: uppercase; width: 12ch; padding: 8px 10px; border: 1px solid var(--border); border-radius: 6px; display: block; margin-bottom: 12px; }
+.code-form input::placeholder { text-transform: none; letter-spacing: normal; font-size: 1rem; }

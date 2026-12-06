@@ -97,7 +97,7 @@ class Plan:
     """What sending would do, shown to the instructor before anything goes out."""
 
     to_invite: list = field(default_factory=list)       # brand-new to this class
-    to_reinvite: list = field(default_factory=list)     # removed earlier; invited again
+    to_reinvite: list = field(default_factory=list)     # removed, declined, or left earlier; invited again
     already_invited: list = field(default_factory=list)
     already_joined: list = field(default_factory=list)
     yourself: bool = False
@@ -118,7 +118,7 @@ def plan_invites(course, emails, instructor):
         enrollment = existing.get(address)
         if enrollment is None:
             plan.to_invite.append(address)
-        elif enrollment.status == Enrollment.Status.REMOVED:
+        elif enrollment.status in (Enrollment.Status.REMOVED, Enrollment.Status.DECLINED, Enrollment.Status.LEFT):
             plan.to_reinvite.append(address)
         elif enrollment.status == Enrollment.Status.ACTIVE:
             plan.already_joined.append(address)
@@ -132,7 +132,8 @@ def create_invitations(course, plan):
     now = timezone.now()
     with transaction.atomic():
         created = [Enrollment.objects.create(course=course, email=a, invited_at=now) for a in plan.to_invite]
-        reopened = list(course.enrollments.filter(email__in=plan.to_reinvite, status=Enrollment.Status.REMOVED))
+        reopened = list(course.enrollments.filter(email__in=plan.to_reinvite).exclude(
+            status__in=(Enrollment.Status.INVITED, Enrollment.Status.ACTIVE)))
         for e in reopened:
             e.reopen()
     return created + reopened
@@ -156,7 +157,7 @@ def invitation_message(request, enrollment):
         "site_name": request.exam.site_name,
         "test_name": request.exam.test_name,
         "link": request.build_absolute_uri(reverse("classes:join", args=[enrollment.token])),
-        "join_page": request.build_absolute_uri(reverse("classes:join_with_code")),
+        "join_page": request.build_absolute_uri(reverse("classes:joined")),
     }
     subject = render_to_string("classes/email/invite_subject.txt", context).strip()
     body = render_to_string("classes/email/invite_body.txt", context)

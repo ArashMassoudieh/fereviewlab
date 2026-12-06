@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}Join {{ course.name }} · {{ site.site_name }}{% endblock %}
+{% block content %}
+  <div class="card join-card">
+    <h1>Join {{ course.name }}</h1>
+    <p><strong>{{ instructor }}</strong> invited you to join their class on {{ site.site_name }}.</p>
+    <div class="share-note">
+      <p><strong>If you join, {{ instructor }} will be able to see:</strong></p>
+      <ul>
+        <li>your practice test scores and FE readiness score</li>
+        <li>which subjects and subtopics you're strong or weak in</li>
+        <li>when you practiced</li>
+      </ul>
+      <p class="muted small">This includes practice you did before joining. They can't see your password or change anything in your account. You can leave the class at any time, and they'll stop seeing your progress.</p>
+    </div>
+
+    {% if user.is_authenticated %}
+      {% if other_address %}
+        <p class="muted small">This invitation was sent to {{ enrollment.email }}. You're logged in as {{ user.email }}; joining shares this account's progress.</p>
+      {% endif %}
+      <form method="post" class="form-actions">
+        {% csrf_token %}
+        <button class="btn" type="submit" name="choice" value="accept">Join the class</button>
+        <button class="btn secondary" type="submit" name="choice" value="decline">No thanks</button>
+      </form>
+    {% else %}
+      <p>Log in or create a free account to join.</p>
+      <div class="form-actions">
+        <a class="btn" href="{% url 'signup' %}">Create an account</a>
+        <a class="btn secondary" href="{% url 'login' %}?next={{ request.path|urlencode }}">Log in</a>
+      </div>
+    {% endif %}
+  </div>
+{% endblock %}

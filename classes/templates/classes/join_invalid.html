@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Invitation not available · {{ site.site_name }}{% endblock %}
+{% block content %}
+  <div class="card narrow">
+    <h1>This invitation isn't available</h1>
+    <p>It may have been used already, cancelled, or the class may be closed.</p>
+    <p>If your instructor gave you a class code, you can <a href="{% url 'classes:joined' %}">join with the code</a>. Otherwise, ask them to send a new invitation.</p>
+  </div>
+{% endblock %}

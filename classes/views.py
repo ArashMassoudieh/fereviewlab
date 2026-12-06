@@ -4,16 +4,16 @@ from django.contrib import messages
 from django.contrib.auth.decorators import login_required
 from django.core.exceptions import PermissionDenied
 from django.db.models import Count, Q
-from django.http import Http404
 from django.shortcuts import get_object_or_404, redirect, render
 from django.utils import timezone
 from django.views.decorators.http import require_POST
 
 from .forms import CourseForm, InviteForm
 from .invites import (
-    MAX_EMAILS_PER_BATCH, create_invitations, emails_from_upload, parse_emails, plan_invites, send_invitations,
+    MAX_EMAILS_PER_BATCH, create_invitations, emails_from_upload, instructor_name, parse_emails, plan_invites,
+    send_invitations,
 )
-from .models import Course, Enrollment
+from .models import Course, Enrollment, accept_invitation, join_with_code
 
 
 def instructor_required(view):
@@ -127,18 +127,96 @@ def resend(request, pk, enrollment_id):
 @require_POST
 def remove(request, pk, enrollment_id):
     enrollment = _own_enrollment(request, pk, enrollment_id)
-    if enrollment.status != Enrollment.Status.REMOVED:
+    if enrollment.status in (Enrollment.Status.INVITED, Enrollment.Status.ACTIVE):
         was_invited = enrollment.status == Enrollment.Status.INVITED
         enrollment.remove()
         messages.success(request, f"{'Cancelled the invitation for' if was_invited else 'Removed'} {enrollment.email}.")
     return redirect("classes:detail", pk=pk)
 
 
+PENDING_INVITE = "class_invite"  # session key: the invitation a logged-out visitor opened
+
+
+def pending_invitation(request):
+    """The still-open invitation this visitor opened before logging in or signing up, if any."""
+    token = request.session.get(PENDING_INVITE)
+    if not token:
+        return None
+    return Enrollment.objects.filter(
+        token=token, status=Enrollment.Status.INVITED, course__is_active=True,
+    ).select_related("course", "course__instructor").first()
+
+
+def _joined_message(request, course):
+    messages.success(request, f"You joined {course.name}. {instructor_name(course.instructor)} can now see your progress.")
+
+
 def join(request, token):
-    # Accepting an invitation comes in phase 3; the route exists so invitation emails can link to it.
-    raise Http404
+    """The link in an invitation email: explain what's shared, then accept or decline."""
+    enrollment = Enrollment.objects.filter(token=token).select_related("course", "course__instructor").first()
+    if enrollment and request.user.is_authenticated and enrollment.student_id == request.user.pk \
+            and enrollment.status == Enrollment.Status.ACTIVE:
+        messages.info(request, f"You're already in {enrollment.course.name}.")
+        return redirect("classes:joined")
+    if enrollment is None or enrollment.status != Enrollment.Status.INVITED or not enrollment.course.is_active:
+        return render(request, "classes/join_invalid.html", status=404)
+
+    course = enrollment.course
+    if not request.user.is_authenticated:
+        request.session[PENDING_INVITE] = token
+        return render(request, "classes/join.html", {"enrollment": enrollment, "course": course,
+                                                     "instructor": instructor_name(course.instructor)})
+
+    if request.method == "POST":
+        request.session.pop(PENDING_INVITE, None)
+        if request.POST.get("choice") == "decline":
+            enrollment.decline()
+            messages.info(request, f"You declined the invitation to {course.name}. Nothing is shared.")
+            return redirect("home")
+        if accept_invitation(enrollment, request.user) == "already":
+            messages.info(request, f"You're already in {course.name}.")
+        else:
+            _joined_message(request, course)
+        return redirect("classes:joined")
+
+    return render(request, "classes/join.html", {
+        "enrollment": enrollment, "course": course, "instructor": instructor_name(course.instructor),
+        "other_address": enrollment.email != request.user.email.lower(),
+    })
 
 
-def join_with_code(request):
-    # Joining with the class code comes in phase 3.
-    raise Http404
+@login_required
+def joined(request):
+    """A student's classes: who can see their progress, a way to leave, and joining with a class code."""
+    error, found = None, None
+    code = request.POST.get("code", "").strip().upper().replace(" ", "")
+    if request.method == "POST" and code:
+        found = Course.objects.filter(join_code=code, is_active=True).select_related("instructor").first()
+        if found is None:
+            error = "No open class has that code. Check it with your instructor."
+        elif request.POST.get("confirm"):
+            outcome = join_with_code(found, request.user)
+            if outcome == "joined":
+                _joined_message(request, found)
+            elif outcome == "already":
+                messages.info(request, f"You're already in {found.name}.")
+            else:
+                messages.error(request, f"You were removed from {found.name}. Ask your instructor to invite you again.")
+            return redirect("classes:joined")
+    elif request.method == "POST":
+        error = "Enter the class code from your instructor."
+    memberships = request.user.enrollments.filter(status=Enrollment.Status.ACTIVE).select_related(
+        "course", "course__instructor").order_by("-accepted_at")
+    return render(request, "classes/joined.html", {
+        "memberships": memberships, "found": found if not error else None, "code": code, "error": error,
+        "instructor": instructor_name(found.instructor) if found else "",
+    })
+
+
+@login_required
+@require_POST
+def leave(request, enrollment_id):
+    enrollment = get_object_or_404(Enrollment, pk=enrollment_id, student=request.user, status=Enrollment.Status.ACTIVE)
+    enrollment.leave()
+    messages.success(request, f"You left {enrollment.course.name}. Your instructor can no longer see your progress.")
+    return redirect("classes:joined")

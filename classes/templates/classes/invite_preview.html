@@ -10,7 +10,7 @@
     <h2>Will be invited ({{ plan.sending|length }})</h2>
     <ul class="email-list">
       {% for a in plan.to_invite %}<li>{{ a }}</li>{% endfor %}
-      {% for a in plan.to_reinvite %}<li>{{ a }} <span class="muted">(removed earlier; will be invited again)</span></li>{% endfor %}
+      {% for a in plan.to_reinvite %}<li>{{ a }} <span class="muted">(removed, declined, or left earlier; will get a new invitation)</span></li>{% endfor %}
     </ul>
   {% else %}
     <p>Nobody new to invite.</p>

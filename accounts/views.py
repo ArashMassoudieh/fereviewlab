@@ -47,16 +47,21 @@ def notify_new_signup(request, user):
 
 
 def signup(request):
+    from classes.views import pending_invitation
+
+    invitation = pending_invitation(request)  # opened a class invitation before signing up
     if request.method == "POST":
         form = SignUpForm(request.POST)
         if form.is_valid():
             user = form.save()
             login(request, user)
             notify_new_signup(request, user)
+            if invitation:
+                return redirect("classes:join", token=invitation.token)
             return redirect("home")
     else:
-        form = SignUpForm()
-    return render(request, "registration/signup.html", {"form": form})
+        form = SignUpForm(initial={"email": invitation.email} if invitation else None)
+    return render(request, "registration/signup.html", {"form": form, "invitation": invitation})
 
 
 class BrandedPasswordResetView(PasswordResetView):
