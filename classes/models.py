@@ -173,3 +173,46 @@ def visible_students(instructor, course=None):
     return User.objects.filter(
         enrollments__course__in=courses, enrollments__status=Enrollment.Status.ACTIVE,
     ).distinct()
+
+
+class InstructorInvite(models.Model):
+    """Staff invite someone to become an instructor; accepting the emailed link turns it on for their account."""
+
+    class Status(models.TextChoices):
+        PENDING = "pending", "Pending"
+        ACCEPTED = "accepted", "Accepted"
+        REVOKED = "revoked", "Revoked"
+
+    email = models.EmailField(help_text="Where the invitation went (stored lowercase).")
+    invited_by = models.ForeignKey(
+        settings.AUTH_USER_MODEL, related_name="instructor_invites_sent", on_delete=models.SET_NULL, null=True,
+    )
+    status = models.CharField(max_length=10, choices=Status.choices, default=Status.PENDING)
+    token = models.CharField(max_length=64, unique=True, default=new_invite_token, editable=False)
+    invited_at = models.DateTimeField(default=timezone.now)
+    accepted_by = models.ForeignKey(
+        settings.AUTH_USER_MODEL, related_name="instructor_invite_accepted", on_delete=models.SET_NULL,
+        null=True, blank=True,
+    )
+    accepted_at = models.DateTimeField(null=True, blank=True)
+
+    class Meta:
+        ordering = ("-invited_at",)
+
+    def __str__(self):
+        return f"Instructor invitation for {self.email}"
+
+    def save(self, *args, **kwargs):
+        self.email = self.email.strip().lower()
+        super().save(*args, **kwargs)
+
+    def accept(self, user):
+        if self.status != self.Status.PENDING:
+            raise ValueError("This invitation is no longer open.")
+        with transaction.atomic():
+            user.is_instructor = True
+            user.save(update_fields=["is_instructor"])
+            self.status = self.Status.ACCEPTED
+            self.accepted_by = user
+            self.accepted_at = timezone.now()
+            self.save(update_fields=["status", "accepted_by", "accepted_at"])

@@ -17,4 +17,7 @@ urlpatterns = [
     path("joined/", views.joined, name="joined"),
     path("joined/<int:enrollment_id>/leave/", views.leave, name="leave"),
     path("join/<str:token>/", views.join, name="join"),
+    path("instructors/", views.instructor_invites, name="instructor_invites"),
+    path("instructors/<int:invite_id>/<str:action>/", views.instructor_invite_action, name="instructor_invite_action"),
+    path("become-instructor/<str:token>/", views.instructor_join, name="instructor_join"),
 ]

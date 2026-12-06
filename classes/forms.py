@@ -26,3 +26,10 @@ class InviteForm(forms.Form):
         if not data.get("emails", "").strip() and not data.get("roster"):
             raise forms.ValidationError("Paste some email addresses or choose a roster file.")
         return data
+
+
+class InstructorInviteForm(forms.Form):
+    emails = forms.CharField(
+        widget=forms.Textarea(attrs={"rows": 4, "placeholder": "colleague@university.edu\none per line, or separated by commas"}),
+        label="Instructor emails",
+    )

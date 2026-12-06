@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% block title %}Instructors · {{ site.site_name }}{% endblock %}
+{% block content %}
+  <h1>Instructors</h1>
+  <p class="muted">Invite someone to become an instructor. They get an email link; when they sign up or log in through it, their account can create classes and invite students. Instructors see only students who accept their own class invitations.</p>
+
+  <div class="card invite-form">
+    <form method="post">
+      {% csrf_token %}
+      {{ form.as_p }}
+      <button class="btn" type="submit">Send invitations</button>
+    </form>
+  </div>
+
+  <h2>Invitations</h2>
+  {% if invites %}
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>Email</th><th>Status</th><th>Invited</th><th>By</th><th></th></tr></thead>
+        <tbody>
+          {% for i in invites %}
+            <tr>
+              <td>{{ i.email }}</td>
+              <td>
+                {% if i.status == Status.ACCEPTED %}<span class="pill good">Accepted {{ i.accepted_at|date:"M j" }}</span>{% if i.accepted_by %} <span class="muted small">as {{ i.accepted_by.username }}</span>{% endif %}
+                {% elif i.status == Status.PENDING %}<span class="pill skip">Pending</span>
+                {% else %}<span class="pill bad">Cancelled</span>{% endif %}
+              </td>
+              <td class="nowrap">{{ i.invited_at|date:"M j, Y" }}</td>
+              <td>{{ i.invited_by.username|default:"—" }}</td>
+              <td class="row-actions">
+                {% if i.status == Status.PENDING %}
+                  <form method="post" action="{% url 'classes:instructor_invite_action' i.pk 'resend' %}">{% csrf_token %}<button class="linklike" type="submit">Resend</button></form>
+                  <form method="post" action="{% url 'classes:instructor_invite_action' i.pk 'revoke' %}"
+                        onsubmit="return confirm('Cancel the instructor invitation for {{ i.email|escapejs }}?')">{% csrf_token %}<button class="linklike danger" type="submit">Cancel</button></form>
+                {% endif %}
+              </td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% else %}
+    <p class="muted">No invitations yet.</p>
+  {% endif %}
+
+  <h2>Current instructors</h2>
+  {% if instructors %}
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>Name</th><th>Email</th><th>Classes</th><th>Students joined</th><th></th></tr></thead>
+        <tbody>
+          {% for u in instructors %}
+            <tr>
+              <td>{{ u.get_full_name|default:u.first_name|default:u.username }}</td>
+              <td>{{ u.email }}</td>
+              <td>{{ u.classes }}</td>
+              <td>{{ u.students }}</td>
+              <td class="row-actions"><a href="{% url 'admin:accounts_user_change' u.pk %}">Account</a></td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="muted small">To remove someone's instructor access, open their account and untick "Is instructor".</p>
+  {% else %}
+    <p class="muted">No instructors yet.</p>
+  {% endif %}
+{% endblock %}

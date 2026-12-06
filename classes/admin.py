@@ -1,7 +1,7 @@
 from django.contrib import admin
 from django.db.models import Count, Q
 
-from .models import Course, Enrollment
+from .models import Course, Enrollment, InstructorInvite
 
 
 class EnrollmentInline(admin.TabularInline):
@@ -42,3 +42,11 @@ class EnrollmentAdmin(admin.ModelAdmin):
     search_fields = ("email", "student__username", "course__name")
     raw_id_fields = ("student",)
     readonly_fields = ("invited_at", "accepted_at")
+
+
+@admin.register(InstructorInvite)
+class InstructorInviteAdmin(admin.ModelAdmin):
+    list_display = ("email", "status", "invited_by", "invited_at", "accepted_by", "accepted_at")
+    list_filter = ("status",)
+    search_fields = ("email",)
+    readonly_fields = ("invited_at", "accepted_by", "accepted_at")

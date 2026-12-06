@@ -178,3 +178,30 @@ def send_invitations(request, enrollments):
             logger.exception("Could not send class invitation %s", enrollment.pk)
             failed.append(enrollment.email)
     return failed
+
+
+def instructor_invitation_message(request, invite):
+    inviter = invite.invited_by
+    context = {
+        "inviter": instructor_name(inviter) if inviter else request.exam.site_name,
+        "site_name": request.exam.site_name,
+        "test_name": request.exam.test_name,
+        "link": request.build_absolute_uri(reverse("classes:instructor_join", args=[invite.token])),
+    }
+    subject = render_to_string("classes/email/instructor_invite_subject.txt", context).strip()
+    body = render_to_string("classes/email/instructor_invite_body.txt", context)
+    reply_to = [formataddr((context["inviter"], inviter.email))] if inviter and inviter.email else None
+    return EmailMessage(subject, body, _sender(request), [invite.email], reply_to=reply_to)
+
+
+def send_instructor_invitations(request, invites):
+    """Email each instructor invitation. Returns the addresses that failed."""
+    failed = []
+    connection = get_connection()
+    for invite in invites:
+        try:
+            connection.send_messages([instructor_invitation_message(request, invite)])
+        except Exception:
+            logger.exception("Could not send instructor invitation %s", invite.pk)
+            failed.append(invite.email)
+    return failed

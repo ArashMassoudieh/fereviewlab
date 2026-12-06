@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Become an instructor · {{ site.site_name }}{% endblock %}
+{% block content %}
+  <div class="card join-card">
+    <h1>Become an instructor on {{ site.site_name }}</h1>
+    <p>{% if invite.invited_by %}<strong>{{ invite.invited_by.get_full_name|default:invite.invited_by.username }}</strong> invited you{% else %}You've been invited{% endif %} to use {{ site.site_name }} with your class.</p>
+    <div class="share-note">
+      <p><strong>As an instructor you can:</strong></p>
+      <ul>
+        <li>create classes and invite students by email, a CSV roster, or a class code</li>
+        <li>see the progress of students who accept: FE readiness, weak topics, tests and activity</li>
+        <li>see which questions and mistakes your class struggles with most</li>
+      </ul>
+      <p class="muted small">Students choose whether to share their progress, and can leave a class at any time.</p>
+    </div>
+    {% if user.is_authenticated %}
+      {% if other_address %}
+        <p class="muted small">This invitation was sent to {{ invite.email }}. You're logged in as {{ user.email }}; accepting makes this account an instructor.</p>
+      {% endif %}
+      <form method="post" class="form-actions">
+        {% csrf_token %}
+        <button class="btn" type="submit">Accept and set up my classes</button>
+      </form>
+    {% else %}
+      <p>Create a free account, or log in if you already have one.</p>
+      <div class="form-actions">
+        <a class="btn" href="{% url 'signup' %}">Create an account</a>
+        <a class="btn secondary" href="{% url 'login' %}?next={{ request.path|urlencode }}">Log in</a>
+      </div>
+    {% endif %}
+  </div>
+{% endblock %}

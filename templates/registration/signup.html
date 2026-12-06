@@ -3,7 +3,8 @@
 {% block content %}
   <div class="card narrow">
     <h1>Create an account</h1>
-    {% if invitation %}<p class="muted">After you sign up, you can join {{ invitation.course.name }}.</p>{% endif %}
+    {% if instructor_invite %}<p class="muted">After you sign up, you can finish setting up your instructor account.</p>
+    {% elif invitation %}<p class="muted">After you sign up, you can join {{ invitation.course.name }}.</p>{% endif %}
     <form method="post">
       {% csrf_token %}
       {{ form.as_p }}

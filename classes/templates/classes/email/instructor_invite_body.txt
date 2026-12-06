@@ -1,0 +1,16 @@
+{% autoescape off %}Hi,
+
+{{ inviter }} has invited you to use {{ site_name }}, a free review site for the {{ test_name }} exam, as an instructor.
+
+As an instructor you can create classes, invite your students by email or with a class code, and see the progress of students who accept: their FE readiness, weak topics, practice tests, and which questions the class struggles with most.
+
+To set up your instructor account, open this link:
+
+{{ link }}
+
+You can create an account from that page, or log in if you already have one. The link works once.
+
+Questions? Just reply to this email.
+
+{{ site_name }}
+{% endautoescape %}

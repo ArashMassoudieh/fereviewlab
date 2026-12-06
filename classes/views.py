@@ -2,6 +2,7 @@ import csv
 from functools import wraps
 
 from django.contrib import messages
+from django.contrib.admin.views.decorators import staff_member_required
 from django.contrib.auth.decorators import login_required
 from django.core.exceptions import PermissionDenied
 from django.db.models import Count, Q
@@ -13,12 +14,12 @@ from django.views.decorators.http import require_POST
 
 from exams.catalog import EXAMS
 
-from .forms import CourseForm, InviteForm
+from .forms import CourseForm, InstructorInviteForm, InviteForm
 from .invites import (
     MAX_EMAILS_PER_BATCH, create_invitations, emails_from_upload, instructor_name, parse_emails, plan_invites,
-    send_invitations,
+    send_instructor_invitations, send_invitations,
 )
-from .models import Course, Enrollment, accept_invitation, join_with_code, visible_students
+from .models import Course, Enrollment, InstructorInvite, accept_invitation, join_with_code, visible_students
 from .progress import SORTS, class_summaries, class_totals, summarize
 
 
@@ -201,6 +202,7 @@ def remove(request, pk, enrollment_id):
 
 
 PENDING_INVITE = "class_invite"  # session key: the invitation a logged-out visitor opened
+PENDING_INSTRUCTOR_INVITE = "instructor_invite"
 
 
 def pending_invitation(request):
@@ -286,3 +288,95 @@ def leave(request, enrollment_id):
     enrollment.leave()
     messages.success(request, f"You left {enrollment.course.name}. Your instructor can no longer see your progress.")
     return redirect("classes:joined")
+
+
+# ---------- Inviting instructors (staff only) ----------
+
+@staff_member_required
+def instructor_invites(request):
+    """Staff invite people to become instructors, and see who has accepted."""
+    from accounts.models import User
+
+    form = InstructorInviteForm(request.POST or None)
+    if request.method == "POST" and form.is_valid():
+        parsed = parse_emails(form.cleaned_data["emails"])
+        already = set(User.objects.filter(is_instructor=True, email__in=parsed.emails).values_list("email", flat=True))
+        pending = set(InstructorInvite.objects.filter(
+            status=InstructorInvite.Status.PENDING, email__in=parsed.emails).values_list("email", flat=True))
+        to_send = [e for e in parsed.emails if e not in already and e not in pending]
+        invites = [InstructorInvite.objects.create(email=e, invited_by=request.user) for e in to_send]
+        failed = send_instructor_invitations(request, invites)
+        sent = len(invites) - len(failed)
+        if sent:
+            messages.success(request, f"Sent {sent} instructor invitation{'s' if sent != 1 else ''}.")
+        if failed:
+            messages.error(request, f"Couldn't email {', '.join(failed)}. They're listed as pending; try Resend later.")
+        skipped = [f"{e} (already an instructor)" for e in parsed.emails if e in already]
+        skipped += [f"{e} (already invited; use Resend)" for e in parsed.emails if e in pending]
+        skipped += [f"{e} (not a valid address)" for e in parsed.invalid]
+        if skipped:
+            messages.info(request, "Skipped: " + "; ".join(skipped))
+        if not (sent or failed or skipped):
+            messages.error(request, "No email addresses found.")
+        return redirect("classes:instructor_invites")
+    return render(request, "classes/instructor_invites.html", {
+        "form": form,
+        "invites": InstructorInvite.objects.select_related("invited_by", "accepted_by"),
+        "instructors": User.objects.filter(is_instructor=True).annotate(
+            classes=Count("courses_taught", distinct=True),
+            students=Count("courses_taught__enrollments", filter=Q(
+                courses_taught__enrollments__status=Enrollment.Status.ACTIVE), distinct=True),
+        ).order_by("first_name", "username"),
+        "Status": InstructorInvite.Status,
+    })
+
+
+@staff_member_required
+@require_POST
+def instructor_invite_action(request, invite_id, action):
+    invite = get_object_or_404(InstructorInvite, pk=invite_id, status=InstructorInvite.Status.PENDING)
+    if action == "resend":
+        if send_instructor_invitations(request, [invite]):
+            messages.error(request, f"Couldn't email {invite.email}. Try again later.")
+        else:
+            invite.invited_at = timezone.now()
+            invite.save(update_fields=["invited_at"])
+            messages.success(request, f"Sent the instructor invitation to {invite.email} again.")
+    elif action == "revoke":
+        invite.status = InstructorInvite.Status.REVOKED
+        invite.save(update_fields=["status"])
+        messages.success(request, f"Cancelled the instructor invitation for {invite.email}.")
+    return redirect("classes:instructor_invites")
+
+
+def pending_instructor_invite(request):
+    token = request.session.get(PENDING_INSTRUCTOR_INVITE)
+    if not token:
+        return None
+    return InstructorInvite.objects.filter(token=token, status=InstructorInvite.Status.PENDING).first()
+
+
+def instructor_join(request, token):
+    """The link in an instructor invitation: sign up or log in, then accept."""
+    invite = InstructorInvite.objects.filter(token=token).first()
+    if invite and request.user.is_authenticated and invite.accepted_by_id == request.user.pk:
+        return redirect("classes:list")
+    if invite is None or invite.status != InstructorInvite.Status.PENDING:
+        return render(request, "classes/instructor_join_invalid.html", status=404)
+    if not request.user.is_authenticated:
+        request.session[PENDING_INSTRUCTOR_INVITE] = token
+        return render(request, "classes/instructor_join.html", {"invite": invite})
+    if request.user.is_instructor:
+        request.session.pop(PENDING_INSTRUCTOR_INVITE, None)
+        invite.accept(request.user)  # mark it used
+        messages.info(request, "Your account is already an instructor account.")
+        return redirect("classes:list")
+    if request.method == "POST":
+        request.session.pop(PENDING_INSTRUCTOR_INVITE, None)
+        invite.accept(request.user)
+        messages.success(request, "Your instructor account is ready. Create your first class to invite students.")
+        return redirect("classes:list")
+    return render(request, "classes/instructor_join.html", {
+        "invite": invite, "other_address": invite.email != request.user.email.lower(),
+    })
+

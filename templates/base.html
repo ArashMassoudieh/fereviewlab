@@ -17,7 +17,7 @@
       {% if user.is_authenticated %}
         <a href="{% url 'exams:dashboard' %}">Practice tests</a>
         {% if user.is_instructor %}<a href="{% url 'classes:list' %}">My classes</a>{% else %}<a href="{% url 'classes:joined' %}">Classes</a>{% endif %}
-        {% if user.is_staff %}<a href="{% url 'exams:class_report' %}">Class report</a> <a href="{% url 'admin:index' %}">Admin</a>{% endif %}
+        {% if user.is_staff %}<a href="{% url 'exams:class_report' %}">Class report</a> <a href="{% url 'classes:instructor_invites' %}">Instructors</a> <a href="{% url 'admin:index' %}">Admin</a>{% endif %}
         <span class="muted">{{ user.username }}</span>
         <form method="post" action="{% url 'logout' %}">{% csrf_token %}<button class="linklike" type="submit">Log out</button></form>
       {% else %}
