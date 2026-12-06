@@ -1,0 +1,133 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}{{ s.name }} · {{ course.name }} · {{ site.site_name }}{% endblock %}
+{% block content %}
+  <p class="muted"><a href="{% url 'classes:list' %}">My classes</a> › <a href="{% url 'classes:detail' course.pk %}">{{ course.name }}</a></p>
+  <div class="page-head">
+    <div>
+      <h1>{{ s.name }}</h1>
+      <p class="muted" style="margin:0">{{ student.email }} · joined {{ enrollment.accepted_at|date:"M j, Y" }}</p>
+    </div>
+  </div>
+
+  <div class="stat-row">
+    {% for sec in sections %}
+      <div class="stat-tile">
+        <div class="stat-label">{% if sec.code == 'FEC' %}FE readiness{% else %}{{ sec.name }} score{% endif %}</div>
+        {% if sec.score is not None %}
+          <div class="stat-value">{{ sec.score }}<span class="muted small"> / {{ sec.max }}</span>
+            {% if s.change %}<span class="score-change {% if s.change > 0 %}up{% else %}down{% endif %}">{% if s.change > 0 %}▲ {{ s.change }}{% else %}▼ {{ s.change|stringformat:"d"|slice:"1:" }}{% endif %}</span>{% endif %}
+          </div>
+          <div class="muted small">From {{ sec.answers }} answer{{ sec.answers|pluralize }}; {{ site.score_badges.0.0 }}+ is on track.</div>
+        {% else %}
+          <div class="stat-value muted">–</div>
+          <div class="muted small">No scored tests yet.</div>
+        {% endif %}
+      </div>
+    {% endfor %}
+    <div class="stat-tile">
+      <div class="stat-label">Tests finished</div>
+      <div class="stat-value">{{ progress.tests }}</div>
+      <div class="muted small">{{ progress.answered }} questions answered{% if progress.accuracy is not None %}, {{ progress.accuracy }}% correct{% endif %}</div>
+    </div>
+    <div class="stat-tile">
+      <div class="stat-label">Last practiced</div>
+      <div class="stat-value">{% if s.last_active %}{{ s.last_active|date:"M j" }}{% else %}–{% endif %}</div>
+      <div class="muted small">Streak: {{ progress.current_streak }} day{{ progress.current_streak|pluralize }} (best {{ progress.best_streak }})</div>
+    </div>
+  </div>
+
+  {% if scored_tests >= 2 %}
+    <h2>Readiness over time</h2>
+    <div class="card trend-card">
+      <div class="legend" id="trend-legend"></div>
+      <div id="trend-chart" class="trend-chart"></div>
+    </div>
+    {{ progress.trend|json_script:"trend-data" }}
+  {% endif %}
+
+  <div class="two-col">
+    <div>
+      <h2>Needs improvement</h2>
+      <div class="card">
+        {% if s.needs_work %}
+          {% for w in s.needs_work %}
+            <div class="focus-row">
+              <div><strong>{{ w.name }}</strong><div class="muted small">{{ w.domain }} · {{ w.correct }}/{{ w.answers }} correct</div></div>
+              <span class="focus-score">{{ w.score }} <span class="muted small">(−{{ w.gap }})</span></span>
+            </div>
+          {% endfor %}
+          <p class="muted small" style="margin-bottom:0">Skills well below this student's overall level, biggest gap first.</p>
+        {% elif progress.tests %}
+          <p style="margin:0">No weak spots: every skill is close to this student's overall level.</p>
+        {% else %}
+          <p class="muted" style="margin:0">Shows up after a few tests.</p>
+        {% endif %}
+      </div>
+    </div>
+    <div>
+      <h2>Practice calendar</h2>
+      <div class="card">
+        <div class="calendar" role="img" aria-label="Days {{ s.name }} practiced in the last five weeks">
+          {% for label in "MTWTFSS" %}<span class="cal-head">{{ label }}</span>{% endfor %}
+          {% for week in calendar %}{% for day in week %}
+            <span class="cal-day{% if day.active %} active{% endif %}{% if day.today %} today{% endif %}{% if day.future %} future{% endif %}"
+                  title="{{ day.date|date:'D, M j' }}{% if day.active %} · practiced{% endif %}"></span>
+          {% endfor %}{% endfor %}
+        </div>
+        <div class="muted small cal-legend"><span class="cal-day active"></span> practiced <span class="cal-day today"></span> today</div>
+      </div>
+    </div>
+  </div>
+
+  {% if subjects %}
+    <h2>Subject quizzes</h2>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>Subject</th><th>Best quiz score</th></tr></thead>
+        <tbody>
+          {% for x in subjects %}
+            <tr><td>{{ x.name }}</td><td><span class="pill {% if x.best >= 70 %}good{% elif x.best < 50 %}bad{% else %}skip{% endif %}">{{ x.best }}%</span></td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% endif %}
+
+  {% for sec in sections %}{% if sec.skills %}
+    <h2>Skill scores</h2>
+    <div class="card">
+      {% for k in sec.skills %}
+        <div class="skill-row skill-row-plain" title="{{ k.correct }}/{{ k.answers }} correct">
+          <span>{{ k.name }} <span class="muted small">· {{ k.domain }}</span></span>
+          <div class="bar"><span style="width: {% widthratio k.score sec.max 100 %}%"></span></div>
+          <span class="small skill-num">{{ k.score }}</span>
+        </div>
+      {% endfor %}
+      <p class="muted small" style="margin-bottom:0">Weakest first. Hover a row for correct answers out of total.</p>
+    </div>
+  {% endif %}{% endfor %}
+
+  {% if recent %}
+    <h2>Recent tests</h2>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>Date</th><th>Test</th><th>Correct</th><th>Readiness after</th></tr></thead>
+        <tbody>
+          {% for a in recent %}
+            <tr>
+              <td class="nowrap">{{ a.submitted_at|date:"M j, g:i A" }}</td>
+              <td>{{ a.title }}{% if a.timed_out %} <span class="muted small">(time ran out)</span>{% endif %}</td>
+              <td>{{ a.correct_count }} / {{ a.total_count }} ({{ a.percent }}%)</td>
+              <td>{{ a.score_after|default:"–" }}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  {% endif %}
+{% endblock %}
+
+{% block scripts %}
+  {% if scored_tests >= 2 %}<script src="{% static 'js/trend.js' %}"></script>{% endif %}
+{% endblock %}

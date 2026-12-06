@@ -57,7 +57,7 @@
     root.prepend(svg);
 
     // Recessive hairline grid and y labels.
-    for (const tick of [0, 150, 300, 450, 600]) {
+    for (const tick of [0, 0.25, 0.5, 0.75, 1].map((f) => f * MAX)) {
       el("line", { x1: m.left, x2: m.left + w, y1: y(tick), y2: y(tick), class: "grid" }, svg);
       el("text", { x: m.left - 8, y: y(tick) + 4, class: "axis-label", "text-anchor": "end" }, svg).textContent = tick;
     }

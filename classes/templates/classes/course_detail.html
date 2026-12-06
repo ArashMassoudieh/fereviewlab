@@ -4,15 +4,62 @@
   <p class="muted"><a href="{% url 'classes:list' %}">My classes</a></p>
   <div class="page-head">
     <h1>{{ course.name }}</h1>
-    {% if course.is_active %}<a class="btn" href="{% url 'classes:invite' course.pk %}">Invite students</a>{% endif %}
+    <div class="form-actions" style="margin:0">
+      {% if summaries %}<a class="btn secondary" href="{% url 'classes:export_csv' course.pk %}">Download CSV</a>{% endif %}
+      {% if course.is_active %}<a class="btn" href="{% url 'classes:invite' course.pk %}">Invite students</a>{% endif %}
+    </div>
   </div>
   <div class="stat-row">
-    <div class="stat-tile"><div class="stat-label">Joined</div><div class="stat-value">{{ counts.active }}</div></div>
-    <div class="stat-tile"><div class="stat-label">Waiting to accept</div><div class="stat-value">{{ counts.invited }}</div></div>
+    <div class="stat-tile"><div class="stat-label">Joined</div><div class="stat-value">{{ totals.joined }}</div>
+      <div class="muted small">{{ counts.invited }} waiting to accept</div></div>
+    <div class="stat-tile"><div class="stat-label">Class average readiness</div>
+      <div class="stat-value">{% if totals.average is not None %}{{ totals.average }}<span class="muted small"> / {{ site.scale.high }}</span>{% else %}–{% endif %}</div>
+      <div class="muted small">{{ totals.on_track }} on track ({{ site.score_badges.0.0 }}+)</div></div>
+    <div class="stat-tile"><div class="stat-label">Practiced in the last 7 days</div><div class="stat-value">{{ totals.active_week }}</div>
+      <div class="muted small">{{ totals.no_tests }} haven't taken a test yet</div></div>
     <div class="stat-tile"><div class="stat-label">Class code</div><div class="stat-value"><code>{{ course.join_code }}</code></div>
       <div class="muted small">Students without an invitation can join with this code.</div></div>
   </div>
 
+  <h2>Progress</h2>
+  {% if summaries %}
+    <form method="get" class="report-filters">
+      <label>Sort by
+        <select name="sort" onchange="this.form.submit()">
+          {% for key, label in sorts %}<option value="{{ key }}" {% if key == sort %}selected{% endif %}>{{ label }}</option>{% endfor %}
+        </select>
+      </label>
+      <noscript><button class="btn secondary" type="submit">Sort</button></noscript>
+    </form>
+    <div class="table-wrap">
+      <table class="data roster">
+        <thead><tr><th>Student</th><th>FE readiness</th><th>Tests</th><th>Accuracy</th><th>Last practiced</th><th>Streak</th><th>Needs work</th></tr></thead>
+        <tbody>
+          {% for s in summaries %}
+            <tr>
+              <td><a href="{% url 'classes:student' course.pk s.student.pk %}">{{ s.name }}</a><div class="muted small">{{ s.student.email }}</div></td>
+              <td class="nowrap">
+                {% if s.score is not None %}
+                  <span class="pill {% if s.on_track %}good{% elif s.score < 50 %}bad{% else %}skip{% endif %}">{{ s.score }}</span>
+                  {% if s.change %}<span class="score-change {% if s.change > 0 %}up{% else %}down{% endif %}">{% if s.change > 0 %}▲ {{ s.change }}{% else %}▼ {{ s.change|stringformat:"d"|slice:"1:" }}{% endif %}</span>{% endif %}
+                {% else %}<span class="muted">–</span>{% endif %}
+              </td>
+              <td>{{ s.tests }}</td>
+              <td>{% if s.accuracy is not None %}{{ s.accuracy }}%{% else %}<span class="muted">–</span>{% endif %}</td>
+              <td class="nowrap">{% if s.last_active %}{{ s.last_active|date:"M j" }}{% else %}<span class="muted">Never</span>{% endif %}</td>
+              <td>{% if s.current_streak %}{{ s.current_streak }} day{{ s.current_streak|pluralize }}{% else %}<span class="muted">–</span>{% endif %}</td>
+              <td class="small">{{ s.needs_work_names|join:", "|default:"–" }}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p class="muted small">FE readiness is 0–{{ site.scale.high }}; {{ site.score_badges.0.0 }}+ means on track to pass. It counts all of a student's practice, with recent tests weighted more.</p>
+  {% else %}
+    <p class="muted">No one has joined yet. Students show up here once they accept their invitation.</p>
+  {% endif %}
+
+  <h2>Students and invitations</h2>
   {% if enrollments %}
     <div class="table-wrap">
       <table class="data">

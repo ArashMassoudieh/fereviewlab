@@ -413,3 +413,4 @@ a.subject-title { text-decoration: none; }
 .share-note ul { margin: 0 0 8px; padding-left: 20px; }
 .code-form input { font: inherit; font-size: 1.2rem; letter-spacing: .15em; text-transform: uppercase; width: 12ch; padding: 8px 10px; border: 1px solid var(--border); border-radius: 6px; display: block; margin-bottom: 12px; }
 .code-form input::placeholder { text-transform: none; letter-spacing: normal; font-size: 1rem; }
+.skill-row.skill-row-plain { grid-template-columns: minmax(0, 1.4fr) 1fr 36px; }

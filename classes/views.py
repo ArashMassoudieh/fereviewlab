@@ -1,19 +1,25 @@
+import csv
 from functools import wraps
 
 from django.contrib import messages
 from django.contrib.auth.decorators import login_required
 from django.core.exceptions import PermissionDenied
 from django.db.models import Count, Q
+from django.http import HttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.utils import timezone
+from django.utils.text import slugify
 from django.views.decorators.http import require_POST
+
+from exams.catalog import EXAMS
 
 from .forms import CourseForm, InviteForm
 from .invites import (
     MAX_EMAILS_PER_BATCH, create_invitations, emails_from_upload, instructor_name, parse_emails, plan_invites,
     send_invitations,
 )
-from .models import Course, Enrollment, accept_invitation, join_with_code
+from .models import Course, Enrollment, accept_invitation, join_with_code, visible_students
+from .progress import SORTS, class_summaries, class_totals, summarize
 
 
 def instructor_required(view):
@@ -56,12 +62,62 @@ def course_create(request):
 @instructor_required
 def course_detail(request, pk):
     course = _own_course(request, pk)
+    sort = request.GET.get("sort") if request.GET.get("sort") in SORTS else "name"
+    summaries = class_summaries(course, sort)
     enrollments = course.enrollments.select_related("student").order_by("status", "email")
     counts = {s: 0 for s in Enrollment.Status.values}
     for e in enrollments:
         counts[e.status] += 1
     return render(request, "classes/course_detail.html", {
         "course": course, "enrollments": enrollments, "counts": counts, "Status": Enrollment.Status,
+        "summaries": summaries, "totals": class_totals(summaries), "sort": sort,
+        "sorts": [(key, label) for key, (label, _) in SORTS.items()],
+    })
+
+
+@instructor_required
+def export_csv(request, pk):
+    course = _own_course(request, pk)
+    response = HttpResponse(content_type="text/csv")
+    filename = f"{slugify(course.name) or 'class'}-progress-{timezone.localdate().isoformat()}.csv"
+    response["Content-Disposition"] = f'attachment; filename="{filename}"'
+    writer = csv.writer(response)
+    writer.writerow([
+        "name", "email", "joined", "fe_readiness", "change_at_last_test", "tests_finished",
+        "questions_answered", "accuracy_percent", "last_practiced", "current_streak_days", "needs_work",
+    ])
+    for s in class_summaries(course):
+        writer.writerow([
+            s.name, s.student.email, s.enrollment.accepted_at.date().isoformat() if s.enrollment.accepted_at else "",
+            "" if s.score is None else s.score, "" if s.change is None else s.change, s.tests, s.answered,
+            "" if s.accuracy is None else s.accuracy, s.last_active.isoformat() if s.last_active else "",
+            s.current_streak, "; ".join(s.needs_work_names),
+        ])
+    return response
+
+
+@instructor_required
+def student_detail(request, pk, student_id):
+    """One student's progress, read-only. Only for students who joined this instructor's class."""
+    from exams.models import Attempt
+    from exams.rewards import progress_for
+    from exams.services import skill_stats
+    from lessons.views import subjects as lesson_subjects
+
+    course = _own_course(request, pk)
+    student = get_object_or_404(visible_students(request.user, course), pk=student_id)
+    enrollment = course.enrollments.get(student=student, status=Enrollment.Status.ACTIVE)
+    summary = summarize(enrollment)
+    exam = EXAMS[course.exam]
+    sections, _ = skill_stats(student, sections=exam.sections)
+    progress = progress_for(student, exam)
+    recent = (Attempt.objects.filter(user=student, submitted_at__isnull=False, template__section__in=exam.sections)
+              .select_related("template").order_by("-submitted_at")[:15])
+    return render(request, "classes/student_detail.html", {
+        "course": course, "student": student, "enrollment": enrollment, "s": summary, "sections": sections,
+        "progress": progress, "calendar": progress.calendar(), "recent": recent,
+        "subjects": [x for x in lesson_subjects(student) if x["parts"] and x["best"] is not None],
+        "scored_tests": sum(t["score"] is not None for t in progress.trend),
     })
 
 
