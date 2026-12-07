@@ -88,3 +88,45 @@ def test_no_notification_when_not_configured(client, settings):
     settings.SIGNUP_NOTIFY_EMAILS = []
     client.post(reverse("signup"), SIGNUP)
     assert len(mail.outbox) == 0
+
+
+@pytest.mark.django_db
+class LoginWithUsernameOrEmailTests:
+    PW = "pw-for-tests-123"
+
+    @pytest.fixture
+    def bruno(self):
+        return User.objects.create_user("Bruno", email="Guidio@Example.edu", password=self.PW)
+
+    @pytest.mark.parametrize("login", ["Bruno", "bruno", "guidio@example.edu", "GUIDIO@example.edu", " guidio@example.edu "])
+    def test_logs_in_with_username_or_email(self, client, bruno, login):
+        r = client.post("/accounts/login/", {"username": login, "password": self.PW})
+        assert r.status_code == 302
+        assert client.session["_auth_user_id"] == str(bruno.pk)
+
+    def test_wrong_password_is_refused(self, client, bruno):
+        r = client.post("/accounts/login/", {"username": "guidio@example.edu", "password": "nope"})
+        assert r.status_code == 200
+        assert "Username or email" in r.content.decode()
+        assert "don&#x27;t match" in r.content.decode()
+        assert "_auth_user_id" not in client.session
+
+    def test_unknown_account_is_refused(self, client, bruno):
+        r = client.post("/accounts/login/", {"username": "nobody@example.edu", "password": self.PW})
+        assert r.status_code == 200 and "_auth_user_id" not in client.session
+
+    def test_inactive_user_is_refused(self, client, bruno):
+        bruno.is_active = False
+        bruno.save()
+        r = client.post("/accounts/login/", {"username": "Bruno", "password": self.PW})
+        assert "_auth_user_id" not in client.session
+
+    def test_exact_username_wins_over_case_variant(self, client, bruno):
+        other = User.objects.create_user("bruno", email="other@example.edu", password="different-pw-456")
+        client.post("/accounts/login/", {"username": "bruno", "password": "different-pw-456"})
+        assert client.session["_auth_user_id"] == str(other.pk)
+
+    def test_reset_email_names_the_username(self, client, bruno, mailoutbox):
+        client.post("/accounts/password_reset/", {"email": "Guidio@Example.edu"})
+        assert len(mailoutbox) == 1
+        assert "Your username is Bruno" in mailoutbox[0].body
